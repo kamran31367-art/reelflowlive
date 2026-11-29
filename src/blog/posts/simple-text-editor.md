@@ -1,9 +1,16 @@
 ---
 title: "Simple Online Text Editor: live statistics without the clutter"
+metaTitle: "Simple Online Text Editor - ReelFlow Toolkit"
+metaDescription: "Draft text and read live word, character, sentence, paragraph, reading-time and UTF-8 totals, with a worked example and clear export limits."
+primaryKeyword: "Simple Online Text Editor"
+relatedTerms:
+  - "word count"
+  - "reading time"
+  - "sentence and paragraph counts"
 description: "Draft text and read live word, character, sentence, paragraph, reading-time and UTF-8 totals, with a worked example and clear export limits."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/simple-text-editor/hero.svg
 coverAlt: "Minimal text editor diagram with a draft on the left and seven live writing statistics on the right"
 coverCaption: "The editor measures the draft as you write; it does not save the document or turn the statistics into a downloaded copy of the prose."

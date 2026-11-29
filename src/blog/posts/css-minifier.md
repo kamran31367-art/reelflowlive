@@ -1,10 +1,17 @@
 ---
 title: "CSS Minifier: shrink stylesheets without breaking intent"
+metaTitle: "CSS Minifier - ReelFlow Toolkit"
+metaDescription: "See what ReelFlow's browser-based CSS Minifier removes, walk through a real conversion, and avoid string and whitespace edge cases before shipping."
+primaryKeyword: "CSS Minifier"
+relatedTerms:
+  - "local minification"
+  - "comments"
+  - "whitespace"
 description: "See what ReelFlow's browser-based CSS Minifier removes, walk through a real conversion, and avoid string and whitespace edge cases before shipping."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/css-minifier/hero.svg
 coverAlt: "Illustration of a readable CSS stylesheet becoming a compact production asset"
 coverCaption: "Minification removes formatting, not the rules a browser needs to render the page."

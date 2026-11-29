@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Timestamp Converter - ReelFlow Toolkit",
+  "metaTitle": "Timestamp Converter | ReelFlow Toolkit",
   "description": "Convert Unix timestamps to readable dates and dates back to Unix seconds or milliseconds.",
   "ogTitle": "Timestamp Converter",
   "ogDescription": "Convert Unix timestamps to readable dates and dates back to Unix seconds or milliseconds.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Timestamp Converter",
+  "relatedTerms": [
+    "Unix timestamps",
+    "milliseconds",
+    "readable dates"
   ]
 }

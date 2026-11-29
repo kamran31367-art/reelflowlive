@@ -1,9 +1,16 @@
 ---
 title: "Dead Pixel Test: inspect solid colours without uploading a thing"
+metaTitle: "Dead Pixel Test - ReelFlow Toolkit"
+metaDescription: "Guide: Cycle through solid colours to find stuck or dead pixels on your display."
+primaryKeyword: "Dead Pixel Test"
+relatedTerms:
+  - "solid colours"
+  - "stuck or dead pixels"
+  - "display test"
 description: "Cycle red, green, blue, white and black with ReelFlow's Dead Pixel Test, learn its manual and automatic controls, and interpret suspicious pixels without false guarantees."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Display"
 cover: assets/img/blog/dead-pixel-test/hero.svg
 coverAlt: "A monitor showing five solid test colours beside a close button and a magnified pixel detail"
 coverCaption: "Solid colours make unusual pixels easier to notice, but they do not certify a display."

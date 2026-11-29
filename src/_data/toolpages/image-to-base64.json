@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image to Base64 Converter - Data URI for CSS and HTML | ReelFlow Toolkit",
+  "metaTitle": "Image to Base64 | ReelFlow Toolkit",
   "description": "Turn an image into a Base64 data URI for CSS, HTML or JSON. Copy the string, check the encoded size, or paste an existing data URI to preview it.",
   "ogTitle": "Image to Base64 - Copy a Data URI in One Step",
   "ogDescription": "Encode an image as a Base64 data URI or decode one back to a file, entirely in your browser.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-converter", "letter": "C", "tone": "mint", "note": "Convert the format first" },
-    { "slug": "developer-tools", "letter": "D", "tone": "amber", "note": "Encode or hash other text" },
-    { "slug": "image-compressor", "letter": "M", "tone": "", "note": "Shrink before inlining" }
+    {
+      "slug": "image-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Convert the format first"
+    },
+    {
+      "slug": "developer-tools",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Encode or hash other text"
+    },
+    {
+      "slug": "image-compressor",
+      "letter": "M",
+      "tone": "",
+      "note": "Shrink before inlining"
+    }
+  ],
+  "primaryKeyword": "Image to Base64",
+  "relatedTerms": [
+    "data URI",
+    "small icons",
+    "Base64 to image"
   ]
 }

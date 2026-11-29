@@ -1,9 +1,16 @@
 ---
 title: "JSON, Base64 and SHA-256 fixes in one offline page"
+metaTitle: "Base64 - ReelFlow Toolkit"
+metaDescription: "Format messy JSON, encode or decode Base64, take a SHA-256 checksum and generate a strong password in a single page that runs entirely in the tab."
+primaryKeyword: "Base64"
+relatedTerms:
+  - "JSON format"
+  - "data URIs"
+  - "SHA-256 checksum"
 description: "Format messy JSON, encode or decode Base64, take a SHA-256 checksum and generate a strong password in a single page that runs entirely in the tab."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/json-base64-sha256-quick-fixes/hero.webp
 coverAlt: "Close-up of PHP source code on a dark screen, with syntax colours on a blurred background"
 coverCaption: "The four chores are small. The risk is where the text goes while you do them."

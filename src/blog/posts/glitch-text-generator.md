@@ -1,9 +1,16 @@
 ---
 title: "Glitch Text Generator: Look-Alike Unicode With Predictable Rules"
+metaTitle: "Glitch Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Create glitch-style Unicode text by mixing look-alike characters."
+primaryKeyword: "Glitch Text Generator"
+relatedTerms:
+  - "look-alike characters"
+  - "Unicode text"
+  - "glitch style"
 description: "Turn Latin letters into glitch-style Unicode with the Glitch Text Generator, and understand probability, character support, output limits and accessibility risks."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/glitch-text-generator/hero.svg
 coverAlt: "SYSTEM ONLINE displayed with selected letters replaced by angular look-alike Unicode characters"
 coverCaption: "Glitch text substitutes characters; it does not animate, scramble or encrypt the message."

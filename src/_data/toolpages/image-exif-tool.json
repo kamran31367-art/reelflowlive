@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image EXIF Viewer and Metadata Remover - ReelFlow Toolkit",
+  "metaTitle": "Image EXIF Viewer and Metadata Remover | ReelFlow Toolkit",
   "description": "Read EXIF metadata or remove it by re-encoding an image locally.",
   "ogTitle": "Image EXIF Viewer and Metadata Remover",
   "ogDescription": "Read EXIF metadata or remove it by re-encoding an image locally.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image EXIF Viewer and Metadata Remover",
+  "relatedTerms": [
+    "EXIF metadata",
+    "View metadata",
+    "Remove metadata"
   ]
 }

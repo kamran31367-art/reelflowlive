@@ -234,26 +234,64 @@ content:
           - name: category
             label: Category
             type: select
+            required: true
             options:
               values:
-                - name: Converters
-                  label: Converters
-                - name: Developer
-                  label: Developer
-                - name: Image
-                  label: Image
-                - name: Mail
-                  label: Mail
-                - name: Misc
-                  label: Misc
                 - name: Tailwind
                   label: Tailwind
+                - name: Developer
+                  label: Developer
+                - name: Images
+                  label: Images
+                - name: Mail
+                  label: Mail
                 - name: Text
                   label: Text
                 - name: Video & Audio
                   label: Video & Audio
+                - name: Converters
+                  label: Converters
+                - name: YouTube
+                  label: YouTube
+                - name: Subtitles
+                  label: Subtitles
+                - name: Design
+                  label: Design
+                - name: Social
+                  label: Social
+                - name: Marketing
+                  label: Marketing
+                - name: Accessibility
+                  label: Accessibility
+                - name: Video
+                  label: Video
+                - name: Audio
+                  label: Audio
+                - name: PDF
+                  label: PDF
+                - name: Date & Time
+                  label: Date & Time
+                - name: Randomizers
+                  label: Randomizers
+                - name: Math
+                  label: Math
+                - name: Productivity
+                  label: Productivity
+                - name: Display
+                  label: Display
+                - name: Games
+                  label: Games
+          - name: primaryKeyword
+            label: Primary keyword
+            type: string
+            required: true
+          - name: relatedTerms
+            label: Related terms (2-4)
+            type: string
+            list: true
+            required: true
           - name: tags
-            label: Tags
+            label: Visible topic tags
             type: string
             list: true
           - name: icon
@@ -333,11 +371,26 @@ content:
     path: src/_data/toolpages/pdf-delete-pages.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -403,11 +456,26 @@ content:
     path: src/_data/toolpages/pdf-page-numbers.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -473,11 +541,26 @@ content:
     path: src/_data/toolpages/pdf-metadata-viewer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -543,11 +626,26 @@ content:
     path: src/_data/toolpages/pdf-metadata-cleaner.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -613,11 +711,26 @@ content:
     path: src/_data/toolpages/pdf-page-size-inspector.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -683,11 +796,26 @@ content:
     path: src/_data/toolpages/pdf-to-zip.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -753,11 +881,26 @@ content:
     path: src/_data/toolpages/pdf-reorder-pages.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -823,11 +966,26 @@ content:
     path: src/_data/toolpages/pdf-watermark.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -893,11 +1051,26 @@ content:
     path: src/_data/toolpages/pdf-resize-pages.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -963,11 +1136,26 @@ content:
     path: src/_data/toolpages/pdf-crop-pages.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1033,11 +1221,26 @@ content:
     path: src/_data/toolpages/pdf-contact-sheet.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1103,11 +1306,26 @@ content:
     path: src/_data/toolpages/pdf-compare.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1173,11 +1391,26 @@ content:
     path: src/_data/toolpages/pdf-add-signature.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1243,11 +1476,26 @@ content:
     path: src/_data/toolpages/pdf-grayscale.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1313,11 +1561,26 @@ content:
     path: src/_data/toolpages/pdf-header-footer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1383,11 +1646,26 @@ content:
     path: src/_data/toolpages/pdf-background.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1465,11 +1743,32 @@ content:
         type: string
         required: true
       - name: description
-        label: Short description (used on cards and in search results)
+        label: Visible description (cards and article header)
         type: text
         required: true
         options:
           maxlength: 200
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: metaDescription
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: date
         label: Publish date
         type: date
@@ -1494,8 +1793,57 @@ content:
         type: string
       - name: categories
         label: Categories
-        type: string
-        list: true
+        type: select
+        multiple: true
+        required: true
+        options:
+          values:
+            - name: Tailwind
+              label: Tailwind
+            - name: Developer
+              label: Developer
+            - name: Images
+              label: Images
+            - name: Mail
+              label: Mail
+            - name: Text
+              label: Text
+            - name: Video & Audio
+              label: Video & Audio
+            - name: Converters
+              label: Converters
+            - name: YouTube
+              label: YouTube
+            - name: Subtitles
+              label: Subtitles
+            - name: Design
+              label: Design
+            - name: Social
+              label: Social
+            - name: Marketing
+              label: Marketing
+            - name: Accessibility
+              label: Accessibility
+            - name: Video
+              label: Video
+            - name: Audio
+              label: Audio
+            - name: PDF
+              label: PDF
+            - name: Date & Time
+              label: Date & Time
+            - name: Randomizers
+              label: Randomizers
+            - name: Math
+              label: Math
+            - name: Productivity
+              label: Productivity
+            - name: Display
+              label: Display
+            - name: Games
+              label: Games
+            - name: Workflow
+              label: Workflow
       - name: draft
         label: Draft (keep off the site)
         type: boolean
@@ -1570,11 +1918,26 @@ content:
     path: src/_data/toolpages/youtube-thumbnail-downloader.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1641,11 +2004,26 @@ content:
     path: src/_data/toolpages/image-resizer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1712,11 +2090,26 @@ content:
     path: src/_data/toolpages/image-compressor.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1783,11 +2176,26 @@ content:
     path: src/_data/toolpages/srt-editor.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1854,11 +2262,26 @@ content:
     path: src/_data/toolpages/youtube-chapters.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1925,11 +2348,26 @@ content:
     path: src/_data/toolpages/character-counter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -1996,11 +2434,26 @@ content:
     path: src/_data/toolpages/favicon-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2067,11 +2520,26 @@ content:
     path: src/_data/toolpages/image-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2138,11 +2606,26 @@ content:
     path: src/_data/toolpages/image-to-base64.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2209,11 +2692,26 @@ content:
     path: src/_data/toolpages/qr-code-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2280,11 +2778,26 @@ content:
     path: src/_data/toolpages/meme-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2351,11 +2864,26 @@ content:
     path: src/_data/toolpages/text-tools.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2422,11 +2950,26 @@ content:
     path: src/_data/toolpages/utm-link-builder.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2493,11 +3036,26 @@ content:
     path: src/_data/toolpages/youtube-timestamp-link.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2564,11 +3122,26 @@ content:
     path: src/_data/toolpages/thumbnail-safe-zone.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2635,11 +3208,26 @@ content:
     path: src/_data/toolpages/title-preview.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2706,11 +3294,26 @@ content:
     path: src/_data/toolpages/developer-tools.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2777,11 +3380,26 @@ content:
     path: src/_data/toolpages/color-contrast-checker.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2848,11 +3466,26 @@ content:
     path: src/_data/toolpages/video-trimmer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2919,11 +3552,26 @@ content:
     path: src/_data/toolpages/video-to-gif.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -2990,11 +3638,26 @@ content:
     path: src/_data/toolpages/video-frame-grabber.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3061,11 +3724,26 @@ content:
     path: src/_data/toolpages/audio-extractor.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3132,11 +3810,26 @@ content:
     path: src/_data/toolpages/audio-speed-pitch.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3203,11 +3896,26 @@ content:
     path: src/_data/toolpages/pdf-tools.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3274,11 +3982,26 @@ content:
     path: src/_data/toolpages/pdf-to-images.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3345,11 +4068,26 @@ content:
     path: src/_data/toolpages/background-remover.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3445,11 +4183,26 @@ content:
     path: src/_data/toolpages/tailwind-gradient-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3516,11 +4269,26 @@ content:
     path: src/_data/toolpages/tailwind-shadow-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3587,11 +4355,26 @@ content:
     path: src/_data/toolpages/tailwind-grid-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3658,11 +4441,26 @@ content:
     path: src/_data/toolpages/tailwind-button-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3729,11 +4527,26 @@ content:
     path: src/_data/toolpages/css-to-tailwind.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3800,11 +4613,26 @@ content:
     path: src/_data/toolpages/tailwind-to-css.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3871,11 +4699,26 @@ content:
     path: src/_data/toolpages/tailwind-flexbox-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -3942,11 +4785,26 @@ content:
     path: src/_data/toolpages/tailwind-card-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4013,11 +4871,26 @@ content:
     path: src/_data/toolpages/tailwind-colors.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4084,11 +4957,26 @@ content:
     path: src/_data/toolpages/timestamp-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4155,11 +5043,26 @@ content:
     path: src/_data/toolpages/sql-formatter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4226,11 +5129,26 @@ content:
     path: src/_data/toolpages/yaml-json-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4297,11 +5215,26 @@ content:
     path: src/_data/toolpages/diff-compare.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4368,11 +5301,26 @@ content:
     path: src/_data/toolpages/xml-beautifier.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4439,11 +5387,26 @@ content:
     path: src/_data/toolpages/keyboard-shortcut-image.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4510,11 +5473,26 @@ content:
     path: src/_data/toolpages/url-encoder-decoder.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4581,11 +5559,26 @@ content:
     path: src/_data/toolpages/prompt-to-url.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4652,11 +5645,26 @@ content:
     path: src/_data/toolpages/svg-blob-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4723,11 +5731,26 @@ content:
     path: src/_data/toolpages/json-csv-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4794,11 +5817,26 @@ content:
     path: src/_data/toolpages/css-minifier.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4865,11 +5903,26 @@ content:
     path: src/_data/toolpages/keycode-info.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -4936,11 +5989,26 @@ content:
     path: src/_data/toolpages/oklch-color-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5007,11 +6075,26 @@ content:
     path: src/_data/toolpages/cron-explainer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5078,11 +6161,26 @@ content:
     path: src/_data/toolpages/html-to-jsx.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5149,11 +6247,26 @@ content:
     path: src/_data/toolpages/css-unit-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5220,11 +6333,26 @@ content:
     path: src/_data/toolpages/token-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5291,11 +6419,26 @@ content:
     path: src/_data/toolpages/encrypt-decrypt.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5362,11 +6505,26 @@ content:
     path: src/_data/toolpages/phone-parser.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5433,11 +6591,26 @@ content:
     path: src/_data/toolpages/mac-address-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5504,11 +6677,26 @@ content:
     path: src/_data/toolpages/image-watermark.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5575,11 +6763,26 @@ content:
     path: src/_data/toolpages/laser-eyes-meme.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5646,11 +6849,26 @@ content:
     path: src/_data/toolpages/invert-image.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5717,11 +6935,26 @@ content:
     path: src/_data/toolpages/image-pixelator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5788,11 +7021,26 @@ content:
     path: src/_data/toolpages/image-blur-pixelate.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5859,11 +7107,26 @@ content:
     path: src/_data/toolpages/image-color-picker.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -5930,11 +7193,26 @@ content:
     path: src/_data/toolpages/random-color-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6001,11 +7279,26 @@ content:
     path: src/_data/toolpages/resize-gif.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6072,11 +7365,26 @@ content:
     path: src/_data/toolpages/compress-gif.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6143,11 +7451,26 @@ content:
     path: src/_data/toolpages/trim-transparent-pixels.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6214,11 +7537,26 @@ content:
     path: src/_data/toolpages/image-border.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6285,11 +7623,26 @@ content:
     path: src/_data/toolpages/image-splitter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6356,11 +7709,26 @@ content:
     path: src/_data/toolpages/merge-images.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6427,11 +7795,26 @@ content:
     path: src/_data/toolpages/pixel-art-converter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6498,11 +7881,26 @@ content:
     path: src/_data/toolpages/paste-image-download.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6569,11 +7967,26 @@ content:
     path: src/_data/toolpages/image-to-ascii.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6640,11 +8053,26 @@ content:
     path: src/_data/toolpages/image-exif-tool.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6711,11 +8139,26 @@ content:
     path: src/_data/toolpages/flip-image.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6782,11 +8225,26 @@ content:
     path: src/_data/toolpages/collage-maker.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6853,11 +8311,26 @@ content:
     path: src/_data/toolpages/eml-viewer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6924,11 +8397,26 @@ content:
     path: src/_data/toolpages/mailto-link-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -6995,11 +8483,26 @@ content:
     path: src/_data/toolpages/utf8-encoder-decoder.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7066,11 +8569,26 @@ content:
     path: src/_data/toolpages/utf8-byte-counter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7137,11 +8655,26 @@ content:
     path: src/_data/toolpages/add-text-to-lines.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7208,11 +8741,26 @@ content:
     path: src/_data/toolpages/filter-lines.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7279,11 +8827,26 @@ content:
     path: src/_data/toolpages/repeat-text.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7350,11 +8913,26 @@ content:
     path: src/_data/toolpages/simple-text-editor.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7421,11 +8999,26 @@ content:
     path: src/_data/toolpages/number-to-words.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7492,11 +9085,26 @@ content:
     path: src/_data/toolpages/markdown-editor.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7563,11 +9171,26 @@ content:
     path: src/_data/toolpages/random-letter-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7634,11 +9257,26 @@ content:
     path: src/_data/toolpages/random-emoji-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7705,11 +9343,26 @@ content:
     path: src/_data/toolpages/list-randomizer.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7776,11 +9429,26 @@ content:
     path: src/_data/toolpages/random-group-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7847,11 +9515,26 @@ content:
     path: src/_data/toolpages/zalgo-text-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7918,11 +9601,26 @@ content:
     path: src/_data/toolpages/cursed-text-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -7989,11 +9687,26 @@ content:
     path: src/_data/toolpages/glitch-text-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8060,11 +9773,26 @@ content:
     path: src/_data/toolpages/duplicate-word-finder.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8131,11 +9859,26 @@ content:
     path: src/_data/toolpages/morse-code-translator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8202,11 +9945,26 @@ content:
     path: src/_data/toolpages/morse-code-practice.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8273,11 +10031,26 @@ content:
     path: src/_data/toolpages/acronym-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8344,11 +10117,26 @@ content:
     path: src/_data/toolpages/wingdings-translator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8415,11 +10203,26 @@ content:
     path: src/_data/toolpages/invisible-character-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8486,11 +10289,26 @@ content:
     path: src/_data/toolpages/small-text-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8557,11 +10375,26 @@ content:
     path: src/_data/toolpages/cursive-text-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8628,11 +10461,26 @@ content:
     path: src/_data/toolpages/upside-down-text.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8699,11 +10547,26 @@ content:
     path: src/_data/toolpages/strikethrough-text.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8770,11 +10633,26 @@ content:
     path: src/_data/toolpages/video-to-step-guide.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8841,11 +10719,26 @@ content:
     path: src/_data/toolpages/webcam-mirror.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8912,11 +10805,26 @@ content:
     path: src/_data/toolpages/online-audio-recorder.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -8983,11 +10891,26 @@ content:
     path: src/_data/toolpages/roman-numeral-date.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9054,11 +10977,26 @@ content:
     path: src/_data/toolpages/document-to-markdown.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9125,11 +11063,26 @@ content:
     path: src/_data/toolpages/pdf-to-markdown.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9196,11 +11149,26 @@ content:
     path: src/_data/toolpages/word-to-markdown.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9267,11 +11235,26 @@ content:
     path: src/_data/toolpages/excel-to-markdown.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9338,11 +11321,26 @@ content:
     path: src/_data/toolpages/scanned-pdf.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9409,11 +11407,26 @@ content:
     path: src/_data/toolpages/number-to-roman.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9480,11 +11493,26 @@ content:
     path: src/_data/toolpages/binary-translator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9551,11 +11579,26 @@ content:
     path: src/_data/toolpages/avif-to-png.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9622,11 +11665,26 @@ content:
     path: src/_data/toolpages/calendar-link-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9693,11 +11751,26 @@ content:
     path: src/_data/toolpages/spin-the-wheel.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9764,11 +11837,26 @@ content:
     path: src/_data/toolpages/name-wheel.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9835,11 +11923,26 @@ content:
     path: src/_data/toolpages/yes-no-wheel.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9906,11 +12009,26 @@ content:
     path: src/_data/toolpages/random-number-wheel.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -9977,11 +12095,26 @@ content:
     path: src/_data/toolpages/cross-sum-calculator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10048,11 +12181,26 @@ content:
     path: src/_data/toolpages/vanity-number-calculator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10119,11 +12267,26 @@ content:
     path: src/_data/toolpages/date-countdown.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10190,11 +12353,26 @@ content:
     path: src/_data/toolpages/date-range-calculator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10261,11 +12439,26 @@ content:
     path: src/_data/toolpages/work-hours-calculator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10332,11 +12525,26 @@ content:
     path: src/_data/toolpages/click-counter.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10403,11 +12611,26 @@ content:
     path: src/_data/toolpages/analog-clock.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10474,11 +12697,26 @@ content:
     path: src/_data/toolpages/habit-tracker.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10545,11 +12783,26 @@ content:
     path: src/_data/toolpages/checklist-manager.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10616,11 +12869,26 @@ content:
     path: src/_data/toolpages/white-screen.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10687,11 +12955,26 @@ content:
     path: src/_data/toolpages/black-screen.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10758,11 +13041,26 @@ content:
     path: src/_data/toolpages/dead-pixel-test.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10829,11 +13127,26 @@ content:
     path: src/_data/toolpages/flip-a-coin.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10900,11 +13213,26 @@ content:
     path: src/_data/toolpages/secret-santa.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -10971,11 +13299,26 @@ content:
     path: src/_data/toolpages/minecraft-circle-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11042,11 +13385,26 @@ content:
     path: src/_data/toolpages/pictionary-words.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11113,11 +13471,26 @@ content:
     path: src/_data/toolpages/charades-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11184,11 +13557,26 @@ content:
     path: src/_data/toolpages/random-animal.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11255,11 +13643,26 @@ content:
     path: src/_data/toolpages/random-country.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11326,11 +13729,26 @@ content:
     path: src/_data/toolpages/random-object.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string
@@ -11397,11 +13815,26 @@ content:
     path: src/_data/toolpages/random-team-generator.json
     fields:
       - name: metaTitle
-        label: Browser title
+        label: SEO title (maximum 60 characters)
         type: string
+        required: true
+        options:
+          maxlength: 60
       - name: description
-        label: Meta description
+        label: SEO description (40-160 characters)
         type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
       - name: ogTitle
         label: Social share title
         type: string

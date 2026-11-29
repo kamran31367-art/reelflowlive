@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Dingbats Translator - ReelFlow Toolkit",
+  "metaTitle": "Dingbats Translator | ReelFlow Toolkit",
   "description": "Convert text to decorative Unicode dingbats or map those symbols back to letters.",
   "ogTitle": "Dingbats Translator",
   "ogDescription": "Convert text to decorative Unicode dingbats or map those symbols back to letters.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Dingbats Translator",
+  "relatedTerms": [
+    "decorative Unicode",
+    "dingbats",
+    "symbols back to letters"
   ]
 }

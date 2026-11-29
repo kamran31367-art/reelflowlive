@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Random Team Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Team Generator | ReelFlow Toolkit",
   "description": "Split a list of players into balanced teams with optional team names.",
   "ogTitle": "Random Team Generator",
   "ogDescription": "Split a list of players into balanced teams with optional team names.",
   "ldDescription": "Split a list of players into balanced teams with optional team names.",
   "breadcrumb": "Random Team Generator",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Random Team Generator",
   "lede": "Split a list of players into balanced teams with optional team names.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Team Generator",
+  "relatedTerms": [
+    "balanced teams",
+    "Players",
+    "team names"
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Random Number Wheel - ReelFlow Toolkit",
+  "metaTitle": "Random Number Wheel | ReelFlow Toolkit",
   "description": "Spin a wheel to pick a random number inside your chosen range.",
   "ogTitle": "Random Number Wheel",
   "ogDescription": "Spin a wheel to pick a random number inside your chosen range.",
   "ldDescription": "Spin a wheel to pick a random number inside your chosen range.",
   "breadcrumb": "Random Number Wheel",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Random Number Wheel",
   "lede": "Spin a wheel to pick a random number inside your chosen range.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Number Wheel",
+  "relatedTerms": [
+    "number range",
+    "spin a wheel",
+    "random number"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Markdown Editor - ReelFlow Toolkit",
+  "metaTitle": "Markdown Editor | ReelFlow Toolkit",
   "description": "Write Markdown with a live, sanitised HTML preview and export the rendered HTML.",
   "ogTitle": "Markdown Editor",
   "ogDescription": "Write Markdown with a live, sanitised HTML preview and export the rendered HTML.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Markdown Editor",
+  "relatedTerms": [
+    "Markdown",
+    "live preview",
+    "rendered HTML"
   ]
 }

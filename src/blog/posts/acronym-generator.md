@@ -1,10 +1,17 @@
 ---
 title: "Acronym Generator and Expander: from phrase to initials and back"
+metaTitle: "Acronym Generator and Expander - ReelFlow Toolkit"
+metaDescription: "Guide: Create an acronym from a phrase or brainstorm expansions for an acronym."
+primaryKeyword: "Acronym Generator and Expander"
+relatedTerms:
+  - "acronym generator"
+  - "initials"
+  - "expansions"
 description: "See how ReelFlow builds initials from a phrase, creates random expansion ideas from fixed word banks, and handles punctuation, repeated letters and empty results."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/acronym-generator/hero.svg
 coverAlt: "Acronym Generator and Expander guide cover with the tool title on a dark amber gradient"
 coverCaption: "Initials are mechanical; a useful expansion still needs a human read."

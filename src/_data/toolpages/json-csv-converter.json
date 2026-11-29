@@ -1,5 +1,5 @@
 {
-  "metaTitle": "JSON/CSV Converter - ReelFlow Toolkit",
+  "metaTitle": "JSON/CSV Converter | ReelFlow Toolkit",
   "description": "Convert JSON arrays to CSV and CSV back to JSON with delimiter control.",
   "ogTitle": "JSON/CSV Converter",
   "ogDescription": "Convert JSON arrays to CSV and CSV back to JSON with delimiter control.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "JSON/CSV Converter",
+  "relatedTerms": [
+    "JSON arrays",
+    "delimiter control",
+    "CSV"
   ]
 }

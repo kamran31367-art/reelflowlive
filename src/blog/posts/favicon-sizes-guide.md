@@ -1,10 +1,17 @@
 ---
 title: "Favicon sizes: the seven files a site actually needs"
+metaTitle: "Favicon - ReelFlow Toolkit"
+metaDescription: "Which favicon sizes browsers and phones ask for, how to design for 16 pixels, and where each file goes so the tab, bookmark and home screen all look right."
+primaryKeyword: "favicon"
+relatedTerms:
+  - "favicon sizes"
+  - "Apple touch icon"
+  - "favicon.ico"
 description: "Which favicon sizes browsers and phones ask for, how to design for 16 pixels, and where each file goes so the tab, bookmark and home screen all look right."
 date: 2026-11-27
 categories:
-  - Images
-  - Website
+  - "Images"
+  - "Developer"
 cover: assets/img/blog/favicon-sizes-guide/hero.webp
 coverAlt: "A phone lying on a wooden table with its home screen full of app icons"
 coverCaption: "The home screen is where the 180 px and 512 px files are read. The shapes have to survive at 16 px before they earn a place here."

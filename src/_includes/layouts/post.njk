@@ -13,6 +13,9 @@ layout: layouts/base.njk
     <span class="kicker">{% if categories and categories.length %}{{ categories | join(" · ") }}{% else %}Guide{% endif %}</span>
     <h1>{{ title }}</h1>
     <p>{{ description }}</p>
+    {% if primaryKeyword %}
+    <p class="post-topics"><b>Topics:</b> {{ primaryKeyword }}{% if relatedTerms and relatedTerms.length %} · {{ relatedTerms | join(" · ") }}{% endif %}</p>
+    {% endif %}
     <p class="post-meta">Published {{ date | longDate }}{% if updated %} · Updated {{ updated | longDate }}{% endif %} · By {{ author or "ReelFlow Live Team" }}</p>
   </header>
 

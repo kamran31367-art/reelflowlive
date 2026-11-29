@@ -1,10 +1,17 @@
 ---
 title: "Clean background removal for portraits and product shots"
+metaTitle: "Background removal - ReelFlow Toolkit"
+metaDescription: "An on-device model cuts people out of photos in the browser. What it does well, where edges get soft, and the lighting that makes the mask easy."
+primaryKeyword: "background removal"
+relatedTerms:
+  - "portraits and product shots"
+  - "hair is the hard case"
+  - "edge softness"
 description: "An on-device model cuts people out of photos in the browser. What it does well, where edges get soft, and the lighting that makes the mask easy."
 date: 2026-11-27
 categories:
-  - Images
-  - Design
+  - "Images"
+  - "Design"
 cover: assets/img/blog/background-removal-portraits/hero.webp
 coverAlt: "A person seated on a stool against a plain grey studio backdrop"
 coverCaption: "A plain backdrop is half the work: the mask only has to separate one subject from flat tone."

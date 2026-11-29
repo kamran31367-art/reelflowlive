@@ -1,10 +1,16 @@
 ---
 title: "Random Team Generator: split a player list into even teams"
+metaTitle: "Random Team Generator - ReelFlow Toolkit"
+metaDescription: "Shuffle players into balanced teams with optional preset names, then copy or download the grouped list as plain text for games and group activities."
+primaryKeyword: "Random Team Generator"
+relatedTerms:
+  - "balanced teams"
+  - "player list"
+  - "team names"
 description: "Shuffle players into balanced teams with optional preset names, then copy or download the grouped list as plain text for games and group activities."
 date: 2026-11-27
 categories:
-  - Misc
-  - Workflow
+  - "Randomizers"
 cover: assets/img/blog/random-team-generator/hero.svg
 coverAlt: "Players divided into two colour-coded teams with shuffled name cards above each group"
 coverCaption: "Even team sizes are easy to check; fair skill balance still needs a human decision."

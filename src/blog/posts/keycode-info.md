@@ -1,10 +1,17 @@
 ---
 title: "Keycode JavaScript Info: read key, code and legacy values"
+metaTitle: "Keycode JavaScript Info - ReelFlow Toolkit"
+metaDescription: "Inspect keyboard key names, modifiers, code and legacy keyCode values with ReelFlow's local keycode tool, including its capture and mapping limits."
+primaryKeyword: "Keycode JavaScript Info"
+relatedTerms:
+  - "keyCode"
+  - "modifier details"
+  - "keyboard event"
 description: "Inspect keyboard key names, modifiers, code and legacy keyCode values with ReelFlow's local keycode tool, including its capture and mapping limits."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/keycode-info/hero.svg
 coverAlt: "Illustration of a keyboard event with key, code and modifier labels"
 coverCaption: "A key name describes the character; a physical code describes the key position."

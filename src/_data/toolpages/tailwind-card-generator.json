@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind Card Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind Card Generator | ReelFlow Toolkit",
   "description": "Create a polished card with a live preview and exportable Tailwind markup and CSS.",
   "ogTitle": "Tailwind Card Generator",
   "ogDescription": "Create a polished card with a live preview and exportable Tailwind markup and CSS.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind Card Generator",
+  "relatedTerms": [
+    "card component",
+    "Tailwind markup",
+    "card preview"
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Binary Translator - ReelFlow Toolkit",
+  "metaTitle": "Binary Translator | ReelFlow Toolkit",
   "description": "Translate text to binary or binary back to text using UTF-8.",
   "ogTitle": "Binary Translator",
   "ogDescription": "Translate text to binary or binary back to text using UTF-8.",
   "ldDescription": "Translate text to binary or binary back to text using UTF-8.",
   "breadcrumb": "Binary Translator",
-  "kicker": "Converters tool",
+  "kicker": "Text tool",
   "h1": "Binary Translator",
   "lede": "Translate text to binary or binary back to text using UTF-8.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Binary Translator",
+  "relatedTerms": [
+    "text to binary",
+    "binary to text",
+    "UTF-8"
   ]
 }

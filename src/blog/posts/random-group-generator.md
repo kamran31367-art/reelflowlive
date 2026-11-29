@@ -1,10 +1,17 @@
 ---
 title: "Random Group Generator: Balanced Teams From a Simple Name List"
+metaTitle: "Random Group Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Split a list of names into balanced random groups instantly."
+primaryKeyword: "Random Group Generator"
+relatedTerms:
+  - "balanced random groups"
+  - "group size"
+  - "headcounts"
 description: "Split names into balanced random groups, understand how extra people are assigned, and avoid common roster mistakes with this browser-based group generator."
 date: 2026-11-27
 categories:
-  - Text
-  - Workflow
+  - "Text"
+  - "Workflow"
 cover: assets/img/blog/random-group-generator/hero.svg
 coverAlt: "Eight name cards distributed into three labelled groups with balanced headcounts"
 coverCaption: "Balanced means similar group sizes, not balanced skills, preferences or constraints."

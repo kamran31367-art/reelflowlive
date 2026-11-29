@@ -1,9 +1,16 @@
 ---
 title: "Image Blur and Pixelate: choose the right effect and strength"
+metaTitle: "Image Blur and Pixelate - ReelFlow Toolkit"
+metaDescription: "Compare Blur and Pixelate modes, learn how the 1 to 60 strength control maps to each effect, and export a same-size PNG with a checked example."
+primaryKeyword: "Image Blur and Pixelate"
+relatedTerms:
+  - "soft blur"
+  - "pixelation"
+  - "strength control"
 description: "Compare Blur and Pixelate modes, learn how the 1 to 60 strength control maps to each effect, and export a same-size PNG with a checked example."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-blur-pixelate/hero.svg
 coverAlt: "ReelFlow Toolkit Image Blur and Pixelate guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Blur softens detail continuously; pixelation replaces detail with discrete blocks, using the same strength control differently."

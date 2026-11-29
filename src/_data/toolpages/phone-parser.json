@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Phone Parser and Formatter - ReelFlow Toolkit",
+  "metaTitle": "Phone Parser and Formatter | ReelFlow Toolkit",
   "description": "Parse international phone numbers and format them in E.164, national and international styles.",
   "ogTitle": "Phone Parser and Formatter",
   "ogDescription": "Parse international phone numbers and format them in E.164, national and international styles.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Phone Parser and Formatter",
+  "relatedTerms": [
+    "E.164",
+    "international numbers",
+    "default country"
   ]
 }

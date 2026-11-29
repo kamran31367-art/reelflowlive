@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Upside Down Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Upside Down Text Generator | ReelFlow Toolkit",
   "description": "Flip and rotate text into upside-down Unicode.",
   "ogTitle": "Upside Down Text Generator",
   "ogDescription": "Flip and rotate text into upside-down Unicode.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Upside Down Text Generator",
+  "relatedTerms": [
+    "upside-down text",
+    "Unicode",
+    "rotate text"
   ]
 }

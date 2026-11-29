@@ -1,9 +1,16 @@
 ---
 title: "Pictionary Word Generator: drawing prompts by category and difficulty"
+metaTitle: "Pictionary Word Generator - ReelFlow Toolkit"
+metaDescription: "Generate a list of Pictionary prompts with category and length-based difficulty filters, then copy or download the words for your next drawing game."
+primaryKeyword: "Pictionary Word Generator"
+relatedTerms:
+  - "drawing prompts"
+  - "categories"
+  - "difficulty filter"
 description: "Generate a list of Pictionary prompts with category and length-based difficulty filters, then copy or download the words for your next drawing game."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Games"
 cover: assets/img/blog/pictionary-words/hero.svg
 coverAlt: "Simple line drawings of an umbrella, a giraffe and a bicycle on cards for a drawing game"
 coverCaption: "A useful prompt is concrete enough to sketch and open enough for different interpretations."

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "SRT Subtitle Editor and Converter (SRT, VTT, TXT) | ReelFlow Toolkit",
+  "metaTitle": "SRT Subtitle Editor | ReelFlow Toolkit",
   "description": "Edit subtitles, shift timing and convert between SRT, WebVTT and plain text in your browser. No upload, no account - paste or open a file and download.",
   "ogTitle": "SRT Subtitle Editor and Converter - SRT, VTT and TXT",
   "ogDescription": "Paste or open subtitles, shift the timing and convert between SRT, VTT and plain text.",
   "ldDescription": "Edit subtitles, shift timing and convert between SRT, WebVTT and plain text in the browser.",
   "breadcrumb": "Subtitle Editor",
-  "kicker": "Subtitle tool",
+  "kicker": "Subtitles tool",
   "h1": "SRT Subtitle Editor",
   "lede": "Paste or open subtitles, fix the timing and convert between SRT, WebVTT and plain text. Everything runs in your browser.",
   "faq": [
@@ -27,8 +27,29 @@
     }
   ],
   "related": [
-    { "slug": "youtube-chapters", "letter": "Y", "tone": "amber", "note": "Turn key moments into chapters" },
-    { "slug": "character-counter", "letter": "C", "tone": "rose", "note": "Check caption limits before upload" },
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Prepare the thumbnail too" }
+    {
+      "slug": "youtube-chapters",
+      "letter": "Y",
+      "tone": "amber",
+      "note": "Turn key moments into chapters"
+    },
+    {
+      "slug": "character-counter",
+      "letter": "C",
+      "tone": "rose",
+      "note": "Check caption limits before upload"
+    },
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Prepare the thumbnail too"
+    }
+  ],
+  "primaryKeyword": "SRT Subtitle Editor",
+  "relatedTerms": [
+    "subtitle timing",
+    "SRT to VTT",
+    "shift timing"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "Inspect PDF Metadata Without Uploading the File"
+metaTitle: "PDF Metadata Viewer - ReelFlow Toolkit"
+metaDescription: "Guide: View PDF document properties, dates, author, producer and page count locally, then copy a report."
+primaryKeyword: "PDF Metadata Viewer"
+relatedTerms:
+  - "PDF metadata"
+  - "document properties"
+  - "XMP metadata"
 description: "View PDF document properties, dates, author, producer and page count locally, then copy a report."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-metadata-viewer/hero.svg
 coverAlt: "PDF Metadata Viewer guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf metadata viewer, with examples and limits."

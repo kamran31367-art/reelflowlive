@@ -1,9 +1,16 @@
 ---
 title: "Random Letter Generator: pools, case and repeatable limits"
+metaTitle: "Random Letter Generator - ReelFlow Toolkit"
+metaDescription: "Generate random uppercase, lowercase or mixed letters with an optional vowel-only pool, plus worked examples, duplicate behaviour and security limits."
+primaryKeyword: "Random Letter Generator"
+relatedTerms:
+  - "random letters"
+  - "vowels"
+  - "uppercase"
 description: "Generate random uppercase, lowercase or mixed letters with an optional vowel-only pool, plus worked examples, duplicate behaviour and security limits."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/random-letter-generator/hero.svg
 coverAlt: "Diagram showing a 26-letter pool, a five-vowel pool and generated uppercase and mixed-case letter strings"
 coverCaption: "Each position is drawn independently from the selected pool, so repeated letters are normal and the output is not a pronounceable word generator."

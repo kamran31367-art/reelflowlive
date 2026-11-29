@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Roman Numeral Date Converter - ReelFlow Toolkit",
+  "metaTitle": "Roman Numeral Date Converter | ReelFlow Toolkit",
   "description": "Convert a calendar date to Roman numerals or a Roman date back to calendar form.",
   "ogTitle": "Roman Numeral Date Converter",
   "ogDescription": "Convert a calendar date to Roman numerals or a Roman date back to calendar form.",
   "ldDescription": "Convert a calendar date to Roman numerals or a Roman date back to calendar form.",
   "breadcrumb": "Roman Numeral Date Converter",
-  "kicker": "Converters tool",
+  "kicker": "Date & Time tool",
   "h1": "Roman Numeral Date Converter",
   "lede": "Convert a calendar date to Roman numerals or a Roman date back to calendar form.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Roman Numeral Date Converter",
+  "relatedTerms": [
+    "Roman numerals",
+    "calendar dates",
+    "Date to Roman numerals"
   ]
 }

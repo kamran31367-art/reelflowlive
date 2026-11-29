@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Webcam Mirror Online - ReelFlow Toolkit",
+  "metaTitle": "Webcam Mirror Online | ReelFlow Toolkit",
   "description": "Mirror your webcam in the browser, flip the view and save a snapshot.",
   "ogTitle": "Webcam Mirror Online",
   "ogDescription": "Mirror your webcam in the browser, flip the view and save a snapshot.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Webcam Mirror Online",
+  "relatedTerms": [
+    "mirrored webcam",
+    "camera access",
+    "snapshot"
   ]
 }

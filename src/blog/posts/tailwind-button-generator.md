@@ -1,9 +1,16 @@
 ---
 title: "Tailwind button generator: style, preview and export"
+metaTitle: "Tailwind CSS Button Generator - ReelFlow Toolkit"
+metaDescription: "Create a button style with exact colour, padding, radius and weight controls, then copy Tailwind classes or CSS while knowing what still needs adding."
+primaryKeyword: "Tailwind CSS Button Generator"
+relatedTerms:
+  - "interaction states"
+  - "button style"
+  - "Tailwind CSS"
 description: "Create a button style with exact colour, padding, radius and weight controls, then copy Tailwind classes or CSS while knowing what still needs adding."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-button-generator/hero.svg
 coverAlt: "A teal call-to-action button with spacing, corner radius and font-weight annotations"
 coverCaption: "A good button starts with clear geometry and still needs deliberate interaction states."

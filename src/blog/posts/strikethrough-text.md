@@ -1,10 +1,17 @@
 ---
 title: "Strikethrough Text Generator: single and double Unicode lines"
+metaTitle: "Strikethrough Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Add Unicode strikethrough styling to text for social posts and messages."
+primaryKeyword: "Strikethrough Text Generator"
+relatedTerms:
+  - "strikethrough styling"
+  - "copy and paste"
+  - "Unicode"
 description: "Create single or double strikethrough with ReelFlow's Unicode combining marks, see exact Old price output and learn the limits for spaces, emoji, accessibility and portability."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/strikethrough-text/hero.svg
 coverAlt: "Strikethrough Text Generator guide cover with the tool title on a dark indigo gradient"
 coverCaption: "A line through text changes its appearance, not its underlying wording."

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Character Counter for YouTube, TikTok, Instagram and X | ReelFlow Toolkit",
+  "metaTitle": "Character Counter | ReelFlow Toolkit",
   "description": "Count YouTube titles and descriptions, TikTok and Instagram captions, and X posts against their limits. Emoji-aware counts plus a unique hashtag list.",
   "ogTitle": "Character Counter for Creators - YouTube, TikTok, Instagram and X",
   "ogDescription": "Live title and caption limits with emoji-aware counting and a unique hashtag list.",
   "ldDescription": "Count title and caption characters against YouTube, TikTok, Instagram and X limits, with a unique hashtag list.",
   "breadcrumb": "Character Counter",
-  "kicker": "Writing tool",
+  "kicker": "Text tool",
   "h1": "Character Counter",
   "lede": "Write the title and caption once, then see the same text against the limits of YouTube, TikTok, Instagram and X - with a clean hashtag list.",
   "faq": [
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "youtube-chapters", "letter": "Y", "tone": "amber", "note": "Add a validated chapter block" },
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Make the matching thumbnail size" },
-    { "slug": "srt-editor", "letter": "S", "tone": "mint", "note": "Polish subtitles before publishing" }
+    {
+      "slug": "youtube-chapters",
+      "letter": "Y",
+      "tone": "amber",
+      "note": "Add a validated chapter block"
+    },
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Make the matching thumbnail size"
+    },
+    {
+      "slug": "srt-editor",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Polish subtitles before publishing"
+    }
+  ],
+  "primaryKeyword": "Character Counter",
+  "relatedTerms": [
+    "character limits",
+    "hashtag list",
+    "live count"
   ]
 }

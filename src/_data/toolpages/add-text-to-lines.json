@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Add Text to Each Line - ReelFlow Toolkit",
+  "metaTitle": "Add Text to Each Line | ReelFlow Toolkit",
   "description": "Add a prefix, suffix or line number to every line in a block of text.",
   "ogTitle": "Add Text to Each Line",
   "ogDescription": "Add a prefix, suffix or line number to every line in a block of text.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Add Text to Each Line",
+  "relatedTerms": [
+    "line prefix",
+    "line suffix",
+    "line numbers"
   ]
 }

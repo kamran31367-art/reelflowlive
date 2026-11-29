@@ -1,9 +1,16 @@
 ---
 title: "Tailwind colours: generate a usable shade set from one base"
+metaTitle: "Tailwind Colors - ReelFlow Toolkit"
+metaDescription: "Create numbered colour shades from a HEX base, copy HEX, RGB or HSL values and understand the lightness and saturation rules behind the palette."
+primaryKeyword: "Tailwind Colors"
+relatedTerms:
+  - "colour shades"
+  - "base colour"
+  - "HEX RGB HSL"
 description: "Create numbered colour shades from a HEX base, copy HEX, RGB or HSL values and understand the lightness and saturation rules behind the palette."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-colors/hero.svg
 coverAlt: "A vertical ramp of eleven blue shades with labels from 50 to 950 and format controls"
 coverCaption: "A shade ramp is a starting system; contrast and semantic colour roles still need separate decisions."

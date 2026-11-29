@@ -1,9 +1,16 @@
 ---
 title: "Zalgo Text Generator: Control Combining Marks Without the Guesswork"
+metaTitle: "Zalgo Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Add chaotic combining marks to text with adjustable intensity."
+primaryKeyword: "Zalgo Text Generator"
+relatedTerms:
+  - "combining marks"
+  - "intensity"
+  - "Unicode text"
 description: "Learn how the Zalgo Text Generator uses intensity and mark-position controls, why outputs change on every run, and where decorated Unicode text is safe to use."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/zalgo-text-generator/hero.svg
 coverAlt: "The word ReelFlow with layers of combining marks above, through and below its letters"
 coverCaption: "Zalgo decoration changes Unicode text, not the underlying words or their meaning."

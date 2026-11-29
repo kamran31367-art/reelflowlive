@@ -1,10 +1,17 @@
 ---
 title: "Merge, split and rotate PDFs without an account"
+metaTitle: "PDF - ReelFlow Toolkit"
+metaDescription: "Merge, split and rotate PDF files in your browser, with page-selection checks and no account or server upload."
+primaryKeyword: "PDF"
+relatedTerms:
+  - "page ranges"
+  - "merge order"
+  - "90 degrees"
 description: "How to combine contracts in the right order, pull single pages out of a report, fix sideways scans and build a PDF from images - all inside the browser, with the real limits named."
 date: 2026-11-27
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-tools/hero.webp
 coverAlt: "A stack of printed documents in several colours on a desk"
 coverCaption: "Most PDF chores are paper chores that never got digitised properly."

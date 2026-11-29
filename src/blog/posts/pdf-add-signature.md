@@ -1,10 +1,17 @@
 ---
 title: "Add a Signature Image to a PDF Locally"
+metaTitle: "PDF Add Signature Image - ReelFlow Toolkit"
+metaDescription: "Guide: Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls."
+primaryKeyword: "PDF Add Signature Image"
+relatedTerms:
+  - "draw a signature"
+  - "signature image"
+  - "placement on each selected page"
 description: "Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-add-signature/hero.svg
 coverAlt: "PDF Add Signature Image guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf add signature image, with examples and limits."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind Colors - ReelFlow Toolkit",
+  "metaTitle": "Tailwind Colors | ReelFlow Toolkit",
   "description": "Generate harmonious colour shades from one base colour and copy any shade as HEX, RGB or HSL.",
   "ogTitle": "Tailwind Colors",
   "ogDescription": "Generate harmonious colour shades from one base colour and copy any shade as HEX, RGB or HSL.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind Colors",
+  "relatedTerms": [
+    "colour shades",
+    "base colour",
+    "HEX RGB HSL"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "Download a publicly available YouTube thumbnail"
+metaTitle: "YouTube thumbnail - ReelFlow Toolkit"
+metaDescription: "Supported YouTube thumbnail sizes, the specs your own uploads need, permission basics and browser download fallbacks."
+primaryKeyword: "YouTube thumbnail"
+relatedTerms:
+  - "thumbnail sizes"
+  - "1280 × 720"
+  - "custom thumbnail"
 description: "Supported YouTube thumbnail sizes, the specs your own uploads need, permission basics and browser download fallbacks."
 date: 2026-11-27
 categories:
-  - YouTube
-  - Images
+  - "YouTube"
+  - "Images"
 cover: assets/img/blog/download-youtube-thumbnail/hero.webp
 coverAlt: "A glossy red YouTube play icon floating over a dark blue background"
 coverCaption: "The thumbnail is already a file on YouTube's CDN. There is no need to screenshot the player."

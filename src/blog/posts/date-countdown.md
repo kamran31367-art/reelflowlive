@@ -1,9 +1,16 @@
 ---
 title: "Date Countdown Calculator: set a target and read the live clock"
+metaTitle: "Date Countdown Calculator - ReelFlow Toolkit"
+metaDescription: "Set a local target date and time, understand the days-hours-minutes-seconds display, and avoid timezone, past-date and background-tab surprises."
+primaryKeyword: "Date Countdown Calculator"
+relatedTerms:
+  - "live countdown"
+  - "total days"
+  - "hours minutes seconds"
 description: "Set a local target date and time, understand the days-hours-minutes-seconds display, and avoid timezone, past-date and background-tab surprises."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Date & Time"
 cover: assets/img/blog/date-countdown/hero.svg
 coverAlt: "A live countdown showing total days beside remaining hours, minutes and seconds"
 coverCaption: "A countdown is only as reliable as the target timezone and the device clock behind it."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Duplicate Word Finder - ReelFlow Toolkit",
+  "metaTitle": "Duplicate Word Finder | ReelFlow Toolkit",
   "description": "Find repeated words in text, with counts and case-sensitive matching.",
   "ogTitle": "Duplicate Word Finder",
   "ogDescription": "Find repeated words in text, with counts and case-sensitive matching.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Duplicate Word Finder",
+  "relatedTerms": [
+    "repeated words",
+    "case-sensitive matching",
+    "word counts"
   ]
 }

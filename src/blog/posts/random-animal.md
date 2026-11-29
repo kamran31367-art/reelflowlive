@@ -1,9 +1,16 @@
 ---
 title: "Random Animal Generator: quick animal prompts with a short fact"
+metaTitle: "Random Animal Generator - ReelFlow Toolkit"
+metaDescription: "Generate random animals from a 12-entry collection, each paired with a short fact, then copy or download the list for games, lessons and creative prompts."
+primaryKeyword: "Random Animal Generator"
+relatedTerms:
+  - "random animals"
+  - "short fact"
+  - "drawing or sketching prompts"
 description: "Generate random animals from a 12-entry collection, each paired with a short fact, then copy or download the list for games, lessons and creative prompts."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/random-animal/hero.svg
 coverAlt: "A collection of animal silhouette cards featuring a fox, penguin, whale and octopus"
 coverCaption: "An animal name plus one fact gives a drawing, question or research task an immediate starting point."

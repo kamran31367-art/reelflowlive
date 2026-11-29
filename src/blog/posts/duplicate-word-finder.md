@@ -1,10 +1,17 @@
 ---
 title: "Duplicate Word Finder: Count Repeated Words Before You Edit"
+metaTitle: "Duplicate Word Finder - ReelFlow Toolkit"
+metaDescription: "Guide: Find repeated words in text, with counts and case-sensitive matching."
+primaryKeyword: "Duplicate Word Finder"
+relatedTerms:
+  - "repeated words"
+  - "case-sensitive matching"
+  - "word counts"
 description: "Find repeated words in English or Unicode text, understand case-sensitive counts, and use the results to clean captions, articles and drafts without automatic over-editing."
 date: 2026-11-27
 categories:
-  - Text
-  - Workflow
+  - "Text"
+  - "Workflow"
 cover: assets/img/blog/duplicate-word-finder/hero.svg
 coverAlt: "A paragraph with repeated words highlighted beside a frequency list of word counts"
 coverCaption: "The finder reports frequency, not whether a repetition was intentional or grammatical."

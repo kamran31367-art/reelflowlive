@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Crop Pages - Trim Page Edges Locally | ReelFlow Toolkit",
+  "metaTitle": "PDF Crop Pages | ReelFlow Toolkit",
   "description": "Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points.",
   "ogTitle": "PDF Crop Pages - Local Edge Trimming",
   "ogDescription": "Trim scanner borders and extra whitespace from selected PDF pages without uploading the file.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Remove whole pages"
     }
+  ],
+  "primaryKeyword": "PDF Crop Pages",
+  "relatedTerms": [
+    "page margins",
+    "media boxes",
+    "scanner borders"
   ]
 }

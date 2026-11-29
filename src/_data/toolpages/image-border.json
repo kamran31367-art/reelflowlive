@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Add Borders to Image - ReelFlow Toolkit",
+  "metaTitle": "Add Borders to Image | ReelFlow Toolkit",
   "description": "Frame an image with a solid, rounded or dashed border.",
   "ogTitle": "Add Borders to Image",
   "ogDescription": "Frame an image with a solid, rounded or dashed border.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Add Borders to Image",
+  "relatedTerms": [
+    "border style",
+    "border size",
+    "border colour"
   ]
 }

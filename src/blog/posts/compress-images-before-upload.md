@@ -1,9 +1,16 @@
 ---
 title: "Compress images before upload: smaller files, same look"
+metaTitle: "Image compression - ReelFlow Toolkit"
+metaDescription: "Compress images locally with quality and format controls, batch size checks, and realistic guidance for YouTube thumbnails, WebP and JPG."
+primaryKeyword: "image compression"
+relatedTerms:
+  - "file size"
+  - "quality setting"
+  - "WebP"
 description: "Why a thumbnail fails the 2 MB limit, which quality setting keeps a photo clean, when WebP beats JPG, and how to compress a whole batch without uploading a single file."
 date: 2026-11-27
 categories:
-  - Images
+  - "Images"
 cover: assets/img/blog/image-compressor/hero.webp
 coverAlt: "A laptop on a cafe table showing a grid of photos, with a cup of coffee beside it"
 coverCaption: "A photo library looks fine on screen at any size - until a platform checks the file size."
@@ -24,7 +31,7 @@ faq:
     a: "No upload happens. The images are decoded and re-encoded by your browser on your own device, so the only limit is the batch size the interface allows (30 files) and the memory of the machine. A weak connection does not slow the work down."
 ---
 
-An image that looks fine on a laptop can still be 8 MB, and a few platforms simply refuse it. YouTube caps thumbnails at 2 MB. Website builders slow down when every card loads a full-resolution photo. Email attachments bounce. Compression solves the size problem, and the right settings barely change how the picture looks.
+An image that looks fine on a laptop can still be 8 MB, and a few platforms simply refuse it. YouTube caps thumbnails at 2 MB. Website builders slow down when every card loads a full-resolution photo. Email attachments bounce. Image compression solves the size problem, and the right settings barely change how the picture looks.
 
 The [Image Compressor](/image-compressor/) does the job in the browser: add the files, pick a format and quality, watch the real before and after size, then download. This guide explains what each setting actually does, so the next batch takes one pass instead of five.
 

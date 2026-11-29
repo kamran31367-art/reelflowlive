@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Developer Tools - JSON Formatter, Base64, SHA-256 and Passwords | ReelFlow Toolkit",
+  "metaTitle": "Developer Tools | ReelFlow Toolkit",
   "description": "Format and validate JSON, encode or decode Base64, hash text with SHA-256 and generate a strong random password - all on your device.",
   "ogTitle": "Developer Tools - JSON, Base64, Hash and Passwords",
   "ogDescription": "Four everyday developer utilities that run entirely in your browser, with no uploads.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-to-base64", "letter": "B", "tone": "amber", "note": "Encode an image instead" },
-    { "slug": "text-tools", "letter": "T", "tone": "mint", "note": "Clean the text before formatting" },
-    { "slug": "utm-link-builder", "letter": "U", "tone": "", "note": "Tag a URL while you are here" }
+    {
+      "slug": "image-to-base64",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Encode an image instead"
+    },
+    {
+      "slug": "text-tools",
+      "letter": "T",
+      "tone": "mint",
+      "note": "Clean the text before formatting"
+    },
+    {
+      "slug": "utm-link-builder",
+      "letter": "U",
+      "tone": "",
+      "note": "Tag a URL while you are here"
+    }
+  ],
+  "primaryKeyword": "Developer Tools",
+  "relatedTerms": [
+    "JSON format",
+    "Base64",
+    "SHA-256 hash"
   ]
 }

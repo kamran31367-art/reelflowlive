@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Metadata Cleaner - Remove Document Properties | ReelFlow Toolkit",
+  "metaTitle": "PDF Metadata Cleaner | ReelFlow Toolkit",
   "description": "Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser.",
   "ogTitle": "PDF Metadata Cleaner - Local Privacy Pass",
   "ogDescription": "Clear document information and XMP metadata from a PDF before publishing or sharing it.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Add a clean presentation layer"
     }
+  ],
+  "primaryKeyword": "PDF Metadata Cleaner",
+  "relatedTerms": [
+    "XMP metadata",
+    "document properties",
+    "remove PDF metadata"
   ]
 }

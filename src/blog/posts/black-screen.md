@@ -1,9 +1,16 @@
 ---
 title: "Black Screen: reduce glare and inspect a display's dark field"
+metaTitle: "Black Screen - ReelFlow Toolkit"
+metaDescription: "Guide: Open a full-screen black display for testing, lighting or presentations."
+primaryKeyword: "Black Screen"
+relatedTerms:
+  - "full screen black display"
+  - "presentations"
+  - "room lighting"
 description: "Use ReelFlow's Black Screen as a viewport-filling dark field for glare, panel and presentation checks, with clear controls and realistic limits for full-screen and lighting use."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Display"
 cover: assets/img/blog/black-screen/hero.svg
 coverAlt: "A black screen filling a desktop monitor in a dim room with a small close button"
 coverCaption: "Black is a useful test field, but a browser page cannot switch the panel off."

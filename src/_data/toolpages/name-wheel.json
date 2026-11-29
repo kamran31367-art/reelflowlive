@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Name Wheel - ReelFlow Toolkit",
+  "metaTitle": "Name Wheel | ReelFlow Toolkit",
   "description": "Pick a random name from a list with an interactive spinning wheel.",
   "ogTitle": "Name Wheel",
   "ogDescription": "Pick a random name from a list with an interactive spinning wheel.",
   "ldDescription": "Pick a random name from a list with an interactive spinning wheel.",
   "breadcrumb": "Name Wheel",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Name Wheel",
   "lede": "Pick a random name from a list with an interactive spinning wheel.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Name Wheel",
+  "relatedTerms": [
+    "name list",
+    "spinning wheel",
+    "random name"
   ]
 }

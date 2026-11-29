@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Prompt to URL Generator - ReelFlow Toolkit",
+  "metaTitle": "Prompt to URL Generator | ReelFlow Toolkit",
   "description": "Package a reusable prompt into a shareable URL for popular AI assistants.",
   "ogTitle": "Prompt to URL Generator",
   "ogDescription": "Package a reusable prompt into a shareable URL for popular AI assistants.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Prompt to URL Generator",
+  "relatedTerms": [
+    "shareable prompt",
+    "AI assistants",
+    "shareable URL"
   ]
 }

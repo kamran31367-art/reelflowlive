@@ -1,9 +1,16 @@
 ---
 title: "UTF-8 Encoder and Decoder: a practical byte-level guide"
+metaTitle: "UTF-8 Encoder and Decoder - ReelFlow Toolkit"
+metaDescription: "Encode text as decimal UTF-8 byte values or decode a byte list, with worked examples, input rules, browser privacy and a practical verification checklist."
+primaryKeyword: "UTF-8 Encoder and Decoder"
+relatedTerms:
+  - "UTF-8 bytes"
+  - "byte values"
+  - "encode text"
 description: "Encode text as decimal UTF-8 byte values or decode a byte list, with worked examples, input rules, browser privacy and a practical verification checklist."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/utf8-encoder-decoder/hero.svg
 coverAlt: "Diagram showing Unicode text converted into numbered UTF-8 bytes and decoded back"
 coverCaption: "UTF-8 is a byte encoding: the visible text and the numbers stored by a system are related, but they are not the same thing."

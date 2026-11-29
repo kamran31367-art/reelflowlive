@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Vanity Number Calculator - ReelFlow Toolkit",
+  "metaTitle": "Vanity Number Calculator | ReelFlow Toolkit",
   "description": "Find memorable phone words from a number using the standard keypad mapping.",
   "ogTitle": "Vanity Number Calculator",
   "ogDescription": "Find memorable phone words from a number using the standard keypad mapping.",
   "ldDescription": "Find memorable phone words from a number using the standard keypad mapping.",
   "breadcrumb": "Vanity Number Calculator",
-  "kicker": "Misc tool",
+  "kicker": "Math tool",
   "h1": "Vanity Number Calculator",
   "lede": "Find memorable phone words from a number using the standard keypad mapping.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Vanity Number Calculator",
+  "relatedTerms": [
+    "phone words",
+    "keypad mapping",
+    "vanity number"
   ]
 }

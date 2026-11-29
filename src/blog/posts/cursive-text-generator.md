@@ -1,10 +1,17 @@
 ---
 title: "Cursive Text Generator: script, bold script and italic Unicode"
+metaTitle: "Cursive Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Transform text into Unicode mathematical script for stylish captions and bios."
+primaryKeyword: "Cursive Text Generator"
+relatedTerms:
+  - "Unicode script"
+  - "captions and bios"
+  - "decorative headings"
 description: "Explore ReelFlow's three cursive styles with exact Reel 12 outputs, character coverage, font fallback limits and a checklist for captions, bios and decorative headings."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/cursive-text-generator/hero.svg
 coverAlt: "Cursive Text Generator guide cover with the tool title on a dark amber gradient"
 coverCaption: "Script characters can look elegant without behaving like ordinary letters."

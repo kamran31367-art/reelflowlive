@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Watermark - ReelFlow Toolkit",
+  "metaTitle": "Image Watermark | ReelFlow Toolkit",
   "description": "Add a text watermark to an image with position, opacity and size controls.",
   "ogTitle": "Image Watermark",
   "ogDescription": "Add a text watermark to an image with position, opacity and size controls.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image Watermark",
+  "relatedTerms": [
+    "text watermark",
+    "opacity and size",
+    "watermark position"
   ]
 }

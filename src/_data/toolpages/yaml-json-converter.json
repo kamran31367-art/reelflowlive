@@ -1,5 +1,5 @@
 {
-  "metaTitle": "YAML/JSON Converter - ReelFlow Toolkit",
+  "metaTitle": "YAML/JSON Converter | ReelFlow Toolkit",
   "description": "Convert YAML to JSON or JSON to YAML locally, with clear validation errors.",
   "ogTitle": "YAML/JSON Converter",
   "ogDescription": "Convert YAML to JSON or JSON to YAML locally, with clear validation errors.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "YAML/JSON Converter",
+  "relatedTerms": [
+    "YAML",
+    "JSON",
+    "validation errors"
   ]
 }

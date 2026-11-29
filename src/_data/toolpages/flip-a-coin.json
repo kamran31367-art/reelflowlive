@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Flip a Coin - ReelFlow Toolkit",
+  "metaTitle": "Flip a Coin | ReelFlow Toolkit",
   "description": "Flip a virtual coin for a quick heads-or-tails decision.",
   "ogTitle": "Flip a Coin",
   "ogDescription": "Flip a virtual coin for a quick heads-or-tails decision.",
   "ldDescription": "Flip a virtual coin for a quick heads-or-tails decision.",
   "breadcrumb": "Flip a Coin",
-  "kicker": "Misc tool",
+  "kicker": "Game tool",
   "h1": "Flip a Coin",
   "lede": "Flip a virtual coin for a quick heads-or-tails decision.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Flip a Coin",
+  "relatedTerms": [
+    "heads or tails",
+    "virtual coin",
+    "quick decision"
   ]
 }

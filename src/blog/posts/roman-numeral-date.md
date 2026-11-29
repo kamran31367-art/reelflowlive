@@ -1,10 +1,17 @@
 ---
 title: "Roman numeral dates: convert a date and read it back"
+metaTitle: "Roman Numeral Date Converter - ReelFlow Toolkit"
+metaDescription: "Turn a calendar date into Roman numerals or reverse a Roman date, with the exact field order, a worked example and the validation rules that matter."
+primaryKeyword: "Roman Numeral Date Converter"
+relatedTerms:
+  - "Roman numerals"
+  - "calendar dates"
+  - "forward conversion"
 description: "Turn a calendar date into Roman numerals or reverse a Roman date, with the exact field order, a worked example and the validation rules that matter."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/roman-numeral-date/hero.svg
 coverAlt: "An engraved calendar date beside its Roman numeral equivalent on a designer's desk"
 coverCaption: "A Roman date is compact, but its component order must be explicit before anyone can read it back."

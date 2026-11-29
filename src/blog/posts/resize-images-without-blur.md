@@ -1,10 +1,17 @@
 ---
 title: "Resizing an image without blur: what the numbers actually show"
+metaTitle: "Image resizing - ReelFlow Toolkit"
+metaDescription: "Resize images with measured sharpness, preset dimensions and crop controls, then export JPG, PNG or WebP locally."
+primaryKeyword: "image resizing"
+relatedTerms:
+  - "upscaling"
+  - "fit modes"
+  - "output dimensions"
 description: "Measured exports of one 2400 pixel photo: 151 KiB as a 1280 by 720 JPG, 111 KiB as WebP, 1.8 MB as PNG, and why a 640 pixel original upscaled to 1280 scored five times softer."
 date: 2026-11-27
 categories:
-  - Images
-  - Social
+  - "Images"
+  - "Social"
 cover: assets/img/blog/resize-images-without-blur/hero.webp
 coverAlt: "A laptop screen showing a photo editor open on a portrait photo of someone holding a camera"
 coverCaption: "Resizing is the last step before upload, and it decides whether the platform gets sharp pixels or stretched ones."
@@ -27,7 +34,7 @@ faq:
     a: "Each side is capped at 8000 pixels and there is no upload limit because nothing is uploaded. The practical ceiling is your device's memory: a very large photo is decoded at full resolution in the tab, so an older phone with a 100 megapixel original may take a few seconds or refuse the file. One image at a time, by design."
 ---
 
-Almost every platform asks for an image at one exact size, and almost every camera produces something else. The [Image Resizer](/image-resizer/) does the conversion in the browser and shows the output size, the output weight and a live preview before anything is saved. This post walks through a measured session with one photo, so the numbers below are the numbers the panel showed.
+Image resizing starts with a platform that asks for one exact size and a camera that produces something else. The [Image Resizer](/image-resizer/) does the conversion in the browser and shows the output size, the output weight and a live preview before anything is saved. This post walks through a measured session with one photo, so the numbers below are the numbers the panel showed.
 
 ## Start from the larger file
 

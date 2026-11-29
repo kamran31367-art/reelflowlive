@@ -1,9 +1,16 @@
 ---
 title: "The tape effect on audio: speed and pitch measured together"
+metaTitle: "Audio speed - ReelFlow Toolkit"
+metaDescription: "Change audio speed and pitch together or separately, understand tape effects and export a local audio file with clear limits."
+primaryKeyword: "audio speed"
+relatedTerms:
+  - "tape effect"
+  - "pitch shift"
+  - "waveform image"
 description: "A 60-second stereo file at 2x came out at 0:30 and 5,760,044 bytes, a 440 Hz tone measured 880.0 Hz in the export, and the panel's pitch row still read 0 st. What that means for length, pitch and the waveform PNG."
 date: 2026-11-27
 categories:
-  - Audio
+  - "Audio"
 cover: assets/img/blog/speed-audio-tape-effect/hero.webp
 coverAlt: "A TDK SA90 cassette seen from the front, black shell with a white and gold label, on a plain white background"
 coverCaption: "The tape effect is named after this object: play the same tape faster and the voice rises while the song gets shorter, in one motion."

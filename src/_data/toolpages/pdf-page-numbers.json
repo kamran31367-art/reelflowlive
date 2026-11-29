@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Page Numbers - Add Numbering Locally | ReelFlow Toolkit",
+  "metaTitle": "PDF Page Numbers | ReelFlow Toolkit",
   "description": "Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix.",
   "ogTitle": "PDF Page Numbers - Browser-Based Numbering",
   "ogDescription": "Add page numbers to selected PDF pages with custom placement and formatting.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Remove unwanted pages"
     }
+  ],
+  "primaryKeyword": "PDF Page Numbers",
+  "relatedTerms": [
+    "page numbers",
+    "font size",
+    "manuscript"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "Sharing a YouTube video at the exact second"
+metaTitle: "YouTube timestamp - ReelFlow Toolkit"
+metaDescription: "Create YouTube timestamp links that open at the exact second, with correct time formats and practical sharing checks."
+primaryKeyword: "YouTube timestamp"
+relatedTerms:
+  - "watch link"
+  - "playlist ID"
+  - "t= parameter"
 description: "One watch link with a playlist and 1:42 in the time field became 102 seconds and four copyable links, plus the 142 trap that turns 1:42 into 2:22 and the loose inputs the parser lets through."
 date: 2026-11-27
 categories:
-  - YouTube
+  - "YouTube"
 cover: assets/img/blog/share-youtube-at-second/hero.webp
 coverAlt: "A person lying on a bed wearing white headphones, watching a laptop beside a blue mug"
 coverCaption: "The part of a shared link a viewer notices first is where the playhead lands, and that is one small number in the URL."
@@ -26,7 +33,7 @@ faq:
     a: "No, because it does not fetch the video or its duration. A time past the end opens at the end of the video instead of the moment you wanted, so the honest check is to click the short link once and watch where it lands before sending it to anyone."
 ---
 
-A long video and a verbal "watch from 1:42" is a small act of goodwill that almost never works. The viewer scrubs, overshoots, backs up, and lands somewhere near it. A [timestamped YouTube link](/youtube-timestamp-link/) puts the playhead on the second itself, and this post is a measured walk through the tool that writes one, including the mistakes the numbers reveal.
+A YouTube timestamp is only useful when the link opens at the intended second. A long video and a verbal "watch from 1:42" is a small act of goodwill that almost never works. The viewer scrubs, overshoots, backs up, and lands somewhere near it. A [timestamped YouTube link](/youtube-timestamp-link/) puts the playhead on the second itself, and this post is a measured walk through the tool that writes one, including the mistakes the numbers reveal.
 
 ## The two fields that matter
 

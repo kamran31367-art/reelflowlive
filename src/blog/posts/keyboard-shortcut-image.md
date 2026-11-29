@@ -1,9 +1,16 @@
 ---
 title: "Turn Keyboard Shortcuts into Shareable PNG Images"
+metaTitle: "Keyboard Shortcut Image Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Turn a keyboard shortcut into a clean, shareable image for tutorials and documentation."
+primaryKeyword: "Keyboard Shortcut Image Generator"
+relatedTerms:
+  - "keyboard shortcuts"
+  - "tutorials and documentation"
+  - "three-key shortcut"
 description: "Create clean shortcut images for tutorials with Windows, Linux or macOS key styles, light and dark themes, and practical checks for labels and canvas sizing."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/keyboard-shortcut-image/hero.svg
 coverAlt: "A row of keyboard keycaps showing Ctrl, Shift and K in a light tutorial graphic"
 coverCaption: "A shortcut image is documentation artwork: it displays the keys you type, but it does not validate or execute the shortcut."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Video Trimmer - Cut a Video in Your Browser (Free) | ReelFlow Toolkit",
+  "metaTitle": "Video Trimmer | ReelFlow Toolkit",
   "description": "Choose a start and end time and download just that part of the video. The clip is recorded on your device with no upload.",
   "ogTitle": "Video Trimmer - Cut a Clip Without Uploading",
   "ogDescription": "Trim any video to the seconds you need and download the clip, all inside your browser.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "video-to-gif", "letter": "G", "tone": "mint", "note": "Turn the cut into a loop" },
-    { "slug": "video-frame-grabber", "letter": "F", "tone": "amber", "note": "Save a still frame" },
-    { "slug": "audio-extractor", "letter": "A", "tone": "rose", "note": "Keep only the sound" }
+    {
+      "slug": "video-to-gif",
+      "letter": "G",
+      "tone": "mint",
+      "note": "Turn the cut into a loop"
+    },
+    {
+      "slug": "video-frame-grabber",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Save a still frame"
+    },
+    {
+      "slug": "audio-extractor",
+      "letter": "A",
+      "tone": "rose",
+      "note": "Keep only the sound"
+    }
+  ],
+  "primaryKeyword": "Video Trimmer",
+  "relatedTerms": [
+    "start and end",
+    "MP4",
+    "trimmed clip"
   ]
 }

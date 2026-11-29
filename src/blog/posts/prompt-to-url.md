@@ -1,9 +1,16 @@
 ---
 title: "Share Reusable AI Prompts with URL Links"
+metaTitle: "Prompt to URL Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Package a reusable prompt into a shareable URL for popular AI assistants."
+primaryKeyword: "Prompt to URL Generator"
+relatedTerms:
+  - "shareable prompt"
+  - "AI assistants"
+  - "shareable URL"
 description: "Package a prompt into a ChatGPT, Claude, Perplexity or Gemini URL, understand literal placeholders and URL privacy, and share links without invented variables."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/prompt-to-url/hero.svg
 coverAlt: "A reusable written prompt being packaged into a shareable URL for an AI assistant"
 coverCaption: "The prompt travels inside the generated URL; percent encoding makes it URL-safe but does not encrypt or hide it."

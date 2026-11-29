@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Document to Markdown Converter - ReelFlow Toolkit",
+  "metaTitle": "Document to Markdown Converter | ReelFlow Toolkit",
   "description": "Convert DOCX, HTML or plain text documents into clean Markdown.",
   "ogTitle": "Document to Markdown Converter",
   "ogDescription": "Convert DOCX, HTML or plain text documents into clean Markdown.",
   "ldDescription": "Convert DOCX, HTML or plain text documents into clean Markdown.",
   "breadcrumb": "Document to Markdown Converter",
-  "kicker": "Converters tool",
+  "kicker": "Converter tool",
   "h1": "Document to Markdown Converter",
   "lede": "Convert DOCX, HTML or plain text documents into clean Markdown.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Document to Markdown Converter",
+  "relatedTerms": [
+    "DOCX",
+    "plain text",
+    "clean Markdown"
   ]
 }

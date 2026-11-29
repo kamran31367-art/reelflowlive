@@ -1,9 +1,16 @@
 ---
 title: "How to make a grid collage without awkward crops"
+metaTitle: "Online Collage Maker - ReelFlow Toolkit"
+metaDescription: "Arrange photos in a uniform grid with centre-cropped tiles, adjustable spacing and background colour, then export a local PNG."
+primaryKeyword: "Online Collage Maker"
+relatedTerms:
+  - "grid collage"
+  - "spacing"
+  - "background colour"
 description: "Arrange photos in a uniform grid with centre-cropped tiles, adjustable spacing and background colour, then export a local PNG."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/collage-maker/hero.svg
 coverAlt: "Four travel photographs arranged in a two-column collage with rounded corners and grey spacing"
 coverCaption: "Every collage tile uses the largest photo dimensions, then cover-crops each image around its centre."

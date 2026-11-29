@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Background - Add Colour Behind PDF Pages | ReelFlow Toolkit",
+  "metaTitle": "PDF Background | ReelFlow Toolkit",
   "description": "Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode.",
   "ogTitle": "PDF Background - Local Colour Layer",
   "ogDescription": "Add a coloured border or fitted margin around PDF pages without uploading the document.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Add running text"
     }
+  ],
+  "primaryKeyword": "PDF Background",
+  "relatedTerms": [
+    "coloured margin",
+    "coloured border",
+    "coloured canvas"
   ]
 }

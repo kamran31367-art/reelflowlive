@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Click Counter - ReelFlow Toolkit",
+  "metaTitle": "Click Counter | ReelFlow Toolkit",
   "description": "Count clicks with a large button, keyboard support and local saving.",
   "ogTitle": "Click Counter",
   "ogDescription": "Count clicks with a large button, keyboard support and local saving.",
   "ldDescription": "Count clicks with a large button, keyboard support and local saving.",
   "breadcrumb": "Click Counter",
-  "kicker": "Misc tool",
+  "kicker": "Productivity tool",
   "h1": "Click Counter",
   "lede": "Count clicks with a large button, keyboard support and local saving.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Click Counter",
+  "relatedTerms": [
+    "click count",
+    "keyboard support",
+    "reset button"
   ]
 }

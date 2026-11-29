@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Pictionary Word Generator - ReelFlow Toolkit",
+  "metaTitle": "Pictionary Word Generator | ReelFlow Toolkit",
   "description": "Generate drawing prompts by category and difficulty.",
   "ogTitle": "Pictionary Word Generator",
   "ogDescription": "Generate drawing prompts by category and difficulty.",
   "ldDescription": "Generate drawing prompts by category and difficulty.",
   "breadcrumb": "Pictionary Word Generator",
-  "kicker": "Misc tool",
+  "kicker": "Game tool",
   "h1": "Pictionary Word Generator",
   "lede": "Generate drawing prompts by category and difficulty.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Pictionary Word Generator",
+  "relatedTerms": [
+    "drawing prompts",
+    "Category",
+    "Difficulty"
   ]
 }

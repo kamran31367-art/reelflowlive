@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Flip Image Online - ReelFlow Toolkit",
+  "metaTitle": "Flip Image Online | ReelFlow Toolkit",
   "description": "Flip an image horizontally or vertically and download the result.",
   "ogTitle": "Flip Image Online",
   "ogDescription": "Flip an image horizontally or vertically and download the result.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Flip Image Online",
+  "relatedTerms": [
+    "horizontal flip",
+    "vertical flip",
+    "Both directions"
   ]
 }

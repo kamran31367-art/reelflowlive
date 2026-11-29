@@ -1,9 +1,16 @@
 ---
 title: "How to split an image into tiles without gaps"
+metaTitle: "Image Splitter - ReelFlow Toolkit"
+metaDescription: "Split one image into a rows-and-columns grid, understand uneven tile sizes, and download every PNG tile together in a local ZIP."
+primaryKeyword: "Image Splitter"
+relatedTerms:
+  - "precise grid"
+  - "download every tile"
+  - "one ZIP"
 description: "Split one image into a rows-and-columns grid, understand uneven tile sizes, and download every PNG tile together in a local ZIP."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-splitter/hero.svg
 coverAlt: "A landscape image divided into a neat grid of numbered square tiles"
 coverCaption: "The grid follows pixel boundaries, so divisible dimensions make equal tiles and other sizes create small differences."

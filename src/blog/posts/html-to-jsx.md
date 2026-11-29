@@ -1,10 +1,17 @@
 ---
 title: "HTML to JSX: convert attributes and styles with care"
+metaTitle: "HTML to JSX Converter - ReelFlow Toolkit"
+metaDescription: "Turn common HTML attributes, comments and inline styles into JSX syntax, with a worked conversion and the regex limits every React developer should know."
+primaryKeyword: "HTML to JSX Converter"
+relatedTerms:
+  - "HTML attributes"
+  - "inline styles"
+  - "JSX"
 description: "Turn common HTML attributes, comments and inline styles into JSX syntax, with a worked conversion and the regex limits every React developer should know."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/html-to-jsx/hero.svg
 coverAlt: "Illustration of HTML markup changing into React JSX attributes and style objects"
 coverCaption: "JSX looks like markup, but several attributes and inline styles follow JavaScript rules."

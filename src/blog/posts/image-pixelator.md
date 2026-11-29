@@ -1,9 +1,16 @@
 ---
 title: "Image Pixelator: control block size without changing dimensions"
+metaTitle: "Image Pixelator - ReelFlow Toolkit"
+metaDescription: "A hands-on guide to pixel block size, automatic reprocessing, a 1200 by 800 example, PNG output and the limits of whole-image pixelation."
+primaryKeyword: "Image Pixelator"
+relatedTerms:
+  - "block size"
+  - "pixelation"
+  - "pixelate an image"
 description: "A hands-on guide to pixel block size, automatic reprocessing, a 1200 by 800 example, PNG output and the limits of whole-image pixelation."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-pixelator/hero.svg
 coverAlt: "ReelFlow Toolkit Image Pixelator guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Pixelation simplifies the image into blocks; it does not crop or resize the exported canvas."

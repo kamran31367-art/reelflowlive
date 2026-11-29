@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Random Object Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Object Generator | ReelFlow Toolkit",
   "description": "Generate random everyday objects for drawing, games and creative prompts.",
   "ogTitle": "Random Object Generator",
   "ogDescription": "Generate random everyday objects for drawing, games and creative prompts.",
   "ldDescription": "Generate random everyday objects for drawing, games and creative prompts.",
   "breadcrumb": "Random Object Generator",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Random Object Generator",
   "lede": "Generate random everyday objects for drawing, games and creative prompts.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Object Generator",
+  "relatedTerms": [
+    "everyday objects",
+    "drawing prompts",
+    "creative prompts"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "Compress GIF: reduce pixels and frames with realistic expectations"
+metaTitle: "Compress GIF - ReelFlow Toolkit"
+metaDescription: "A code-checked guide to GIF scale, frame sampling and colour controls, with a worked 60-frame example and honest limits on compression and transparency."
+primaryKeyword: "Compress GIF"
+relatedTerms:
+  - "GIF file size"
+  - "frame rate"
+  - "colour palette"
 description: "A code-checked guide to GIF scale, frame sampling and colour controls, with a worked 60-frame example and honest limits on compression and transparency."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/compress-gif/hero.svg
 coverAlt: "ReelFlow Toolkit Compress GIF guide cover with an IMAGE label on a purple gradient"
 coverCaption: "The reliable size levers are smaller frames and fewer sampled pictures; re-encoding does not guarantee a smaller file."

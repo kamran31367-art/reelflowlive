@@ -1,10 +1,17 @@
 ---
 title: "PDF Delete Pages - Remove Pages Locally"
+metaTitle: "PDF Delete Pages - ReelFlow Toolkit"
+metaDescription: "Guide: Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing."
+primaryKeyword: "PDF Delete Pages"
+relatedTerms:
+  - "page ranges"
+  - "selected pages"
+  - "delete pages"
 description: "Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-delete-pages/hero.svg
 coverAlt: "PDF Delete Pages guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf delete pages, with examples and limits."

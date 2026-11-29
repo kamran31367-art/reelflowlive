@@ -1,5 +1,5 @@
 {
-  "metaTitle": "YouTube Timestamp Link Generator - Share a Video at Any Second | ReelFlow Toolkit",
+  "metaTitle": "YouTube Timestamp Link | ReelFlow Toolkit",
   "description": "Paste a YouTube link and a time to get a share link that opens at that second, plus a readable timestamp for comments and descriptions.",
   "ogTitle": "YouTube Timestamp Link - Jump to the Exact Second",
   "ogDescription": "Create a share link and a comment-ready timestamp for any moment in a YouTube video.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "youtube-chapters", "letter": "C", "tone": "amber", "note": "Turn key moments into chapters" },
-    { "slug": "srt-editor", "letter": "S", "tone": "mint", "note": "Align subtitles with the same times" },
-    { "slug": "youtube-thumbnail-downloader", "letter": "T", "tone": "", "note": "Grab the thumbnail for a post" }
+    {
+      "slug": "youtube-chapters",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Turn key moments into chapters"
+    },
+    {
+      "slug": "srt-editor",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Align subtitles with the same times"
+    },
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "letter": "T",
+      "tone": "",
+      "note": "Grab the thumbnail for a post"
+    }
+  ],
+  "primaryKeyword": "YouTube Timestamp Link",
+  "relatedTerms": [
+    "watch link",
+    "playlist ID",
+    "t= parameter"
   ]
 }

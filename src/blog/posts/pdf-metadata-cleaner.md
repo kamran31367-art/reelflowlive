@@ -1,10 +1,17 @@
 ---
 title: "Remove PDF Metadata Locally Before Sharing"
+metaTitle: "PDF Metadata Cleaner - ReelFlow Toolkit"
+metaDescription: "Guide: Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser."
+primaryKeyword: "PDF Metadata Cleaner"
+relatedTerms:
+  - "XMP metadata"
+  - "document properties"
+  - "remove PDF metadata"
 description: "Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-metadata-cleaner/hero.svg
 coverAlt: "PDF Metadata Cleaner guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf metadata cleaner, with examples and limits."

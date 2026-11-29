@@ -1,10 +1,17 @@
 ---
 title: "CSS to Tailwind: convert declarations without losing context"
+metaTitle: "CSS to Tailwind Converter - ReelFlow Toolkit"
+metaDescription: "Guide: Convert common CSS declarations into practical Tailwind utility classes."
+primaryKeyword: "CSS to Tailwind Converter"
+relatedTerms:
+  - "CSS declarations"
+  - "utility classes"
+  - "Tailwind utilities"
 description: "Turn common CSS declarations into Tailwind utilities, see exactly which properties are mapped and learn where this lightweight converter needs manual review."
 date: 2026-11-27
 categories:
-  - Tailwind
-  - Workflow
+  - "Tailwind"
+  - "Workflow"
 cover: assets/img/blog/css-to-tailwind/hero.svg
 coverAlt: "CSS declarations on the left flowing into a compact Tailwind class list on the right"
 coverCaption: "Conversion is easiest when you review the declarations before moving them into a class attribute."

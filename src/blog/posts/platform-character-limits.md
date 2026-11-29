@@ -1,10 +1,17 @@
 ---
 title: "Character limits on YouTube, TikTok, Instagram and X, counted once"
+metaTitle: "Character limits - ReelFlow Toolkit"
+metaDescription: "Compare title and caption limits for YouTube, TikTok, Instagram and X, then count text once before publishing."
+primaryKeyword: "character limits"
+relatedTerms:
+  - "grapheme clusters"
+  - "hashtag ledger"
+  - "caption limits"
 description: "Five limits are checked live as you type, emoji are counted as whole characters, and the test caption below shows 654 characters fitting two platforms while sitting 374 over on X."
 date: 2026-11-27
 categories:
-  - Social
-  - Writing
+  - "Social"
+  - "Text"
 cover: assets/img/blog/platform-character-limits/hero.webp
 coverAlt: "Someone in a dark jacket holding a phone and typing with both thumbs in a bright office"
 coverCaption: "The place a caption finally gets tested is a phone, not the desktop editor it was written in."
@@ -27,7 +34,7 @@ faq:
     a: "No. The page is static and the counting runs in the browser as you type, with no request leaving the tab. That matters for unpublished captions, client names and anything else that should not exist on someone else's server before it is posted."
 ---
 
-Every platform sets its own ceiling on titles and captions, and the ceilings are not close to each other. A caption written comfortably for TikTok can be hundreds of characters over on X, and a YouTube title that looks fine in the editor loses its ending long before the 100-character field complains. The [Character Counter](/character-counter/) puts five of those ceilings on one screen and counts the text once, live.
+Character limits vary by platform, and the ceilings are not close to each other. A caption written comfortably for TikTok can be hundreds of characters over on X, and a YouTube title that looks fine in the editor loses its ending long before the 100-character field complains. The [Character Counter](/character-counter/) puts five of those ceilings on one screen and counts the text once, live.
 
 ## The five limits, one screen
 

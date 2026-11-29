@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Delete Pages - Free Online Page Remover | ReelFlow Toolkit",
+  "metaTitle": "PDF Delete Pages | ReelFlow Toolkit",
   "description": "Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing.",
   "ogTitle": "PDF Delete Pages - Local Page Remover",
   "ogDescription": "Remove unwanted PDF pages locally and keep the rest in their original order.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Merge, split or rotate PDFs"
     }
+  ],
+  "primaryKeyword": "PDF Delete Pages",
+  "relatedTerms": [
+    "clean copy",
+    "selected pages",
+    "delete pages"
   ]
 }

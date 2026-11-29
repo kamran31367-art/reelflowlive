@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Audio Speed & Pitch Changer + Waveform (Free) | ReelFlow Toolkit",
+  "metaTitle": "Audio Speed & Pitch | ReelFlow Toolkit",
   "description": "Speed up or slow down audio, shift the pitch and save a new WAV, plus a waveform PNG. Runs entirely in your browser.",
   "ogTitle": "Audio Speed & Pitch - Playback and Waveform",
   "ogDescription": "Change audio speed or pitch on your device and export a WAV or a waveform image.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "audio-extractor", "letter": "A", "tone": "rose", "note": "Extract or trim first" },
-    { "slug": "video-trimmer", "letter": "T", "tone": "mint", "note": "Cut the matching video" },
-    { "slug": "video-to-gif", "letter": "G", "tone": "amber", "note": "Animate a short clip" }
+    {
+      "slug": "audio-extractor",
+      "letter": "A",
+      "tone": "rose",
+      "note": "Extract or trim first"
+    },
+    {
+      "slug": "video-trimmer",
+      "letter": "T",
+      "tone": "mint",
+      "note": "Cut the matching video"
+    },
+    {
+      "slug": "video-to-gif",
+      "letter": "G",
+      "tone": "amber",
+      "note": "Animate a short clip"
+    }
+  ],
+  "primaryKeyword": "Audio Speed & Pitch",
+  "relatedTerms": [
+    "waveform PNG",
+    "pitch shift",
+    "waveform image"
   ]
 }

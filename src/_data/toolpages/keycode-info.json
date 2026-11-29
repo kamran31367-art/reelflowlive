@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Keycode JavaScript Info - ReelFlow Toolkit",
+  "metaTitle": "Keycode JavaScript Info | ReelFlow Toolkit",
   "description": "Inspect key, code, keyCode and modifier details for any keyboard key.",
   "ogTitle": "Keycode JavaScript Info",
   "ogDescription": "Inspect key, code, keyCode and modifier details for any keyboard key.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Keycode JavaScript Info",
+  "relatedTerms": [
+    "keyCode",
+    "modifier details",
+    "key details"
   ]
 }

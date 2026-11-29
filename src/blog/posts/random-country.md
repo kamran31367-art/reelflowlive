@@ -1,9 +1,16 @@
 ---
 title: "Random Country Generator: a small travel and geography prompt list"
+metaTitle: "Random Country Generator - ReelFlow Toolkit"
+metaDescription: "Pick random countries with a capital, region and listed language or languages, control duplicates, then copy or download the plain-text result."
+primaryKeyword: "Random Country Generator"
+relatedTerms:
+  - "country capital"
+  - "official language"
+  - "capital region"
 description: "Pick random countries with a capital, region and listed language or languages, control duplicates, then copy or download the plain-text result."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/random-country/hero.svg
 coverAlt: "A world map with country cards showing capitals, regions and languages for a geography prompt"
 coverCaption: "A country name is the starting point; capital, region and language make the prompt easier to discuss."

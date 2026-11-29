@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Favicon Generator - PNG Icons and favicon.ico (Free) | ReelFlow Toolkit",
+  "metaTitle": "Favicon Generator | ReelFlow Toolkit",
   "description": "Turn an image or a letter into every favicon size from 16 to 512 pixels. Preview each icon, download the PNGs and a ready favicon.ico - no upload.",
   "ogTitle": "Favicon Generator - Every Icon Size From One Source",
   "ogDescription": "Make 16-512 px PNG favicons plus a favicon.ico from an image or a letter, right in your browser.",
   "ldDescription": "Generate favicon PNG files from 16 to 512 pixels and a multi-size favicon.ico from an uploaded image or a text glyph, entirely in the browser.",
   "breadcrumb": "Favicon Generator",
-  "kicker": "Image tool",
+  "kicker": "Design tool",
   "h1": "Favicon Generator",
   "lede": "Use an image or a letter to build every favicon size you need, preview them at real size, and download the PNGs plus a ready favicon.ico.",
   "faq": [
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Resize or crop the source first" },
-    { "slug": "image-converter", "letter": "C", "tone": "mint", "note": "Switch the source to WebP or PNG" },
-    { "slug": "image-to-base64", "letter": "B", "tone": "amber", "note": "Inline the icon as a data URI" }
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Resize or crop the source first"
+    },
+    {
+      "slug": "image-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Switch the source to WebP or PNG"
+    },
+    {
+      "slug": "image-to-base64",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Inline the icon as a data URI"
+    }
+  ],
+  "primaryKeyword": "Favicon Generator",
+  "relatedTerms": [
+    "favicon sizes",
+    "HTML snippet",
+    "favicon.ico"
   ]
 }

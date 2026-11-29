@@ -1,10 +1,17 @@
 ---
 title: "Contrast ratios: why captions vanish in daylight"
+metaTitle: "Contrast ratio - ReelFlow Toolkit"
+metaDescription: "Check caption contrast against WCAG AA and AAA ratios, then adjust colour, size and background for readable text in daylight."
+primaryKeyword: "contrast ratio"
+relatedTerms:
+  - "WCAG AA"
+  - "contrast ratios"
+  - "worst frame decides readability"
 description: "WCAG asks 4.5:1 for normal text and 7:1 for AAA. Here is what the four grades on the checker mean, why mid-greys fool the eye, and how to fix a caption that passes on a monitor but disappears outdoors."
 date: 2026-11-27
 categories:
-  - Accessibility
-  - Design
+  - "Accessibility"
+  - "Design"
 cover: assets/img/blog/contrast-ratio-captions/hero.webp
 coverAlt: "A hand holding a phone against a bright sunset, the screen washed out by the sun"
 coverCaption: "On a screen held against the sun there is no margin left for a weak pair of colours."

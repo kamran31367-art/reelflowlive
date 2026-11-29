@@ -1,10 +1,17 @@
 ---
 title: "Base64 images: when inlining a file beats a URL"
+metaTitle: "Base64 data URI - ReelFlow Toolkit"
+metaDescription: "Learn when a data URI saves a request, how much it can add to file size, and how to decode one back into an image."
+primaryKeyword: "Base64 data URI"
+relatedTerms:
+  - "data URI"
+  - "inline image"
+  - "Base64 encoding"
 description: "A data URI removes one request and adds about a third more bytes. Here is when that trade makes sense, when it hurts, and how to decode one back into a file."
 date: 2026-11-27
 categories:
-  - Developer
-  - Images
+  - "Developer"
+  - "Images"
 cover: assets/img/blog/image-to-base64/hero.webp
 coverAlt: "A laptop showing a code editor on a desk next to a stack of books"
 coverCaption: "A data URI turns a file into one long line of text that travels with the document."

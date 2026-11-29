@@ -1,5 +1,5 @@
 {
-  "metaTitle": "OKLCH Color Picker and Converter - ReelFlow Toolkit",
+  "metaTitle": "OKLCH Color Picker and Converter | ReelFlow Toolkit",
   "description": "Convert HEX, RGB, HSL and OKLCH colours with a live swatch and copyable values.",
   "ogTitle": "OKLCH Color Picker and Converter",
   "ogDescription": "Convert HEX, RGB, HSL and OKLCH colours with a live swatch and copyable values.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "OKLCH Color Picker and Converter",
+  "relatedTerms": [
+    "OKLCH",
+    "colour conversions",
+    "live swatch"
   ]
 }

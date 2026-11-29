@@ -1,10 +1,16 @@
 ---
 title: "Click Counter: a reliable tally, not a data system"
+metaTitle: "Click Counter - ReelFlow Toolkit"
+metaDescription: "Guide: Count clicks with a large button, keyboard support and local saving."
+primaryKeyword: "Click Counter"
+relatedTerms:
+  - "click count"
+  - "keyboard support"
+  - "reset button"
 description: "Learn how ReelFlow's Click Counter handles mouse, touch and keyboard activation, local saving and Reset, plus a worked attendance tally and its practical limits."
 date: 2026-11-27
 categories:
-  - Misc
-  - Workflow
+  - "Productivity"
 cover: assets/img/blog/click-counter/hero.svg
 coverAlt: "A large tally counter beside a keyboard and a handwritten count sheet"
 coverCaption: "A counter is only useful when one press always means the same thing."

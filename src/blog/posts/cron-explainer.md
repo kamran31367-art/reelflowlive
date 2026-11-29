@@ -1,11 +1,18 @@
 ---
 title: "Cron Expression Explainer: read five fields before scheduling"
+metaTitle: "Cron Expression Explainer - ReelFlow Toolkit"
+metaDescription: "Translate five-field cron expressions into plain English, preview upcoming runs and avoid timezone, weekday and syntax assumptions before deployment."
+primaryKeyword: "Cron Expression Explainer"
+relatedTerms:
+  - "cron expressions"
+  - "next scheduled run"
+  - "maintenance schedules"
 description: "Translate five-field cron expressions into plain English, preview upcoming runs and avoid timezone, weekday and syntax assumptions before deployment."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
-  - Workflow
+  - "Developer"
+  - "Workflow"
 cover: assets/img/blog/cron-explainer/hero.svg
 coverAlt: "Illustration of five cron fields mapped to minute, hour, day, month and weekday"
 coverCaption: "A cron expression is a schedule contract, and its timezone is part of that contract."

@@ -1,10 +1,17 @@
 ---
 title: "Dingbats Translator: encode text and read the fixed symbol map"
+metaTitle: "Dingbats Translator - ReelFlow Toolkit"
+metaDescription: "Guide: Convert text to decorative Unicode dingbats or map those symbols back to letters."
+primaryKeyword: "Dingbats Translator"
+relatedTerms:
+  - "decorative Unicode"
+  - "dingbats"
+  - "symbols back to letters"
 description: "Learn how ReelFlow's Dingbats Translator maps printable ASCII to Unicode symbols, decodes its own output and handles spaces, unsupported characters and font differences."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/wingdings-translator/hero.svg
 coverAlt: "Dingbats Translator guide cover with the tool title on a dark rose gradient"
 coverCaption: "Decorative symbols can change appearance without changing the text underneath."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Mailto Link Generator - ReelFlow Toolkit",
+  "metaTitle": "Mailto Link Generator | ReelFlow Toolkit",
   "description": "Build a mailto link with recipients, subject and a pre-filled message.",
   "ogTitle": "Mailto Link Generator",
   "ogDescription": "Build a mailto link with recipients, subject and a pre-filled message.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Mailto Link Generator",
+  "relatedTerms": [
+    "recipients",
+    "pre-filled message",
+    "mailto links"
   ]
 }

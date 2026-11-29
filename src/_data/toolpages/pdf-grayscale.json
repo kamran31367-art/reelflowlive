@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Grayscale - Black and White PDF Converter | ReelFlow Toolkit",
+  "metaTitle": "PDF Grayscale / Black & White | ReelFlow Toolkit",
   "description": "Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally.",
   "ogTitle": "PDF Grayscale and Black-and-White Conversion",
   "ogDescription": "Convert PDF pages to grayscale or thresholded black-and-white locally without uploading the file.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Adjust page size before conversion"
     }
+  ],
+  "primaryKeyword": "PDF Grayscale / Black & White",
+  "relatedTerms": [
+    "grayscale",
+    "black-and-white",
+    "threshold"
   ]
 }

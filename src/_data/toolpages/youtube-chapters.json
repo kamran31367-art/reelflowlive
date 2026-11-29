@@ -1,5 +1,5 @@
 {
-  "metaTitle": "YouTube Chapters Generator - Valid Timestamps in Seconds | ReelFlow Toolkit",
+  "metaTitle": "YouTube Chapters Generator | ReelFlow Toolkit",
   "description": "Build a YouTube chapter list with timestamps and check every rule: 0:00 start, at least 3 chapters, 10 seconds apart. Copy the description block in one click.",
   "ogTitle": "YouTube Chapters Generator - Check the Rules Before You Paste",
   "ogDescription": "Create a valid chapter list with timestamps and see every YouTube rule pass or fail live.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "srt-editor", "letter": "S", "tone": "amber", "note": "Align subtitles with the same timestamps" },
-    { "slug": "character-counter", "letter": "C", "tone": "rose", "note": "Keep the description within limits" },
-    { "slug": "youtube-thumbnail-downloader", "letter": "T", "tone": "", "note": "Check the thumbnail before publishing" }
+    {
+      "slug": "srt-editor",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Align subtitles with the same timestamps"
+    },
+    {
+      "slug": "character-counter",
+      "letter": "C",
+      "tone": "rose",
+      "note": "Keep the description within limits"
+    },
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "letter": "T",
+      "tone": "",
+      "note": "Check the thumbnail before publishing"
+    }
+  ],
+  "primaryKeyword": "YouTube Chapters Generator",
+  "relatedTerms": [
+    "chapter list",
+    "first chapter starts at 0:00",
+    "YouTube checks"
   ]
 }

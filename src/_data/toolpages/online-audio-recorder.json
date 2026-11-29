@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Online Audio Recorder - ReelFlow Toolkit",
+  "metaTitle": "Online Audio Recorder | ReelFlow Toolkit",
   "description": "Record microphone audio, replay it and download the recording.",
   "ogTitle": "Online Audio Recorder",
   "ogDescription": "Record microphone audio, replay it and download the recording.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Online Audio Recorder",
+  "relatedTerms": [
+    "microphone audio",
+    "replay recording",
+    "download recording"
   ]
 }

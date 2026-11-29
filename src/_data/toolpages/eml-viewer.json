@@ -1,5 +1,5 @@
 {
-  "metaTitle": "EML File Viewer - ReelFlow Toolkit",
+  "metaTitle": "EML File Viewer | ReelFlow Toolkit",
   "description": "Open .eml email files locally and inspect headers, text, HTML and attachment names.",
   "ogTitle": "EML File Viewer",
   "ogDescription": "Open .eml email files locally and inspect headers, text, HTML and attachment names.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Image tool"
     }
+  ],
+  "primaryKeyword": "EML File Viewer",
+  "relatedTerms": [
+    "email headers",
+    "attachment names",
+    "HTML email"
   ]
 }

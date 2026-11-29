@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Encrypt and Decrypt Text - ReelFlow Toolkit",
+  "metaTitle": "Encrypt and Decrypt Text | ReelFlow Toolkit",
   "description": "Encrypt text with a password using AES-GCM and PBKDF2, entirely in your browser.",
   "ogTitle": "Encrypt and Decrypt Text",
   "ogDescription": "Encrypt text with a password using AES-GCM and PBKDF2, entirely in your browser.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Encrypt and Decrypt Text",
+  "relatedTerms": [
+    "AES-GCM",
+    "PBKDF2",
+    "encrypt text"
   ]
 }

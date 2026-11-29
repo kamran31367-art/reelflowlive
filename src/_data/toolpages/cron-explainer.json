@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Cron Expression Explainer - ReelFlow Toolkit",
+  "metaTitle": "Cron Expression Explainer | ReelFlow Toolkit",
   "description": "Explain cron expressions in plain English and show the next scheduled run times.",
   "ogTitle": "Cron Expression Explainer",
   "ogDescription": "Explain cron expressions in plain English and show the next scheduled run times.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Cron Expression Explainer",
+  "relatedTerms": [
+    "cron expressions",
+    "next scheduled run",
+    "next run times"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "Encode and Decode URL Components Correctly"
+metaTitle: "URL Encoder and Decoder - ReelFlow Toolkit"
+metaDescription: "Guide: Encode text for URLs or decode percent-encoded URL components safely."
+primaryKeyword: "URL Encoder and Decoder"
+relatedTerms:
+  - "percent encoding"
+  - "URL components"
+  - "encode text"
 description: "Use encodeURIComponent-style URL encoding and decoding with exact examples for spaces, reserved characters, Unicode, plus signs and malformed percent escapes."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/url-encoder-decoder/hero.svg
 coverAlt: "Plain text with spaces and an ampersand transforming into percent-encoded URL component text"
 coverCaption: "URL component encoding protects characters that would otherwise be read as separators or query syntax."

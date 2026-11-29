@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Invisible Character Generator - ReelFlow Toolkit",
+  "metaTitle": "Invisible Character Generator | ReelFlow Toolkit",
   "description": "Add zero-width or invisible Unicode characters to text for usernames and formatting.",
   "ogTitle": "Invisible Character Generator",
   "ogDescription": "Add zero-width or invisible Unicode characters to text for usernames and formatting.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Invisible Character Generator",
+  "relatedTerms": [
+    "zero width space",
+    "invisible Unicode",
+    "usernames"
   ]
 }

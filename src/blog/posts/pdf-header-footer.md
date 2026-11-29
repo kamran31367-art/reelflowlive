@@ -1,10 +1,17 @@
 ---
 title: "Add a Header and Footer to a PDF Locally"
+metaTitle: "PDF Header & Footer - ReelFlow Toolkit"
+metaDescription: "Guide: Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls."
+primaryKeyword: "PDF Header & Footer"
+relatedTerms:
+  - "running headers"
+  - "footer text"
+  - "page numbers"
 description: "Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-header-footer/hero.svg
 coverAlt: "PDF Header & Footer guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf header & footer, with examples and limits."

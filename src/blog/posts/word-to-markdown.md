@@ -1,10 +1,17 @@
 ---
 title: "Word to Markdown: convert a DOCX and check the structure"
+metaTitle: "Word to Markdown Converter - ReelFlow Toolkit"
+metaDescription: "Turn a Word DOCX into Markdown with headings, lists, links and tables, plus a worked example and the document features that do not carry over."
+primaryKeyword: "Word to Markdown Converter"
+relatedTerms:
+  - "Word DOCX"
+  - "Markdown pipe tables"
+  - "clear styles"
 description: "Turn a Word DOCX into Markdown with headings, lists, links and tables, plus a worked example and the document features that do not carry over."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/word-to-markdown/hero.svg
 coverAlt: "A Word document with styled headings and a table beside its plain Markdown source"
 coverCaption: "Word stores a page; Markdown stores a structure. Conversion keeps the useful structure and leaves the page design behind."

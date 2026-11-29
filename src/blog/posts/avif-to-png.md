@@ -1,10 +1,17 @@
 ---
 title: "AVIF to PNG: convert one image without uploading it"
+metaTitle: "AVIF to PNG Converter - ReelFlow Toolkit"
+metaDescription: "Decode an AVIF image to a lossless PNG in your browser, with controls, dimensions, transparency, metadata and compatibility limits explained."
+primaryKeyword: "AVIF to PNG Converter"
+relatedTerms:
+  - "AVIF images"
+  - "lossless PNG"
+  - "browser decoding"
 description: "Decode an AVIF image to a lossless PNG in your browser, with controls, dimensions, transparency, metadata and compatibility limits explained."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/avif-to-png/hero.svg
 coverAlt: "An AVIF image file icon flowing into a PNG canvas with transparent and opaque colour samples"
 coverCaption: "PNG preserves the decoded pixels losslessly; it cannot restore detail that AVIF compression already removed."

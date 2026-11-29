@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Compressor and WebP Converter (Free, No Upload) | ReelFlow Toolkit",
+  "metaTitle": "Image Compressor | ReelFlow Toolkit",
   "description": "Compress JPG, PNG and WebP images in your browser or convert them to WebP. Compare before and after sizes and download each file.",
   "ogTitle": "Image Compressor and WebP Converter - Free and On-Device",
   "ogDescription": "Shrink JPG and PNG files or convert them to WebP. Compare before and after sizes in your browser.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Fix the dimensions before compressing" },
-    { "slug": "youtube-thumbnail-downloader", "letter": "T", "tone": "rose", "note": "Grab a thumbnail in max size" },
-    { "slug": "srt-editor", "letter": "S", "tone": "amber", "note": "Convert and retime subtitles" }
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Fix the dimensions before compressing"
+    },
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "letter": "T",
+      "tone": "rose",
+      "note": "Grab a thumbnail in max size"
+    },
+    {
+      "slug": "srt-editor",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Convert and retime subtitles"
+    }
+  ],
+  "primaryKeyword": "Image Compressor",
+  "relatedTerms": [
+    "WebP",
+    "quality slider",
+    "before and after size"
   ]
 }

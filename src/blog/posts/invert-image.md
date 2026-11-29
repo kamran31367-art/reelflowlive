@@ -1,9 +1,16 @@
 ---
 title: "Invert Image Colors: a precise RGB negative in your browser"
+metaTitle: "Invert Image Colors - ReelFlow Toolkit"
+metaDescription: "Learn how channel inversion works, what happens to transparency, and how to create and check a same-size PNG negative with the Invert Image Colors tool."
+primaryKeyword: "Invert Image Colors"
+relatedTerms:
+  - "colour inversion"
+  - "RGB channels"
+  - "download the result as PNG"
 description: "Learn how channel inversion works, what happens to transparency, and how to create and check a same-size PNG negative with the Invert Image Colors tool."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/invert-image/hero.svg
 coverAlt: "ReelFlow Toolkit Invert Image Colors guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Inversion reverses each RGB channel while leaving the alpha channel and image dimensions alone."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind Flexbox Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind Flexbox Generator | ReelFlow Toolkit",
   "description": "Build flex layouts visually and copy exact Tailwind classes for direction, alignment and wrapping.",
   "ogTitle": "Tailwind Flexbox Generator",
   "ogDescription": "Build flex layouts visually and copy exact Tailwind classes for direction, alignment and wrapping.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind Flexbox Generator",
+  "relatedTerms": [
+    "flex direction",
+    "align items",
+    "flex wrap"
   ]
 }

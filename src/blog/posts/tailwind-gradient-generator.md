@@ -1,9 +1,16 @@
 ---
 title: "Tailwind gradients: from colour picks to copyable code"
+metaTitle: "Tailwind and CSS Gradient Generator - ReelFlow Toolkit"
+metaDescription: "Build linear, radial and conic gradients with exact controls, a worked example, export formats and practical checks for Tailwind projects."
+primaryKeyword: "Tailwind and CSS Gradient Generator"
+relatedTerms:
+  - "arbitrary-value syntax"
+  - "linear gradient"
+  - "conic gradients"
 description: "Build linear, radial and conic gradients with exact controls, a worked example, export formats and practical checks for Tailwind projects."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-gradient-generator/hero.svg
 coverAlt: "Three colourful gradient bands flowing across a dark interface grid"
 coverCaption: "A gradient is simple code, but its direction and stop order decide whether it supports the content."

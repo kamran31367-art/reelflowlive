@@ -1,10 +1,17 @@
 ---
 title: "Crop PDF Pages by Adjusting Page Margins"
+metaTitle: "PDF Crop Pages - ReelFlow Toolkit"
+metaDescription: "Guide: Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points."
+primaryKeyword: "PDF Crop Pages"
+relatedTerms:
+  - "page margins"
+  - "crop boxes"
+  - "trim PDF page edges"
 description: "Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-crop-pages/hero.svg
 coverAlt: "PDF Crop Pages guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf crop pages, with examples and limits."

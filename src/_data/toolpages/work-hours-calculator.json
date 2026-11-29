@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Work Hours Calculator - ReelFlow Toolkit",
+  "metaTitle": "Work Hours Calculator | ReelFlow Toolkit",
   "description": "Calculate paid work hours after breaks and show the total in decimal hours.",
   "ogTitle": "Work Hours Calculator",
   "ogDescription": "Calculate paid work hours after breaks and show the total in decimal hours.",
   "ldDescription": "Calculate paid work hours after breaks and show the total in decimal hours.",
   "breadcrumb": "Work Hours Calculator",
-  "kicker": "Misc tool",
+  "kicker": "Productivity tool",
   "h1": "Work Hours Calculator",
   "lede": "Calculate paid work hours after breaks and show the total in decimal hours.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Work Hours Calculator",
+  "relatedTerms": [
+    "paid work hours",
+    "paid breaks",
+    "decimal hours"
   ]
 }

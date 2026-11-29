@@ -1,9 +1,16 @@
 ---
 title: "Random Object Generator: everyday drawing and game prompts"
+metaTitle: "Random Object Generator - ReelFlow Toolkit"
+metaDescription: "Generate random everyday objects for drawing, games and creative exercises, then copy or download the plain-text list with one object per line."
+primaryKeyword: "Random Object Generator"
+relatedTerms:
+  - "everyday objects"
+  - "drawing prompts"
+  - "creative prompts"
 description: "Generate random everyday objects for drawing, games and creative exercises, then copy or download the plain-text list with one object per line."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/random-object/hero.svg
 coverAlt: "Everyday objects arranged on a desk including a clock, backpack, cup, scissors and lamp"
 coverCaption: "Familiar objects become more interesting when you have to draw, describe or redesign them."

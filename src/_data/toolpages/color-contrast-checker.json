@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Color Contrast Checker - WCAG AA and AAA (Free) | ReelFlow Toolkit",
+  "metaTitle": "Color Contrast Checker | ReelFlow Toolkit",
   "description": "Check the contrast ratio of any text and background colour against WCAG AA and AAA thresholds, with a live preview at small and large sizes.",
   "ogTitle": "Color Contrast Checker - WCAG AA and AAA",
   "ogDescription": "Pick two colours and see the contrast ratio, the WCAG verdicts and a readable text preview.",
   "ldDescription": "Calculate the WCAG contrast ratio for any two colours and check AA and AAA results for normal and large text, with a live preview.",
   "breadcrumb": "Contrast Checker",
-  "kicker": "Design tool",
+  "kicker": "Accessibility tool",
   "h1": "Color Contrast Checker",
   "lede": "Choose a text colour and a background colour to see the contrast ratio, pass or fail for WCAG AA and AAA, and a live readable preview.",
   "faq": [
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "thumbnail-safe-zone", "letter": "S", "tone": "amber", "note": "Test thumbnail text placement" },
-    { "slug": "meme-generator", "letter": "M", "tone": "", "note": "Check the caption colours" },
-    { "slug": "favicon-generator", "letter": "F", "tone": "mint", "note": "Pick icon colours that read" }
+    {
+      "slug": "thumbnail-safe-zone",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Test thumbnail text placement"
+    },
+    {
+      "slug": "meme-generator",
+      "letter": "M",
+      "tone": "",
+      "note": "Check the caption colours"
+    },
+    {
+      "slug": "favicon-generator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Pick icon colours that read"
+    }
+  ],
+  "primaryKeyword": "Color Contrast Checker",
+  "relatedTerms": [
+    "WCAG AA",
+    "contrast ratio",
+    "large text"
   ]
 }

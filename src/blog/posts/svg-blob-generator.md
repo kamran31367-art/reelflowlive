@@ -1,9 +1,16 @@
 ---
 title: "Generate Organic SVG Blobs for Backgrounds and Decorative Art"
+metaTitle: "SVG Blob Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Generate unique organic SVG blob shapes with adjustable complexity and contrast."
+primaryKeyword: "SVG Blob Generator"
+relatedTerms:
+  - "organic SVG"
+  - "path generation"
+  - "point count"
 description: "Create adjustable SVG blob shapes with controlled dimensions, point count, randomness and gradient fill, including a deterministic example and embedding checks."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/svg-blob-generator/hero.svg
 coverAlt: "A smooth organic SVG blob with an indigo-to-pink gradient on a transparent background"
 coverCaption: "The generator exports a single scalable path with fixed colours and no background, ready for further design work."

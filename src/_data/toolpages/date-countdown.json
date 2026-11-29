@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Date Countdown Calculator - ReelFlow Toolkit",
+  "metaTitle": "Date Countdown Calculator | ReelFlow Toolkit",
   "description": "Count down to an important date with a live days, hours, minutes and seconds display.",
   "ogTitle": "Date Countdown Calculator",
   "ogDescription": "Count down to an important date with a live days, hours, minutes and seconds display.",
   "ldDescription": "Count down to an important date with a live days, hours, minutes and seconds display.",
   "breadcrumb": "Date Countdown Calculator",
-  "kicker": "Misc tool",
+  "kicker": "Date & Time tool",
   "h1": "Date Countdown Calculator",
   "lede": "Count down to an important date with a live days, hours, minutes and seconds display.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Date Countdown Calculator",
+  "relatedTerms": [
+    "live countdown",
+    "Target date",
+    "hours minutes seconds"
   ]
 }

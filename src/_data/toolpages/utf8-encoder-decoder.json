@@ -1,5 +1,5 @@
 {
-  "metaTitle": "UTF-8 Encoder and Decoder - ReelFlow Toolkit",
+  "metaTitle": "UTF-8 Encoder and Decoder | ReelFlow Toolkit",
   "description": "Convert text to UTF-8 bytes or decode UTF-8 byte values back to text.",
   "ogTitle": "UTF-8 Encoder and Decoder",
   "ogDescription": "Convert text to UTF-8 bytes or decode UTF-8 byte values back to text.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "UTF-8 Encoder and Decoder",
+  "relatedTerms": [
+    "UTF-8 bytes",
+    "byte values",
+    "Text to UTF-8 bytes"
   ]
 }

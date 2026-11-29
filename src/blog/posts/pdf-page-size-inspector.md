@@ -1,10 +1,17 @@
 ---
 title: "Measure PDF Page Sizes and Page Boxes"
+metaTitle: "PDF Page Size Inspector - ReelFlow Toolkit"
+metaDescription: "Guide: Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally."
+primaryKeyword: "PDF Page Size Inspector"
+relatedTerms:
+  - "media box"
+  - "crop box"
+  - "page dimensions"
 description: "Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-page-size-inspector/hero.svg
 coverAlt: "PDF Page Size Inspector guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf page size inspector, with examples and limits."

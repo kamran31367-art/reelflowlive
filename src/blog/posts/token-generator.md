@@ -1,10 +1,17 @@
 ---
 title: "Token Generator: secure random bytes in three formats"
+metaTitle: "Token Generator - ReelFlow Toolkit"
+metaDescription: "Generate local Web Crypto tokens in hexadecimal, Base64 or URL-safe Base64, with exact length, padding and batch limits explained."
+primaryKeyword: "Token Generator"
+relatedTerms:
+  - "random tokens"
+  - "Web Crypto"
+  - "cryptographic API"
 description: "Generate local Web Crypto tokens in hexadecimal, Base64 or URL-safe Base64, with exact length, padding and batch limits explained."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/token-generator/hero.svg
 coverAlt: "Illustration of random bytes flowing into hexadecimal and Base64 token strings"
 coverCaption: "A token's security starts with its random source and byte length, not its visual complexity."

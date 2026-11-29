@@ -1,10 +1,17 @@
 ---
 title: "UTM links that stay readable: what the builder does to your URL"
+metaTitle: "UTM links - ReelFlow Toolkit"
+metaDescription: "Build readable UTM campaign links with consistent source, medium and campaign values, then copy or download the URL."
+primaryKeyword: "UTM links"
+relatedTerms:
+  - "UTM parameters"
+  - "utm_source"
+  - "query string"
 description: "A link with an old utm_source, another parameter and a hash came out with the tag replaced in place, the extra parameter kept and the hash intact. A measured walk through the UTM Link Builder, including what it accepts as a URL and what it only warns about."
 date: 2026-11-27
 categories:
-  - Marketing
-  - Links
+  - "Marketing"
+  - "Developer"
 cover: assets/img/blog/utm-links-that-stay-readable/hero.webp
 coverAlt: "Colourful 3D dashboard charts and graphs floating on a dark navy background"
 coverCaption: "A campaign link is a small contract: the destination stays the same, and the query string carries the story of who sent the visit. The builder's job is to write that story without breaking the address."
@@ -27,7 +34,7 @@ faq:
     a: "No. The tool cannot know whether a campaign name will read well in your dashboard, whether a source spelling will split a report or whether the destination allows the parameters. Its check is local: it validates the URL and flags capitals and spaces in tag values. Naming discipline is still your job."
 ---
 
-A campaign link fails in quiet ways. The destination works, the page loads, and the report shows a new line that should have joined an old one because someone typed YouTube instead of youtube. The [UTM Link Builder](/utm-link-builder/) exists to make that kind of mistake visible before the link is published, and to keep the address readable while doing it. This post walks through a real session with concrete before-and-after links, so the rules the tool follows are on the record.
+UTM links fail in quiet ways. The destination works, the page loads, and the report shows a new line that should have joined an old one because someone typed YouTube instead of youtube. The [UTM Link Builder](/utm-link-builder/) exists to make that kind of mistake visible before the link is published, and to keep the address readable while doing it. This post walks through a real session with concrete before-and-after links, so the rules the tool follows are on the record.
 
 ## What the panel asks for, and what it enforces
 

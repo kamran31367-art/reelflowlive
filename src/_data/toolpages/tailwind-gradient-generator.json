@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind and CSS Gradient Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind and CSS Gradient Generator | ReelFlow Toolkit",
   "description": "Build linear, radial and conic gradients with ready-to-copy Tailwind classes and CSS.",
   "ogTitle": "Tailwind and CSS Gradient Generator",
   "ogDescription": "Build linear, radial and conic gradients with ready-to-copy Tailwind classes and CSS.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind and CSS Gradient Generator",
+  "relatedTerms": [
+    "Tailwind classes",
+    "linear gradient",
+    "conic gradients"
   ]
 }

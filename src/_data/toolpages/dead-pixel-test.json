@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Dead Pixel Test - ReelFlow Toolkit",
+  "metaTitle": "Dead Pixel Test | ReelFlow Toolkit",
   "description": "Cycle through solid colours to find stuck or dead pixels on your display.",
   "ogTitle": "Dead Pixel Test",
   "ogDescription": "Cycle through solid colours to find stuck or dead pixels on your display.",
   "ldDescription": "Cycle through solid colours to find stuck or dead pixels on your display.",
   "breadcrumb": "Dead Pixel Test",
-  "kicker": "Misc tool",
+  "kicker": "Display tool",
   "h1": "Dead Pixel Test",
   "lede": "Cycle through solid colours to find stuck or dead pixels on your display.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Dead Pixel Test",
+  "relatedTerms": [
+    "solid colours",
+    "stuck or dead pixels",
+    "display test"
   ]
 }

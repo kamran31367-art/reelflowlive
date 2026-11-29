@@ -1,10 +1,17 @@
 ---
 title: "Encrypt and Decrypt Text: AES-GCM notes without upload"
+metaTitle: "Encrypt and Decrypt Text - ReelFlow Toolkit"
+metaDescription: "Encrypt text locally with a password using AES-GCM and PBKDF2, understand the v1 envelope and avoid irreversible password mistakes."
+primaryKeyword: "Encrypt and Decrypt Text"
+relatedTerms:
+  - "AES-GCM"
+  - "PBKDF2"
+  - "encrypt text"
 description: "Encrypt text locally with a password using AES-GCM and PBKDF2, understand the v1 envelope and avoid irreversible password mistakes."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/encrypt-decrypt/hero.svg
 coverAlt: "Illustration of a private text note sealed in an authenticated encrypted envelope"
 coverCaption: "Encryption protects the text only while the password and implementation remain trustworthy."

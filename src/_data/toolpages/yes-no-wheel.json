@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Yes or No Wheel - ReelFlow Toolkit",
+  "metaTitle": "Yes or No Wheel | ReelFlow Toolkit",
   "description": "Let a simple yes/no wheel make a decision.",
   "ogTitle": "Yes or No Wheel",
   "ogDescription": "Let a simple yes/no wheel make a decision.",
   "ldDescription": "Let a simple yes/no wheel make a decision.",
   "breadcrumb": "Yes or No Wheel",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Yes or No Wheel",
   "lede": "Let a simple yes/no wheel make a decision.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Yes or No Wheel",
+  "relatedTerms": [
+    "decision wheel",
+    "yes or no",
+    "make a decision"
   ]
 }

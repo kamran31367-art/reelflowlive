@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Video Frame Grabber - Save Any Frame as PNG (Free) | ReelFlow Toolkit",
+  "metaTitle": "Video Frame Grabber | ReelFlow Toolkit",
   "description": "Scrub any video, pick the exact second and download that frame as a full-size PNG. Processed in your browser.",
   "ogTitle": "Video Frame Grabber - A PNG at Any Second",
   "ogDescription": "Save any frame of a video as a full-resolution PNG without uploading the file.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "video-to-gif", "letter": "G", "tone": "mint", "note": "Animate several frames" },
-    { "slug": "video-trimmer", "letter": "T", "tone": "", "note": "Cut the clip around it" },
-    { "slug": "thumbnail-safe-zone", "letter": "S", "tone": "amber", "note": "Check the crop before posting" }
+    {
+      "slug": "video-to-gif",
+      "letter": "G",
+      "tone": "mint",
+      "note": "Animate several frames"
+    },
+    {
+      "slug": "video-trimmer",
+      "letter": "T",
+      "tone": "",
+      "note": "Cut the clip around it"
+    },
+    {
+      "slug": "thumbnail-safe-zone",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Check the crop before posting"
+    }
+  ],
+  "primaryKeyword": "Video Frame Grabber",
+  "relatedTerms": [
+    "native resolution",
+    "exact second",
+    "PNG only"
   ]
 }

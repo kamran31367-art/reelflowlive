@@ -1,9 +1,16 @@
 ---
 title: "Name Wheel: run a transparent random name pick"
+metaTitle: "Name Wheel - ReelFlow Toolkit"
+metaDescription: "Guide: Pick a random name from a list with an interactive spinning wheel."
+primaryKeyword: "Name Wheel"
+relatedTerms:
+  - "name list"
+  - "spinning wheel"
+  - "random name"
 description: "Use the Name Wheel with a clean participant list, understand equal odds and repeat draws, and avoid common mistakes when choosing a person for a task or activity."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/name-wheel/hero.svg
 coverAlt: "A wheel of participant names with one selected name highlighted below"
 coverCaption: "A transparent name pick starts with an accurate list and a rule everyone understands before the wheel moves."

@@ -1,10 +1,17 @@
 ---
 title: "Thumbnail safe zones, measured in pixels: what the guides cover"
+metaTitle: "Thumbnail safe zone - ReelFlow Toolkit"
+metaDescription: "Keep YouTube thumbnail text inside safe zones using measured overlays, crop previews and 1280 by 720 export checks."
+primaryKeyword: "thumbnail safe zone"
+relatedTerms:
+  - "four guides"
+  - "shape check"
+  - "duration badge"
 description: "A 1280 × 720 JPEG passed the shape check with four guides on, a 1600 × 600 file was flagged as not 16:9 yet still exported, and the PNG came out at 1,540,183 bytes. A measured walk through the Thumbnail Safe Zone tool."
 date: 2026-11-27
 categories:
-  - YouTube
-  - Images
+  - "YouTube"
+  - "Images"
 cover: assets/img/blog/thumbnail-safe-zone-guide/hero.webp
 coverAlt: "A video creator in a purple-lit home studio speaking into a microphone with a camera and laptop beside her"
 coverCaption: "The room where a thumbnail gets designed is never the place where it gets seen: phones crop it, players darken the bottom and a badge covers the corner."

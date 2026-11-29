@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Text Tools - Case Converter, Line Cleaner and Slug Generator | ReelFlow Toolkit",
+  "metaTitle": "Text Tools | ReelFlow Toolkit",
   "description": "Change text case, remove line breaks, delete duplicate lines, build a URL slug or generate placeholder text - five small text tools on one page.",
   "ogTitle": "Text Tools - Clean, Convert and Slug in One Page",
   "ogDescription": "Five quick text utilities: case conversion, line-break removal, duplicate removal, slugs and placeholder text.",
   "ldDescription": "A set of browser-based text utilities: case conversion, line-break removal, duplicate line removal, URL slug generation and placeholder text.",
   "breadcrumb": "Text Tools",
-  "kicker": "Writing tool",
+  "kicker": "Text tool",
   "h1": "Text Tools",
   "lede": "Five small fixes for everyday text: change case, join or split lines, drop duplicates, make a clean URL slug, or generate placeholder text.",
   "faq": [
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "character-counter", "letter": "C", "tone": "rose", "note": "Count the cleaned text" },
-    { "slug": "utm-link-builder", "letter": "U", "tone": "amber", "note": "Turn a slug into campaign tags" },
-    { "slug": "title-preview", "letter": "P", "tone": "mint", "note": "See how the title truncates" }
+    {
+      "slug": "character-counter",
+      "letter": "C",
+      "tone": "rose",
+      "note": "Count the cleaned text"
+    },
+    {
+      "slug": "utm-link-builder",
+      "letter": "U",
+      "tone": "amber",
+      "note": "Turn a slug into campaign tags"
+    },
+    {
+      "slug": "title-preview",
+      "letter": "P",
+      "tone": "mint",
+      "note": "See how the title truncates"
+    }
+  ],
+  "primaryKeyword": "Text Tools",
+  "relatedTerms": [
+    "change case",
+    "duplicate lines",
+    "URL slugs"
   ]
 }

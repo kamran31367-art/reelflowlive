@@ -1,9 +1,16 @@
 ---
 title: "Spin the Wheel: build a clear choice list and use it well"
+metaTitle: "Spin the Wheel - ReelFlow Toolkit"
+metaDescription: "Learn how the Spin the Wheel tool handles choices, spins, duplicates, downloads and browser privacy, with a practical example and a pre-spin checklist."
+primaryKeyword: "Spin the Wheel"
+relatedTerms:
+  - "choice list"
+  - "colourful wheel"
+  - "random result"
 description: "Learn how the Spin the Wheel tool handles choices, spins, duplicates, downloads and browser privacy, with a practical example and a pre-spin checklist."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/spin-the-wheel/hero.svg
 coverAlt: "A colourful wheel divided into labelled choices with a winner panel beside it"
 coverCaption: "A wheel makes a choice visible, but a clean list and agreed rules make the result useful."

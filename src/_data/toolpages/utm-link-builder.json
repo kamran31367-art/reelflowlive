@@ -1,5 +1,5 @@
 {
-  "metaTitle": "UTM Link Builder - Track Campaign Links (Free) | ReelFlow Toolkit",
+  "metaTitle": "UTM Link Builder | ReelFlow Toolkit",
   "description": "Build a campaign URL with source, medium, campaign, term and content tags. See the final link, copy it in one click and keep every tag readable.",
   "ogTitle": "UTM Link Builder - Campaign Tags Without Guessing",
   "ogDescription": "Add UTM tags to any link, preview the final URL and copy it for your next campaign.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "qr-code-generator", "letter": "Q", "tone": "rose", "note": "Turn the tagged link into a QR code" },
-    { "slug": "text-tools", "letter": "T", "tone": "mint", "note": "Clean up campaign names" },
-    { "slug": "developer-tools", "letter": "D", "tone": "amber", "note": "Format or hash the final URL" }
+    {
+      "slug": "qr-code-generator",
+      "letter": "Q",
+      "tone": "rose",
+      "note": "Turn the tagged link into a QR code"
+    },
+    {
+      "slug": "text-tools",
+      "letter": "T",
+      "tone": "mint",
+      "note": "Clean up campaign names"
+    },
+    {
+      "slug": "developer-tools",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Format or hash the final URL"
+    }
+  ],
+  "primaryKeyword": "UTM Link Builder",
+  "relatedTerms": [
+    "utm_source",
+    "utm_medium",
+    "campaign tags"
   ]
 }

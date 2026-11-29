@@ -1,9 +1,16 @@
 ---
 title: "How to add a clean border to an image"
+metaTitle: "Add Borders to Image - ReelFlow Toolkit"
+metaDescription: "Add a solid, double or dashed frame locally, understand the rounded option, and export a PNG that is wider and taller than the source."
+primaryKeyword: "Add Borders to Image"
+relatedTerms:
+  - "border style"
+  - "border size"
+  - "border colour"
 description: "Add a solid, double or dashed frame locally, understand the rounded option, and export a PNG that is wider and taller than the source."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-border/hero.svg
 coverAlt: "A framed landscape photograph with a wide white border on a neutral grey surface"
 coverCaption: "A border changes the canvas dimensions as well as the look, so choose its width before export."

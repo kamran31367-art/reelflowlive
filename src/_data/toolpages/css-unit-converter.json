@@ -1,5 +1,5 @@
 {
-  "metaTitle": "CSS Unit Converter - ReelFlow Toolkit",
+  "metaTitle": "CSS Unit Converter | ReelFlow Toolkit",
   "description": "Convert between px, rem, em, pt, pc, cm, mm and inches with a configurable root size.",
   "ogTitle": "CSS Unit Converter",
   "ogDescription": "Convert between px, rem, em, pt, pc, cm, mm and inches with a configurable root size.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "CSS Unit Converter",
+  "relatedTerms": [
+    "px",
+    "rem",
+    "root font size"
   ]
 }

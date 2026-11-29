@@ -1,5 +1,5 @@
 {
-  "metaTitle": "HTML to JSX Converter - ReelFlow Toolkit",
+  "metaTitle": "HTML to JSX Converter | ReelFlow Toolkit",
   "description": "Convert common HTML attributes and inline styles into valid JSX.",
   "ogTitle": "HTML to JSX Converter",
   "ogDescription": "Convert common HTML attributes and inline styles into valid JSX.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "HTML to JSX Converter",
+  "relatedTerms": [
+    "HTML attributes",
+    "inline styles",
+    "JSX"
   ]
 }

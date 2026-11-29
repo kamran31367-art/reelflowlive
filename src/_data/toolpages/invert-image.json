@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Invert Image Colors - ReelFlow Toolkit",
+  "metaTitle": "Invert Image Colors | ReelFlow Toolkit",
   "description": "Invert every colour channel in an image and download the result as PNG.",
   "ogTitle": "Invert Image Colors",
   "ogDescription": "Invert every colour channel in an image and download the result as PNG.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Invert Image Colors",
+  "relatedTerms": [
+    "colour channels",
+    "PNG download",
+    "download the result as PNG"
   ]
 }

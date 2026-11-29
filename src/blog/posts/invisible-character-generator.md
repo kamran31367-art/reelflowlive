@@ -1,10 +1,17 @@
 ---
 title: "Invisible Character Generator: five Unicode marks and four positions"
+metaTitle: "Invisible Character Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Add zero-width or invisible Unicode characters to text for usernames and formatting."
+primaryKeyword: "Invisible Character Generator"
+relatedTerms:
+  - "zero width space"
+  - "invisible Unicode"
+  - "usernames"
 description: "Use ReelFlow's Invisible Character Generator with zero-width spaces, non-joiners, word joiners, hair spaces and thin spaces, with placement examples and safety checks."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/invisible-character-generator/hero.svg
 coverAlt: "Invisible Character Generator guide cover with the tool title on a dark indigo gradient"
 coverCaption: "The visible letters can stay the same while the underlying text changes."

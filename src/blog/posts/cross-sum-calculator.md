@@ -1,9 +1,16 @@
 ---
 title: "Cross Sum Calculator: digit sum and digital root explained"
+metaTitle: "Cross Sum Calculator - ReelFlow Toolkit"
+metaDescription: "Guide: Calculate the digit sum and digital root of any whole number."
+primaryKeyword: "Cross Sum Calculator"
+relatedTerms:
+  - "digit sum"
+  - "digital root"
+  - "whole number"
 description: "Calculate a digit sum and digital root with a verified example, learn how non-digits are removed, and avoid confusing this arithmetic tool with validation or checksum software."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Math"
 cover: assets/img/blog/cross-sum-calculator/hero.svg
 coverAlt: "A whole number broken into individual digits that add to a cross sum and digital root"
 coverCaption: "The cross sum adds the digits once; the digital root repeats that addition until one digit remains."

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Meme Generator - Add Top and Bottom Text to Any Image (Free) | ReelFlow Toolkit",
+  "metaTitle": "Meme Generator | ReelFlow Toolkit",
   "description": "Upload a photo, add top and bottom text in the classic meme style, adjust the size and download a clean PNG. Everything runs in your browser.",
   "ogTitle": "Meme Generator - Top and Bottom Text on Your Image",
   "ogDescription": "Caption an image with classic meme text and download the finished PNG, all on your device.",
   "ldDescription": "Add top and bottom captions to an uploaded image with adjustable text size and colour, then export a PNG from the browser.",
   "breadcrumb": "Meme Generator",
-  "kicker": "Image tool",
+  "kicker": "Social tool",
   "h1": "Meme Generator",
   "lede": "Drop in an image, write a top and a bottom line, tune the size, and download the finished meme as a PNG. No watermark, no upload.",
   "faq": [
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Set the exact meme canvas size" },
-    { "slug": "image-compressor", "letter": "C", "tone": "mint", "note": "Shrink the finished PNG" },
-    { "slug": "thumbnail-safe-zone", "letter": "S", "tone": "amber", "note": "Keep text inside the crop" }
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Set the exact meme canvas size"
+    },
+    {
+      "slug": "image-compressor",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Shrink the finished PNG"
+    },
+    {
+      "slug": "thumbnail-safe-zone",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Keep text inside the crop"
+    }
+  ],
+  "primaryKeyword": "Meme Generator",
+  "relatedTerms": [
+    "top and bottom text",
+    "Outline",
+    "Text size"
   ]
 }

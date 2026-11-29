@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Cursed Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Cursed Text Generator | ReelFlow Toolkit",
   "description": "Create unsettling cursed text with dense combining characters.",
   "ogTitle": "Cursed Text Generator",
   "ogDescription": "Create unsettling cursed text with dense combining characters.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Cursed Text Generator",
+  "relatedTerms": [
+    "combining characters",
+    "intensity",
+    "Text intensity"
   ]
 }

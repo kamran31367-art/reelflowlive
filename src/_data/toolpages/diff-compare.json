@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Diff Compare Tool - ReelFlow Toolkit",
+  "metaTitle": "Diff Compare Tool | ReelFlow Toolkit",
   "description": "Compare two blocks of text with line-by-line additions, removals and unchanged lines.",
   "ogTitle": "Diff Compare Tool",
   "ogDescription": "Compare two blocks of text with line-by-line additions, removals and unchanged lines.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Diff Compare Tool",
+  "relatedTerms": [
+    "line diff",
+    "additions",
+    "removals"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "QR codes that scan: size, margin and contrast rules"
+metaTitle: "QR code - ReelFlow Toolkit"
+metaDescription: "Create QR codes that scan reliably with the right module size, quiet zone, contrast and error correction for print or screens."
+primaryKeyword: "QR code"
+relatedTerms:
+  - "quiet zone"
+  - "scanning distance"
+  - "dark on light"
 description: "The quiet zone, minimum print size, data length and PNG versus SVG - the reasons a QR code works on a screen and fails on a business card, and the checks that catch it first."
 date: 2026-11-27
 categories:
-  - Design
-  - Workflow
+  - "Design"
+  - "Workflow"
 cover: assets/img/blog/qr-code-generator/hero.webp
 coverAlt: "A hand holding a phone that displays a QR code on a wooden table"
 coverCaption: "A QR code is data plus a margin. Remove the margin and the scan fails before the data is ever read."

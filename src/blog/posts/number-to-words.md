@@ -1,9 +1,16 @@
 ---
 title: "Number to Words Converter: English amounts and large integers"
+metaTitle: "Number to Words Converter - ReelFlow Toolkit"
+metaDescription: "Convert integers and decimals into English words or USD currency, with a worked example, accepted formats, size limits and a crucial decimal-place check."
+primaryKeyword: "Number to Words Converter"
+relatedTerms:
+  - "English words"
+  - "currency"
+  - "whole numbers"
 description: "Convert integers and decimals into English words or USD currency, with a worked example, accepted formats, size limits and a crucial decimal-place check."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/number-to-words/hero.svg
 coverAlt: "Conversion diagram showing 1234567 becoming one million two hundred thirty-four thousand five hundred sixty-seven"
 coverCaption: "The converter spells numbers in English short-scale words; it does not localise the result or format a payment amount."

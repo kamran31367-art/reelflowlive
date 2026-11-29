@@ -17,6 +17,51 @@ function check(name, ok, detail = '') {
   }
 }
 
+const genericSeoTerms = new Set(['browser-based', 'no file upload', 'offline', 'free', 'online', 'tool', 'tools', 'misc']);
+const seoStopWords = new Set(['and', 'are', 'for', 'from', 'into', 'its', 'one', 'only', 'our', 'out', 'the', 'their', 'them', 'then', 'this', 'two', 'was', 'while', 'with', 'you', 'your']);
+const shortSeoTerms = new Set(['px', 'em', 'pt', 'pc', 'cm', 'mm', 'in', 'kb', 'mb', 'gb', 'tb', 'hz', 'ms', '4k', '8k']);
+const htmlEntities = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&nbsp;': ' ', '&deg;': '°' };
+const normalizeText = (value) => String(value || '')
+  .toLowerCase()
+  .replace(/&(?:amp|lt|gt|quot|#39|nbsp|deg);/g, (entity) => htmlEntities[entity])
+  .replace(/×/g, ' x ')
+  .replace(/°/g, ' degrees ')
+  .replace(/[^a-z0-9]+/g, ' ')
+  .trim();
+function phraseCovered(content, phrase) {
+  const normalized = normalizeText(phrase);
+  return !!normalized && (' ' + content + ' ').includes(' ' + normalized + ' ');
+}
+function relatedTermCovered(content, term) {
+  const contentTokens = new Set(content.split(' ').filter(Boolean));
+  const tokens = normalizeText(term).split(' ').filter((token) =>
+    (token.length >= 3 || shortSeoTerms.has(token)) && !seoStopWords.has(token));
+  return tokens.length > 0 && tokens.every((token) => {
+    const stems = [token];
+    if (token.endsWith('ies')) stems.push(token.slice(0, -3) + 'y');
+    else if (/(ches|shes|xes|zes)$/.test(token)) stems.push(token.slice(0, -2));
+    else if (token.endsWith('s') && !token.endsWith('ss')) stems.push(token.slice(0, -1));
+    return stems.some((stem) => contentTokens.has(stem));
+  });
+}
+function validMetaTitle(value) {
+  return typeof value === 'string' && value.length > 10 && value.length <= 60 && /^[A-Z0-9]/.test(value);
+}
+function validMetaDescription(value) {
+  return typeof value === 'string' && value.length >= 40 && value.length <= 160 &&
+    /^[A-Z0-9]/.test(value) && /[.!?]$/.test(value) &&
+    !/\b(and|or|the|a|an|to|for|with|of|in|on|by|from|that|which)\.$/i.test(value);
+}
+function validRelatedTerms(primaryKeyword, relatedTerms) {
+  if (typeof primaryKeyword !== 'string' || !primaryKeyword.trim()) return false;
+  if (!Array.isArray(relatedTerms) || relatedTerms.length < 2 || relatedTerms.length > 4) return false;
+  const normalized = relatedTerms.map(normalizeText);
+  return normalized.every(Boolean) &&
+    new Set(normalized).size === normalized.length &&
+    !normalized.includes(normalizeText(primaryKeyword)) &&
+    normalized.every((term) => !genericSeoTerms.has(term));
+}
+
 if (!fs.existsSync(out)) {
   console.error('_site is missing. Run "npm run build" first.');
   process.exit(2);
@@ -25,7 +70,20 @@ if (!fs.existsSync(out)) {
 const read = (rel) => fs.readFileSync(path.join(out, rel), 'utf8');
 const site = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/site.json'), 'utf8'));
 const toolsData = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/tools.json'), 'utf8'));
+const taxonomy = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/taxonomy.json'), 'utf8'));
 const tools = toolsData.tools || [];
+const toolCategoryNames = new Set(taxonomy.toolCategories.map((category) => category.name));
+const blogCategoryNames = new Set([...toolCategoryNames, ...taxonomy.additionalBlogCategories]);
+check('taxonomy category names are unique', toolCategoryNames.size === taxonomy.toolCategories.length);
+check('taxonomy category slugs are unique', new Set(taxonomy.toolCategories.map((category) => category.slug)).size === taxonomy.toolCategories.length);
+check('taxonomy excludes Image and Misc', !toolCategoryNames.has('Image') && !toolCategoryNames.has('Misc'));
+check('taxonomy uses Images as the image category', toolCategoryNames.has('Images'));
+check('taxonomy category slugs do not collide with tool routes',
+  taxonomy.toolCategories.every((category) => !tools.some((tool) => tool.slug === category.slug)),
+  taxonomy.toolCategories.filter((category) => tools.some((tool) => tool.slug === category.slug)).map((category) => category.slug).join(', '));
+check('every taxonomy category contains tools',
+  taxonomy.toolCategories.every((category) => tools.some((tool) => tool.category === category.name)),
+  taxonomy.toolCategories.filter((category) => !tools.some((tool) => tool.category === category.name)).map((category) => category.name).join(', '));
 
 const postDir = path.join(root, 'src/blog/posts');
 const postFiles = fs.readdirSync(postDir).filter((file) => /\.(md|liquid)$/.test(file)).sort();
@@ -46,6 +104,14 @@ for (const file of postFiles) {
   }
 
   const slug = file.replace(/\.(md|liquid)$/, '');
+  if (data.draft !== true && data.permalink !== false) {
+    check(file + ': SEO title', validMetaTitle(data.metaTitle), JSON.stringify(data.metaTitle));
+    check(file + ': meta description', validMetaDescription(data.metaDescription), JSON.stringify(data.metaDescription));
+    check(file + ': primary keyword and related terms', validRelatedTerms(data.primaryKeyword, data.relatedTerms), JSON.stringify(data.relatedTerms));
+    const categories = Array.isArray(data.categories) ? data.categories : [];
+    check(file + ': canonical blog categories', categories.length > 0 && categories.every((category) => blogCategoryNames.has(category)), categories.join(', '));
+    check(file + ': no Image or Misc category', !categories.includes('Image') && !categories.includes('Misc'));
+  }
   const url = typeof data.permalink === 'string' && data.permalink
     ? data.permalink
     : '/blog/' + slug + '/';
@@ -64,24 +130,20 @@ for (const file of postFiles) {
 const publishedBySlug = new Map(publishedPosts.map((post) => [post.slug, post]));
 const pages = [
   { file: 'index.html', url: '/' },
-  ...[
-    'tailwind-tools',
-    'developer-tools-hub',
-    'image-tools',
-    'mail-tools',
-    'text-tools-hub',
-    'video-audio-tools',
-    'converter-tools',
-    'misc-tools'
-  ].map((slug) => ({ file: slug + '/index.html', url: '/' + slug + '/' })),
-  ...tools.map((tool) => ({ file: tool.url.replace(/^\//, '') + 'index.html', url: tool.url })),
+  ...taxonomy.toolCategories.map((category) => ({
+    file: category.slug + '/index.html',
+    url: '/' + category.slug + '/'
+  })),
+  ...tools.map((tool) => ({ file: tool.url.replace(/^\//, '') + 'index.html', url: tool.url, tool })),
   { file: 'blog/index.html', url: '/blog/' },
   ...publishedPosts.map((post) => ({
     file: post.output,
     url: post.url,
+    post,
     sitemap: post.data.sitemap !== false
   })),
   { file: 'privacy/index.html', url: '/privacy/', noindex: true },
+  { file: 'misc-tools/index.html', url: '/misc-tools/', noindex: true, sitemap: false },
   { file: '404.html', url: '/404.html', noindex: true }
 ];
 
@@ -117,6 +179,7 @@ function collectRefs(html) {
 }
 
 const titles = new Set();
+const descriptions = new Set();
 
 for (const page of pages) {
   const filePath = path.join(out, page.file);
@@ -126,14 +189,15 @@ for (const page of pages) {
   }
   const html = read(page.file);
   const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
-  check(page.file + ': title', title.length > 10, title);
+  check(page.file + ': title', validMetaTitle(title), title.length + ': ' + title);
   titles.add(title);
 
   const h1Count = (html.match(/<h1[\s>]/g) || []).length;
   check(page.file + ': exactly one h1', h1Count === 1, String(h1Count));
 
   const description = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
-  check(page.file + ': meta description', description.length > 40, String(description.length));
+  check(page.file + ': meta description', validMetaDescription(description), description);
+  descriptions.add(description);
 
   const canonical = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1] || '';
   if (page.noindex) {
@@ -148,6 +212,21 @@ for (const page of pages) {
       parsed = null;
     }
     check(page.file + ': JSON-LD parses', !!parsed && Array.isArray(parsed['@graph']) && parsed['@graph'].length >= 2);
+    const seo = page.tool || page.post?.data;
+    if (seo) {
+      const expectedKeywords = [seo.primaryKeyword, ...(seo.relatedTerms || [])].filter(Boolean).join(', ');
+      check(page.file + ': JSON-LD keyword topics', parsed?.['@graph']?.[0]?.keywords === expectedKeywords, String(parsed?.['@graph']?.[0]?.keywords));
+      const contentHtml = page.post
+        ? (html.match(/<div class="prose post-content">([\s\S]*?)<\/div>\s*<aside class="post-side">/) || [])[1] || ''
+        : (html.match(/<main(?:\s[^>]*)?>([\s\S]*?)<\/main>/) || [])[1] || '';
+      const contentText = normalizeText(contentHtml
+        .replace(/<script[\s\S]*?<\/script>/g, ' ')
+        .replace(/<style[\s\S]*?<\/style>/g, ' ')
+        .replace(/<[^>]+>/g, ' '));
+      check(page.file + ': primary topic appears in content', !!seo.primaryKeyword && phraseCovered(contentText, seo.primaryKeyword), seo.primaryKeyword);
+      const missingTerms = (seo.relatedTerms || []).filter((term) => !relatedTermCovered(contentText, term));
+      check(page.file + ': related topics appear in content', missingTerms.length === 0, missingTerms.join(', '));
+    }
   }
 
   check(page.file + ': consent banner', /id="consent"/.test(html) && /data-version="\d+"/.test(html) && /id="consentAccept"/.test(html) && /id="consentDecline"/.test(html));
@@ -166,6 +245,7 @@ for (const page of pages) {
 
 const builtPages = pages.filter((page) => fs.existsSync(path.join(out, page.file)));
 check('page titles are unique', titles.size === pages.length, titles.size + ' of ' + pages.length);
+check('meta descriptions are unique', descriptions.size === pages.length, descriptions.size + ' of ' + pages.length);
 check('OG cover image exists', fs.existsSync(path.join(out, 'assets/img/og-cover.png')) &&
   read('index.html').includes('property="og:image" content="' + site.ogImage + '"'));
 
@@ -194,6 +274,7 @@ check('sitemap URLs resolve', sitemapMissing.length === 0, sitemapMissing.join('
 
 /* Robots */
 check('robots.txt links the sitemap', /Sitemap: https:\/\/reelflow\.live\/sitemap\.xml/.test(read('robots.txt')));
+check('legacy misc category redirects without indexing', read('misc-tools/index.html').includes('<meta name="robots" content="noindex">') && read('misc-tools/index.html').includes('<meta http-equiv="refresh" content="0; url=/">'));
 
 /* Blog */
 const feed = read('blog/feed.xml');
@@ -309,6 +390,39 @@ for (const guide of guides) {
 
 /* Tools data */
 const cms = fs.readFileSync(path.join(root, '.pages.yml'), 'utf8');
+const cmsConfig = loadYaml(cms, { schema: JSON_SCHEMA });
+const cmsToolsEntry = cmsConfig.content.find((entry) => entry.name === 'tools');
+const cmsRegistryFields = cmsToolsEntry?.fields.find((field) => field.name === 'tools')?.fields || [];
+const cmsCategoryOptions = cmsRegistryFields.find((field) => field.name === 'category')?.options?.values || [];
+const cmsToolCategoryNames = new Set(cmsCategoryOptions.map((option) => option.name));
+check('Pages CMS offers every canonical tool category',
+  cmsToolCategoryNames.size === toolCategoryNames.size && [...toolCategoryNames].every((name) => cmsToolCategoryNames.has(name)),
+  [...toolCategoryNames].filter((name) => !cmsToolCategoryNames.has(name)).join(', '));
+check('Pages CMS excludes Image and Misc categories',
+  !cmsToolCategoryNames.has('Image') && !cmsToolCategoryNames.has('Misc'));
+check('Pages CMS requires registry category and SEO topics',
+  cmsRegistryFields.find((field) => field.name === 'category')?.required === true &&
+  cmsRegistryFields.find((field) => field.name === 'primaryKeyword')?.required === true &&
+  cmsRegistryFields.find((field) => field.name === 'relatedTerms')?.required === true);
+const cmsRegistryIconValues = cmsRegistryFields.find((field) => field.name === 'icon')?.options?.values || [];
+check('Pages CMS offers every registered tool icon',
+  tools.every((tool) => cmsRegistryIconValues.some((option) => option.name === tool.icon)),
+  tools.filter((tool) => !cmsRegistryIconValues.some((option) => option.name === tool.icon)).map((tool) => tool.icon).join(', '));
+const cmsPostsEntry = cmsConfig.content.find((entry) => entry.name === 'posts');
+const cmsPostFields = cmsPostsEntry?.fields || [];
+const cmsPostCategoryField = cmsPostFields.find((field) => field.name === 'categories');
+const cmsBlogCategoryNames = new Set((cmsPostCategoryField?.options?.values || []).map((option) => option.name));
+check('Pages CMS exposes required blog SEO fields with length limits',
+  cmsPostFields.find((field) => field.name === 'metaTitle')?.required === true &&
+  cmsPostFields.find((field) => field.name === 'metaTitle')?.options?.maxlength === 60 &&
+  cmsPostFields.find((field) => field.name === 'metaDescription')?.required === true &&
+  cmsPostFields.find((field) => field.name === 'metaDescription')?.options?.maxlength === 160 &&
+  cmsPostFields.find((field) => field.name === 'primaryKeyword')?.required === true &&
+  cmsPostFields.find((field) => field.name === 'relatedTerms')?.required === true);
+check('Pages CMS restricts blog categories to the canonical taxonomy',
+  cmsPostCategoryField?.type === 'select' && cmsPostCategoryField?.multiple === true &&
+  cmsBlogCategoryNames.size === blogCategoryNames.size && [...blogCategoryNames].every((name) => cmsBlogCategoryNames.has(name)),
+  [...blogCategoryNames].filter((name) => !cmsBlogCategoryNames.has(name)).join(', '));
 check('tools.json lists tools', tools.length >= 6, String(tools.length));
 const toolSlugs = tools.map((tool) => tool.slug);
 check('tool slugs are unique', new Set(toolSlugs).size === toolSlugs.length);
@@ -317,11 +431,24 @@ for (const tool of tools) {
     !!tool.url && !!tool.footerName && fs.existsSync(path.join(out, tool.url, 'index.html')) &&
     fs.existsSync(path.join(root, 'src/_data/toolpages', tool.slug + '.json')));
   const pageData = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/toolpages', tool.slug + '.json'), 'utf8'));
+  check('tool "' + tool.slug + '": canonical category', toolCategoryNames.has(tool.category) && tool.category !== 'Image' && tool.category !== 'Misc', tool.category);
+  check('tool "' + tool.slug + '": SEO title', validMetaTitle(pageData.metaTitle), JSON.stringify(pageData.metaTitle));
+  check('tool "' + tool.slug + '": meta description', validMetaDescription(pageData.description), JSON.stringify(pageData.description));
+  check('tool "' + tool.slug + '": primary keyword and related terms', validRelatedTerms(pageData.primaryKeyword, pageData.relatedTerms), JSON.stringify(pageData.relatedTerms));
+  check('tool "' + tool.slug + '": registry SEO matches page content',
+    tool.primaryKeyword === pageData.primaryKeyword &&
+    JSON.stringify(tool.relatedTerms) === JSON.stringify(pageData.relatedTerms),
+    tool.primaryKeyword + ' / ' + JSON.stringify(tool.relatedTerms));
+  check('tool "' + tool.slug + '": visible tags are related terms', JSON.stringify(tool.tags) === JSON.stringify(tool.relatedTerms), JSON.stringify(tool.tags));
   const unknown = (pageData.related || []).map((rel) => rel.slug).filter((slug) => !toolSlugs.includes(slug));
   check('tool "' + tool.slug + '": related tools exist', unknown.length === 0, unknown.join(', '));
-  check('tool "' + tool.slug + '": editable in Pages CMS with its icon',
-    cms.includes('path: src/_data/toolpages/' + tool.slug + '.json') &&
-    cms.includes('                - name: ' + tool.icon + '\n'));
+  const cmsEntry = cmsConfig.content.find((entry) => entry.path === 'src/_data/toolpages/' + tool.slug + '.json');
+  const cmsFields = new Map((cmsEntry?.fields || []).map((field) => [field.name, field]));
+  check('tool "' + tool.slug + '": editable in Pages CMS with guarded SEO fields',
+    cmsFields.get('metaTitle')?.required === true && cmsFields.get('metaTitle')?.options?.maxlength === 60 &&
+    cmsFields.get('description')?.required === true && cmsFields.get('description')?.options?.maxlength === 160 &&
+    cmsFields.get('primaryKeyword')?.required === true &&
+    cmsFields.get('relatedTerms')?.required === true);
   const pageSrc = fs.readFileSync(path.join(root, 'src', tool.slug + '.njk'), 'utf8');
   const scriptMatch = pageSrc.match(/pageScript:\s*(\S+)/);
   const scriptTags = scriptMatch

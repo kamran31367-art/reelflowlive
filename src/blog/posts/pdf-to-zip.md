@@ -1,10 +1,17 @@
 ---
 title: "Convert PDF Pages to a ZIP of Images Locally"
+metaTitle: "PDF to ZIP of Images - ReelFlow Toolkit"
+metaDescription: "Guide: Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload."
+primaryKeyword: "PDF to ZIP of Images"
+relatedTerms:
+  - "page images"
+  - "PNG or JPEG"
+  - "ZIP download"
 description: "Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-to-zip/hero.svg
 coverAlt: "PDF to ZIP of Images guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf to zip of images, with examples and limits."

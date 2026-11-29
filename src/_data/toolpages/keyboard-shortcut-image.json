@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Keyboard Shortcut Image Generator - ReelFlow Toolkit",
+  "metaTitle": "Keyboard Shortcut Image Generator | ReelFlow Toolkit",
   "description": "Turn a keyboard shortcut into a clean, shareable image for tutorials and documentation.",
   "ogTitle": "Keyboard Shortcut Image Generator",
   "ogDescription": "Turn a keyboard shortcut into a clean, shareable image for tutorials and documentation.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Keyboard Shortcut Image Generator",
+  "relatedTerms": [
+    "keyboard shortcuts",
+    "tutorials and documentation",
+    "key style"
   ]
 }

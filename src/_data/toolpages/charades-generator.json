@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Charades Generator - ReelFlow Toolkit",
+  "metaTitle": "Charades Generator | ReelFlow Toolkit",
   "description": "Get random charades prompts for parties, classrooms and team games.",
   "ogTitle": "Charades Generator",
   "ogDescription": "Get random charades prompts for parties, classrooms and team games.",
   "ldDescription": "Get random charades prompts for parties, classrooms and team games.",
   "breadcrumb": "Charades Generator",
-  "kicker": "Misc tool",
+  "kicker": "Game tool",
   "h1": "Charades Generator",
   "lede": "Get random charades prompts for parties, classrooms and team games.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Charades Generator",
+  "relatedTerms": [
+    "charades prompts",
+    "classrooms",
+    "team games"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "YouTube Thumbnail Downloader - Public Thumbnail Preview | ReelFlow Toolkit",
+  "metaTitle": "YouTube Thumbnail Downloader | ReelFlow Toolkit",
   "description": "Preview and save publicly available YouTube thumbnail images in supported sizes, up to 1280x720. Use only with permission.",
   "ogTitle": "YouTube Thumbnail Downloader - Public Thumbnail Preview",
   "ogDescription": "Preview publicly available YouTube thumbnail images and save supported sizes up to 1280x720. Downloading does not grant reuse rights.",
@@ -27,8 +27,29 @@
     }
   ],
   "related": [
-    { "slug": "image-resizer", "letter": "R", "tone": "mint", "note": "Crop the thumbnail to exact sizes" },
-    { "slug": "image-compressor", "letter": "C", "tone": "amber", "note": "Get under a file size limit" },
-    { "slug": "character-counter", "letter": "T", "tone": "rose", "note": "Write the title while you are here" }
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Crop the thumbnail to exact sizes"
+    },
+    {
+      "slug": "image-compressor",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Get under a file size limit"
+    },
+    {
+      "slug": "character-counter",
+      "letter": "T",
+      "tone": "rose",
+      "note": "Write the title while you are here"
+    }
+  ],
+  "primaryKeyword": "YouTube Thumbnail Downloader",
+  "relatedTerms": [
+    "thumbnail sizes",
+    "1280 × 720",
+    "video link"
   ]
 }

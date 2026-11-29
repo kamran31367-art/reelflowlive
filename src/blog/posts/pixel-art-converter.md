@@ -1,9 +1,16 @@
 ---
 title: "How to turn a photo into pixel art with honest controls"
+metaTitle: "Pixel Art Converter - ReelFlow Toolkit"
+metaDescription: "Reduce a photo to a compact palette, add blocky pixels and optional dithering, then export a full-size PNG entirely in the browser."
+primaryKeyword: "Pixel Art Converter"
+relatedTerms:
+  - "palette reduction"
+  - "dithering"
+  - "pixel art"
 description: "Reduce a photo to a compact palette, add blocky pixels and optional dithering, then export a full-size PNG entirely in the browser."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/pixel-art-converter/hero.svg
 coverAlt: "A colourful landscape photo transformed into a grid of crisp square pixels"
 coverCaption: "Pixel art comes from reducing detail first, then scaling the reduced grid back up without smoothing."

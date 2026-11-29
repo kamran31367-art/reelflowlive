@@ -1,9 +1,16 @@
 ---
 title: "Mirror your webcam and save the view as a PNG"
+metaTitle: "Webcam Mirror Online - ReelFlow Toolkit"
+metaDescription: "Start a user-facing webcam preview locally, flip the mirror, stop the camera and save a snapshot as a PNG without recording or uploading video."
+primaryKeyword: "Webcam Mirror Online"
+relatedTerms:
+  - "mirrored webcam"
+  - "camera access"
+  - "snapshot"
 description: "Start a user-facing webcam preview locally, flip the mirror, stop the camera and save a snapshot as a PNG without recording or uploading video."
 date: 2026-11-27
 categories:
-  - Video & Audio
+  - "Video & Audio"
 cover: assets/img/blog/webcam-mirror/hero.svg
 coverAlt: "A mirrored webcam preview with flip controls and a saved camera snapshot"
 coverCaption: "Mirroring changes how the preview reads, not what the camera captures. The snapshot uses whichever view you have selected."

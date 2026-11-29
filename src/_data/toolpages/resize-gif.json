@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Resize GIF - ReelFlow Toolkit",
+  "metaTitle": "Resize GIF | ReelFlow Toolkit",
   "description": "Resize an animated GIF while preserving its animation and transparency.",
   "ogTitle": "Resize GIF",
   "ogDescription": "Resize an animated GIF while preserving its animation and transparency.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Resize GIF",
+  "relatedTerms": [
+    "animated GIF",
+    "transparency",
+    "New width"
   ]
 }

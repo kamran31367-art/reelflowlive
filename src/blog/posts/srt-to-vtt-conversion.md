@@ -1,9 +1,16 @@
 ---
 title: "SRT to VTT and back: convert subtitles and fix timing without an account"
+metaTitle: "SRT to VTT - ReelFlow Toolkit"
+metaDescription: "Convert SRT and VTT subtitles locally, preserve timing and text, and fix common cue-format problems without an account."
+primaryKeyword: "SRT to VTT"
+relatedTerms:
+  - "subtitle timing"
+  - "WebVTT header"
+  - "timing line"
 description: "A four-cue subtitle file converted to WebVTT in one click, shifted by two seconds, and pushed too far on purpose. What the panel measures, what it flags, and the two places where it can still hand you a broken cue."
 date: 2026-11-27
 categories:
-  - Subtitles
+  - "Subtitles"
 cover: assets/img/blog/srt-to-vtt-conversion/hero.webp
 coverAlt: "Two people watching a film on a living room television, seen from behind the sofa"
 coverCaption: "Subtitle problems usually reach you here, on the sofa: the words are all there, but they arrive at the wrong moment."
@@ -26,7 +33,7 @@ faq:
     a: "Text is carried over as written, so simple tags such as italics survive as characters in the cue text. Styling that depends on settings outside the cue, such as font size defaults or positional alignment, is not interpreted and not recreated. For plain dialogue and burned-in captions that is enough; for heavily styled karaoke-style subtitles, check the result in a player before publishing."
 ---
 
-A subtitle file can be perfectly spelled and still be useless if the lines arrive two seconds late. Two different jobs hide behind that sentence: the format may be wrong for the player, and the timing may be wrong for the video. The [SRT Subtitle Editor](/srt-editor/) handles both in one panel, and this post walks through a real session, so every number below is what the tool reported.
+An SRT to VTT conversion fixes the player format, while a separate timing pass fixes late cues. A subtitle file can be perfectly spelled and still be useless if the lines arrive two seconds late. The [SRT Subtitle Editor](/srt-editor/) handles both in one panel, and this post walks through a real session, so every number below is what the tool reported.
 
 ## SRT and VTT in one screen each
 

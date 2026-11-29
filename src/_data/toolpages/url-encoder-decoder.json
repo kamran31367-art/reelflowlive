@@ -1,5 +1,5 @@
 {
-  "metaTitle": "URL Encoder and Decoder - ReelFlow Toolkit",
+  "metaTitle": "URL Encoder and Decoder | ReelFlow Toolkit",
   "description": "Encode text for URLs or decode percent-encoded URL components safely.",
   "ogTitle": "URL Encoder and Decoder",
   "ogDescription": "Encode text for URLs or decode percent-encoded URL components safely.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "URL Encoder and Decoder",
+  "relatedTerms": [
+    "encode and decode",
+    "URL components",
+    "encode text"
   ]
 }

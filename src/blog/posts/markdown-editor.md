@@ -1,9 +1,16 @@
 ---
 title: "Markdown Editor: live preview, sanitised HTML and export"
+metaTitle: "Markdown Editor - ReelFlow Toolkit"
+metaDescription: "Write Markdown with a live preview, inspect sanitised HTML and export HTML or Markdown, with worked output, heading-level rules and security limits."
+primaryKeyword: "Markdown Editor"
+relatedTerms:
+  - "Markdown"
+  - "live preview"
+  - "rendered HTML"
 description: "Write Markdown with a live preview, inspect sanitised HTML and export HTML or Markdown, with worked output, heading-level rules and security limits."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/markdown-editor/hero.svg
 coverAlt: "Split-pane Markdown editor showing source text, rendered preview and an HTML export document"
 coverCaption: "The preview, HTML source and Markdown source are three views of the same draft, but they do not export with identical heading levels or file types."

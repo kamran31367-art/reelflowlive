@@ -1,9 +1,16 @@
 ---
 title: "Secret Santa Generator: fair assignments without the paper draw"
+metaTitle: "Secret Santa Generator - ReelFlow Toolkit"
+metaDescription: "Build a Secret Santa gift cycle from a participant list, block pairs who should not be matched, then copy or download the assignments as plain text."
+primaryKeyword: "Secret Santa Generator"
+relatedTerms:
+  - "Secret Santa assignments"
+  - "excluded pairs"
+  - "forbidden pairing"
 description: "Build a Secret Santa gift cycle from a participant list, block pairs who should not be matched, then copy or download the assignments as plain text."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/secret-santa/hero.svg
 coverAlt: "Wrapped gifts and handwritten name cards arranged around a table for a Secret Santa exchange"
 coverCaption: "A clear assignment list keeps the surprise while removing the folded-paper admin."

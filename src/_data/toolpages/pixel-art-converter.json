@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Pixel Art Converter - ReelFlow Toolkit",
+  "metaTitle": "Pixel Art Converter | ReelFlow Toolkit",
   "description": "Convert a photo into pixel art with palette reduction and optional dithering.",
   "ogTitle": "Pixel Art Converter",
   "ogDescription": "Convert a photo into pixel art with palette reduction and optional dithering.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Pixel Art Converter",
+  "relatedTerms": [
+    "palette reduction",
+    "dithering",
+    "pixel art"
   ]
 }

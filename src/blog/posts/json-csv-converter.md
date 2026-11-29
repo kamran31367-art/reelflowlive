@@ -1,9 +1,16 @@
 ---
 title: "Convert JSON Arrays and CSV Without Losing Row Structure"
+metaTitle: "JSON/CSV Converter - ReelFlow Toolkit"
+metaDescription: "Move tabular data between JSON and CSV locally, with delimiter choices, quoting rules, unioned headers and clear limits for types and nested values."
+primaryKeyword: "JSON/CSV Converter"
+relatedTerms:
+  - "JSON arrays"
+  - "CSV delimiter"
+  - "CSV"
 description: "Move tabular data between JSON and CSV locally, with delimiter choices, quoting rules, unioned headers and clear limits for types and nested values."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/json-csv-converter/hero.svg
 coverAlt: "Rows of JSON objects converting into a CSV table with matching headers and cells"
 coverCaption: "The converter handles flat tabular data best; CSV cells return as strings and nested JSON needs a deliberate schema."

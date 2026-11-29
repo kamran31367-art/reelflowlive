@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Resize Pages - Change PDF Paper Size | ReelFlow Toolkit",
+  "metaTitle": "PDF Resize Pages | ReelFlow Toolkit",
   "description": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally.",
   "ogTitle": "PDF Resize Pages - Local Paper Size Conversion",
   "ogDescription": "Convert PDF pages to standard paper sizes or a custom canvas without uploading the document.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Create a thumbnail sheet"
     }
+  ],
+  "primaryKeyword": "PDF Resize Pages",
+  "relatedTerms": [
+    "paper size",
+    "custom dimensions",
+    "fit and stretch"
   ]
 }

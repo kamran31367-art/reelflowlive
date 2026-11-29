@@ -1,9 +1,16 @@
 ---
 title: "Add Text to Each Line: prefixes, suffixes and numbering"
+metaTitle: "Add Text to Each Line - ReelFlow Toolkit"
+metaDescription: "Add prefixes, suffixes and line numbers to every line, with a worked list, exact ordering rules, blank-line behaviour and a copy-and-download checklist."
+primaryKeyword: "Add Text to Each Line"
+relatedTerms:
+  - "line prefix"
+  - "line suffix"
+  - "line numbers"
 description: "Add prefixes, suffixes and line numbers to every line, with a worked list, exact ordering rules, blank-line behaviour and a copy-and-download checklist."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/add-text-to-lines/hero.svg
 coverAlt: "List transformation diagram showing a prefix, line number and suffix added to three plain text lines"
 coverCaption: "Line decoration is simple only when the ordering is clear: this tool puts the number first, then the prefix, the original line and the suffix."

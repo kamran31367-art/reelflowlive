@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Word to Markdown Converter - ReelFlow Toolkit",
+  "metaTitle": "Word to Markdown Converter | ReelFlow Toolkit",
   "description": "Convert Word DOCX files to Markdown while preserving headings, lists, links and tables.",
   "ogTitle": "Word to Markdown Converter",
   "ogDescription": "Convert Word DOCX files to Markdown while preserving headings, lists, links and tables.",
   "ldDescription": "Convert Word DOCX files to Markdown while preserving headings, lists, links and tables.",
   "breadcrumb": "Word to Markdown Converter",
-  "kicker": "Converters tool",
+  "kicker": "Converter tool",
   "h1": "Word to Markdown Converter",
   "lede": "Convert Word DOCX files to Markdown while preserving headings, lists, links and tables.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Word to Markdown Converter",
+  "relatedTerms": [
+    "Word DOCX",
+    "Markdown tables",
+    "preserving headings"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "Create PDF Contact Sheets with Page Thumbnails"
+metaTitle: "PDF Contact Sheet - ReelFlow Toolkit"
+metaDescription: "Guide: Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels."
+primaryKeyword: "PDF Contact Sheet"
+relatedTerms:
+  - "compact thumbnail"
+  - "column count"
+  - "page labels"
 description: "Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-contact-sheet/hero.svg
 coverAlt: "PDF Contact Sheet guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf contact sheet, with examples and limits."

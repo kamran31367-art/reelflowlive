@@ -1,9 +1,16 @@
 ---
 title: "Tailwind Flexbox generator: align a layout visually"
+metaTitle: "Tailwind Flexbox Generator - ReelFlow Toolkit"
+metaDescription: "Set direction, justification, alignment, wrapping, gap and preview items, then copy exact Tailwind classes or CSS for a flex container."
+primaryKeyword: "Tailwind Flexbox Generator"
+relatedTerms:
+  - "flex direction"
+  - "align items"
+  - "flex wrap"
 description: "Set direction, justification, alignment, wrapping, gap and preview items, then copy exact Tailwind classes or CSS for a flex container."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-flexbox-generator/hero.svg
 coverAlt: "Three flex items arranged between start and end with centred alignment and visible gap spacing"
 coverCaption: "Flex alignment becomes clearer when direction, main-axis distribution and cross-axis alignment are considered separately."

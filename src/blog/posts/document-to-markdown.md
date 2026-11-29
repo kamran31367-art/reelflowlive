@@ -1,10 +1,17 @@
 ---
 title: "Document to Markdown: convert DOCX, HTML or text locally"
+metaTitle: "Document to Markdown Converter - ReelFlow Toolkit"
+metaDescription: "Convert DOCX, HTML, HTM, TXT or MD into Markdown in your browser, with a worked HTML example and clear limits for layout, images and unsupported files."
+primaryKeyword: "Document to Markdown Converter"
+relatedTerms:
+  - "DOCX"
+  - "plain text"
+  - "plain Markdown"
 description: "Convert DOCX, HTML, HTM, TXT or MD into Markdown in your browser, with a worked HTML example and clear limits for layout, images and unsupported files."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/document-to-markdown/hero.svg
 coverAlt: "A document, HTML source and plain text flowing into a clean Markdown file on a desk"
 coverCaption: "The converter carries structure into Markdown; it does not reproduce the original page as a picture."

@@ -1,10 +1,17 @@
 ---
 title: "Habit Tracker: build a weekly check-in without an account"
+metaTitle: "Habit Tracker and Streak Counter - ReelFlow Toolkit"
+metaDescription: "Use ReelFlow's Habit Tracker to mark a Monday-to-Sunday week, understand streak counting and avoid losing checks when you rename or reorder your habits."
+primaryKeyword: "Habit Tracker and Streak Counter"
+relatedTerms:
+  - "daily habits"
+  - "streak counter"
+  - "view of the week"
 description: "Use ReelFlow's Habit Tracker to mark a Monday-to-Sunday week, understand streak counting and avoid losing checks when you rename or reorder your habits."
 date: 2026-11-27
 categories:
-  - Misc
-  - Workflow
+  - "Productivity"
+  - "Workflow"
 cover: assets/img/blog/habit-tracker/hero.svg
 coverAlt: "A weekly habit grid with three named rows and completed days marked in green"
 coverCaption: "A streak is a consequence of recorded days, not a target you can tick in advance."

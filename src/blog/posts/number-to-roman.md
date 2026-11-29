@@ -1,10 +1,17 @@
 ---
 title: "Number to Roman numerals: a practical conversion guide"
+metaTitle: "Number to Roman Numerals - ReelFlow Toolkit"
+metaDescription: "Convert whole numbers from 1 to 3,999,999 into canonical Roman numerals, with examples, automatic updates and the limits behind the result."
+primaryKeyword: "Number to Roman Numerals"
+relatedTerms:
+  - "Roman numerals"
+  - "whole numbers"
+  - "automatic conversion"
 description: "Convert whole numbers from 1 to 3,999,999 into canonical Roman numerals, with examples, automatic updates and the limits behind the result."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/number-to-roman/hero.svg
 coverAlt: "Roman numeral characters arranged beside a handwritten whole number on cream stationery"
 coverCaption: "The converter turns a whole number into notation; it does not turn the notation into a historical claim."

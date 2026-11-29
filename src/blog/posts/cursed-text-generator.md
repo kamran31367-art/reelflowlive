@@ -1,9 +1,16 @@
 ---
 title: "Cursed Text Generator: A Controlled Dose of Dense Unicode Decoration"
+metaTitle: "Cursed Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Create unsettling cursed text with dense combining characters."
+primaryKeyword: "Cursed Text Generator"
+relatedTerms:
+  - "combining characters"
+  - "intensity"
+  - "Unicode text"
 description: "Create cursed-style text with one intensity slider, understand automatic regeneration, and learn how to preserve readability when combining marks become dense."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/cursed-text-generator/hero.svg
 coverAlt: "A short phrase surrounded by dense overlapping combining marks in a dark decorative preview"
 coverCaption: "The effect is built from Unicode characters, so its appearance depends on the destination font."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Cursive Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Cursive Text Generator | ReelFlow Toolkit",
   "description": "Transform text into Unicode mathematical script for stylish captions and bios.",
   "ogTitle": "Cursive Text Generator",
   "ogDescription": "Transform text into Unicode mathematical script for stylish captions and bios.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Cursive Text Generator",
+  "relatedTerms": [
+    "Unicode script",
+    "captions and bios",
+    "mathematical script"
   ]
 }

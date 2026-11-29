@@ -1,11 +1,11 @@
 {
-  "metaTitle": "PDF to Markdown Converter - ReelFlow Toolkit",
+  "metaTitle": "PDF to Markdown Converter | ReelFlow Toolkit",
   "description": "Extract text from a PDF and structure it into Markdown headings and paragraphs.",
   "ogTitle": "PDF to Markdown Converter",
   "ogDescription": "Extract text from a PDF and structure it into Markdown headings and paragraphs.",
   "ldDescription": "Extract text from a PDF and structure it into Markdown headings and paragraphs.",
   "breadcrumb": "PDF to Markdown Converter",
-  "kicker": "Converters tool",
+  "kicker": "PDF tool",
   "h1": "PDF to Markdown Converter",
   "lede": "Extract text from a PDF and structure it into Markdown headings and paragraphs.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "PDF to Markdown Converter",
+  "relatedTerms": [
+    "PDF text",
+    "Markdown headings",
+    "paragraphs"
   ]
 }

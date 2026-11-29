@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind CSS Button Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind CSS Button Generator | ReelFlow Toolkit",
   "description": "Style a production-ready button with live preview and copyable Tailwind or CSS.",
   "ogTitle": "Tailwind CSS Button Generator",
   "ogDescription": "Style a production-ready button with live preview and copyable Tailwind or CSS.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind CSS Button Generator",
+  "relatedTerms": [
+    "live preview",
+    "button style",
+    "Tailwind CSS"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "XML Beautifier and Minifier - ReelFlow Toolkit",
+  "metaTitle": "XML Beautifier and Minifier | ReelFlow Toolkit",
   "description": "Pretty-print XML for reading or minify it for transport without losing content.",
   "ogTitle": "XML Beautifier and Minifier",
   "ogDescription": "Pretty-print XML for reading or minify it for transport without losing content.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "XML Beautifier and Minifier",
+  "relatedTerms": [
+    "pretty-print XML",
+    "minify XML",
+    "XML beautifier"
   ]
 }

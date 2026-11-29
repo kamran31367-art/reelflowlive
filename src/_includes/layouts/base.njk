@@ -4,13 +4,13 @@
 {% set t = toolList | toolBySlug(contentKey) %}
 {% set badgeText = ldType == "home" and site.badges.home or site.badges.tools %}
 {% if ldType == "category" %}
-{% set pageTitle = category.name + " Tools - ReelFlow Toolkit" %}
+{% set pageTitle = (category.heading or (category.name + " Tools")) + " - ReelFlow Toolkit" %}
 {% set pageDescription = category.description %}
 {% set pageOgTitle = pageTitle %}
 {% set pageOgDescription = pageDescription %}
 {% else %}
-{% set pageTitle = (c and c.metaTitle) or metaTitle %}
-{% set pageDescription = (c and c.description) or description %}
+{% set pageTitle = (c and c.metaTitle) or metaTitle or (title and (title + " - ReelFlow Toolkit")) %}
+{% set pageDescription = (c and c.metaDescription) or (c and c.description) or metaDescription or description %}
 {% set pageOgTitle = (c and c.ogTitle) or ogTitle or pageTitle %}
 {% set pageOgDescription = (c and c.ogDescription) or ogDescription or pageDescription %}
 {% endif %}
@@ -19,6 +19,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if refreshUrl %}<meta http-equiv="refresh" content="0; url={{ refreshUrl }}">{% endif %}
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ pageDescription }}">
 {% if not noindex %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
@@ -46,7 +47,7 @@
 {% elif ldType == "blog" %}
 <script type="application/ld+json">{{ collections.posts | blogLd(site) | jsonld | safe }}</script>
 {% elif ldType == "post" %}
-<script type="application/ld+json">{{ title | postLd(description, date, updated, cover, categories, site, page.url) | jsonld | safe }}</script>
+<script type="application/ld+json">{{ title | postLd(metaDescription or description, date, updated, cover, site, page.url, primaryKeyword, relatedTerms) | jsonld | safe }}</script>
 {% if faq %}<script type="application/ld+json">{{ faq | faqLd | jsonld | safe }}</script>{% endif %}
 {% endif %}
 </head>

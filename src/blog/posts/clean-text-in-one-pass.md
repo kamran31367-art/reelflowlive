@@ -1,10 +1,17 @@
 ---
 title: "Five text clean-ups that save an editing pass"
+metaTitle: "Text editing - ReelFlow Toolkit"
+metaDescription: "Case conversion, line-break removal, duplicate lines, URL slugs and placeholder text - the small fixes that otherwise get done by hand, one at a time."
+primaryKeyword: "text editing"
+relatedTerms:
+  - "case conversion"
+  - "duplicate lines"
+  - "URL slugs"
 description: "Case conversion, line-break removal, duplicate lines, URL slugs and placeholder text - the small fixes that otherwise get done by hand, one at a time."
 date: 2026-11-27
 categories:
-  - Writing
-  - Workflow
+  - "Text"
+  - "Workflow"
 cover: assets/img/blog/text-tools/hero.webp
 coverAlt: "An old typewriter on a dark wooden desk"
 coverCaption: "Most text editing is not writing. It is reshaping text that was already written."

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "AVIF to PNG Converter - ReelFlow Toolkit",
+  "metaTitle": "AVIF to PNG Converter | ReelFlow Toolkit",
   "description": "Decode AVIF images in your browser and download a lossless PNG.",
   "ogTitle": "AVIF to PNG Converter",
   "ogDescription": "Decode AVIF images in your browser and download a lossless PNG.",
   "ldDescription": "Decode AVIF images in your browser and download a lossless PNG.",
   "breadcrumb": "AVIF to PNG Converter",
-  "kicker": "Converters tool",
+  "kicker": "Image tool",
   "h1": "AVIF to PNG Converter",
   "lede": "Decode AVIF images in your browser and download a lossless PNG.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "AVIF to PNG Converter",
+  "relatedTerms": [
+    "AVIF images",
+    "lossless PNG",
+    "Decode AVIF"
   ]
 }

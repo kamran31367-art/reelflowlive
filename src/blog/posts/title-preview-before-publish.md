@@ -1,10 +1,17 @@
 ---
 title: "Title and caption previews, measured: where 100 characters actually end"
+metaTitle: "Title preview - ReelFlow Toolkit"
+metaDescription: "Preview titles and captions at their real character limits, compare platform cards and spot truncation before publishing."
+primaryKeyword: "title preview"
+relatedTerms:
+  - "search card"
+  - "100-character limit"
+  - "Instagram caption"
 description: "A 97-character title showed two of its four lines in the search card, the first cut landed at 66 characters, and an Instagram caption stayed at two lines until the more link. A measured walk through the Title Preview tool."
 date: 2026-11-27
 categories:
-  - YouTube
-  - Social
+  - "YouTube"
+  - "Social"
 cover: assets/img/blog/title-preview-before-publish/hero.webp
 coverAlt: "A person in an ochre knit sweater typing a title on a laptop at a wooden desk near a window"
 coverCaption: "A title is written once and read in cards of several widths, and the card is where the length stops being a number and becomes a visible cut."

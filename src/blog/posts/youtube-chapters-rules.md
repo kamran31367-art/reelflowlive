@@ -1,10 +1,17 @@
 ---
 title: "YouTube chapters: the rules, and the checks that catch you first"
+metaTitle: "YouTube chapters - ReelFlow Toolkit"
+metaDescription: "Create valid YouTube chapters with timestamps, minimum duration and title checks, then copy the description-ready list."
+primaryKeyword: "YouTube chapters"
+relatedTerms:
+  - "chapter list"
+  - "first chapter starts at 0:00"
+  - "10 seconds apart"
 description: "Three timestamps, the first at 0:00, ten seconds apart, in ascending order and written on their own lines. What the YouTube Chapters builder checks live, from its first load to a copied description block."
 date: 2026-11-27
 categories:
-  - YouTube
-  - Video
+  - "YouTube"
+  - "Video"
 cover: assets/img/blog/youtube-chapters-rules/hero.webp
 coverCaption: "A chapter list is plain text in the description, but every line has to survive a set of rules before the player draws a chapter rail."
 coverAlt: "A video editing timeline seen from an angle, with clips laid out as coloured blocks across several tracks"

@@ -1,9 +1,16 @@
 ---
 title: "Filter Lines Online: keep, remove and deduplicate text"
+metaTitle: "Filter Lines Online - ReelFlow Toolkit"
+metaDescription: "Keep or remove lines with case-insensitive text, starts-with, ends-with, regex and unique modes. See worked filters, inversion rules and edge cases."
+primaryKeyword: "Filter Lines Online"
+relatedTerms:
+  - "regular expressions"
+  - "contains"
+  - "starts with"
 description: "Keep or remove lines with case-insensitive text, starts-with, ends-with, regex and unique modes. See worked filters, inversion rules and edge cases."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/filter-lines/hero.svg
 coverAlt: "Diagram of a mixed line list being filtered into matching and rejected rows with an inversion switch"
 coverCaption: "Filtering is a selection rule, not a rewrite: matching lines keep their original text and order unless you explicitly invert the result."

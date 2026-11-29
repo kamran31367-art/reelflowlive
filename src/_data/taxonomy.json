@@ -1,0 +1,140 @@
+{
+  "toolCategories": [
+    {
+      "name": "Tailwind",
+      "slug": "tailwind-tools",
+      "icon": "code",
+      "description": "Visual Tailwind and CSS generators for gradients, shadows, layouts, buttons, cards and colour palettes."
+    },
+    {
+      "name": "Developer",
+      "slug": "developer-tools-hub",
+      "icon": "code",
+      "description": "Format, convert, compare, encode and generate common developer data without sending it to a server."
+    },
+    {
+      "name": "Images",
+      "heading": "Image tools",
+      "slug": "image-tools",
+      "icon": "crop",
+      "description": "Resize, edit, convert, animate and clean up images with browser-based tools."
+    },
+    {
+      "name": "Mail",
+      "slug": "mail-tools",
+      "icon": "link",
+      "description": "Read email files and build reliable mailto links."
+    },
+    {
+      "name": "Text",
+      "slug": "text-tools-hub",
+      "icon": "text",
+      "description": "Count, clean, convert, randomise and transform text for everyday creator work."
+    },
+    {
+      "name": "Video & Audio",
+      "slug": "video-audio-tools",
+      "icon": "film",
+      "description": "Record, mirror and turn video into step-by-step guides with browser-based media tools."
+    },
+    {
+      "name": "Converters",
+      "slug": "converter-tools",
+      "icon": "swap",
+      "description": "Convert documents and spreadsheets into clean Markdown while keeping the source files on your device."
+    },
+    {
+      "name": "YouTube",
+      "slug": "youtube-tools",
+      "icon": "film",
+      "description": "Download permitted thumbnails, build chapters, create timestamp links and check thumbnail safe zones."
+    },
+    {
+      "name": "Subtitles",
+      "slug": "subtitle-tools",
+      "icon": "subtitles",
+      "description": "Edit subtitle timing and convert SRT, WebVTT and plain-text caption files locally."
+    },
+    {
+      "name": "Design",
+      "slug": "design-tools",
+      "icon": "favicon",
+      "description": "Create favicons and QR codes with practical size, margin and export controls."
+    },
+    {
+      "name": "Social",
+      "slug": "social-tools",
+      "icon": "meme",
+      "description": "Make memes and preview social titles and captions before publishing."
+    },
+    {
+      "name": "Marketing",
+      "slug": "marketing-tools",
+      "icon": "link",
+      "description": "Build readable campaign links with consistent UTM source, medium and campaign values."
+    },
+    {
+      "name": "Accessibility",
+      "slug": "accessibility-tools",
+      "icon": "contrast",
+      "description": "Check text and background contrast against WCAG AA and AAA thresholds."
+    },
+    {
+      "name": "Video",
+      "slug": "video-tools",
+      "icon": "film",
+      "description": "Trim video, export GIFs and capture exact frames without uploading the source."
+    },
+    {
+      "name": "Audio",
+      "slug": "audio-tools",
+      "icon": "wave",
+      "description": "Extract audio from video and change audio speed or pitch locally."
+    },
+    {
+      "name": "PDF",
+      "slug": "pdf-tools-hub",
+      "icon": "pdf",
+      "description": "Edit, inspect, export and compare PDF pages with browser-local tools and no document upload."
+    },
+    {
+      "name": "Date & Time",
+      "slug": "date-time-tools",
+      "icon": "clock",
+      "description": "Convert Roman dates, build calendar links, calculate date ranges and use clocks or countdowns."
+    },
+    {
+      "name": "Randomizers",
+      "slug": "randomizer-tools",
+      "icon": "clock",
+      "description": "Spin wheels, draw names and generate random animals, countries, objects, teams or Secret Santa pairs."
+    },
+    {
+      "name": "Math",
+      "slug": "math-tools",
+      "icon": "counter",
+      "description": "Calculate digit sums, find vanity phone words and generate Minecraft circle templates."
+    },
+    {
+      "name": "Productivity",
+      "slug": "productivity-tools",
+      "icon": "chapters",
+      "description": "Calculate work hours, count clicks, track habits and manage saved checklists."
+    },
+    {
+      "name": "Display",
+      "slug": "display-tools",
+      "icon": "preview",
+      "description": "Open solid-colour screens and run dead-pixel checks for display inspection."
+    },
+    {
+      "name": "Games",
+      "slug": "game-tools",
+      "icon": "text",
+      "description": "Flip a coin and generate Pictionary or charades prompts for games and classrooms."
+    }
+  ],
+  "additionalBlogCategories": [
+    "Workflow"
+  ]
+}

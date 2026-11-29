@@ -1,9 +1,16 @@
 ---
 title: "Read an EML file without opening your mail app"
+metaTitle: "EML File Viewer - ReelFlow Toolkit"
+metaDescription: "Guide: Open .eml email files locally and inspect headers, text, HTML and attachment names."
+primaryKeyword: "EML File Viewer"
+relatedTerms:
+  - "header table"
+  - "attachment names"
+  - "HTML body"
 description: "Open .eml messages locally, inspect decoded headers and MIME bodies, understand attachment listings, and copy a plain-text record without uploading the email."
 date: 2026-11-27
 categories:
-  - Mail
+  - "Mail"
 cover: assets/img/blog/eml-viewer/hero.svg
 coverAlt: "An illustrated email envelope beside decoded message headers and an attachment list"
 coverCaption: "An EML file contains the message as data. The viewer exposes the useful headers, body parts and attachment names without asking a mail client to open it."

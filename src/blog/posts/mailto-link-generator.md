@@ -1,9 +1,16 @@
 ---
 title: "Build a mailto link that pre-fills the right draft"
+metaTitle: "Mailto Link Generator - ReelFlow Toolkit"
+metaDescription: "Create a mailto link with To, CC, BCC, subject and message fields, then copy or download it for a support page, signature or resource email."
+primaryKeyword: "Mailto Link Generator"
+relatedTerms:
+  - "recipients"
+  - "pre-filled message"
+  - "mailto links"
 description: "Create a mailto link with To, CC, BCC, subject and message fields, then copy or download it for a support page, signature or resource email."
 date: 2026-11-27
 categories:
-  - Mail
+  - "Mail"
 cover: assets/img/blog/mailto-link-generator/hero.svg
 coverAlt: "A compose window and encoded mailto link representing a pre-filled email draft"
 coverCaption: "A mailto link carries draft fields, not a sent message. Careful encoding and a quick recipient review matter more than the length of the link."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "List Randomizer - ReelFlow Toolkit",
+  "metaTitle": "List Randomizer | ReelFlow Toolkit",
   "description": "Shuffle a list or pick random items with optional duplicate prevention.",
   "ogTitle": "List Randomizer",
   "ogDescription": "Shuffle a list or pick random items with optional duplicate prevention.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "List Randomizer",
+  "relatedTerms": [
+    "shuffle a list",
+    "Pick items",
+    "duplicate prevention"
   ]
 }

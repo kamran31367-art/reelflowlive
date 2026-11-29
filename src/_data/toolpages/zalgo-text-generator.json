@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Zalgo Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Zalgo Text Generator | ReelFlow Toolkit",
   "description": "Add chaotic combining marks to text with adjustable intensity.",
   "ogTitle": "Zalgo Text Generator",
   "ogDescription": "Add chaotic combining marks to text with adjustable intensity.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Zalgo Text Generator",
+  "relatedTerms": [
+    "combining marks",
+    "intensity",
+    "Marks above"
   ]
 }

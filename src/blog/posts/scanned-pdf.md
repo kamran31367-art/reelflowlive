@@ -1,10 +1,17 @@
 ---
 title: "Make a PDF look scanned: image pages, not OCR"
+metaTitle: "Make PDF Look Scanned Online - ReelFlow Toolkit"
+metaDescription: "Render PDF pages into an image-only scanned-style PDF with page, grayscale, rotation and noise controls, plus honest limits for text and document features."
+primaryKeyword: "Make PDF Look Scanned Online"
+relatedTerms:
+  - "image-only PDF"
+  - "grayscale"
+  - "page rotation"
 description: "Render PDF pages into an image-only scanned-style PDF with page, grayscale, rotation and noise controls, plus honest limits for text and document features."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/scanned-pdf/hero.svg
 coverAlt: "A digital PDF page transforming into a slightly rotated grayscale scan with paper texture"
 coverCaption: "The tool changes how pages are stored and displayed; it does not prove where a document came from."

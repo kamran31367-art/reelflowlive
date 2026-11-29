@@ -3,6 +3,41 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const taxonomy = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/taxonomy.json'), 'utf8'));
+const toolCategoryNames = new Set(taxonomy.toolCategories.map((category) => category.name));
+const categoryOverrides = {
+  'roman-numeral-date': 'Date & Time',
+  'number-to-roman': 'Date & Time',
+  'binary-translator': 'Text',
+  'pdf-to-markdown': 'PDF',
+  'scanned-pdf': 'PDF',
+  'calendar-link-generator': 'Date & Time',
+  'spin-the-wheel': 'Randomizers',
+  'name-wheel': 'Randomizers',
+  'yes-no-wheel': 'Randomizers',
+  'random-number-wheel': 'Randomizers',
+  'cross-sum-calculator': 'Math',
+  'vanity-number-calculator': 'Math',
+  'date-countdown': 'Date & Time',
+  'date-range-calculator': 'Date & Time',
+  'work-hours-calculator': 'Productivity',
+  'click-counter': 'Productivity',
+  'analog-clock': 'Date & Time',
+  'habit-tracker': 'Productivity',
+  'checklist-manager': 'Productivity',
+  'white-screen': 'Display',
+  'black-screen': 'Display',
+  'dead-pixel-test': 'Display',
+  'flip-a-coin': 'Games',
+  'secret-santa': 'Randomizers',
+  'minecraft-circle-generator': 'Math',
+  'pictionary-words': 'Games',
+  'charades-generator': 'Games',
+  'random-animal': 'Randomizers',
+  'random-country': 'Randomizers',
+  'random-object': 'Randomizers',
+  'random-team-generator': 'Randomizers'
+};
 const f = (id, label, type = 'text', extra = {}) => ({ id, label, type, ...extra });
 const text = (id, label, value = '', extra = {}) => f(id, label, 'text', { value, ...extra });
 const area = (id, label, value = '', extra = {}) => f(id, label, 'textarea', { value, rows: 6, ...extra });
@@ -143,7 +178,7 @@ const categories = [
     ]
   },
   {
-    name: 'Image',
+    name: 'Images',
     icon: 'crop',
     related: ['image-resizer', 'image-compressor', 'image-converter'],
     tools: [
@@ -242,7 +277,7 @@ const categories = [
     ]
   },
   {
-    name: 'Misc',
+    name: 'Productivity',
     icon: 'clock',
     related: ['character-counter', 'title-preview', 'qr-code-generator'],
     tools: [
@@ -276,10 +311,7 @@ const categories = [
   }
 ];
 
-const categoryIcons = {
-  Tailwind: 'code', Developer: 'code', Image: 'crop', Mail: 'link', Text: 'text',
-  'Video & Audio': 'film', Converters: 'swap', Misc: 'clock'
-};
+const kickerLabels = { Images: 'Image tool', Converters: 'Converter tool', Randomizers: 'Randomizer tool', Games: 'Game tool' };
 const tones = ['', 'mint', 'amber', 'rose'];
 const readJson = (rel, fallback) => {
   const p = path.join(root, rel);
@@ -287,13 +319,17 @@ const readJson = (rel, fallback) => {
 };
 const writeJson = (rel, data) => fs.writeFileSync(path.join(root, rel), JSON.stringify(data, null, 2) + '\n');
 const slugify = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const all = categories.flatMap((category) => category.tools.map((definition, index) => ({
-  ...definition,
-  category: category.name,
-  icon: definition.icon || category.icon,
-  tone: definition.tone || tones[index % tones.length],
-  related: definition.related || category.related
-})));
+const all = categories.flatMap((category) => category.tools.map((definition, index) => {
+  const assignedCategory = definition.category || categoryOverrides[definition.slug] || category.name;
+  if (!toolCategoryNames.has(assignedCategory)) throw new Error('Unknown category for ' + definition.slug + ': ' + assignedCategory);
+  return {
+    ...definition,
+    category: assignedCategory,
+    icon: definition.icon || category.icon,
+    tone: definition.tone || tones[index % tones.length],
+    related: definition.related || category.related
+  };
+}));
 const bySlug = new Map(all.map((definition) => [definition.slug, definition]));
 const args = process.argv.slice(2);
 const requested = args.includes('--all') ? all.map((d) => d.slug) : args.filter((a) => !a.startsWith('--'));
@@ -310,13 +346,15 @@ if (unknown.length) {
 const toolsData = readJson('src/_data/tools.json', { tools: [] });
 const utilityPath = 'src/_data/utilityTools.json';
 const utilities = readJson(utilityPath, {});
-const previousUtilitySlugs = Object.keys(utilities);
+const previousUtilitySlugs = Object.keys(utilities).filter((slug) => utilities[slug]?.engine === 'utility');
 const cmsPath = path.join(root, '.pages.yml');
 let cms = fs.readFileSync(cmsPath, 'utf8');
 const generated = [];
 
 for (const slug of requested) {
   const d = bySlug.get(slug);
+  const contentPath = path.join(root, 'src/_data/toolpages', slug + '.json');
+  const existingContent = fs.existsSync(contentPath) ? readJson('src/_data/toolpages/' + slug + '.json', null) : null;
   const utility = {
     engine: 'utility',
     operation: d.operation || slug,
@@ -345,8 +383,10 @@ for (const slug of requested) {
   const pageSrc = `---\nlayout: layouts/base.njk\ncontentKey: ${slug}\nldType: tool\ncontentType: tool\npermalink: /${slug}/\nsitemap: true\nmainClass: wrap\npageScript: tools/utility.js\n---\n{% include "partials/utility-tool.njk" %}\n`;
   fs.writeFileSync(path.join(root, 'src', slug + '.njk'), pageSrc);
 
-  const contentPath = path.join(root, 'src/_data/toolpages', slug + '.json');
-  if (!fs.existsSync(contentPath)) {
+  if (!existingContent) {
+    if (!Array.isArray(d.relatedTerms) || d.relatedTerms.length < 2 || d.relatedTerms.length > 4) {
+      throw new Error('New utility tool ' + slug + ' must define 2-4 relatedTerms');
+    }
     const availableRelated = d.related.filter((rel) => rel !== slug && (requested.includes(rel) || fs.existsSync(path.join(root, 'src', rel + '.njk'))));
     const relatedSlugs = [...new Set([...availableRelated, ...toolsData.tools.map((entry) => entry.slug)])].filter((rel) => rel !== slug).slice(0, 3);
     const related = relatedSlugs.map((rel, i) => ({
@@ -356,13 +396,15 @@ for (const slug of requested) {
       note: bySlug.has(rel) ? bySlug.get(rel).category + ' tool' : 'Related browser tool'
     }));
     writeJson('src/_data/toolpages/' + slug + '.json', {
-      metaTitle: d.name + ' - ReelFlow Toolkit',
+      metaTitle: d.name + ' | ReelFlow Toolkit',
       description: d.desc,
+      primaryKeyword: d.primaryKeyword || d.name,
+      relatedTerms: d.relatedTerms,
       ogTitle: d.name,
       ogDescription: d.desc,
       ldDescription: d.desc,
       breadcrumb: d.name,
-      kicker: d.category + ' tool',
+      kicker: kickerLabels[d.category] || d.category + ' tool',
       h1: d.name,
       lede: d.desc,
       faq: [
@@ -374,22 +416,29 @@ for (const slug of requested) {
   }
 
   const existingIndex = toolsData.tools.findIndex((entry) => entry.slug === slug);
+  const existingTool = existingIndex === -1 ? null : toolsData.tools[existingIndex];
+  const relatedTerms = existingTool?.relatedTerms || existingContent?.relatedTerms || d.relatedTerms;
+  if (!Array.isArray(relatedTerms) || relatedTerms.length < 2 || relatedTerms.length > 4) {
+    throw new Error('Tool ' + slug + ' must define 2-4 relatedTerms');
+  }
   const registryEntry = {
     slug,
     url: '/' + slug + '/',
     name: d.name,
     footerName: d.name,
     desc: d.desc,
-    tags: [d.category, 'No file upload', 'Browser-based'],
+    tags: existingTool?.tags || [...relatedTerms],
+    primaryKeyword: existingTool?.primaryKeyword || existingContent?.primaryKeyword || d.primaryKeyword || d.name,
+    relatedTerms: [...relatedTerms],
     icon: d.icon,
     tone: d.tone,
-    category: d.category
+    category: existingTool?.category || d.category
   };
   if (existingIndex === -1) toolsData.tools.push(registryEntry);
   else Object.assign(toolsData.tools[existingIndex], registryEntry);
 
   if (!cms.includes('path: src/_data/toolpages/' + slug + '.json')) {
-    cms += `\n  - name: page-${slug}\n    label: "Tool page: ${d.name.replace(/"/g, '\\"')}"\n    type: file\n    path: src/_data/toolpages/${slug}.json\n    fields:\n      - name: metaTitle\n        label: Browser title\n        type: string\n      - name: description\n        label: Meta description\n        type: text\n      - name: ogTitle\n        label: Social share title\n        type: string\n      - name: ogDescription\n        label: Social share description\n        type: text\n      - name: ldDescription\n        label: Structured data description\n        type: text\n      - name: breadcrumb\n        label: Breadcrumb label\n        type: string\n      - name: kicker\n        label: Kicker\n        type: string\n      - name: h1\n        label: Page heading\n        type: string\n      - name: lede\n        label: Intro paragraph\n        type: text\n      - name: faq\n        label: FAQ items\n        type: object\n        list: true\n        fields:\n          - name: q\n            label: Question\n            type: string\n          - name: a\n            label: Answer\n            type: text\n      - name: related\n        label: Next tools\n        type: object\n        list: true\n        fields:\n          - name: slug\n            label: Tool slug\n            type: string\n          - name: letter\n            label: Letter tile\n            type: string\n          - name: tone\n            label: Tile colour\n            type: select\n            options:\n              values:\n                - name: ""\n                  label: Blue (default)\n                - name: mint\n                  label: Mint\n                - name: amber\n                  label: Amber\n                - name: rose\n                  label: Rose\n          - name: note\n            label: Note\n            type: string\n`;
+    cms += `\n  - name: page-${slug}\n    label: "Tool page: ${d.name.replace(/"/g, '\\"')}"\n    type: file\n    path: src/_data/toolpages/${slug}.json\n    fields:\n      - name: metaTitle\n        label: SEO title (maximum 60 characters)\n        type: string\n        required: true\n        options:\n          maxlength: 60\n      - name: description\n        label: SEO description (40-160 characters)\n        type: text\n        required: true\n        options:\n          maxlength: 160\n      - name: primaryKeyword\n        label: Primary keyword\n        type: string\n        required: true\n      - name: relatedTerms\n        label: Related terms (2-4)\n        type: string\n        list: true\n        required: true\n      - name: ogTitle\n        label: Social share title\n        type: string\n      - name: ogDescription\n        label: Social share description\n        type: text\n      - name: ldDescription\n        label: Structured data description\n        type: text\n      - name: breadcrumb\n        label: Breadcrumb label\n        type: string\n      - name: kicker\n        label: Kicker\n        type: string\n      - name: h1\n        label: Page heading\n        type: string\n      - name: lede\n        label: Intro paragraph\n        type: text\n      - name: faq\n        label: FAQ items\n        type: object\n        list: true\n        fields:\n          - name: q\n            label: Question\n            type: string\n          - name: a\n            label: Answer\n            type: text\n      - name: related\n        label: Next tools\n        type: object\n        list: true\n        fields:\n          - name: slug\n            label: Tool slug\n            type: string\n          - name: letter\n            label: Letter tile\n            type: string\n          - name: tone\n            label: Tile colour\n            type: select\n            options:\n              values:\n                - name: ""\n                  label: Blue (default)\n                - name: mint\n                  label: Mint\n                - name: amber\n                  label: Amber\n                - name: rose\n                  label: Rose\n          - name: note\n            label: Note\n            type: string\n`;
   }
   generated.push(slug);
 }

@@ -1,9 +1,16 @@
 ---
 title: "Resize GIF: change dimensions and timing without losing frames"
+metaTitle: "Resize GIF - ReelFlow Toolkit"
+metaDescription: "A code-checked guide to GIF width, derived height and frame retiming, with a 640 to 320 pixel example and important transparency and playback limits."
+primaryKeyword: "Resize GIF"
+relatedTerms:
+  - "animated GIF"
+  - "transparency"
+  - "source dimensions"
 description: "A code-checked guide to GIF width, derived height and frame retiming, with a 640 to 320 pixel example and important transparency and playback limits."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/resize-gif/hero.svg
 coverAlt: "ReelFlow Toolkit Resize GIF guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Resizing changes the canvas dimensions; the frame-rate control rewrites delay rather than removing frames."

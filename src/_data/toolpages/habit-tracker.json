@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Habit Tracker and Streak Counter - ReelFlow Toolkit",
+  "metaTitle": "Habit Tracker and Streak Counter | ReelFlow Toolkit",
   "description": "Track daily habits for the week and keep streaks saved in your browser.",
   "ogTitle": "Habit Tracker and Streak Counter",
   "ogDescription": "Track daily habits for the week and keep streaks saved in your browser.",
   "ldDescription": "Track daily habits for the week and keep streaks saved in your browser.",
   "breadcrumb": "Habit Tracker and Streak Counter",
-  "kicker": "Misc tool",
+  "kicker": "Productivity tool",
   "h1": "Habit Tracker and Streak Counter",
   "lede": "Track daily habits for the week and keep streaks saved in your browser.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Habit Tracker and Streak Counter",
+  "relatedTerms": [
+    "daily habits",
+    "streak counter",
+    "Weekly habit tracker"
   ]
 }

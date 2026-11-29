@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Trim Transparent Pixels - ReelFlow Toolkit",
+  "metaTitle": "Trim Transparent Pixels | ReelFlow Toolkit",
   "description": "Crop empty transparent edges from a PNG or WebP image.",
   "ogTitle": "Trim Transparent Pixels",
   "ogDescription": "Crop empty transparent edges from a PNG or WebP image.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Trim Transparent Pixels",
+  "relatedTerms": [
+    "transparent edges",
+    "PNG",
+    "WebP"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "Tailwind to CSS: inspect the declarations behind classes"
+metaTitle: "Tailwind to CSS Converter - ReelFlow Toolkit"
+metaDescription: "Guide: Turn a list of Tailwind utility classes into readable CSS declarations."
+primaryKeyword: "Tailwind to CSS Converter"
+relatedTerms:
+  - "utility classes"
+  - "CSS declarations"
+  - "Tailwind CSS"
 description: "Convert a focused Tailwind class list into readable CSS declarations, with exact mappings, a worked example and clear limits for variants and arbitrary values."
 date: 2026-11-27
 categories:
-  - Tailwind
-  - Workflow
+  - "Tailwind"
+  - "Workflow"
 cover: assets/img/blog/tailwind-to-css/hero.svg
 coverAlt: "A Tailwind class attribute beside an ordered list of plain CSS declarations"
 coverCaption: "Reading the declarations helps reveal spacing, colour and layout decisions hidden in a class list."

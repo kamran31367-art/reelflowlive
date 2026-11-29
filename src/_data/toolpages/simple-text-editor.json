@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Simple Online Text Editor - ReelFlow Toolkit",
+  "metaTitle": "Simple Online Text Editor | ReelFlow Toolkit",
   "description": "Write and clean text with live word, character, sentence and reading-time statistics.",
   "ogTitle": "Simple Online Text Editor",
   "ogDescription": "Write and clean text with live word, character, sentence and reading-time statistics.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Simple Online Text Editor",
+  "relatedTerms": [
+    "word statistics",
+    "reading time",
+    "live statistics"
   ]
 }

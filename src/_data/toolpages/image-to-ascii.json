@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image to ASCII Converter - ReelFlow Toolkit",
+  "metaTitle": "Image to ASCII Converter | ReelFlow Toolkit",
   "description": "Convert an image into text art using adjustable width and character sets.",
   "ogTitle": "Image to ASCII Converter",
   "ogDescription": "Convert an image into text art using adjustable width and character sets.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image to ASCII Converter",
+  "relatedTerms": [
+    "text art",
+    "character sets",
+    "output width"
   ]
 }

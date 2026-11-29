@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Background Remover - Transparent PNG for Photos (Free) | ReelFlow Toolkit",
+  "metaTitle": "Background Remover | ReelFlow Toolkit",
   "description": "Remove the background from photos of people and download a transparent PNG. The image is processed on your device.",
   "ogTitle": "Background Remover - Transparent PNG, No Upload",
   "ogDescription": "Cut out a person from a photo and save a transparent PNG without uploading the image.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Size the cut-out" },
-    { "slug": "image-converter", "letter": "C", "tone": "mint", "note": "Swap the format" },
-    { "slug": "image-compressor", "letter": "Z", "tone": "amber", "note": "Shrink the PNG" }
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Size the cut-out"
+    },
+    {
+      "slug": "image-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Swap the format"
+    },
+    {
+      "slug": "image-compressor",
+      "letter": "Z",
+      "tone": "amber",
+      "note": "Shrink the PNG"
+    }
+  ],
+  "primaryKeyword": "Background Remover",
+  "relatedTerms": [
+    "transparent PNG",
+    "fine edges",
+    "cut strength"
   ]
 }

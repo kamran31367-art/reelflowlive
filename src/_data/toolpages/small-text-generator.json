@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Small Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Small Text Generator | ReelFlow Toolkit",
   "description": "Convert normal text into small superscript, subscript or full-width Unicode.",
   "ogTitle": "Small Text Generator",
   "ogDescription": "Convert normal text into small superscript, subscript or full-width Unicode.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Small Text Generator",
+  "relatedTerms": [
+    "superscript",
+    "subscript",
+    "full-width Unicode"
   ]
 }

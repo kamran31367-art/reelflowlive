@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Color Picker - ReelFlow Toolkit",
+  "metaTitle": "Image Color Picker | ReelFlow Toolkit",
   "description": "Pick an exact colour from any point in an image and copy HEX, RGB and HSL values.",
   "ogTitle": "Image Color Picker",
   "ogDescription": "Pick an exact colour from any point in an image and copy HEX, RGB and HSL values.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image Color Picker",
+  "relatedTerms": [
+    "HEX",
+    "RGB",
+    "HSL"
   ]
 }

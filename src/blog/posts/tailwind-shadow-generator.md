@@ -1,9 +1,16 @@
 ---
 title: "Tailwind shadow generator: build a layered elevation effect"
+metaTitle: "Tailwind CSS Shadow Generator - ReelFlow Toolkit"
+metaDescription: "Tune offsets, blur, spread and opacity, then copy a two-layer Tailwind shadow or CSS declaration with a practical worked example."
+primaryKeyword: "Tailwind CSS Shadow Generator"
+relatedTerms:
+  - "box shadow"
+  - "Tailwind CSS"
+  - "two-layer value"
 description: "Tune offsets, blur, spread and opacity, then copy a two-layer Tailwind shadow or CSS declaration with a practical worked example."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-shadow-generator/hero.svg
 coverAlt: "Layered interface cards casting soft blue-grey shadows on a light workspace"
 coverCaption: "Elevation comes from several coordinated values, not blur alone."

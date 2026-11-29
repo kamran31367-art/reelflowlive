@@ -1,10 +1,17 @@
 ---
 title: "Extract audio from video: WAV or MP3, and when each wins"
+metaTitle: "Extract audio from video - ReelFlow Toolkit"
+metaDescription: "Pull the sound out of a video, cut the part you need, and choose between lossless WAV and a tenth-the-size MP3 without uploading anything."
+primaryKeyword: "extract audio from video"
+relatedTerms:
+  - "extracting audio"
+  - "WAV"
+  - "MP3"
 description: "Pull the sound out of a video, cut the part you need, and choose between lossless WAV and a tenth-the-size MP3 without uploading anything."
 date: 2026-11-27
 categories:
-  - Audio
-  - Video
+  - "Audio"
+  - "Video"
 cover: assets/img/blog/extract-audio-from-video/hero.webp
 coverAlt: "Rows of faders and lit buttons on a purple-lit audio mixing desk"
 coverCaption: "Most of the sound people need is already sitting inside a video file, waiting to be decoded once."
@@ -25,7 +32,7 @@ faq:
     a: "Not at all. The video is read into memory, the audio track is decoded, and the export writes a new WAV or MP3 next to your download folder. The original video on disk is never modified, so it is safe to drop a file that you are not sure about."
 ---
 
-Sometimes the picture is irrelevant: a voice memo recorded as video, a song inside a clip, a podcast guest who sent an MP4. Extracting the audio track is a one-step job if the tool decodes locally. The [Audio Extractor & Trimmer](/audio-extractor/) does exactly that, with a trim range and two output formats.
+Sometimes the picture is irrelevant: a voice memo recorded as video, a song inside a clip, a podcast guest who sent an MP4. To extract audio from video, the audio track has to be decoded locally. The [Audio Extractor & Trimmer](/audio-extractor/) does exactly that, with a trim range and two output formats.
 
 For a real example: a 95-second test clip measured below produced a 22.5-second cut that the tool sized at about 2.1 MB as WAV and 356 KB as MP3. That gap is the whole decision.
 

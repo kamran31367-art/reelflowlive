@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Date Range Calculator - ReelFlow Toolkit",
+  "metaTitle": "Date Range Calculator | ReelFlow Toolkit",
   "description": "Calculate the number of days, weeks and weekends between two dates.",
   "ogTitle": "Date Range Calculator",
   "ogDescription": "Calculate the number of days, weeks and weekends between two dates.",
   "ldDescription": "Calculate the number of days, weeks and weekends between two dates.",
   "breadcrumb": "Date Range Calculator",
-  "kicker": "Misc tool",
+  "kicker": "Date & Time tool",
   "h1": "Date Range Calculator",
   "lede": "Calculate the number of days, weeks and weekends between two dates.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Date Range Calculator",
+  "relatedTerms": [
+    "date range",
+    "weekends",
+    "weeks"
   ]
 }

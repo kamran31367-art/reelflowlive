@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Excel to Markdown Table Converter - ReelFlow Toolkit",
+  "metaTitle": "Excel to Markdown Table Converter | ReelFlow Toolkit",
   "description": "Convert the first sheet of an XLSX workbook into a Markdown table.",
   "ogTitle": "Excel to Markdown Table Converter",
   "ogDescription": "Convert the first sheet of an XLSX workbook into a Markdown table.",
   "ldDescription": "Convert the first sheet of an XLSX workbook into a Markdown table.",
   "breadcrumb": "Excel to Markdown Table Converter",
-  "kicker": "Converters tool",
+  "kicker": "Converter tool",
   "h1": "Excel to Markdown Table Converter",
   "lede": "Convert the first sheet of an XLSX workbook into a Markdown table.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Excel to Markdown Table Converter",
+  "relatedTerms": [
+    "XLSX workbook",
+    "Markdown table",
+    "first sheet"
   ]
 }

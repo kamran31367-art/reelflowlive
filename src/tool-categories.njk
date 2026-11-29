@@ -17,7 +17,7 @@ mainClass: wrap
   <span class="kicker">{{ category.count }} free tools</span>
   <div class="category-title">
     <span class="icon-tile" aria-hidden="true">{{ icon(category.icon) }}</span>
-    <h1>{{ category.name }} tools</h1>
+    <h1>{{ category.heading or (category.name + " tools") }}</h1>
   </div>
   <p>{{ category.description }} Every tool runs in your browser with no account required.</p>
 </section>

@@ -1,9 +1,16 @@
 ---
 title: "Flip a Coin: make a small choice and keep the rule"
+metaTitle: "Flip a Coin - ReelFlow Toolkit"
+metaDescription: "Guide: Flip a virtual coin for a quick heads-or-tails decision."
+primaryKeyword: "Flip a Coin"
+relatedTerms:
+  - "heads or tails"
+  - "local randomness"
+  - "random picker"
 description: "Use ReelFlow's Flip a Coin for a quick heads-or-tails choice, understand its short animation and local randomness, and avoid treating it as a secure or auditable system."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Games"
 cover: assets/img/blog/flip-a-coin/hero.svg
 coverAlt: "A virtual coin suspended between a heads side and a tails side above two choice cards"
 coverCaption: "The coin settles a choice only after you decide what each side means."

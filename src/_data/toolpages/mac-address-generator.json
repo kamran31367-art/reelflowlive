@@ -1,5 +1,5 @@
 {
-  "metaTitle": "MAC Address Generator - ReelFlow Toolkit",
+  "metaTitle": "MAC Address Generator | ReelFlow Toolkit",
   "description": "Generate valid locally administered MAC addresses for labs and testing.",
   "ogTitle": "MAC Address Generator",
   "ogDescription": "Generate valid locally administered MAC addresses for labs and testing.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "MAC Address Generator",
+  "relatedTerms": [
+    "locally administered",
+    "MAC addresses",
+    "labs and testing"
   ]
 }

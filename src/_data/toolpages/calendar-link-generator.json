@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Add to Calendar Link Generator - ReelFlow Toolkit",
+  "metaTitle": "Add to Calendar Link Generator | ReelFlow Toolkit",
   "description": "Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file.",
   "ogTitle": "Add to Calendar Link Generator",
   "ogDescription": "Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file.",
   "ldDescription": "Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file.",
   "breadcrumb": "Add to Calendar Link Generator",
-  "kicker": "Misc tool",
+  "kicker": "Date & Time tool",
   "h1": "Add to Calendar Link Generator",
   "lede": "Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Add to Calendar Link Generator",
+  "relatedTerms": [
+    "Google Calendar",
+    "Outlook",
+    "ICS file"
   ]
 }

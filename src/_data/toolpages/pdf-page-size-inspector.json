@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Page Size Inspector - Measure PDF Pages | ReelFlow Toolkit",
+  "metaTitle": "PDF Page Size Inspector | ReelFlow Toolkit",
   "description": "Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally.",
   "ogTitle": "PDF Page Size Inspector - Local Measurements",
   "ogDescription": "Measure PDF pages in points, inches and millimetres and inspect rotation and page boxes.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Build a thumbnail overview"
     }
+  ],
+  "primaryKeyword": "PDF Page Size Inspector",
+  "relatedTerms": [
+    "PDF boxes",
+    "page rotation",
+    "page dimensions"
   ]
 }

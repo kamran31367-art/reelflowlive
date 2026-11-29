@@ -1,9 +1,16 @@
 ---
 title: "Date Range Calculator: count inclusive days, weeks and weekends"
+metaTitle: "Date Range Calculator - ReelFlow Toolkit"
+metaDescription: "Calculate inclusive calendar days, seven-day weeks, extra days, weekends and weekdays between two dates, with a worked example and clear edge-case rules."
+primaryKeyword: "Date Range Calculator"
+relatedTerms:
+  - "date range"
+  - "weekends"
+  - "weeks"
 description: "Calculate inclusive calendar days, seven-day weeks, extra days, weekends and weekdays between two dates, with a worked example and clear edge-case rules."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Date & Time"
 cover: assets/img/blog/date-range-calculator/hero.svg
 coverAlt: "A weekly calendar with start and end dates, weekend cells and an inclusive range summary"
 coverCaption: "The range counts both endpoint dates, so a one-week calendar span contains seven inclusive days."

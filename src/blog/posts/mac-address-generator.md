@@ -1,10 +1,17 @@
 ---
 title: "MAC Address Generator: locally administered lab addresses"
+metaTitle: "MAC Address Generator - ReelFlow Toolkit"
+metaDescription: "Generate locally administered unicast MAC addresses for labs and test fixtures, with exact formatting, bit rules, batch limits and uniqueness caveats."
+primaryKeyword: "MAC Address Generator"
+relatedTerms:
+  - "locally administered"
+  - "MAC addresses"
+  - "lab inventory"
 description: "Generate locally administered unicast MAC addresses for labs and test fixtures, with exact formatting, bit rules, batch limits and uniqueness caveats."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/mac-address-generator/hero.svg
 coverAlt: "Illustration of six hexadecimal byte pairs forming a lab MAC address"
 coverCaption: "A locally administered address is a structural label, not a globally assigned manufacturer identity."

@@ -1,10 +1,17 @@
 ---
 title: "Binary translator: encode text as UTF-8 bytes and decode it back"
+metaTitle: "Binary Translator - ReelFlow Toolkit"
+metaDescription: "Translate text to space-separated binary bytes or decode binary back to text, with UTF-8 examples, validation rules and common decoding mistakes."
+primaryKeyword: "Binary Translator"
+relatedTerms:
+  - "text to binary"
+  - "binary to text"
+  - "UTF-8"
 description: "Translate text to space-separated binary bytes or decode binary back to text, with UTF-8 examples, validation rules and common decoding mistakes."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/binary-translator/hero.svg
 coverAlt: "A terminal displaying binary digits beside a plain text editor containing the same short message"
 coverCaption: "Binary output here represents UTF-8 bytes, not encrypted text or a secret code."

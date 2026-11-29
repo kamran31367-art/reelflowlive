@@ -1,44 +1,6 @@
 const toolData = require("./src/_data/tools.json");
-
-const categoryDefinitions = [
-  { name: "Tailwind", slug: "tailwind-tools", icon: "code", description: "Visual Tailwind and CSS generators for gradients, shadows, layouts, buttons, cards and colour palettes." },
-  { name: "Developer", slug: "developer-tools-hub", icon: "code", description: "Format, convert, compare, encode and generate common developer data without sending it to a server." },
-  { name: "Image", slug: "image-tools", icon: "crop", description: "Resize, edit, convert, animate and clean up images with browser-based tools." },
-  { name: "Mail", slug: "mail-tools", icon: "link", description: "Read email files and build reliable mailto links." },
-  { name: "Text", slug: "text-tools-hub", icon: "text", description: "Count, clean, convert, randomise and transform text for everyday creator work." },
-  { name: "Video & Audio", slug: "video-audio-tools", icon: "film", description: "Trim, convert and prepare video, audio, subtitles and creator media." },
-  { name: "Converters", slug: "converter-tools", icon: "swap", description: "Convert documents, images, media and structured data into the formats you need." },
-  { name: "Misc", slug: "misc-tools", icon: "clock", description: "Practical generators, planners, tests and everyday browser utilities." }
-];
-
-const originalToolCategories = {
-  "youtube-thumbnail-downloader": ["Image"],
-  "image-resizer": ["Image"],
-  "image-compressor": ["Image"],
-  "srt-editor": ["Video & Audio", "Converters"],
-  "youtube-chapters": ["Video & Audio"],
-  "character-counter": ["Text"],
-  "favicon-generator": ["Image"],
-  "image-converter": ["Image", "Converters"],
-  "image-to-base64": ["Developer", "Converters"],
-  "qr-code-generator": ["Misc"],
-  "meme-generator": ["Image"],
-  "text-tools": ["Text"],
-  "utm-link-builder": ["Misc"],
-  "youtube-timestamp-link": ["Video & Audio"],
-  "thumbnail-safe-zone": ["Image"],
-  "title-preview": ["Text", "Image"],
-  "developer-tools": ["Developer"],
-  "color-contrast-checker": ["Developer", "Misc"],
-  "video-trimmer": ["Video & Audio"],
-  "video-to-gif": ["Video & Audio", "Converters"],
-  "video-frame-grabber": ["Video & Audio"],
-  "audio-extractor": ["Video & Audio", "Converters"],
-  "audio-speed-pitch": ["Video & Audio"],
-  "pdf-tools": ["Converters"],
-  "pdf-to-images": ["Converters"],
-  "background-remover": ["Image"]
-};
+const taxonomy = require("./src/_data/taxonomy.json");
+const categoryDefinitions = taxonomy.toolCategories;
 
 const slugifyHeading = (text) =>
   String(text || "")
@@ -52,10 +14,7 @@ const slugifyHeading = (text) =>
 module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("toolList", () => toolData.tools);
   eleventyConfig.addGlobalData("toolCategories", () => categoryDefinitions.map((category) => {
-    const tools = toolData.tools.filter((tool) => {
-      const assigned = originalToolCategories[tool.slug] || (tool.category ? [tool.category] : []);
-      return assigned.includes(category.name);
-    });
+    const tools = toolData.tools.filter((tool) => tool.category === category.name);
     return { ...category, count: tools.length, tools };
   }));
   eleventyConfig.addGlobalData("buildYear", () => new Date().getFullYear());
@@ -95,6 +54,8 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter("toolLd", function (content, tool, site, url) {
     const canonical = site.url + url;
+    const keywords = [content.primaryKeyword || tool.primaryKeyword, ...(content.relatedTerms || tool.relatedTerms || [])]
+      .filter(Boolean);
     return {
       "@context": "https://schema.org",
       "@graph": [
@@ -102,7 +63,8 @@ module.exports = function (eleventyConfig) {
           "@type": "WebApplication",
           "name": tool.name,
           "url": canonical,
-          "description": content.ldDescription || content.description,
+          "description": content.ldDescription || content.metaDescription || content.description,
+          "keywords": keywords.join(", "),
           "applicationCategory": "MultimediaApplication",
           "operatingSystem": "Any (web browser)",
           "browserRequirements": "Requires JavaScript",
@@ -239,7 +201,7 @@ module.exports = function (eleventyConfig) {
     };
   });
 
-  eleventyConfig.addFilter("postLd", function (title, description, date, updated, cover, categories, site, url) {
+  eleventyConfig.addFilter("postLd", function (title, description, date, updated, cover, site, url, primaryKeyword, relatedTerms) {
     const canonical = site.url + url;
     const image = cover
       ? cover.startsWith("http")
@@ -247,7 +209,7 @@ module.exports = function (eleventyConfig) {
         : site.url + (cover.startsWith("/") ? cover : "/" + cover)
       : site.ogImage;
     const published = isoDate(date);
-    const keywords = Array.isArray(categories) ? categories : categories ? [categories] : [];
+    const keywords = [primaryKeyword, ...(relatedTerms || [])].filter(Boolean);
     return {
       "@context": "https://schema.org",
       "@graph": [

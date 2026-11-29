@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Spin the Wheel - ReelFlow Toolkit",
+  "metaTitle": "Spin the Wheel | ReelFlow Toolkit",
   "description": "Add choices to a colourful wheel and spin for a random result.",
   "ogTitle": "Spin the Wheel",
   "ogDescription": "Add choices to a colourful wheel and spin for a random result.",
   "ldDescription": "Add choices to a colourful wheel and spin for a random result.",
   "breadcrumb": "Spin the Wheel",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Spin the Wheel",
   "lede": "Add choices to a colourful wheel and spin for a random result.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Spin the Wheel",
+  "relatedTerms": [
+    "Wheel choices",
+    "colourful wheel",
+    "random result"
   ]
 }

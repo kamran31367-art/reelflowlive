@@ -1,9 +1,16 @@
 ---
 title: "Minecraft Circle Generator: block plans you can build from"
+metaTitle: "Minecraft Circle Generator - ReelFlow Toolkit"
+metaDescription: "Turn a diameter, fill mode and plane into a Minecraft circle preview with block coordinates, ready to copy or download as a PNG template."
+primaryKeyword: "Minecraft Circle Generator"
+relatedTerms:
+  - "pixel-perfect Minecraft circle"
+  - "block coordinates"
+  - "circle template"
 description: "Turn a diameter, fill mode and plane into a Minecraft circle preview with block coordinates, ready to copy or download as a PNG template."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Math"
 cover: assets/img/blog/minecraft-circle-generator/hero.svg
 coverAlt: "A green block-built Minecraft circle shown as a square grid with coordinate markers"
 coverCaption: "The template translates a round shape into the square grid a Minecraft build actually uses."

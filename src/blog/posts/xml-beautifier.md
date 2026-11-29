@@ -1,9 +1,16 @@
 ---
 title: "Beautify or Minify XML for Readable Reviews"
+metaTitle: "XML Beautifier and Minifier - ReelFlow Toolkit"
+metaDescription: "Guide: Pretty-print XML for reading or minify it for transport without losing content."
+primaryKeyword: "XML Beautifier and Minifier"
+relatedTerms:
+  - "Beautify XML"
+  - "minify XML"
+  - "XML beautifier"
 description: "Pretty-print or compact XML locally, understand exactly how elements, attributes and whitespace are handled, and avoid losing declarations or significant text spacing."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/xml-beautifier/hero.svg
 coverAlt: "Compact XML elements expanding into an indented tree with attributes and text intact"
 coverCaption: "XML formatting improves readability, but declarations and whitespace-sensitive content need a deliberate check before replacement."

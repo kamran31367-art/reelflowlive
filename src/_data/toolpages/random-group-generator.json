@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Random Group Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Group Generator | ReelFlow Toolkit",
   "description": "Split a list of names into balanced random groups instantly.",
   "ogTitle": "Random Group Generator",
   "ogDescription": "Split a list of names into balanced random groups instantly.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Group Generator",
+  "relatedTerms": [
+    "balanced random groups",
+    "Number of groups",
+    "balanced groups"
   ]
 }

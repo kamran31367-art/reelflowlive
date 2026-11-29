@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Pixelator - ReelFlow Toolkit",
+  "metaTitle": "Image Pixelator | ReelFlow Toolkit",
   "description": "Pixelate an image with a controllable block size and download the result.",
   "ogTitle": "Image Pixelator",
   "ogDescription": "Pixelate an image with a controllable block size and download the result.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image Pixelator",
+  "relatedTerms": [
+    "block size",
+    "Pixelate image",
+    "pixelate an image"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Merge & Split - Free Browser PDF Tools | ReelFlow Toolkit",
+  "metaTitle": "PDF Merge & Split | ReelFlow Toolkit",
   "description": "Merge several PDFs, extract page ranges, rotate pages or build a PDF from images. Files stay on your device.",
   "ogTitle": "PDF Merge & Split - All in the Browser",
   "ogDescription": "Combine, split, rotate and create PDFs locally - no upload and no signup.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "pdf-to-images", "letter": "I", "tone": "amber", "note": "Turn pages into PNG" },
-    { "slug": "image-converter", "letter": "C", "tone": "", "note": "Prepare images for the PDF" },
-    { "slug": "image-to-base64", "letter": "B", "tone": "rose", "note": "Embed an image in code" }
+    {
+      "slug": "pdf-to-images",
+      "letter": "I",
+      "tone": "amber",
+      "note": "Turn pages into PNG"
+    },
+    {
+      "slug": "image-converter",
+      "letter": "C",
+      "tone": "",
+      "note": "Prepare images for the PDF"
+    },
+    {
+      "slug": "image-to-base64",
+      "letter": "B",
+      "tone": "rose",
+      "note": "Embed an image in code"
+    }
+  ],
+  "primaryKeyword": "PDF Merge & Split",
+  "relatedTerms": [
+    "page ranges",
+    "90 degrees",
+    "Images to PDF"
   ]
 }

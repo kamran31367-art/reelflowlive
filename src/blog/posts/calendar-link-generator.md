@@ -1,9 +1,16 @@
 ---
 title: "Add to Calendar links: a practical guide for event invitations"
+metaTitle: "Add to Calendar Link Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file."
+primaryKeyword: "Add to Calendar Link Generator"
+relatedTerms:
+  - "Google Calendar"
+  - "Outlook"
+  - "ICS file"
 description: "Create Google Calendar, Outlook and Yahoo links or download an ICS file, with verified defaults, timezone behaviour and practical checks for your next event."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Date & Time"
 cover: assets/img/blog/calendar-link-generator/hero.svg
 coverAlt: "An event details form beside calendar links and an ICS file download"
 coverCaption: "One event description becomes provider links and a portable calendar file, with the device timezone doing the translation."

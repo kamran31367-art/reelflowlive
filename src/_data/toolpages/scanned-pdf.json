@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Make PDF Look Scanned Online - ReelFlow Toolkit",
+  "metaTitle": "Make PDF Look Scanned Online | ReelFlow Toolkit",
   "description": "Render PDF pages into image-only PDF pages with optional grayscale, rotation and noise.",
   "ogTitle": "Make PDF Look Scanned Online",
   "ogDescription": "Render PDF pages into image-only PDF pages with optional grayscale, rotation and noise.",
   "ldDescription": "Render PDF pages into image-only PDF pages with optional grayscale, rotation and noise.",
   "breadcrumb": "Make PDF Look Scanned Online",
-  "kicker": "Converters tool",
+  "kicker": "PDF tool",
   "h1": "Make PDF Look Scanned Online",
   "lede": "Render PDF pages into image-only PDF pages with optional grayscale, rotation and noise.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Make PDF Look Scanned Online",
+  "relatedTerms": [
+    "image-only PDF",
+    "grayscale",
+    "page rotation"
   ]
 }

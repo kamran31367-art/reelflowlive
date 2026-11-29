@@ -1,9 +1,16 @@
 ---
 title: "Format SQL Consistently for Reviews and Pull Requests"
+metaTitle: "SQL Online Formatter - ReelFlow Toolkit"
+metaDescription: "Guide: Format SQL queries with consistent indentation and several database dialects."
+primaryKeyword: "SQL Online Formatter"
+relatedTerms:
+  - "SQL queries"
+  - "database dialects"
+  - "indentation"
 description: "Turn compact SQL into readable, consistently indented queries with five dialect choices, a worked example and checks for syntax the formatter cannot validate."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/sql-formatter/hero.svg
 coverAlt: "A compact SQL query becoming an indented query with uppercase keywords for code review"
 coverCaption: "Formatting makes query structure visible, but it does not execute the statement or prove that the database will accept it."

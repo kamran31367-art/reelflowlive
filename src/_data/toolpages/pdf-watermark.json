@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Watermark - Add Text Marks Locally | ReelFlow Toolkit",
+  "metaTitle": "PDF Watermark | ReelFlow Toolkit",
   "description": "Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls.",
   "ogTitle": "PDF Watermark - Local Draft and Confidential Labels",
   "ogDescription": "Place custom text watermarks on selected PDF pages without uploading the document.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Add a colour or page backdrop"
     }
+  ],
+  "primaryKeyword": "PDF Watermark",
+  "relatedTerms": [
+    "text watermark",
+    "selected pages",
+    "opacity"
   ]
 }

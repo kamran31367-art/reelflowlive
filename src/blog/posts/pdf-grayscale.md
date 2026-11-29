@@ -1,10 +1,17 @@
 ---
 title: "Convert PDF to Grayscale or Black and White Locally"
+metaTitle: "PDF Grayscale / Black & White - ReelFlow Toolkit"
+metaDescription: "Guide: Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally."
+primaryKeyword: "PDF Grayscale / Black & White"
+relatedTerms:
+  - "grayscale"
+  - "black-and-white"
+  - "threshold"
 description: "Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-grayscale/hero.svg
 coverAlt: "PDF Grayscale / Black & White guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf grayscale / black & white, with examples and limits."

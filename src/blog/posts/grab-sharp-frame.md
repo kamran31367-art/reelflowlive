@@ -1,10 +1,17 @@
 ---
 title: "A sharp frame from any video: what you actually get"
+metaTitle: "Video frame - ReelFlow Toolkit"
+metaDescription: "Capture a clean video frame locally, choose the timestamp and save a PNG without browser chrome or an upload."
+primaryKeyword: "video frame"
+relatedTerms:
+  - "native resolution"
+  - "motion blur"
+  - "PNG only"
 description: "How a frame grabber saves the exact second at the video's native resolution, why a screenshot is not the same thing, and when motion blur makes a frame unusable."
 date: 2026-11-27
 categories:
-  - Video
-  - Images
+  - "Video"
+  - "Images"
 cover: assets/img/blog/grab-sharp-frame/hero.webp
 coverAlt: "A cinema camera with a long lens resting on a road at golden hour, mountains blurred behind it"
 coverCaption: "The camera already recorded the frame. A grabber just asks the decoder for it by number."

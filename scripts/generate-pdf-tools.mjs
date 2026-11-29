@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { JSON_SCHEMA, load as loadYaml } from 'js-yaml';
 
 const root = process.cwd();
 const toolsPath = path.join(root, 'src/_data/tools.json');
@@ -15,9 +16,16 @@ const definitions = [
     desc: 'Remove selected pages or page ranges from a PDF locally in your browser.',
     h1: 'Delete PDF Pages', lede: 'Pick the pages you do not need and download a clean copy without uploading the document.',
     title: 'PDF Delete Pages - Remove Pages Locally', description: 'Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing.',
-    metaTitle: 'PDF Delete Pages - Free Online Page Remover | ReelFlow Toolkit',
+    metaTitle: "PDF Delete Pages | ReelFlow Toolkit",
     ogTitle: 'PDF Delete Pages - Local Page Remover', ogDescription: 'Remove unwanted PDF pages locally and keep the rest in their original order.',
     ldDescription: 'Delete selected pages from a PDF in the browser with page previews and range selection.',
+    metaDescription: "Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing.",
+    primaryKeyword: "PDF Delete Pages",
+    relatedTerms: ["page ranges","selected pages","delete pages"],
+    guideMetaTitle: "PDF Delete Pages - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing.",
+    guidePrimaryKeyword: "PDF Delete Pages",
+    guideRelatedTerms: ["page ranges","selected pages","delete pages"],
     faq: [
       ['Can I delete pages from a scanned PDF?', 'Yes. Scanned pages can be removed without OCR because the tool copies or edits page objects, not the text inside them.'],
       ['Can every page be deleted?', 'No. A PDF must keep at least one page. Select fewer pages or create a new document if you need an empty file.'],
@@ -49,9 +57,16 @@ const definitions = [
     desc: 'Add page numbers to all or selected PDF pages with position, font and numbering controls.',
     h1: 'Add Page Numbers to PDF', lede: 'Number a report, packet or manuscript directly in the browser and download the updated PDF.',
     title: 'Add Page Numbers to a PDF Without Uploading It', description: 'Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix.',
-    metaTitle: 'PDF Page Numbers - Add Numbering Locally | ReelFlow Toolkit',
+    metaTitle: "PDF Page Numbers | ReelFlow Toolkit",
     ogTitle: 'PDF Page Numbers - Browser-Based Numbering', ogDescription: 'Add page numbers to selected PDF pages with custom placement and formatting.',
     ldDescription: 'Add configurable page numbers to all or selected pages of a PDF locally in the browser.',
+    metaDescription: "Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix.",
+    primaryKeyword: "PDF Page Numbers",
+    relatedTerms: ["page numbers","font size","number position"],
+    guideMetaTitle: "PDF Page Numbers - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix.",
+    guidePrimaryKeyword: "PDF Page Numbers",
+    guideRelatedTerms: ["page numbers","font size","number position"],
     faq: [
       ['Can I start numbering at zero?', 'Yes. Set Start at to 0. Selected pages are numbered in selection order, starting with that value.'],
       ['Can I use an Urdu or emoji font?', 'No. This tool uses built-in standard PDF fonts and supports Latin characters. Use a desktop PDF editor for complex scripts.'],
@@ -83,9 +98,16 @@ const definitions = [
     desc: 'Inspect PDF title, author, subject, keywords, creator, producer and dates locally.',
     h1: 'View PDF Metadata', lede: 'See the document properties stored inside a PDF and copy a clean report without uploading the file.',
     title: 'Inspect PDF Metadata Without Uploading the File', description: 'View PDF document properties, dates, author, producer and page count locally, then copy a report.',
-    metaTitle: 'PDF Metadata Viewer - Inspect Document Properties | ReelFlow Toolkit',
+    metaTitle: "PDF Metadata Viewer | ReelFlow Toolkit",
     ogTitle: 'PDF Metadata Viewer - Local Document Properties', ogDescription: 'Read PDF title, author, dates, creator and producer in your browser.',
     ldDescription: 'Inspect PDF metadata and document properties locally without uploading or rewriting the file.',
+    metaDescription: "View PDF document properties, dates, author, producer and page count locally, then copy a report.",
+    primaryKeyword: "PDF Metadata Viewer",
+    relatedTerms: ["PDF metadata","document properties","XMP metadata"],
+    guideMetaTitle: "PDF Metadata Viewer - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: View PDF document properties, dates, author, producer and page count locally, then copy a report.",
+    guidePrimaryKeyword: "PDF Metadata Viewer",
+    guideRelatedTerms: ["PDF metadata","document properties","XMP metadata"],
     faq: [
       ['What metadata can this tool read?', 'It reads document information and XMP properties, including title, author, subject, keywords, creator, producer, dates, page count and file size.'],
       ['Does viewing metadata change the PDF?', 'No. The tool opens a copy in memory and creates a text report; it does not save changes to the document.'],
@@ -117,9 +139,16 @@ const definitions = [
     desc: 'Remove PDF document properties and XMP metadata locally before sharing a file.',
     h1: 'Clean PDF Metadata', lede: 'Clear title, author, creator, producer and date properties from a PDF without uploading it.',
     title: 'Remove PDF Metadata Locally Before Sharing', description: 'Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser.',
-    metaTitle: 'PDF Metadata Cleaner - Remove Document Properties | ReelFlow Toolkit',
+    metaTitle: "PDF Metadata Cleaner | ReelFlow Toolkit",
     ogTitle: 'PDF Metadata Cleaner - Local Privacy Pass', ogDescription: 'Clear document information and XMP metadata from a PDF before publishing or sharing it.',
     ldDescription: 'Remove PDF document information fields and XMP metadata locally while preserving visible pages.',
+    metaDescription: "Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser.",
+    primaryKeyword: "PDF Metadata Cleaner",
+    relatedTerms: ["XMP metadata","document properties","remove PDF metadata"],
+    guideMetaTitle: "PDF Metadata Cleaner - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser.",
+    guidePrimaryKeyword: "PDF Metadata Cleaner",
+    guideRelatedTerms: ["XMP metadata","document properties","remove PDF metadata"],
     faq: [
       ['What does the cleaner remove?', 'It clears the document information dictionary and removes the XMP metadata stream from the PDF catalog.'],
       ['Does it remove names visible on the page?', 'No. Visible text, images and scanned signatures are page content and are not changed.'],
@@ -151,9 +180,16 @@ const definitions = [
     desc: 'Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres.',
     h1: 'Inspect PDF Page Sizes', lede: 'Check every page’s dimensions, orientation, rotation and PDF boxes before printing or resizing.',
     title: 'Measure PDF Page Sizes and Page Boxes', description: 'Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally.',
-    metaTitle: 'PDF Page Size Inspector - Measure PDF Pages | ReelFlow Toolkit',
+    metaTitle: "PDF Page Size Inspector | ReelFlow Toolkit",
     ogTitle: 'PDF Page Size Inspector - Local Measurements', ogDescription: 'Measure PDF pages in points, inches and millimetres and inspect rotation and page boxes.',
     ldDescription: 'Inspect PDF page sizes, rotations, media boxes and crop boxes locally with printable unit conversions.',
+    metaDescription: "Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally.",
+    primaryKeyword: "PDF Page Size Inspector",
+    relatedTerms: ["media box","crop box","page dimensions"],
+    guideMetaTitle: "PDF Page Size Inspector - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally.",
+    guidePrimaryKeyword: "PDF Page Size Inspector",
+    guideRelatedTerms: ["media box","crop box","page dimensions"],
     faq: [
       ['Which units are shown?', 'Every page is reported in PDF points, inches and millimetres. One point equals 1/72 inch.'],
       ['Why can one PDF contain different page sizes?', 'PDFs support mixed page geometry, often because they combine documents, scans or fold-out inserts.'],
@@ -185,9 +221,16 @@ const definitions = [
     desc: 'Render PDF pages to PNG or JPEG images and download them together in a ZIP file.',
     h1: 'PDF to ZIP of Images', lede: 'Export selected PDF pages as sharp image files, packed into one local ZIP download.',
     title: 'Convert PDF Pages to a ZIP of Images Locally', description: 'Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload.',
-    metaTitle: 'PDF to ZIP of Images - PNG or JPG Export | ReelFlow Toolkit',
+    metaTitle: "PDF to ZIP of Images | ReelFlow Toolkit",
     ogTitle: 'PDF to ZIP of Images - Local Page Export', ogDescription: 'Turn PDF pages into PNG or JPEG files and pack them into one ZIP in your browser.',
     ldDescription: 'Render selected PDF pages to PNG or JPEG images and package them in a ZIP locally.',
+    metaDescription: "Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload.",
+    primaryKeyword: "PDF to ZIP of Images",
+    relatedTerms: ["page images","PNG or JPEG","ZIP download"],
+    guideMetaTitle: "PDF to ZIP of Images - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload.",
+    guidePrimaryKeyword: "PDF to ZIP of Images",
+    guideRelatedTerms: ["page images","PNG or JPEG","ZIP download"],
     faq: [
       ['Which image formats are available?', 'PNG is lossless and good for text-heavy pages; JPEG is smaller and includes a quality setting.'],
       ['Can I export only some pages?', 'Yes. Use ranges such as 1-3,7, or leave the field empty to export every page.'],
@@ -219,9 +262,16 @@ const definitions = [
     desc: 'Rearrange PDF pages by dragging preview cards or typing an exact page order.',
     h1: 'Reorder PDF Pages', lede: 'Put scanned pages, report sections or presentation sheets in the right sequence without uploading the file.',
     title: 'Reorder PDF Pages Locally with Drag and Drop', description: 'Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload.',
-    metaTitle: 'PDF Reorder Pages - Arrange a PDF Locally | ReelFlow Toolkit',
+    metaTitle: "PDF Reorder Pages | ReelFlow Toolkit",
     ogTitle: 'PDF Reorder Pages - Local Page Arrangement', ogDescription: 'Drag page cards or enter an exact sequence to rearrange a PDF in your browser.',
     ldDescription: 'Reorder PDF pages locally with visual drag-and-drop controls or a precise page number list.',
+    metaDescription: "Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload.",
+    primaryKeyword: "PDF Reorder Pages",
+    relatedTerms: ["page order","drag and drop","preview cards"],
+    guideMetaTitle: "PDF Reorder Pages - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload.",
+    guidePrimaryKeyword: "PDF Reorder Pages",
+    guideRelatedTerms: ["page order","drag and drop","preview cards"],
     faq: [
       ['Can I repeat or remove a page while reordering?', 'Every page must appear exactly once in the exact order list. Repeat or remove pages in a separate step.'],
       ['What happens beyond the preview limit?', 'Use the exact order field for documents longer than the rendered preview. The tool still reads every page.'],
@@ -253,9 +303,16 @@ const definitions = [
     desc: 'Add a diagonal or positioned text watermark to selected PDF pages locally.',
     h1: 'Watermark a PDF', lede: 'Label pages as draft, confidential or sample with custom text, angle, size and opacity.',
     title: 'Add a Text Watermark to a PDF Locally', description: 'Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls.',
-    metaTitle: 'PDF Watermark - Add Text Marks Locally | ReelFlow Toolkit',
+    metaTitle: "PDF Watermark | ReelFlow Toolkit",
     ogTitle: 'PDF Watermark - Local Draft and Confidential Labels', ogDescription: 'Place custom text watermarks on selected PDF pages without uploading the document.',
     ldDescription: 'Add text watermarks to PDF pages locally with configurable placement, rotation, opacity and standard fonts.',
+    metaDescription: "Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls.",
+    primaryKeyword: "PDF Watermark",
+    relatedTerms: ["text watermark","selected pages","opacity"],
+    guideMetaTitle: "PDF Watermark - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls.",
+    guidePrimaryKeyword: "PDF Watermark",
+    guideRelatedTerms: ["text watermark","selected pages","opacity"],
     faq: [
       ['Is a watermark a security control?', 'No. A visible watermark labels a document but does not prevent copying, printing or removal by a PDF editor.'],
       ['Can I use a logo image?', 'No. This tool adds text using standard PDF fonts. Use PDF Add Signature Image for an image overlay.'],
@@ -287,9 +344,16 @@ const definitions = [
     desc: 'Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes.',
     h1: 'Resize PDF Pages', lede: 'Convert mixed PDF page sizes to a standard paper format or a custom canvas in your browser.',
     title: 'Resize PDF Pages to Standard or Custom Sizes', description: 'Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally.',
-    metaTitle: 'PDF Resize Pages - Change PDF Paper Size | ReelFlow Toolkit',
+    metaTitle: "PDF Resize Pages | ReelFlow Toolkit",
     ogTitle: 'PDF Resize Pages - Local Paper Size Conversion', ogDescription: 'Convert PDF pages to standard paper sizes or a custom canvas without uploading the document.',
     ldDescription: 'Resize PDF pages locally to A4, Letter, Legal, A5 or custom dimensions with proportional fit or stretch modes.',
+    metaDescription: "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally.",
+    primaryKeyword: "PDF Resize Pages",
+    relatedTerms: ["paper size","custom dimensions","fit and stretch"],
+    guideMetaTitle: "PDF Resize Pages - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally.",
+    guidePrimaryKeyword: "PDF Resize Pages",
+    guideRelatedTerms: ["paper size","custom dimensions","fit and stretch"],
     faq: [
       ['What is the difference between fit and stretch?', 'Fit preserves the original proportions and leaves margin space; stretch changes the content independently in width and height.'],
       ['Are custom dimensions in points?', 'Yes. Use 595 by 842 for roughly A4 or 612 by 792 for US Letter.'],
@@ -321,9 +385,16 @@ const definitions = [
     desc: 'Trim PDF page edges by entering top, right, bottom and left margins in points.',
     h1: 'Crop PDF Pages', lede: 'Remove scanner borders, extra whitespace or unwanted edges from selected PDF pages locally.',
     title: 'Crop PDF Pages by Adjusting Page Margins', description: 'Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points.',
-    metaTitle: 'PDF Crop Pages - Trim Page Edges Locally | ReelFlow Toolkit',
+    metaTitle: "PDF Crop Pages | ReelFlow Toolkit",
     ogTitle: 'PDF Crop Pages - Local Edge Trimming', ogDescription: 'Trim scanner borders and extra whitespace from selected PDF pages without uploading the file.',
     ldDescription: 'Crop PDF pages locally by changing media and crop boxes with configurable edge margins.',
+    metaDescription: "Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points.",
+    primaryKeyword: "PDF Crop Pages",
+    relatedTerms: ["page margins","crop box","trim PDF page edges"],
+    guideMetaTitle: "PDF Crop Pages - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points.",
+    guidePrimaryKeyword: "PDF Crop Pages",
+    guideRelatedTerms: ["page margins","crop box","trim PDF page edges"],
     faq: [
       ['Does cropping delete the hidden content?', 'No. It changes the visible crop and media boxes; cropped-away objects can remain inside the file.'],
       ['What units are the margins?', 'Margins are in PDF points. One point equals 1/72 inch.'],
@@ -355,9 +426,16 @@ const definitions = [
     desc: 'Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels.',
     h1: 'Create a PDF Contact Sheet', lede: 'Turn a long PDF into compact thumbnail pages for review, handoff or visual indexing.',
     title: 'Create PDF Contact Sheets with Page Thumbnails', description: 'Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels.',
-    metaTitle: 'PDF Contact Sheet - Thumbnail Overview PDF | ReelFlow Toolkit',
+    metaTitle: "PDF Contact Sheet | ReelFlow Toolkit",
     ogTitle: 'PDF Contact Sheet - Local Thumbnail Builder', ogDescription: 'Arrange PDF page thumbnails into compact contact sheets with labels and layout controls.',
     ldDescription: 'Create PDF contact sheets from rendered page thumbnails locally with configurable columns and labels.',
+    metaDescription: "Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels.",
+    primaryKeyword: "PDF Contact Sheet",
+    relatedTerms: ["compact thumbnail","column count","page labels"],
+    guideMetaTitle: "PDF Contact Sheet - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels.",
+    guidePrimaryKeyword: "PDF Contact Sheet",
+    guideRelatedTerms: ["compact thumbnail","column count","page labels"],
     faq: [
       ['Are the thumbnails searchable?', 'No. Contact sheet pages are built from rendered images, so the original text is not selectable in the new PDF.'],
       ['Can I choose the number of columns?', 'Yes. Choose between 1 and 6 columns; rows are calculated to fit the page.'],
@@ -389,9 +467,16 @@ const definitions = [
     desc: 'Compare two PDFs visually, highlight changed pixels and produce a difference report.',
     h1: 'Compare PDFs Visually', lede: 'Find pages that look different between two PDF versions and download a visual difference report.',
     title: 'Compare Two PDFs with Visual Differences', description: 'Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload.',
-    metaTitle: 'PDF Compare - Visual PDF Difference Checker | ReelFlow Toolkit',
+    metaTitle: "PDF Compare / Visual Diff | ReelFlow Toolkit",
     ogTitle: 'PDF Compare - Local Visual Difference Report', ogDescription: 'Compare two PDF versions page by page and highlight visible changes in your browser.',
     ldDescription: 'Compare two PDFs visually using local page rendering, pixel differences and a downloadable report.',
+    metaDescription: "Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload.",
+    primaryKeyword: "PDF Compare / Visual Diff",
+    relatedTerms: ["visual diff","changed pixels","difference report"],
+    guideMetaTitle: "PDF Compare / Visual Diff - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload.",
+    guidePrimaryKeyword: "PDF Compare / Visual Diff",
+    guideRelatedTerms: ["visual diff","changed pixels","difference report"],
     faq: [
       ['Does this compare text meaning?', 'No. It compares rendered page pixels, so it finds visible changes rather than semantic wording differences.'],
       ['What if the PDFs have different page counts?', 'Missing or extra pages are reported as count differences.'],
@@ -423,9 +508,16 @@ const definitions = [
     desc: 'Draw or upload a signature image and place it on selected PDF pages locally.',
     h1: 'Add a Signature Image to PDF', lede: 'Draw a signature or upload a transparent PNG, then place it on a PDF without sending the document anywhere.',
     title: 'Add a Signature Image to a PDF Locally', description: 'Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls.',
-    metaTitle: 'PDF Add Signature Image - Local Signature Placement | ReelFlow Toolkit',
+    metaTitle: "PDF Add Signature Image | ReelFlow Toolkit",
     ogTitle: 'PDF Add Signature Image - Browser Placement', ogDescription: 'Draw or upload a signature image and place it on a PDF locally with no upload to a server.',
     ldDescription: 'Place a drawn or uploaded signature image on selected PDF pages locally with configurable size and position.',
+    metaDescription: "Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls.",
+    primaryKeyword: "PDF Add Signature Image",
+    relatedTerms: ["draw a signature","signature image","placement on each selected page"],
+    guideMetaTitle: "PDF Add Signature Image - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls.",
+    guidePrimaryKeyword: "PDF Add Signature Image",
+    guideRelatedTerms: ["draw a signature","signature image","placement on each selected page"],
     faq: [
       ['Is this a cryptographic digital signature?', 'No. It places a visible image overlay and does not create a certificate-based digital signature.'],
       ['Can I draw directly on the page?', 'No. Draw in the signature box, then choose a position such as bottom right.'],
@@ -457,9 +549,16 @@ const definitions = [
     desc: 'Convert PDF pages to grayscale or thresholded black-and-white images locally.',
     h1: 'Convert PDF to Grayscale or Black & White', lede: 'Create a monochrome PDF for economical printing, archival previews or a cleaner visual style.',
     title: 'Convert PDF to Grayscale or Black and White Locally', description: 'Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally.',
-    metaTitle: 'PDF Grayscale - Black and White PDF Converter | ReelFlow Toolkit',
+    metaTitle: "PDF Grayscale / Black & White | ReelFlow Toolkit",
     ogTitle: 'PDF Grayscale and Black-and-White Conversion', ogDescription: 'Convert PDF pages to grayscale or thresholded black-and-white locally without uploading the file.',
     ldDescription: 'Convert PDF pages to grayscale or thresholded black-and-white images locally and rebuild a PDF.',
+    metaDescription: "Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally.",
+    primaryKeyword: "PDF Grayscale / Black & White",
+    relatedTerms: ["grayscale","black-and-white","threshold"],
+    guideMetaTitle: "PDF Grayscale / Black & White - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally.",
+    guidePrimaryKeyword: "PDF Grayscale / Black & White",
+    guideRelatedTerms: ["grayscale","black-and-white","threshold"],
     faq: [
       ['Does this preserve selectable text?', 'No. Pages are rebuilt from images, so text, links, forms and vectors become part of the rendered picture.'],
       ['What does the threshold do?', 'It sets the brightness cutoff between black and white when Black & White mode is selected.'],
@@ -491,9 +590,16 @@ const definitions = [
     desc: 'Add centred running headers, footers and optional page numbers to selected PDF pages.',
     h1: 'Add Headers and Footers to PDF', lede: 'Place a document title, confidentiality note or page sequence in the margins of a PDF.',
     title: 'Add a Header and Footer to a PDF Locally', description: 'Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls.',
-    metaTitle: 'PDF Header and Footer - Add Running Text | ReelFlow Toolkit',
+    metaTitle: "PDF Header & Footer | ReelFlow Toolkit",
     ogTitle: 'PDF Header and Footer - Local Running Text', ogDescription: 'Add document titles, confidentiality notes and page sequences to PDF margins locally.',
     ldDescription: 'Add custom headers, footers and optional page numbers to PDF pages locally with configurable placement.',
+    metaDescription: "Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls.",
+    primaryKeyword: "PDF Header & Footer",
+    relatedTerms: ["running headers","footer text","page numbers"],
+    guideMetaTitle: "PDF Header & Footer - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls.",
+    guidePrimaryKeyword: "PDF Header & Footer",
+    guideRelatedTerms: ["running headers","footer text","page numbers"],
     faq: [
       ['Can I add only a header or only a footer?', 'Yes. Leave either text field empty to skip it. Page numbers can also be switched off.'],
       ['Can I use a custom page-number format?', 'Yes. Page X, X and Page X of N are available. Selected pages are numbered from 1 in document order.'],
@@ -525,9 +631,16 @@ const definitions = [
     desc: 'Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas.',
     h1: 'Add a PDF Background', lede: 'Expand pages with a coloured border or keep the visible page size and fit the original content inside a coloured margin.',
     title: 'Add a Colour Background or Border to a PDF', description: 'Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode.',
-    metaTitle: 'PDF Background - Add Colour Behind PDF Pages | ReelFlow Toolkit',
+    metaTitle: "PDF Background | ReelFlow Toolkit",
     ogTitle: 'PDF Background - Local Colour Layer', ogDescription: 'Add a coloured border or fitted margin around PDF pages without uploading the document.',
     ldDescription: 'Add solid colour margins to selected PDF pages locally with expand or fit sizing.',
+    metaDescription: "Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode.",
+    primaryKeyword: "PDF Background",
+    relatedTerms: ["coloured margin","background settings","coloured canvas"],
+    guideMetaTitle: "PDF Background - ReelFlow Toolkit",
+    guideMetaDescription: "Guide: Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode.",
+    guidePrimaryKeyword: "PDF Background",
+    guideRelatedTerms: ["coloured margin","background settings","coloured canvas"],
     faq: [
       ['Does a background cover the original content?', 'No. The colour is painted first, then the original visible page is placed inside the coloured margin.'],
       ['What is the difference between Expand and Fit?', 'Expand makes the page larger and adds a border. Fit keeps the visible page size and scales the original content inside a coloured margin.'],
@@ -571,7 +684,14 @@ function writeGeneratedFile(filePath, content) {
   return writeIfChanged(filePath, content);
 }
 
-function guideMarkdown(tool) {
+function readPostFrontmatter(filePath) {
+  if (!fs.existsSync(filePath)) return null;
+  const source = fs.readFileSync(filePath, 'utf8');
+  const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  return match ? loadYaml(match[1], { schema: JSON_SCHEMA }) : null;
+}
+
+function guideMarkdown(tool, existing = null) {
   const config = pdfConfig[tool.slug];
   const intro = `${tool.lede} This guide explains the controls, a practical workflow and the limits that matter before you share the result. The [${tool.name} tool](/${tool.slug}/) opens the document in your browser, performs the work locally and returns a download or copyable report. There is no document upload, remote conversion queue or account. Keep the original file until you have checked the output in a PDF reader and, where relevant, in print preview.`;
   const sections = [...tool.guide.sections, [
@@ -591,14 +711,23 @@ function guideMarkdown(tool) {
     }
     return `## ${heading}\n\n${text}${figure}`;
   }).join('\n\n');
+  const categories = existing?.categories?.length ? existing.categories : ['PDF', 'Workflow'];
+  const relatedTerms = existing?.relatedTerms || tool.guideRelatedTerms;
+  if (!Array.isArray(relatedTerms) || relatedTerms.length < 2 || relatedTerms.length > 4) {
+    throw new Error('PDF guide ' + tool.slug + ' must define 2-4 relatedTerms');
+  }
   const frontmatter = [
     '---',
-    `title: ${JSON.stringify(tool.title)}`,
-    `description: ${JSON.stringify(tool.guideDescription || tool.description)}`,
-    'date: 2026-11-28',
+    `title: ${JSON.stringify(existing?.title || tool.title)}`,
+    `description: ${JSON.stringify(existing?.description || tool.guideDescription || tool.description)}`,
+    `metaTitle: ${JSON.stringify(existing?.metaTitle || tool.guideMetaTitle)}`,
+    `metaDescription: ${JSON.stringify(existing?.metaDescription || tool.guideMetaDescription)}`,
+    `primaryKeyword: ${JSON.stringify(existing?.primaryKeyword || tool.guidePrimaryKeyword)}`,
+    'relatedTerms:',
+    ...relatedTerms.map((term) => `  - ${JSON.stringify(term)}`),
+    `date: ${existing?.date || '2026-11-28'}`,
     'categories:',
-    '  - PDF',
-    '  - Workflow',
+    ...categories.map((category) => `  - ${JSON.stringify(category)}`),
     `cover: assets/img/blog/${tool.slug}/hero.svg`,
     `coverAlt: ${JSON.stringify(tool.name + ' guide cover with a local PDF workflow illustration')}`,
     `coverCaption: ${JSON.stringify('A practical browser workflow for ' + tool.name.toLowerCase() + ', with examples and limits.')}`,
@@ -619,11 +748,26 @@ function cmsBlock(tool) {
     `    path: src/_data/toolpages/${tool.slug}.json`,
     '    fields:',
     '      - name: metaTitle',
-    '        label: Browser title',
+    '        label: SEO title (maximum 60 characters)',
     '        type: string',
+    '        required: true',
+    '        options:',
+    '          maxlength: 60',
     '      - name: description',
-    '        label: Meta description',
+    '        label: SEO description (40-160 characters)',
     '        type: text',
+    '        required: true',
+    '        options:',
+    '          maxlength: 160',
+    '      - name: primaryKeyword',
+    '        label: Primary keyword',
+    '        type: string',
+    '        required: true',
+    '      - name: relatedTerms',
+    '        label: Related terms (2-4)',
+    '        type: string',
+    '        list: true',
+    '        required: true',
     '      - name: ogTitle',
     '        label: Social share title',
     '        type: string',
@@ -690,18 +834,29 @@ function cmsBlock(tool) {
 
 let generatedFiles = 0;
 for (const tool of definitions) {
+  const registryIndex = toolsData.tools.findIndex((item) => item.slug === tool.slug);
+  const existingTool = registryIndex === -1 ? null : toolsData.tools[registryIndex];
+  const pagePath = path.join(root, 'src/_data/toolpages', tool.slug + '.json');
+  const postPath = path.join(root, 'src/blog/posts', tool.slug + '.md');
+  const existingPage = fs.existsSync(pagePath) ? JSON.parse(fs.readFileSync(pagePath, 'utf8')) : null;
+  const existingPost = readPostFrontmatter(postPath);
+  const relatedTerms = existingTool?.relatedTerms || existingPage?.relatedTerms || tool.relatedTerms;
+  if (!Array.isArray(relatedTerms) || relatedTerms.length < 2 || relatedTerms.length > 4) {
+    throw new Error('PDF tool ' + tool.slug + ' must define 2-4 relatedTerms');
+  }
   const record = {
     slug: tool.slug,
     url: '/' + tool.slug + '/',
     name: tool.name,
     footerName: tool.name,
     desc: tool.desc,
-    tags: ['PDF', 'No file upload', 'Browser-based'],
+    tags: existingTool?.tags || [...relatedTerms],
+    primaryKeyword: existingTool?.primaryKeyword || existingPage?.primaryKeyword || tool.primaryKeyword,
+    relatedTerms: [...relatedTerms],
     icon: tool.icon,
     tone: tool.tone,
-    category: 'Converters'
+    category: existingTool?.category || 'PDF'
   };
-  const registryIndex = toolsData.tools.findIndex((item) => item.slug === tool.slug);
   if (registryIndex === -1) toolsData.tools.push(record);
   else Object.assign(toolsData.tools[registryIndex], record);
 
@@ -709,11 +864,13 @@ for (const tool of definitions) {
   if (writeGeneratedFile(path.join(root, 'src', tool.slug + '.njk'), wrapper)) generatedFiles += 1;
 
   const page = {
-    metaTitle: tool.metaTitle,
-    description: tool.description,
-    ogTitle: tool.ogTitle,
-    ogDescription: tool.ogDescription,
-    ldDescription: tool.ldDescription,
+    metaTitle: existingPage?.metaTitle || tool.metaTitle,
+    description: existingPage?.description || tool.metaDescription || tool.description,
+    primaryKeyword: existingPage?.primaryKeyword || tool.primaryKeyword,
+    relatedTerms: existingPage?.relatedTerms || tool.relatedTerms,
+    ogTitle: existingPage?.ogTitle || tool.ogTitle,
+    ogDescription: existingPage?.ogDescription || tool.ogDescription,
+    ldDescription: existingPage?.ldDescription || tool.ldDescription,
     breadcrumb: tool.name,
     kicker: 'PDF tool',
     h1: tool.h1,
@@ -721,8 +878,8 @@ for (const tool of definitions) {
     faq: tool.faq.map(([q, a]) => ({ q, a })),
     related: tool.related.map(([slug, note], index) => ({ slug, letter: tool.name.charAt(index), tone: ['mint', 'rose', 'amber'][index], note }))
   };
-  if (writeGeneratedFile(path.join(root, 'src/_data/toolpages', tool.slug + '.json'), JSON.stringify(page, null, 2) + '\n')) generatedFiles += 1;
-  if (writeGeneratedFile(path.join(root, 'src/blog/posts', tool.slug + '.md'), guideMarkdown(tool))) generatedFiles += 1;
+  if (writeGeneratedFile(pagePath, JSON.stringify(page, null, 2) + '\n')) generatedFiles += 1;
+  if (writeGeneratedFile(postPath, guideMarkdown(tool, existingPost))) generatedFiles += 1;
 
   Object.assign(utilities[tool.slug] || (utilities[tool.slug] = {}), {
     engine: 'pdfsuite',

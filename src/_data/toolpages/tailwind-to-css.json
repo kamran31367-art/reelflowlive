@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind to CSS Converter - ReelFlow Toolkit",
+  "metaTitle": "Tailwind to CSS Converter | ReelFlow Toolkit",
   "description": "Turn a list of Tailwind utility classes into readable CSS declarations.",
   "ogTitle": "Tailwind to CSS Converter",
   "ogDescription": "Turn a list of Tailwind utility classes into readable CSS declarations.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind to CSS Converter",
+  "relatedTerms": [
+    "utility classes",
+    "CSS declarations",
+    "Tailwind CSS"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Morse Code Translator - ReelFlow Toolkit",
+  "metaTitle": "Morse Code Translator | ReelFlow Toolkit",
   "description": "Translate text to Morse code or Morse code back to text.",
   "ogTitle": "Morse Code Translator",
   "ogDescription": "Translate text to Morse code or Morse code back to text.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Morse Code Translator",
+  "relatedTerms": [
+    "text to Morse",
+    "Morse to text",
+    "translation"
   ]
 }

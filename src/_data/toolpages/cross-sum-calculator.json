@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Cross Sum Calculator - ReelFlow Toolkit",
+  "metaTitle": "Cross Sum Calculator | ReelFlow Toolkit",
   "description": "Calculate the digit sum and digital root of any whole number.",
   "ogTitle": "Cross Sum Calculator",
   "ogDescription": "Calculate the digit sum and digital root of any whole number.",
   "ldDescription": "Calculate the digit sum and digital root of any whole number.",
   "breadcrumb": "Cross Sum Calculator",
-  "kicker": "Misc tool",
+  "kicker": "Math tool",
   "h1": "Cross Sum Calculator",
   "lede": "Calculate the digit sum and digital root of any whole number.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Cross Sum Calculator",
+  "relatedTerms": [
+    "digit sum",
+    "digital root",
+    "whole number"
   ]
 }

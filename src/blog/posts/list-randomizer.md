@@ -1,10 +1,17 @@
 ---
 title: "List Randomizer: Pick or Shuffle Without Losing Track of the Rules"
+metaTitle: "List Randomizer - ReelFlow Toolkit"
+metaDescription: "Use the List Randomizer to pick items or shuffle every line, with clear guidance on counts, duplicate prevention, blank lines and browser-only processing."
+primaryKeyword: "List Randomizer"
+relatedTerms:
+  - "shuffle a list"
+  - "random selection"
+  - "Repeated lines"
 description: "Use the List Randomizer to pick items or shuffle every line, with clear guidance on counts, duplicate prevention, blank lines and browser-only processing."
 date: 2026-11-27
 categories:
-  - Text
-  - Workflow
+  - "Text"
+  - "Workflow"
 cover: assets/img/blog/list-randomizer/hero.svg
 coverAlt: "A list of fruit names being rearranged into a short random selection and a full shuffled order"
 coverCaption: "Picking a few entries and shuffling the whole list are different operations."

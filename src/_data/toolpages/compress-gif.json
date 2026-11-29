@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Compress GIF - ReelFlow Toolkit",
+  "metaTitle": "Compress GIF | ReelFlow Toolkit",
   "description": "Reduce GIF file size by scaling frames, lowering frame rate and optimising the palette.",
   "ogTitle": "Compress GIF",
   "ogDescription": "Reduce GIF file size by scaling frames, lowering frame rate and optimising the palette.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Compress GIF",
+  "relatedTerms": [
+    "GIF file size",
+    "frame rate",
+    "colour palette"
   ]
 }

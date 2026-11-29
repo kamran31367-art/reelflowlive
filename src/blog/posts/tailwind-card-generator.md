@@ -1,9 +1,16 @@
 ---
 title: "Tailwind card generator: from content to exportable markup"
+metaTitle: "Tailwind Card Generator - ReelFlow Toolkit"
+metaDescription: "Create a card preview with editable title, text, colours, padding, radius and shadow, then export Tailwind classes, HTML markup, CSS or a full HTML file."
+primaryKeyword: "Tailwind Card Generator"
+relatedTerms:
+  - "card component"
+  - "Tailwind markup"
+  - "CSS blocks"
 description: "Create a card preview with editable title, text, colours, padding, radius and shadow, then export Tailwind classes, HTML markup, CSS or a full HTML file."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-card-generator/hero.svg
 coverAlt: "A content card showing separate controls for title, body text, padding, corner radius and shadow"
 coverCaption: "A card export is easier to reuse when its content, styling and heading semantics are reviewed separately."

@@ -1,9 +1,16 @@
 ---
 title: "Tailwind grid generator: exact columns, rows and gaps"
+metaTitle: "Tailwind CSS Grid Generator - ReelFlow Toolkit"
+metaDescription: "Build a fixed grid, set independent row and column gaps, choose a Tailwind breakpoint prefix and export matching CSS with a worked example."
+primaryKeyword: "Tailwind CSS Grid Generator"
+relatedTerms:
+  - "CSS Grid"
+  - "exact columns"
+  - "responsive CSS grid"
 description: "Build a fixed grid, set independent row and column gaps, choose a Tailwind breakpoint prefix and export matching CSS with a worked example."
 date: 2026-11-27
 categories:
-  - Tailwind
+  - "Tailwind"
 cover: assets/img/blog/tailwind-grid-generator/hero.svg
 coverAlt: "An eight-cell dashboard grid with labelled columns, rows and separate horizontal and vertical gaps"
 coverCaption: "A useful grid definition makes both the track count and the spacing explicit."

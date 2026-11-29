@@ -9,12 +9,19 @@
       "footerName": "Thumbnail Downloader",
       "desc": "Preview and save publicly available YouTube thumbnail images in supported sizes, up to 1280x720.",
       "tags": [
-        "YouTube",
-        "Images",
-        "No upload"
+        "thumbnail sizes",
+        "1280 × 720",
+        "video link"
       ],
       "icon": "download",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "YouTube",
+      "primaryKeyword": "YouTube Thumbnail Downloader",
+      "relatedTerms": [
+        "thumbnail sizes",
+        "1280 × 720",
+        "video link"
+      ]
     },
     {
       "slug": "image-resizer",
@@ -23,12 +30,19 @@
       "footerName": "Image Resizer",
       "desc": "Resize photos for YouTube, Shorts, Reels, Instagram and X with the exact dimensions.",
       "tags": [
-        "Canvas",
-        "Presets",
-        "Batch"
+        "Preset",
+        "crop to fill",
+        "exact pixels"
       ],
       "icon": "resize",
-      "tone": ""
+      "tone": "",
+      "category": "Images",
+      "primaryKeyword": "Image Resizer",
+      "relatedTerms": [
+        "Preset",
+        "crop to fill",
+        "exact pixels"
+      ]
     },
     {
       "slug": "image-compressor",
@@ -38,11 +52,18 @@
       "desc": "Shrink JPG and PNG files or convert them to WebP, right inside your browser.",
       "tags": [
         "WebP",
-        "Batch",
-        "On-device"
+        "quality slider",
+        "before and after size"
       ],
       "icon": "compress",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "Images",
+      "primaryKeyword": "Image Compressor",
+      "relatedTerms": [
+        "WebP",
+        "quality slider",
+        "before and after size"
+      ]
     },
     {
       "slug": "srt-editor",
@@ -52,12 +73,19 @@
       "relatedName": "SRT Subtitle Editor",
       "desc": "Edit, shift timing and convert subtitles between SRT, VTT and plain text.",
       "tags": [
-        "SRT",
-        "VTT",
-        "Timing shift"
+        "subtitle timing",
+        "SRT to VTT",
+        "shift timing"
       ],
       "icon": "subtitles",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "Subtitles",
+      "primaryKeyword": "SRT Subtitle Editor",
+      "relatedTerms": [
+        "subtitle timing",
+        "SRT to VTT",
+        "shift timing"
+      ]
     },
     {
       "slug": "youtube-chapters",
@@ -66,12 +94,19 @@
       "footerName": "Chapters Generator",
       "desc": "Build a valid chapter list with timestamps and check every YouTube rule before you paste.",
       "tags": [
-        "Chapters",
-        "Timestamps",
-        "Rules check"
+        "chapter list",
+        "first chapter starts at 0:00",
+        "YouTube checks"
       ],
       "icon": "chapters",
-      "tone": ""
+      "tone": "",
+      "category": "YouTube",
+      "primaryKeyword": "YouTube Chapters Generator",
+      "relatedTerms": [
+        "chapter list",
+        "first chapter starts at 0:00",
+        "YouTube checks"
+      ]
     },
     {
       "slug": "character-counter",
@@ -80,12 +115,19 @@
       "footerName": "Character Counter",
       "desc": "Count titles and captions against the limits of YouTube, TikTok, Instagram and X.",
       "tags": [
-        "Hashtags",
-        "Limits",
-        "Titles"
+        "character limits",
+        "hashtag list",
+        "live count"
       ],
       "icon": "counter",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "Text",
+      "primaryKeyword": "Character Counter",
+      "relatedTerms": [
+        "character limits",
+        "hashtag list",
+        "live count"
+      ]
     },
     {
       "slug": "favicon-generator",
@@ -94,12 +136,19 @@
       "footerName": "Favicon Generator",
       "desc": "Turn an image or a letter into every favicon size, including a ready favicon.ico.",
       "tags": [
-        "Icons",
-        "favicon.ico",
-        "Canvas"
+        "favicon sizes",
+        "HTML snippet",
+        "favicon.ico"
       ],
       "icon": "favicon",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "Design",
+      "primaryKeyword": "Favicon Generator",
+      "relatedTerms": [
+        "favicon sizes",
+        "HTML snippet",
+        "favicon.ico"
+      ]
     },
     {
       "slug": "image-converter",
@@ -108,12 +157,19 @@
       "footerName": "Image Converter",
       "desc": "Convert PNG, JPG and WebP images to another format in one batch, on your device.",
       "tags": [
-        "PNG",
-        "JPG",
-        "WebP"
+        "output format",
+        "transparent background",
+        "converts a batch"
       ],
       "icon": "swap",
-      "tone": ""
+      "tone": "",
+      "category": "Images",
+      "primaryKeyword": "Image Format Converter",
+      "relatedTerms": [
+        "output format",
+        "transparent background",
+        "converts a batch"
+      ]
     },
     {
       "slug": "image-to-base64",
@@ -122,12 +178,19 @@
       "footerName": "Image to Base64",
       "desc": "Turn an image into a Base64 data URI for CSS or HTML, or preview one you already have.",
       "tags": [
-        "Data URI",
-        "CSS",
-        "Developers"
+        "data URI",
+        "small icons",
+        "Base64 to image"
       ],
       "icon": "codefile",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "Developer",
+      "primaryKeyword": "Image to Base64",
+      "relatedTerms": [
+        "data URI",
+        "small icons",
+        "Base64 to image"
+      ]
     },
     {
       "slug": "qr-code-generator",
@@ -136,12 +199,19 @@
       "footerName": "QR Code Generator",
       "desc": "Create a QR code for any link or text and download it as PNG or SVG, fully offline.",
       "tags": [
-        "PNG",
-        "SVG",
-        "Offline"
+        "quiet zone",
+        "Wi-Fi details",
+        "PNG or SVG"
       ],
       "icon": "qr",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "Design",
+      "primaryKeyword": "QR Code Generator",
+      "relatedTerms": [
+        "quiet zone",
+        "Wi-Fi details",
+        "PNG or SVG"
+      ]
     },
     {
       "slug": "meme-generator",
@@ -150,12 +220,19 @@
       "footerName": "Meme Generator",
       "desc": "Add top and bottom text to any image and download the finished meme as a PNG.",
       "tags": [
-        "Caption",
-        "Top & bottom",
-        "Download"
+        "top and bottom text",
+        "Outline",
+        "Text size"
       ],
       "icon": "meme",
-      "tone": ""
+      "tone": "",
+      "category": "Social",
+      "primaryKeyword": "Meme Generator",
+      "relatedTerms": [
+        "top and bottom text",
+        "Outline",
+        "Text size"
+      ]
     },
     {
       "slug": "text-tools",
@@ -164,12 +241,19 @@
       "footerName": "Text Tools",
       "desc": "Change case, remove line breaks, drop duplicate lines, make a slug or generate placeholder text.",
       "tags": [
-        "Case",
-        "Clean-up",
-        "Slug"
+        "change case",
+        "duplicate lines",
+        "URL slugs"
       ],
       "icon": "text",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "Text",
+      "primaryKeyword": "Text Tools",
+      "relatedTerms": [
+        "change case",
+        "duplicate lines",
+        "URL slugs"
+      ]
     },
     {
       "slug": "utm-link-builder",
@@ -178,12 +262,19 @@
       "footerName": "UTM Builder",
       "desc": "Build a campaign URL with source, medium and campaign tags, then copy it in one click.",
       "tags": [
-        "Campaigns",
-        "Analytics",
-        "Links"
+        "utm_source",
+        "utm_medium",
+        "campaign tags"
       ],
       "icon": "link",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "Marketing",
+      "primaryKeyword": "UTM Link Builder",
+      "relatedTerms": [
+        "utm_source",
+        "utm_medium",
+        "campaign tags"
+      ]
     },
     {
       "slug": "youtube-timestamp-link",
@@ -192,12 +283,19 @@
       "footerName": "Timestamp Link",
       "desc": "Make a share link that opens a YouTube video at an exact time, with a readable timestamp.",
       "tags": [
-        "YouTube",
-        "Sharing",
-        "Timestamps"
+        "watch link",
+        "playlist ID",
+        "t= parameter"
       ],
       "icon": "clock",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "YouTube",
+      "primaryKeyword": "YouTube Timestamp Link",
+      "relatedTerms": [
+        "watch link",
+        "playlist ID",
+        "t= parameter"
+      ]
     },
     {
       "slug": "thumbnail-safe-zone",
@@ -206,12 +304,19 @@
       "footerName": "Safe-Zone Tester",
       "desc": "Overlay the crops and badges YouTube applies so text never disappears from your thumbnail.",
       "tags": [
-        "Thumbnails",
-        "Crop",
-        "Overlay"
+        "safe margin",
+        "phone crop lines",
+        "duration badge"
       ],
       "icon": "crop",
-      "tone": ""
+      "tone": "",
+      "category": "YouTube",
+      "primaryKeyword": "Thumbnail Safe-Zone Tester",
+      "relatedTerms": [
+        "safe margin",
+        "phone crop lines",
+        "duration badge"
+      ]
     },
     {
       "slug": "title-preview",
@@ -220,12 +325,19 @@
       "footerName": "Title Preview",
       "desc": "See how a title looks in YouTube search and how a caption truncates on Instagram before you publish.",
       "tags": [
-        "YouTube",
-        "Instagram",
-        "Preview"
+        "search card",
+        "YouTube title",
+        "Instagram caption"
       ],
       "icon": "preview",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "Social",
+      "primaryKeyword": "Title & Caption Preview",
+      "relatedTerms": [
+        "search card",
+        "YouTube title",
+        "Instagram caption"
+      ]
     },
     {
       "slug": "developer-tools",
@@ -234,12 +346,19 @@
       "footerName": "Developer Tools",
       "desc": "Format JSON, encode Base64, hash text with SHA-256 and generate a strong password offline.",
       "tags": [
-        "JSON",
+        "JSON format",
         "Base64",
-        "Hash"
+        "SHA-256 hash"
       ],
       "icon": "code",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "Developer",
+      "primaryKeyword": "Developer Tools",
+      "relatedTerms": [
+        "JSON format",
+        "Base64",
+        "SHA-256 hash"
+      ]
     },
     {
       "slug": "color-contrast-checker",
@@ -248,12 +367,19 @@
       "footerName": "Contrast Checker",
       "desc": "Check any two colours against WCAG AA and AAA contrast rules, with a live text preview.",
       "tags": [
-        "WCAG",
-        "Accessibility",
-        "Design"
+        "WCAG AA",
+        "contrast ratio",
+        "large text"
       ],
       "icon": "contrast",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "Accessibility",
+      "primaryKeyword": "Color Contrast Checker",
+      "relatedTerms": [
+        "WCAG AA",
+        "contrast ratio",
+        "large text"
+      ]
     },
     {
       "slug": "video-trimmer",
@@ -262,12 +388,19 @@
       "footerName": "Video Trimmer",
       "desc": "Cut the start and end of a video and download the trimmed clip, recorded on your device.",
       "tags": [
-        "Trim",
+        "start and end",
         "MP4",
-        "On-device"
+        "trimmed clip"
       ],
       "icon": "scissors",
-      "tone": ""
+      "tone": "",
+      "category": "Video",
+      "primaryKeyword": "Video Trimmer",
+      "relatedTerms": [
+        "start and end",
+        "MP4",
+        "trimmed clip"
+      ]
     },
     {
       "slug": "video-to-gif",
@@ -276,12 +409,19 @@
       "footerName": "Video to GIF",
       "desc": "Turn a few seconds of any video into a looping GIF with adjustable size, frames and speed.",
       "tags": [
-        "GIF",
-        "Loop",
-        "Canvas"
+        "frame rate",
+        "loop speed",
+        "GIF width"
       ],
       "icon": "film",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "Video",
+      "primaryKeyword": "Video to GIF",
+      "relatedTerms": [
+        "frame rate",
+        "loop speed",
+        "GIF width"
+      ]
     },
     {
       "slug": "video-frame-grabber",
@@ -290,12 +430,19 @@
       "footerName": "Frame Grabber",
       "desc": "Save any frame of a video as a full-size PNG at the exact second you choose.",
       "tags": [
-        "PNG",
-        "Frames",
-        "Video"
+        "native resolution",
+        "exact second",
+        "PNG only"
       ],
       "icon": "camera",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "Video",
+      "primaryKeyword": "Video Frame Grabber",
+      "relatedTerms": [
+        "native resolution",
+        "exact second",
+        "PNG only"
+      ]
     },
     {
       "slug": "audio-extractor",
@@ -304,12 +451,19 @@
       "footerName": "Audio Extractor",
       "desc": "Pull the audio out of a video or trim an audio file, then save it as WAV or MP3.",
       "tags": [
-        "WAV",
-        "MP3",
-        "WebAudio"
+        "Download WAV",
+        "MP3 export",
+        "Start and end"
       ],
       "icon": "wave",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "Audio",
+      "primaryKeyword": "Audio Extractor & Trimmer",
+      "relatedTerms": [
+        "Download WAV",
+        "MP3 export",
+        "Start and end"
+      ]
     },
     {
       "slug": "audio-speed-pitch",
@@ -318,12 +472,19 @@
       "footerName": "Speed & Pitch",
       "desc": "Change the speed or pitch of an audio file and export it, and save a waveform image.",
       "tags": [
-        "Speed",
-        "Pitch",
-        "Waveform"
+        "waveform PNG",
+        "pitch shift",
+        "waveform image"
       ],
       "icon": "gauge",
-      "tone": ""
+      "tone": "",
+      "category": "Audio",
+      "primaryKeyword": "Audio Speed & Pitch",
+      "relatedTerms": [
+        "waveform PNG",
+        "pitch shift",
+        "waveform image"
+      ]
     },
     {
       "slug": "pdf-tools",
@@ -332,12 +493,19 @@
       "footerName": "PDF Tools",
       "desc": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF.",
       "tags": [
-        "Merge",
-        "Split",
-        "PDF"
+        "page ranges",
+        "90 degrees",
+        "Images to PDF"
       ],
       "icon": "pdf",
-      "tone": "mint"
+      "tone": "mint",
+      "category": "PDF",
+      "primaryKeyword": "PDF Merge & Split",
+      "relatedTerms": [
+        "page ranges",
+        "90 degrees",
+        "Images to PDF"
+      ]
     },
     {
       "slug": "pdf-to-images",
@@ -346,12 +514,19 @@
       "footerName": "PDF to Images",
       "desc": "Render PDF pages as PNG images or copy the extracted text, page by page.",
       "tags": [
-        "PNG",
-        "Text",
-        "PDF"
+        "Download PNG",
+        "render pages",
+        "copy text"
       ],
       "icon": "pages",
-      "tone": "amber"
+      "tone": "amber",
+      "category": "PDF",
+      "primaryKeyword": "PDF to Images & Text",
+      "relatedTerms": [
+        "Download PNG",
+        "render pages",
+        "copy text"
+      ]
     },
     {
       "slug": "background-remover",
@@ -360,12 +535,19 @@
       "footerName": "Background Remover",
       "desc": "Remove the background from photos of people and download a transparent PNG.",
       "tags": [
-        "PNG",
-        "People",
-        "On-device"
+        "transparent PNG",
+        "fine edges",
+        "cut strength"
       ],
       "icon": "eraser",
-      "tone": "rose"
+      "tone": "rose",
+      "category": "Images",
+      "primaryKeyword": "Background Remover",
+      "relatedTerms": [
+        "transparent PNG",
+        "fine edges",
+        "cut strength"
+      ]
     },
     {
       "slug": "tailwind-gradient-generator",
@@ -374,13 +556,19 @@
       "footerName": "Tailwind and CSS Gradient Generator",
       "desc": "Build linear, radial and conic gradients with ready-to-copy Tailwind classes and CSS.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "Tailwind classes",
+        "linear gradient",
+        "conic gradients"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind and CSS Gradient Generator",
+      "relatedTerms": [
+        "Tailwind classes",
+        "linear gradient",
+        "conic gradients"
+      ]
     },
     {
       "slug": "tailwind-shadow-generator",
@@ -389,13 +577,19 @@
       "footerName": "Tailwind CSS Shadow Generator",
       "desc": "Create layered CSS shadows and copy the matching Tailwind arbitrary-value classes.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "CSS shadows",
+        "Tailwind CSS",
+        "layered CSS shadows"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind CSS Shadow Generator",
+      "relatedTerms": [
+        "CSS shadows",
+        "Tailwind CSS",
+        "layered CSS shadows"
+      ]
     },
     {
       "slug": "tailwind-grid-generator",
@@ -404,13 +598,19 @@
       "footerName": "Tailwind CSS Grid Generator",
       "desc": "Design a responsive CSS grid and export Tailwind grid utilities with exact columns, rows and gaps.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "CSS Grid",
+        "exact columns",
+        "responsive CSS grid"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind CSS Grid Generator",
+      "relatedTerms": [
+        "CSS Grid",
+        "exact columns",
+        "responsive CSS grid"
+      ]
     },
     {
       "slug": "tailwind-button-generator",
@@ -419,13 +619,19 @@
       "footerName": "Tailwind CSS Button Generator",
       "desc": "Style a production-ready button with live preview and copyable Tailwind or CSS.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "live preview",
+        "button style",
+        "Tailwind CSS"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind CSS Button Generator",
+      "relatedTerms": [
+        "live preview",
+        "button style",
+        "Tailwind CSS"
+      ]
     },
     {
       "slug": "css-to-tailwind",
@@ -434,13 +640,19 @@
       "footerName": "CSS to Tailwind Converter",
       "desc": "Convert common CSS declarations into practical Tailwind utility classes.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "CSS declarations",
+        "utility classes",
+        "Tailwind classes"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "CSS to Tailwind Converter",
+      "relatedTerms": [
+        "CSS declarations",
+        "utility classes",
+        "Tailwind classes"
+      ]
     },
     {
       "slug": "tailwind-to-css",
@@ -449,13 +661,19 @@
       "footerName": "Tailwind to CSS Converter",
       "desc": "Turn a list of Tailwind utility classes into readable CSS declarations.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "utility classes",
+        "CSS declarations",
+        "Tailwind CSS"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind to CSS Converter",
+      "relatedTerms": [
+        "utility classes",
+        "CSS declarations",
+        "Tailwind CSS"
+      ]
     },
     {
       "slug": "tailwind-flexbox-generator",
@@ -464,13 +682,19 @@
       "footerName": "Tailwind Flexbox Generator",
       "desc": "Build flex layouts visually and copy exact Tailwind classes for direction, alignment and wrapping.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "flex direction",
+        "align items",
+        "flex wrap"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind Flexbox Generator",
+      "relatedTerms": [
+        "flex direction",
+        "align items",
+        "flex wrap"
+      ]
     },
     {
       "slug": "tailwind-card-generator",
@@ -479,13 +703,19 @@
       "footerName": "Tailwind Card Generator",
       "desc": "Create a polished card with a live preview and exportable Tailwind markup and CSS.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "card component",
+        "Tailwind markup",
+        "card preview"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind Card Generator",
+      "relatedTerms": [
+        "card component",
+        "Tailwind markup",
+        "card preview"
+      ]
     },
     {
       "slug": "tailwind-colors",
@@ -494,13 +724,19 @@
       "footerName": "Tailwind Colors",
       "desc": "Generate harmonious colour shades from one base colour and copy any shade as HEX, RGB or HSL.",
       "tags": [
-        "Tailwind",
-        "No file upload",
-        "Browser-based"
+        "colour shades",
+        "base colour",
+        "HEX RGB HSL"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Tailwind"
+      "category": "Tailwind",
+      "primaryKeyword": "Tailwind Colors",
+      "relatedTerms": [
+        "colour shades",
+        "base colour",
+        "HEX RGB HSL"
+      ]
     },
     {
       "slug": "timestamp-converter",
@@ -509,13 +745,19 @@
       "footerName": "Timestamp Converter",
       "desc": "Convert Unix timestamps to readable dates and dates back to Unix seconds or milliseconds.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "Unix timestamps",
+        "milliseconds",
+        "readable dates"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Timestamp Converter",
+      "relatedTerms": [
+        "Unix timestamps",
+        "milliseconds",
+        "readable dates"
+      ]
     },
     {
       "slug": "sql-formatter",
@@ -524,13 +766,19 @@
       "footerName": "SQL Online Formatter",
       "desc": "Format SQL queries with consistent indentation and several database dialects.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "SQL queries",
+        "database dialects",
+        "indentation"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "SQL Online Formatter",
+      "relatedTerms": [
+        "SQL queries",
+        "database dialects",
+        "indentation"
+      ]
     },
     {
       "slug": "yaml-json-converter",
@@ -539,13 +787,19 @@
       "footerName": "YAML/JSON Converter",
       "desc": "Convert YAML to JSON or JSON to YAML locally, with clear validation errors.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "YAML",
+        "JSON",
+        "validation errors"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "YAML/JSON Converter",
+      "relatedTerms": [
+        "YAML",
+        "JSON",
+        "validation errors"
+      ]
     },
     {
       "slug": "diff-compare",
@@ -554,13 +808,19 @@
       "footerName": "Diff Compare Tool",
       "desc": "Compare two blocks of text with line-by-line additions, removals and unchanged lines.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "line diff",
+        "additions",
+        "removals"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Diff Compare Tool",
+      "relatedTerms": [
+        "line diff",
+        "additions",
+        "removals"
+      ]
     },
     {
       "slug": "xml-beautifier",
@@ -569,13 +829,19 @@
       "footerName": "XML Beautifier and Minifier",
       "desc": "Pretty-print XML for reading or minify it for transport without losing content.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "pretty-print XML",
+        "minify XML",
+        "XML beautifier"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "XML Beautifier and Minifier",
+      "relatedTerms": [
+        "pretty-print XML",
+        "minify XML",
+        "XML beautifier"
+      ]
     },
     {
       "slug": "keyboard-shortcut-image",
@@ -584,13 +850,19 @@
       "footerName": "Keyboard Shortcut Image Generator",
       "desc": "Turn a keyboard shortcut into a clean, shareable image for tutorials and documentation.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "keyboard shortcuts",
+        "tutorials and documentation",
+        "key style"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Keyboard Shortcut Image Generator",
+      "relatedTerms": [
+        "keyboard shortcuts",
+        "tutorials and documentation",
+        "key style"
+      ]
     },
     {
       "slug": "url-encoder-decoder",
@@ -599,13 +871,19 @@
       "footerName": "URL Encoder and Decoder",
       "desc": "Encode text for URLs or decode percent-encoded URL components safely.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "encode and decode",
+        "URL components",
+        "encode text"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "URL Encoder and Decoder",
+      "relatedTerms": [
+        "encode and decode",
+        "URL components",
+        "encode text"
+      ]
     },
     {
       "slug": "prompt-to-url",
@@ -614,13 +892,19 @@
       "footerName": "Prompt to URL Generator",
       "desc": "Package a reusable prompt into a shareable URL for popular AI assistants.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "shareable prompt",
+        "AI assistants",
+        "shareable URL"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Prompt to URL Generator",
+      "relatedTerms": [
+        "shareable prompt",
+        "AI assistants",
+        "shareable URL"
+      ]
     },
     {
       "slug": "svg-blob-generator",
@@ -629,13 +913,19 @@
       "footerName": "SVG Blob Generator",
       "desc": "Generate unique organic SVG blob shapes with adjustable complexity and contrast.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "organic SVG",
+        "blob shapes",
+        "complexity"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "SVG Blob Generator",
+      "relatedTerms": [
+        "organic SVG",
+        "blob shapes",
+        "complexity"
+      ]
     },
     {
       "slug": "json-csv-converter",
@@ -644,13 +934,19 @@
       "footerName": "JSON/CSV Converter",
       "desc": "Convert JSON arrays to CSV and CSV back to JSON with delimiter control.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "JSON arrays",
+        "delimiter control",
+        "CSV"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "JSON/CSV Converter",
+      "relatedTerms": [
+        "JSON arrays",
+        "delimiter control",
+        "CSV"
+      ]
     },
     {
       "slug": "css-minifier",
@@ -659,13 +955,19 @@
       "footerName": "CSS Minifier",
       "desc": "Remove comments and unnecessary whitespace from CSS while preserving values.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "Minify CSS",
+        "comments",
+        "whitespace"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "CSS Minifier",
+      "relatedTerms": [
+        "Minify CSS",
+        "comments",
+        "whitespace"
+      ]
     },
     {
       "slug": "keycode-info",
@@ -674,13 +976,19 @@
       "footerName": "Keycode JavaScript Info",
       "desc": "Inspect key, code, keyCode and modifier details for any keyboard key.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "keyCode",
+        "modifier details",
+        "key details"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Keycode JavaScript Info",
+      "relatedTerms": [
+        "keyCode",
+        "modifier details",
+        "key details"
+      ]
     },
     {
       "slug": "oklch-color-converter",
@@ -689,13 +997,19 @@
       "footerName": "OKLCH Color Picker and Converter",
       "desc": "Convert HEX, RGB, HSL and OKLCH colours with a live swatch and copyable values.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "OKLCH",
+        "colour conversions",
+        "live swatch"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "OKLCH Color Picker and Converter",
+      "relatedTerms": [
+        "OKLCH",
+        "colour conversions",
+        "live swatch"
+      ]
     },
     {
       "slug": "cron-explainer",
@@ -704,13 +1018,19 @@
       "footerName": "Cron Expression Explainer",
       "desc": "Explain cron expressions in plain English and show the next scheduled run times.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "cron expressions",
+        "next scheduled run",
+        "next run times"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Cron Expression Explainer",
+      "relatedTerms": [
+        "cron expressions",
+        "next scheduled run",
+        "next run times"
+      ]
     },
     {
       "slug": "html-to-jsx",
@@ -719,13 +1039,19 @@
       "footerName": "HTML to JSX Converter",
       "desc": "Convert common HTML attributes and inline styles into valid JSX.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "HTML attributes",
+        "inline styles",
+        "JSX"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "HTML to JSX Converter",
+      "relatedTerms": [
+        "HTML attributes",
+        "inline styles",
+        "JSX"
+      ]
     },
     {
       "slug": "css-unit-converter",
@@ -734,13 +1060,19 @@
       "footerName": "CSS Unit Converter",
       "desc": "Convert between px, rem, em, pt, pc, cm, mm and inches with a configurable root size.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "px",
+        "rem",
+        "root font size"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "CSS Unit Converter",
+      "relatedTerms": [
+        "px",
+        "rem",
+        "root font size"
+      ]
     },
     {
       "slug": "token-generator",
@@ -749,13 +1081,19 @@
       "footerName": "Token Generator",
       "desc": "Generate cryptographically secure random tokens with Web Crypto.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "random tokens",
+        "Web Crypto",
+        "cryptographically secure"
       ],
       "icon": "code",
       "tone": "",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Token Generator",
+      "relatedTerms": [
+        "random tokens",
+        "Web Crypto",
+        "cryptographically secure"
+      ]
     },
     {
       "slug": "encrypt-decrypt",
@@ -764,13 +1102,19 @@
       "footerName": "Encrypt and Decrypt Text",
       "desc": "Encrypt text with a password using AES-GCM and PBKDF2, entirely in your browser.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "AES-GCM",
+        "PBKDF2",
+        "encrypt text"
       ],
       "icon": "code",
       "tone": "mint",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Encrypt and Decrypt Text",
+      "relatedTerms": [
+        "AES-GCM",
+        "PBKDF2",
+        "encrypt text"
+      ]
     },
     {
       "slug": "phone-parser",
@@ -779,13 +1123,19 @@
       "footerName": "Phone Parser and Formatter",
       "desc": "Parse international phone numbers and format them in E.164, national and international styles.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "E.164",
+        "international numbers",
+        "default country"
       ],
       "icon": "code",
       "tone": "amber",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "Phone Parser and Formatter",
+      "relatedTerms": [
+        "E.164",
+        "international numbers",
+        "default country"
+      ]
     },
     {
       "slug": "mac-address-generator",
@@ -794,13 +1144,19 @@
       "footerName": "MAC Address Generator",
       "desc": "Generate valid locally administered MAC addresses for labs and testing.",
       "tags": [
-        "Developer",
-        "No file upload",
-        "Browser-based"
+        "locally administered",
+        "MAC addresses",
+        "labs and testing"
       ],
       "icon": "code",
       "tone": "rose",
-      "category": "Developer"
+      "category": "Developer",
+      "primaryKeyword": "MAC Address Generator",
+      "relatedTerms": [
+        "locally administered",
+        "MAC addresses",
+        "labs and testing"
+      ]
     },
     {
       "slug": "image-watermark",
@@ -809,13 +1165,19 @@
       "footerName": "Image Watermark",
       "desc": "Add a text watermark to an image with position, opacity and size controls.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "text watermark",
+        "opacity and size",
+        "watermark position"
       ],
       "icon": "crop",
       "tone": "",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image Watermark",
+      "relatedTerms": [
+        "text watermark",
+        "opacity and size",
+        "watermark position"
+      ]
     },
     {
       "slug": "laser-eyes-meme",
@@ -824,13 +1186,19 @@
       "footerName": "Laser Eyes Meme Generator",
       "desc": "Add adjustable glowing laser eyes to a photo and download the meme.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "laser eyes",
+        "laser colour and glow",
+        "eye positions"
       ],
       "icon": "crop",
       "tone": "mint",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Laser Eyes Meme Generator",
+      "relatedTerms": [
+        "laser eyes",
+        "laser colour and glow",
+        "eye positions"
+      ]
     },
     {
       "slug": "invert-image",
@@ -839,13 +1207,19 @@
       "footerName": "Invert Image Colors",
       "desc": "Invert every colour channel in an image and download the result as PNG.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "colour channels",
+        "PNG download",
+        "download the result as PNG"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Invert Image Colors",
+      "relatedTerms": [
+        "colour channels",
+        "PNG download",
+        "download the result as PNG"
+      ]
     },
     {
       "slug": "image-pixelator",
@@ -854,13 +1228,19 @@
       "footerName": "Image Pixelator",
       "desc": "Pixelate an image with a controllable block size and download the result.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "block size",
+        "Pixelate image",
+        "pixelate an image"
       ],
       "icon": "crop",
       "tone": "rose",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image Pixelator",
+      "relatedTerms": [
+        "block size",
+        "Pixelate image",
+        "pixelate an image"
+      ]
     },
     {
       "slug": "image-blur-pixelate",
@@ -869,13 +1249,19 @@
       "footerName": "Image Blur and Pixelate",
       "desc": "Apply a soft blur or pixelation effect to an image with adjustable strength.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "soft blur",
+        "pixelation",
+        "adjustable strength"
       ],
       "icon": "crop",
       "tone": "",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image Blur and Pixelate",
+      "relatedTerms": [
+        "soft blur",
+        "pixelation",
+        "adjustable strength"
+      ]
     },
     {
       "slug": "image-color-picker",
@@ -884,13 +1270,19 @@
       "footerName": "Image Color Picker",
       "desc": "Pick an exact colour from any point in an image and copy HEX, RGB and HSL values.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "HEX",
+        "RGB",
+        "HSL"
       ],
       "icon": "crop",
       "tone": "mint",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image Color Picker",
+      "relatedTerms": [
+        "HEX",
+        "RGB",
+        "HSL"
+      ]
     },
     {
       "slug": "random-color-generator",
@@ -899,13 +1291,19 @@
       "footerName": "Random Color Generator",
       "desc": "Generate random colours and copy them as HEX, RGB or HSL.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "random colours",
+        "HEX",
+        "RGB"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Random Color Generator",
+      "relatedTerms": [
+        "random colours",
+        "HEX",
+        "RGB"
+      ]
     },
     {
       "slug": "resize-gif",
@@ -914,13 +1312,19 @@
       "footerName": "Resize GIF",
       "desc": "Resize an animated GIF while preserving its animation and transparency.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "animated GIF",
+        "transparency",
+        "New width"
       ],
       "icon": "crop",
       "tone": "rose",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Resize GIF",
+      "relatedTerms": [
+        "animated GIF",
+        "transparency",
+        "New width"
+      ]
     },
     {
       "slug": "compress-gif",
@@ -929,13 +1333,19 @@
       "footerName": "Compress GIF",
       "desc": "Reduce GIF file size by scaling frames, lowering frame rate and optimising the palette.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "GIF file size",
+        "frame rate",
+        "colour palette"
       ],
       "icon": "crop",
       "tone": "",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Compress GIF",
+      "relatedTerms": [
+        "GIF file size",
+        "frame rate",
+        "colour palette"
+      ]
     },
     {
       "slug": "trim-transparent-pixels",
@@ -944,13 +1354,19 @@
       "footerName": "Trim Transparent Pixels",
       "desc": "Crop empty transparent edges from a PNG or WebP image.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "transparent edges",
+        "PNG",
+        "WebP"
       ],
       "icon": "crop",
       "tone": "mint",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Trim Transparent Pixels",
+      "relatedTerms": [
+        "transparent edges",
+        "PNG",
+        "WebP"
+      ]
     },
     {
       "slug": "image-border",
@@ -959,13 +1375,19 @@
       "footerName": "Add Borders to Image",
       "desc": "Frame an image with a solid, rounded, double or dashed border.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "border style",
+        "border size",
+        "border colour"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Add Borders to Image",
+      "relatedTerms": [
+        "border style",
+        "border size",
+        "border colour"
+      ]
     },
     {
       "slug": "image-splitter",
@@ -974,13 +1396,19 @@
       "footerName": "Image Splitter",
       "desc": "Split an image into a grid of tiles and download every tile in one ZIP.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "Columns and rows",
+        "download every tile",
+        "one ZIP"
       ],
       "icon": "crop",
       "tone": "rose",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image Splitter",
+      "relatedTerms": [
+        "Columns and rows",
+        "download every tile",
+        "one ZIP"
+      ]
     },
     {
       "slug": "merge-images",
@@ -989,13 +1417,19 @@
       "footerName": "Merge Images Online",
       "desc": "Combine multiple images horizontally, vertically or in a grid.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "horizontally",
+        "vertically",
+        "grid layout"
       ],
       "icon": "crop",
       "tone": "",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Merge Images Online",
+      "relatedTerms": [
+        "horizontally",
+        "vertically",
+        "grid layout"
+      ]
     },
     {
       "slug": "pixel-art-converter",
@@ -1004,13 +1438,19 @@
       "footerName": "Pixel Art Converter",
       "desc": "Convert a photo into pixel art with palette reduction and optional dithering.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "palette reduction",
+        "dithering",
+        "pixel art"
       ],
       "icon": "crop",
       "tone": "mint",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Pixel Art Converter",
+      "relatedTerms": [
+        "palette reduction",
+        "dithering",
+        "pixel art"
+      ]
     },
     {
       "slug": "paste-image-download",
@@ -1019,13 +1459,19 @@
       "footerName": "Paste Image to Download",
       "desc": "Paste an image from your clipboard or choose a file, then download it as PNG.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "clipboard image",
+        "choose a file",
+        "PNG"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Paste Image to Download",
+      "relatedTerms": [
+        "clipboard image",
+        "choose a file",
+        "PNG"
+      ]
     },
     {
       "slug": "image-to-ascii",
@@ -1034,13 +1480,19 @@
       "footerName": "Image to ASCII Converter",
       "desc": "Convert an image into text art using adjustable width and character sets.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "text art",
+        "character sets",
+        "output width"
       ],
       "icon": "crop",
       "tone": "rose",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image to ASCII Converter",
+      "relatedTerms": [
+        "text art",
+        "character sets",
+        "output width"
+      ]
     },
     {
       "slug": "image-exif-tool",
@@ -1049,13 +1501,19 @@
       "footerName": "Image EXIF Viewer and Metadata Remover",
       "desc": "Read EXIF metadata or remove it by re-encoding an image locally.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "EXIF metadata",
+        "View metadata",
+        "Remove metadata"
       ],
       "icon": "crop",
       "tone": "",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Image EXIF Viewer and Metadata Remover",
+      "relatedTerms": [
+        "EXIF metadata",
+        "View metadata",
+        "Remove metadata"
+      ]
     },
     {
       "slug": "flip-image",
@@ -1064,13 +1522,19 @@
       "footerName": "Flip Image Online",
       "desc": "Flip an image horizontally or vertically and download the result.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "horizontal flip",
+        "vertical flip",
+        "Both directions"
       ],
       "icon": "crop",
       "tone": "mint",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Flip Image Online",
+      "relatedTerms": [
+        "horizontal flip",
+        "vertical flip",
+        "Both directions"
+      ]
     },
     {
       "slug": "collage-maker",
@@ -1079,13 +1543,19 @@
       "footerName": "Online Collage Maker",
       "desc": "Arrange multiple photos into a clean grid collage with spacing and background controls.",
       "tags": [
-        "Image",
-        "No file upload",
-        "Browser-based"
+        "grid collage",
+        "spacing",
+        "background controls"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Image"
+      "category": "Images",
+      "primaryKeyword": "Online Collage Maker",
+      "relatedTerms": [
+        "grid collage",
+        "spacing",
+        "background controls"
+      ]
     },
     {
       "slug": "eml-viewer",
@@ -1094,13 +1564,19 @@
       "footerName": "EML File Viewer",
       "desc": "Open .eml email files locally and inspect headers, text, HTML and attachment names.",
       "tags": [
-        "Mail",
-        "No file upload",
-        "Browser-based"
+        "email headers",
+        "attachment names",
+        "HTML email"
       ],
       "icon": "link",
       "tone": "",
-      "category": "Mail"
+      "category": "Mail",
+      "primaryKeyword": "EML File Viewer",
+      "relatedTerms": [
+        "email headers",
+        "attachment names",
+        "HTML email"
+      ]
     },
     {
       "slug": "mailto-link-generator",
@@ -1109,13 +1585,19 @@
       "footerName": "Mailto Link Generator",
       "desc": "Build a mailto link with recipients, subject and a pre-filled message.",
       "tags": [
-        "Mail",
-        "No file upload",
-        "Browser-based"
+        "recipients",
+        "pre-filled message",
+        "mailto links"
       ],
       "icon": "link",
       "tone": "mint",
-      "category": "Mail"
+      "category": "Mail",
+      "primaryKeyword": "Mailto Link Generator",
+      "relatedTerms": [
+        "recipients",
+        "pre-filled message",
+        "mailto links"
+      ]
     },
     {
       "slug": "utf8-encoder-decoder",
@@ -1124,13 +1606,19 @@
       "footerName": "UTF-8 Encoder and Decoder",
       "desc": "Convert text to UTF-8 bytes or decode UTF-8 byte values back to text.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "UTF-8 bytes",
+        "byte values",
+        "Text to UTF-8 bytes"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "UTF-8 Encoder and Decoder",
+      "relatedTerms": [
+        "UTF-8 bytes",
+        "byte values",
+        "Text to UTF-8 bytes"
+      ]
     },
     {
       "slug": "utf8-byte-counter",
@@ -1139,13 +1627,19 @@
       "footerName": "UTF-8 Byte Counter",
       "desc": "Count Unicode characters, code points and exact UTF-8 byte length.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "code points",
+        "byte length",
+        "Unicode characters"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "UTF-8 Byte Counter",
+      "relatedTerms": [
+        "code points",
+        "byte length",
+        "Unicode characters"
+      ]
     },
     {
       "slug": "add-text-to-lines",
@@ -1154,13 +1648,19 @@
       "footerName": "Add Text to Each Line",
       "desc": "Add a prefix, suffix or line number to every line in a block of text.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "line prefix",
+        "line suffix",
+        "line numbers"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Add Text to Each Line",
+      "relatedTerms": [
+        "line prefix",
+        "line suffix",
+        "line numbers"
+      ]
     },
     {
       "slug": "filter-lines",
@@ -1169,13 +1669,19 @@
       "footerName": "Filter Lines Online",
       "desc": "Keep or remove lines using contains, starts-with, ends-with or regular-expression rules.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "regular expressions",
+        "contains",
+        "starts with"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Filter Lines Online",
+      "relatedTerms": [
+        "regular expressions",
+        "contains",
+        "starts with"
+      ]
     },
     {
       "slug": "repeat-text",
@@ -1184,13 +1690,19 @@
       "footerName": "Repeat Text Online",
       "desc": "Repeat a word, sentence or paragraph a set number of times with a custom separator.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "custom separator",
+        "repeat count",
+        "paragraph"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Repeat Text Online",
+      "relatedTerms": [
+        "custom separator",
+        "repeat count",
+        "paragraph"
+      ]
     },
     {
       "slug": "simple-text-editor",
@@ -1199,13 +1711,19 @@
       "footerName": "Simple Online Text Editor",
       "desc": "Write and clean text with live word, character, sentence and reading-time statistics.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "word statistics",
+        "reading time",
+        "live statistics"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Simple Online Text Editor",
+      "relatedTerms": [
+        "word statistics",
+        "reading time",
+        "live statistics"
+      ]
     },
     {
       "slug": "number-to-words",
@@ -1214,13 +1732,19 @@
       "footerName": "Number to Words Converter",
       "desc": "Convert whole numbers into English words, including large values and optional currency.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "English words",
+        "currency",
+        "whole numbers"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Number to Words Converter",
+      "relatedTerms": [
+        "English words",
+        "currency",
+        "whole numbers"
+      ]
     },
     {
       "slug": "markdown-editor",
@@ -1229,13 +1753,19 @@
       "footerName": "Markdown Editor",
       "desc": "Write Markdown with a live, sanitised HTML preview and export the rendered HTML.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "Markdown",
+        "live preview",
+        "rendered HTML"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Markdown Editor",
+      "relatedTerms": [
+        "Markdown",
+        "live preview",
+        "rendered HTML"
+      ]
     },
     {
       "slug": "random-letter-generator",
@@ -1244,13 +1774,19 @@
       "footerName": "Random Letter Generator",
       "desc": "Generate random letters with optional vowels and uppercase styling.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "random letters",
+        "vowels",
+        "uppercase"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Random Letter Generator",
+      "relatedTerms": [
+        "random letters",
+        "vowels",
+        "uppercase"
+      ]
     },
     {
       "slug": "random-emoji-generator",
@@ -1259,13 +1795,19 @@
       "footerName": "Random Emoji Generator",
       "desc": "Pick random emoji from faces, animals, food, nature, objects and symbols.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "random emoji",
+        "faces, animals, food",
+        "nature, objects, symbols"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Random Emoji Generator",
+      "relatedTerms": [
+        "random emoji",
+        "faces, animals, food",
+        "nature, objects, symbols"
+      ]
     },
     {
       "slug": "list-randomizer",
@@ -1274,13 +1816,19 @@
       "footerName": "List Randomizer",
       "desc": "Shuffle a list or pick random items with optional duplicate prevention.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "shuffle a list",
+        "Pick items",
+        "duplicate prevention"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "List Randomizer",
+      "relatedTerms": [
+        "shuffle a list",
+        "Pick items",
+        "duplicate prevention"
+      ]
     },
     {
       "slug": "random-group-generator",
@@ -1289,13 +1837,19 @@
       "footerName": "Random Group Generator",
       "desc": "Split a list of names into balanced random groups instantly.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "balanced random groups",
+        "Number of groups",
+        "balanced groups"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Random Group Generator",
+      "relatedTerms": [
+        "balanced random groups",
+        "Number of groups",
+        "balanced groups"
+      ]
     },
     {
       "slug": "zalgo-text-generator",
@@ -1304,13 +1858,19 @@
       "footerName": "Zalgo Text Generator",
       "desc": "Add chaotic combining marks to text with adjustable intensity.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "combining marks",
+        "intensity",
+        "Marks above"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Zalgo Text Generator",
+      "relatedTerms": [
+        "combining marks",
+        "intensity",
+        "Marks above"
+      ]
     },
     {
       "slug": "cursed-text-generator",
@@ -1319,13 +1879,19 @@
       "footerName": "Cursed Text Generator",
       "desc": "Create unsettling cursed text with dense combining characters.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "combining characters",
+        "intensity",
+        "Text intensity"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Cursed Text Generator",
+      "relatedTerms": [
+        "combining characters",
+        "intensity",
+        "Text intensity"
+      ]
     },
     {
       "slug": "glitch-text-generator",
@@ -1334,13 +1900,19 @@
       "footerName": "Glitch Text Generator",
       "desc": "Create glitch-style Unicode text by mixing look-alike characters.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "look-alike characters",
+        "Unicode text",
+        "glitch style"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Glitch Text Generator",
+      "relatedTerms": [
+        "look-alike characters",
+        "Unicode text",
+        "glitch style"
+      ]
     },
     {
       "slug": "duplicate-word-finder",
@@ -1349,13 +1921,19 @@
       "footerName": "Duplicate Word Finder",
       "desc": "Find repeated words in text, with counts and case-sensitive matching.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "repeated words",
+        "case-sensitive matching",
+        "word counts"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Duplicate Word Finder",
+      "relatedTerms": [
+        "repeated words",
+        "case-sensitive matching",
+        "word counts"
+      ]
     },
     {
       "slug": "morse-code-translator",
@@ -1364,13 +1942,19 @@
       "footerName": "Morse Code Translator",
       "desc": "Translate text to Morse code or Morse code back to text.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "text to Morse",
+        "Morse to text",
+        "translation"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Morse Code Translator",
+      "relatedTerms": [
+        "text to Morse",
+        "Morse to text",
+        "translation"
+      ]
     },
     {
       "slug": "morse-code-practice",
@@ -1379,13 +1963,19 @@
       "footerName": "Morse Code Practice",
       "desc": "Practise Morse code with random words, sound playback and a reveal button.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "random words",
+        "sound playback",
+        "reveal button"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Morse Code Practice",
+      "relatedTerms": [
+        "random words",
+        "sound playback",
+        "reveal button"
+      ]
     },
     {
       "slug": "acronym-generator",
@@ -1394,13 +1984,19 @@
       "footerName": "Acronym Generator and Expander",
       "desc": "Create an acronym from a phrase or brainstorm expansions for an acronym.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "acronym generator",
+        "Phrase to acronym",
+        "acronym expansions"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Acronym Generator and Expander",
+      "relatedTerms": [
+        "acronym generator",
+        "Phrase to acronym",
+        "acronym expansions"
+      ]
     },
     {
       "slug": "wingdings-translator",
@@ -1409,13 +2005,19 @@
       "footerName": "Dingbats Translator",
       "desc": "Convert text to decorative Unicode dingbats or map those symbols back to letters.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "decorative Unicode",
+        "dingbats",
+        "symbols back to letters"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Dingbats Translator",
+      "relatedTerms": [
+        "decorative Unicode",
+        "dingbats",
+        "symbols back to letters"
+      ]
     },
     {
       "slug": "invisible-character-generator",
@@ -1424,13 +2026,19 @@
       "footerName": "Invisible Character Generator",
       "desc": "Add zero-width or invisible Unicode characters to text for usernames and formatting.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "zero width space",
+        "invisible Unicode",
+        "usernames"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Invisible Character Generator",
+      "relatedTerms": [
+        "zero width space",
+        "invisible Unicode",
+        "usernames"
+      ]
     },
     {
       "slug": "small-text-generator",
@@ -1439,13 +2047,19 @@
       "footerName": "Small Text Generator",
       "desc": "Convert normal text into small superscript, subscript or full-width Unicode.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "superscript",
+        "subscript",
+        "full-width Unicode"
       ],
       "icon": "text",
       "tone": "mint",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Small Text Generator",
+      "relatedTerms": [
+        "superscript",
+        "subscript",
+        "full-width Unicode"
+      ]
     },
     {
       "slug": "cursive-text-generator",
@@ -1454,13 +2068,19 @@
       "footerName": "Cursive Text Generator",
       "desc": "Transform text into Unicode mathematical script for stylish captions and bios.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "Unicode script",
+        "captions and bios",
+        "mathematical script"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Cursive Text Generator",
+      "relatedTerms": [
+        "Unicode script",
+        "captions and bios",
+        "mathematical script"
+      ]
     },
     {
       "slug": "upside-down-text",
@@ -1469,13 +2089,19 @@
       "footerName": "Upside Down Text Generator",
       "desc": "Flip and rotate text into upside-down Unicode.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "upside-down text",
+        "Unicode",
+        "rotate text"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Upside Down Text Generator",
+      "relatedTerms": [
+        "upside-down text",
+        "Unicode",
+        "rotate text"
+      ]
     },
     {
       "slug": "strikethrough-text",
@@ -1484,13 +2110,19 @@
       "footerName": "Strikethrough Text Generator",
       "desc": "Add Unicode strikethrough styling to text for social posts and messages.",
       "tags": [
-        "Text",
-        "No file upload",
-        "Browser-based"
+        "strikethrough styling",
+        "social posts",
+        "Unicode"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Text"
+      "category": "Text",
+      "primaryKeyword": "Strikethrough Text Generator",
+      "relatedTerms": [
+        "strikethrough styling",
+        "social posts",
+        "Unicode"
+      ]
     },
     {
       "slug": "video-to-step-guide",
@@ -1499,13 +2131,19 @@
       "footerName": "Video to Step-by-Step Guide",
       "desc": "Extract frames at fixed intervals and build an editable step-by-step guide from a video.",
       "tags": [
-        "Video & Audio",
-        "No file upload",
-        "Browser-based"
+        "fixed intervals",
+        "step-by-step guide",
+        "Extract frames"
       ],
       "icon": "film",
       "tone": "",
-      "category": "Video & Audio"
+      "category": "Video & Audio",
+      "primaryKeyword": "Video to Step-by-Step Guide",
+      "relatedTerms": [
+        "fixed intervals",
+        "step-by-step guide",
+        "Extract frames"
+      ]
     },
     {
       "slug": "webcam-mirror",
@@ -1514,13 +2152,19 @@
       "footerName": "Webcam Mirror Online",
       "desc": "Mirror your webcam in the browser, flip the view and save a snapshot.",
       "tags": [
-        "Video & Audio",
-        "No file upload",
-        "Browser-based"
+        "mirrored webcam",
+        "camera access",
+        "snapshot"
       ],
       "icon": "film",
       "tone": "mint",
-      "category": "Video & Audio"
+      "category": "Video & Audio",
+      "primaryKeyword": "Webcam Mirror Online",
+      "relatedTerms": [
+        "mirrored webcam",
+        "camera access",
+        "snapshot"
+      ]
     },
     {
       "slug": "online-audio-recorder",
@@ -1529,13 +2173,19 @@
       "footerName": "Online Audio Recorder",
       "desc": "Record microphone audio, replay it and download the recording.",
       "tags": [
-        "Video & Audio",
-        "No file upload",
-        "Browser-based"
+        "microphone audio",
+        "replay recording",
+        "download recording"
       ],
       "icon": "film",
       "tone": "amber",
-      "category": "Video & Audio"
+      "category": "Video & Audio",
+      "primaryKeyword": "Online Audio Recorder",
+      "relatedTerms": [
+        "microphone audio",
+        "replay recording",
+        "download recording"
+      ]
     },
     {
       "slug": "roman-numeral-date",
@@ -1544,13 +2194,19 @@
       "footerName": "Roman Numeral Date Converter",
       "desc": "Convert a calendar date to Roman numerals or a Roman date back to calendar form.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "Roman numerals",
+        "calendar dates",
+        "Date to Roman numerals"
       ],
       "icon": "swap",
       "tone": "",
-      "category": "Converters"
+      "category": "Date & Time",
+      "primaryKeyword": "Roman Numeral Date Converter",
+      "relatedTerms": [
+        "Roman numerals",
+        "calendar dates",
+        "Date to Roman numerals"
+      ]
     },
     {
       "slug": "document-to-markdown",
@@ -1559,13 +2215,19 @@
       "footerName": "Document to Markdown Converter",
       "desc": "Convert DOCX, HTML or plain text documents into clean Markdown.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "DOCX",
+        "plain text",
+        "clean Markdown"
       ],
       "icon": "swap",
       "tone": "mint",
-      "category": "Converters"
+      "category": "Converters",
+      "primaryKeyword": "Document to Markdown Converter",
+      "relatedTerms": [
+        "DOCX",
+        "plain text",
+        "clean Markdown"
+      ]
     },
     {
       "slug": "pdf-to-markdown",
@@ -1574,13 +2236,19 @@
       "footerName": "PDF to Markdown Converter",
       "desc": "Extract text from a PDF and structure it into Markdown headings and paragraphs.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "PDF text",
+        "Markdown headings",
+        "paragraphs"
       ],
       "icon": "swap",
       "tone": "amber",
-      "category": "Converters"
+      "category": "PDF",
+      "primaryKeyword": "PDF to Markdown Converter",
+      "relatedTerms": [
+        "PDF text",
+        "Markdown headings",
+        "paragraphs"
+      ]
     },
     {
       "slug": "word-to-markdown",
@@ -1589,13 +2257,19 @@
       "footerName": "Word to Markdown Converter",
       "desc": "Convert Word DOCX files to Markdown while preserving headings, lists, links and tables.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "Word DOCX",
+        "Markdown tables",
+        "preserving headings"
       ],
       "icon": "swap",
       "tone": "rose",
-      "category": "Converters"
+      "category": "Converters",
+      "primaryKeyword": "Word to Markdown Converter",
+      "relatedTerms": [
+        "Word DOCX",
+        "Markdown tables",
+        "preserving headings"
+      ]
     },
     {
       "slug": "excel-to-markdown",
@@ -1604,13 +2278,19 @@
       "footerName": "Excel to Markdown Table Converter",
       "desc": "Convert the first sheet of an XLSX workbook into a Markdown table.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "XLSX workbook",
+        "Markdown table",
+        "first sheet"
       ],
       "icon": "swap",
       "tone": "",
-      "category": "Converters"
+      "category": "Converters",
+      "primaryKeyword": "Excel to Markdown Table Converter",
+      "relatedTerms": [
+        "XLSX workbook",
+        "Markdown table",
+        "first sheet"
+      ]
     },
     {
       "slug": "scanned-pdf",
@@ -1619,13 +2299,19 @@
       "footerName": "Make PDF Look Scanned Online",
       "desc": "Render PDF pages into image-only PDF pages with optional grayscale, rotation and noise.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "image-only PDF",
+        "grayscale",
+        "page rotation"
       ],
       "icon": "swap",
       "tone": "mint",
-      "category": "Converters"
+      "category": "PDF",
+      "primaryKeyword": "Make PDF Look Scanned Online",
+      "relatedTerms": [
+        "image-only PDF",
+        "grayscale",
+        "page rotation"
+      ]
     },
     {
       "slug": "number-to-roman",
@@ -1634,13 +2320,19 @@
       "footerName": "Number to Roman Numerals",
       "desc": "Convert whole numbers from 1 to 3,999,999 into Roman numerals.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "Roman numerals",
+        "whole numbers",
+        "Convert number"
       ],
       "icon": "swap",
       "tone": "amber",
-      "category": "Converters"
+      "category": "Date & Time",
+      "primaryKeyword": "Number to Roman Numerals",
+      "relatedTerms": [
+        "Roman numerals",
+        "whole numbers",
+        "Convert number"
+      ]
     },
     {
       "slug": "binary-translator",
@@ -1649,13 +2341,19 @@
       "footerName": "Binary Translator",
       "desc": "Translate text to binary or binary back to text using UTF-8.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "text to binary",
+        "binary to text",
+        "UTF-8"
       ],
       "icon": "swap",
       "tone": "rose",
-      "category": "Converters"
+      "category": "Text",
+      "primaryKeyword": "Binary Translator",
+      "relatedTerms": [
+        "text to binary",
+        "binary to text",
+        "UTF-8"
+      ]
     },
     {
       "slug": "avif-to-png",
@@ -1664,13 +2362,19 @@
       "footerName": "AVIF to PNG Converter",
       "desc": "Decode AVIF images in your browser and download a lossless PNG.",
       "tags": [
-        "Converters",
-        "No file upload",
-        "Browser-based"
+        "AVIF images",
+        "lossless PNG",
+        "Decode AVIF"
       ],
       "icon": "swap",
       "tone": "",
-      "category": "Converters"
+      "category": "Images",
+      "primaryKeyword": "AVIF to PNG Converter",
+      "relatedTerms": [
+        "AVIF images",
+        "lossless PNG",
+        "Decode AVIF"
+      ]
     },
     {
       "slug": "calendar-link-generator",
@@ -1679,13 +2383,19 @@
       "footerName": "Add to Calendar Link Generator",
       "desc": "Create Google Calendar, Outlook and Yahoo links plus a downloadable ICS file.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "Google Calendar",
+        "Outlook",
+        "ICS file"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Date & Time",
+      "primaryKeyword": "Add to Calendar Link Generator",
+      "relatedTerms": [
+        "Google Calendar",
+        "Outlook",
+        "ICS file"
+      ]
     },
     {
       "slug": "spin-the-wheel",
@@ -1694,13 +2404,19 @@
       "footerName": "Spin the Wheel",
       "desc": "Add choices to a colourful wheel and spin for a random result.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "Wheel choices",
+        "colourful wheel",
+        "random result"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Spin the Wheel",
+      "relatedTerms": [
+        "Wheel choices",
+        "colourful wheel",
+        "random result"
+      ]
     },
     {
       "slug": "name-wheel",
@@ -1709,13 +2425,19 @@
       "footerName": "Name Wheel",
       "desc": "Pick a random name from a list with an interactive spinning wheel.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "name list",
+        "spinning wheel",
+        "random name"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Name Wheel",
+      "relatedTerms": [
+        "name list",
+        "spinning wheel",
+        "random name"
+      ]
     },
     {
       "slug": "yes-no-wheel",
@@ -1724,13 +2446,19 @@
       "footerName": "Yes or No Wheel",
       "desc": "Let a simple yes/no wheel make a decision.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "decision wheel",
+        "yes or no",
+        "make a decision"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Yes or No Wheel",
+      "relatedTerms": [
+        "decision wheel",
+        "yes or no",
+        "make a decision"
+      ]
     },
     {
       "slug": "random-number-wheel",
@@ -1739,13 +2467,19 @@
       "footerName": "Random Number Wheel",
       "desc": "Spin a wheel to pick a random number inside your chosen range.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "number range",
+        "spin a wheel",
+        "random number"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Random Number Wheel",
+      "relatedTerms": [
+        "number range",
+        "spin a wheel",
+        "random number"
+      ]
     },
     {
       "slug": "cross-sum-calculator",
@@ -1754,13 +2488,19 @@
       "footerName": "Cross Sum Calculator",
       "desc": "Calculate the digit sum and digital root of any whole number.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "digit sum",
+        "digital root",
+        "whole number"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Math",
+      "primaryKeyword": "Cross Sum Calculator",
+      "relatedTerms": [
+        "digit sum",
+        "digital root",
+        "whole number"
+      ]
     },
     {
       "slug": "vanity-number-calculator",
@@ -1769,13 +2509,19 @@
       "footerName": "Vanity Number Calculator",
       "desc": "Find memorable phone words from a number using the standard keypad mapping.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "phone words",
+        "keypad mapping",
+        "vanity number"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Math",
+      "primaryKeyword": "Vanity Number Calculator",
+      "relatedTerms": [
+        "phone words",
+        "keypad mapping",
+        "vanity number"
+      ]
     },
     {
       "slug": "date-countdown",
@@ -1784,13 +2530,19 @@
       "footerName": "Date Countdown Calculator",
       "desc": "Count down to an important date with a live days, hours, minutes and seconds display.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "live countdown",
+        "Target date",
+        "hours minutes seconds"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Date & Time",
+      "primaryKeyword": "Date Countdown Calculator",
+      "relatedTerms": [
+        "live countdown",
+        "Target date",
+        "hours minutes seconds"
+      ]
     },
     {
       "slug": "date-range-calculator",
@@ -1799,13 +2551,19 @@
       "footerName": "Date Range Calculator",
       "desc": "Calculate the number of days, weeks and weekends between two dates.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "date range",
+        "weekends",
+        "weeks"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Date & Time",
+      "primaryKeyword": "Date Range Calculator",
+      "relatedTerms": [
+        "date range",
+        "weekends",
+        "weeks"
+      ]
     },
     {
       "slug": "work-hours-calculator",
@@ -1814,13 +2572,19 @@
       "footerName": "Work Hours Calculator",
       "desc": "Calculate paid work hours after breaks and show the total in decimal hours.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "paid work hours",
+        "paid breaks",
+        "decimal hours"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Productivity",
+      "primaryKeyword": "Work Hours Calculator",
+      "relatedTerms": [
+        "paid work hours",
+        "paid breaks",
+        "decimal hours"
+      ]
     },
     {
       "slug": "click-counter",
@@ -1829,13 +2593,19 @@
       "footerName": "Click Counter",
       "desc": "Count clicks with a large button, keyboard support and local saving.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "click count",
+        "keyboard support",
+        "reset button"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Productivity",
+      "primaryKeyword": "Click Counter",
+      "relatedTerms": [
+        "click count",
+        "keyboard support",
+        "reset button"
+      ]
     },
     {
       "slug": "analog-clock",
@@ -1844,13 +2614,19 @@
       "footerName": "Interactive Analog Clock",
       "desc": "A clean live analog clock with local time and a digital readout.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "local time",
+        "live clock",
+        "digital readout"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Date & Time",
+      "primaryKeyword": "Interactive Analog Clock",
+      "relatedTerms": [
+        "local time",
+        "live clock",
+        "digital readout"
+      ]
     },
     {
       "slug": "habit-tracker",
@@ -1859,13 +2635,19 @@
       "footerName": "Habit Tracker and Streak Counter",
       "desc": "Track daily habits for the week and keep streaks saved in your browser.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "daily habits",
+        "streak counter",
+        "Weekly habit tracker"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Productivity",
+      "primaryKeyword": "Habit Tracker and Streak Counter",
+      "relatedTerms": [
+        "daily habits",
+        "streak counter",
+        "Weekly habit tracker"
+      ]
     },
     {
       "slug": "checklist-manager",
@@ -1874,13 +2656,19 @@
       "footerName": "Checklist Creator and Manager",
       "desc": "Create, complete and organise a checklist that saves automatically in your browser.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "checklist items",
+        "Save checklist",
+        "saves automatically"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Productivity",
+      "primaryKeyword": "Checklist Creator and Manager",
+      "relatedTerms": [
+        "checklist items",
+        "Save checklist",
+        "saves automatically"
+      ]
     },
     {
       "slug": "white-screen",
@@ -1889,13 +2677,19 @@
       "footerName": "White Screen",
       "desc": "Open a full-screen white display for testing, lighting or presentations.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "full-screen display",
+        "white display",
+        "testing lighting"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Display",
+      "primaryKeyword": "White Screen",
+      "relatedTerms": [
+        "full-screen display",
+        "white display",
+        "testing lighting"
+      ]
     },
     {
       "slug": "black-screen",
@@ -1904,13 +2698,19 @@
       "footerName": "Black Screen",
       "desc": "Open a full-screen black display for testing, lighting or presentations.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "full screen black display",
+        "presentations",
+        "testing lighting"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Display",
+      "primaryKeyword": "Black Screen",
+      "relatedTerms": [
+        "full screen black display",
+        "presentations",
+        "testing lighting"
+      ]
     },
     {
       "slug": "dead-pixel-test",
@@ -1919,13 +2719,19 @@
       "footerName": "Dead Pixel Test",
       "desc": "Cycle through solid colours to find stuck or dead pixels on your display.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "solid colours",
+        "stuck or dead pixels",
+        "display test"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Display",
+      "primaryKeyword": "Dead Pixel Test",
+      "relatedTerms": [
+        "solid colours",
+        "stuck or dead pixels",
+        "display test"
+      ]
     },
     {
       "slug": "flip-a-coin",
@@ -1934,13 +2740,19 @@
       "footerName": "Flip a Coin",
       "desc": "Flip a virtual coin for a quick heads-or-tails decision.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "heads or tails",
+        "virtual coin",
+        "quick decision"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Games",
+      "primaryKeyword": "Flip a Coin",
+      "relatedTerms": [
+        "heads or tails",
+        "virtual coin",
+        "quick decision"
+      ]
     },
     {
       "slug": "secret-santa",
@@ -1949,13 +2761,19 @@
       "footerName": "Secret Santa Generator",
       "desc": "Create random Secret Santa assignments while avoiding excluded pairs.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "Secret Santa assignments",
+        "excluded pairs",
+        "Participants"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Secret Santa Generator",
+      "relatedTerms": [
+        "Secret Santa assignments",
+        "excluded pairs",
+        "Participants"
+      ]
     },
     {
       "slug": "minecraft-circle-generator",
@@ -1964,13 +2782,19 @@
       "footerName": "Minecraft Circle Generator",
       "desc": "Generate a pixel-perfect Minecraft circle template with block coordinates.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "pixel-perfect Minecraft circle",
+        "block coordinates",
+        "circle template"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Math",
+      "primaryKeyword": "Minecraft Circle Generator",
+      "relatedTerms": [
+        "pixel-perfect Minecraft circle",
+        "block coordinates",
+        "circle template"
+      ]
     },
     {
       "slug": "pictionary-words",
@@ -1979,13 +2803,19 @@
       "footerName": "Pictionary Word Generator",
       "desc": "Generate drawing prompts by category and difficulty.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "drawing prompts",
+        "Category",
+        "Difficulty"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Games",
+      "primaryKeyword": "Pictionary Word Generator",
+      "relatedTerms": [
+        "drawing prompts",
+        "Category",
+        "Difficulty"
+      ]
     },
     {
       "slug": "charades-generator",
@@ -1994,13 +2824,19 @@
       "footerName": "Charades Generator",
       "desc": "Get random charades prompts for parties, classrooms and team games.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "charades prompts",
+        "classrooms",
+        "team games"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Games",
+      "primaryKeyword": "Charades Generator",
+      "relatedTerms": [
+        "charades prompts",
+        "classrooms",
+        "team games"
+      ]
     },
     {
       "slug": "random-animal",
@@ -2009,13 +2845,19 @@
       "footerName": "Random Animal Generator",
       "desc": "Discover random animals with a short fact about each one.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "random animals",
+        "short fact",
+        "Generate animals"
       ],
       "icon": "clock",
       "tone": "amber",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Random Animal Generator",
+      "relatedTerms": [
+        "random animals",
+        "short fact",
+        "Generate animals"
+      ]
     },
     {
       "slug": "random-country",
@@ -2024,13 +2866,19 @@
       "footerName": "Random Country Generator",
       "desc": "Pick random countries with their capital, region and official language.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "country capital",
+        "official language",
+        "capital region"
       ],
       "icon": "clock",
       "tone": "rose",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Random Country Generator",
+      "relatedTerms": [
+        "country capital",
+        "official language",
+        "capital region"
+      ]
     },
     {
       "slug": "random-object",
@@ -2039,13 +2887,19 @@
       "footerName": "Random Object Generator",
       "desc": "Generate random everyday objects for drawing, games and creative prompts.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "everyday objects",
+        "drawing prompts",
+        "creative prompts"
       ],
       "icon": "clock",
       "tone": "",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Random Object Generator",
+      "relatedTerms": [
+        "everyday objects",
+        "drawing prompts",
+        "creative prompts"
+      ]
     },
     {
       "slug": "random-team-generator",
@@ -2054,13 +2908,19 @@
       "footerName": "Random Team Generator",
       "desc": "Split a list of players into balanced teams with optional team names.",
       "tags": [
-        "Misc",
-        "No file upload",
-        "Browser-based"
+        "balanced teams",
+        "Players",
+        "team names"
       ],
       "icon": "clock",
       "tone": "mint",
-      "category": "Misc"
+      "category": "Randomizers",
+      "primaryKeyword": "Random Team Generator",
+      "relatedTerms": [
+        "balanced teams",
+        "Players",
+        "team names"
+      ]
     },
     {
       "slug": "pdf-delete-pages",
@@ -2069,13 +2929,19 @@
       "footerName": "PDF Delete Pages",
       "desc": "Remove selected pages or page ranges from a PDF locally in your browser.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "clean copy",
+        "selected pages",
+        "delete pages"
+      ],
+      "primaryKeyword": "PDF Delete Pages",
+      "relatedTerms": [
+        "clean copy",
+        "selected pages",
+        "delete pages"
       ],
       "icon": "scissors",
       "tone": "rose",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-page-numbers",
@@ -2084,13 +2950,19 @@
       "footerName": "PDF Page Numbers",
       "desc": "Add page numbers to all or selected PDF pages with position, font and numbering controls.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "page numbers",
+        "font size",
+        "manuscript"
+      ],
+      "primaryKeyword": "PDF Page Numbers",
+      "relatedTerms": [
+        "page numbers",
+        "font size",
+        "manuscript"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-metadata-viewer",
@@ -2099,13 +2971,19 @@
       "footerName": "PDF Metadata Viewer",
       "desc": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "PDF metadata",
+        "document properties",
+        "XMP metadata"
+      ],
+      "primaryKeyword": "PDF Metadata Viewer",
+      "relatedTerms": [
+        "PDF metadata",
+        "document properties",
+        "XMP metadata"
       ],
       "icon": "preview",
       "tone": "mint",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-metadata-cleaner",
@@ -2114,13 +2992,19 @@
       "footerName": "PDF Metadata Cleaner",
       "desc": "Remove PDF document properties and XMP metadata locally before sharing a file.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "XMP metadata",
+        "document properties",
+        "remove PDF metadata"
+      ],
+      "primaryKeyword": "PDF Metadata Cleaner",
+      "relatedTerms": [
+        "XMP metadata",
+        "document properties",
+        "remove PDF metadata"
       ],
       "icon": "eraser",
       "tone": "amber",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-page-size-inspector",
@@ -2129,13 +3013,19 @@
       "footerName": "PDF Page Size Inspector",
       "desc": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "PDF boxes",
+        "page rotation",
+        "page dimensions"
+      ],
+      "primaryKeyword": "PDF Page Size Inspector",
+      "relatedTerms": [
+        "PDF boxes",
+        "page rotation",
+        "page dimensions"
       ],
       "icon": "pages",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-to-zip",
@@ -2144,13 +3034,19 @@
       "footerName": "PDF to ZIP of Images",
       "desc": "Render PDF pages to PNG or JPEG images and download them together in a ZIP file.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "page images",
+        "PNG or JPEG",
+        "ZIP download"
+      ],
+      "primaryKeyword": "PDF to ZIP of Images",
+      "relatedTerms": [
+        "page images",
+        "PNG or JPEG",
+        "ZIP download"
       ],
       "icon": "download",
       "tone": "mint",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-reorder-pages",
@@ -2159,13 +3055,19 @@
       "footerName": "PDF Reorder Pages",
       "desc": "Rearrange PDF pages by dragging preview cards or typing an exact page order.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "page order",
+        "drag and drop",
+        "preview cards"
+      ],
+      "primaryKeyword": "PDF Reorder Pages",
+      "relatedTerms": [
+        "page order",
+        "drag and drop",
+        "preview cards"
       ],
       "icon": "pages",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-watermark",
@@ -2174,13 +3076,19 @@
       "footerName": "PDF Watermark",
       "desc": "Add a diagonal or positioned text watermark to selected PDF pages locally.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "text watermark",
+        "selected pages",
+        "opacity"
+      ],
+      "primaryKeyword": "PDF Watermark",
+      "relatedTerms": [
+        "text watermark",
+        "selected pages",
+        "opacity"
       ],
       "icon": "text",
       "tone": "rose",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-resize-pages",
@@ -2189,13 +3097,19 @@
       "footerName": "PDF Resize Pages",
       "desc": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "paper size",
+        "custom dimensions",
+        "fit and stretch"
+      ],
+      "primaryKeyword": "PDF Resize Pages",
+      "relatedTerms": [
+        "paper size",
+        "custom dimensions",
+        "fit and stretch"
       ],
       "icon": "resize",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-crop-pages",
@@ -2204,13 +3118,19 @@
       "footerName": "PDF Crop Pages",
       "desc": "Trim PDF page edges by entering top, right, bottom and left margins in points.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "page margins",
+        "media boxes",
+        "scanner borders"
+      ],
+      "primaryKeyword": "PDF Crop Pages",
+      "relatedTerms": [
+        "page margins",
+        "media boxes",
+        "scanner borders"
       ],
       "icon": "crop",
       "tone": "amber",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-contact-sheet",
@@ -2219,13 +3139,19 @@
       "footerName": "PDF Contact Sheet",
       "desc": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "compact thumbnail",
+        "thumbnail pages",
+        "visual indexing"
+      ],
+      "primaryKeyword": "PDF Contact Sheet",
+      "relatedTerms": [
+        "compact thumbnail",
+        "thumbnail pages",
+        "visual indexing"
       ],
       "icon": "preview",
       "tone": "mint",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-compare",
@@ -2234,13 +3160,19 @@
       "footerName": "PDF Compare / Visual Diff",
       "desc": "Compare two PDFs visually, highlight changed pixels and produce a difference report.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "visual diff",
+        "rendered pixels",
+        "difference report"
+      ],
+      "primaryKeyword": "PDF Compare / Visual Diff",
+      "relatedTerms": [
+        "visual diff",
+        "rendered pixels",
+        "difference report"
       ],
       "icon": "contrast",
       "tone": "rose",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-add-signature",
@@ -2249,13 +3181,19 @@
       "footerName": "PDF Add Signature Image",
       "desc": "Draw or upload a signature image and place it on selected PDF pages locally.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "draw a signature",
+        "signature image",
+        "transparent PNG"
+      ],
+      "primaryKeyword": "PDF Add Signature Image",
+      "relatedTerms": [
+        "draw a signature",
+        "signature image",
+        "transparent PNG"
       ],
       "icon": "text",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-grayscale",
@@ -2264,13 +3202,19 @@
       "footerName": "PDF Grayscale / Black & White",
       "desc": "Convert PDF pages to grayscale or thresholded black-and-white images locally.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "grayscale",
+        "black-and-white",
+        "threshold"
+      ],
+      "primaryKeyword": "PDF Grayscale / Black & White",
+      "relatedTerms": [
+        "grayscale",
+        "black-and-white",
+        "threshold"
       ],
       "icon": "contrast",
       "tone": "",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-header-footer",
@@ -2279,13 +3223,19 @@
       "footerName": "PDF Header & Footer",
       "desc": "Add centred running headers, footers and optional page numbers to selected PDF pages.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "document title",
+        "footer text",
+        "page numbers"
+      ],
+      "primaryKeyword": "PDF Header & Footer",
+      "relatedTerms": [
+        "document title",
+        "footer text",
+        "page numbers"
       ],
       "icon": "text",
       "tone": "amber",
-      "category": "Converters"
+      "category": "PDF"
     },
     {
       "slug": "pdf-background",
@@ -2294,13 +3244,19 @@
       "footerName": "PDF Background",
       "desc": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas.",
       "tags": [
-        "PDF",
-        "No file upload",
-        "Browser-based"
+        "coloured margin",
+        "coloured border",
+        "coloured canvas"
+      ],
+      "primaryKeyword": "PDF Background",
+      "relatedTerms": [
+        "coloured margin",
+        "coloured border",
+        "coloured canvas"
       ],
       "icon": "pages",
       "tone": "mint",
-      "category": "Converters"
+      "category": "PDF"
     }
   ]
 }

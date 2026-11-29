@@ -1,9 +1,16 @@
 ---
 title: "YAML to JSON and Back: A Practical Conversion Guide"
+metaTitle: "YAML/JSON Converter - ReelFlow Toolkit"
+metaDescription: "Convert configuration between YAML and JSON locally, understand type handling and formatting, and avoid the input mistakes that produce misleading output."
+primaryKeyword: "YAML/JSON Converter"
+relatedTerms:
+  - "YAML"
+  - "JSON"
+  - "round trip"
 description: "Convert configuration between YAML and JSON locally, understand type handling and formatting, and avoid the input mistakes that produce misleading output."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/yaml-json-converter/hero.svg
 coverAlt: "A YAML configuration converting into indented JSON with matching keys and values"
 coverCaption: "The converter changes syntax and layout, not the meaning of the keys, lists and scalar values you provide."

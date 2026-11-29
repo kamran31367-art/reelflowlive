@@ -1,9 +1,16 @@
 ---
 title: "Vanity Number Calculator: from phone digits to word ideas"
+metaTitle: "Vanity Number Calculator - ReelFlow Toolkit"
+metaDescription: "Guide: Find memorable phone words from a number using the standard keypad mapping."
+primaryKeyword: "Vanity Number Calculator"
+relatedTerms:
+  - "phone words"
+  - "keypad mapping"
+  - "vanity number"
 description: "Convert a phone word to digits or enumerate keypad combinations, with the default example, result ordering, limits and checks for a memorable business number."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Math"
 cover: assets/img/blog/vanity-number-calculator/hero.svg
 coverAlt: "Phone keypad letters mapped to digits beside a list of vanity-word combinations"
 coverCaption: "Keypad mapping creates candidates, not availability: a memorable word still needs a telecom and brand check."

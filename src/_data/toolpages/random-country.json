@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Random Country Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Country Generator | ReelFlow Toolkit",
   "description": "Pick random countries with their capital, region and official language.",
   "ogTitle": "Random Country Generator",
   "ogDescription": "Pick random countries with their capital, region and official language.",
   "ldDescription": "Pick random countries with their capital, region and official language.",
   "breadcrumb": "Random Country Generator",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Random Country Generator",
   "lede": "Pick random countries with their capital, region and official language.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Country Generator",
+  "relatedTerms": [
+    "country capital",
+    "official language",
+    "capital region"
   ]
 }

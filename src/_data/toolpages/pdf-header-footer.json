@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Header and Footer - Add Running Text | ReelFlow Toolkit",
+  "metaTitle": "PDF Header & Footer | ReelFlow Toolkit",
   "description": "Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls.",
   "ogTitle": "PDF Header and Footer - Local Running Text",
   "ogDescription": "Add document titles, confidentiality notes and page sequences to PDF margins locally.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Check margin space"
     }
+  ],
+  "primaryKeyword": "PDF Header & Footer",
+  "relatedTerms": [
+    "document title",
+    "footer text",
+    "page numbers"
   ]
 }

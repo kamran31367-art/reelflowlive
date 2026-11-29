@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Blur and Pixelate - ReelFlow Toolkit",
+  "metaTitle": "Image Blur and Pixelate | ReelFlow Toolkit",
   "description": "Apply a soft blur or pixelation effect to an image with adjustable strength.",
   "ogTitle": "Image Blur and Pixelate",
   "ogDescription": "Apply a soft blur or pixelation effect to an image with adjustable strength.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image Blur and Pixelate",
+  "relatedTerms": [
+    "soft blur",
+    "pixelation",
+    "adjustable strength"
   ]
 }

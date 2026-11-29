@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Glitch Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Glitch Text Generator | ReelFlow Toolkit",
   "description": "Create glitch-style Unicode text by mixing look-alike characters.",
   "ogTitle": "Glitch Text Generator",
   "ogDescription": "Create glitch-style Unicode text by mixing look-alike characters.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Glitch Text Generator",
+  "relatedTerms": [
+    "look-alike characters",
+    "Unicode text",
+    "glitch style"
   ]
 }

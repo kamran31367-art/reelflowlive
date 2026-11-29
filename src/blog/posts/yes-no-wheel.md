@@ -1,9 +1,16 @@
 ---
 title: "Yes or No Wheel: a simple decision rule with clear limits"
+metaTitle: "Yes or No Wheel - ReelFlow Toolkit"
+metaDescription: "See how the fixed Yes or No Wheel works, why repeated spins do not create a pattern, and how to use a binary picker without turning it into a reroll loop."
+primaryKeyword: "Yes or No Wheel"
+relatedTerms:
+  - "decision wheel"
+  - "yes or no"
+  - "random selection"
 description: "See how the fixed Yes or No Wheel works, why repeated spins do not create a pattern, and how to use a binary picker without turning it into a reroll loop."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/yes-no-wheel/hero.svg
 coverAlt: "A two-segment yes and no decision wheel with a result display below"
 coverCaption: "A binary wheel supplies a random answer; the user still supplies the question, the stakes and the rule for accepting it."

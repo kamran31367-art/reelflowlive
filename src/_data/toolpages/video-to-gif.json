@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Video to GIF - Convert a Clip to a Looping GIF (Free) | ReelFlow Toolkit",
+  "metaTitle": "Video to GIF | ReelFlow Toolkit",
   "description": "Pick a few seconds of a video, choose the size and frame rate, and save a looping GIF. Runs in your browser with no upload.",
   "ogTitle": "Video to GIF - A Looping Clip in Seconds",
   "ogDescription": "Turn a short part of any video into a GIF with adjustable width, frame rate and speed.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "video-trimmer", "letter": "T", "tone": "", "note": "Cut the clip first" },
-    { "slug": "video-frame-grabber", "letter": "F", "tone": "amber", "note": "Save one still instead" },
-    { "slug": "image-compressor", "letter": "C", "tone": "mint", "note": "Shrink the frames" }
+    {
+      "slug": "video-trimmer",
+      "letter": "T",
+      "tone": "",
+      "note": "Cut the clip first"
+    },
+    {
+      "slug": "video-frame-grabber",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Save one still instead"
+    },
+    {
+      "slug": "image-compressor",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Shrink the frames"
+    }
+  ],
+  "primaryKeyword": "Video to GIF",
+  "relatedTerms": [
+    "frame rate",
+    "loop speed",
+    "GIF width"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "Trim Transparent Pixels: crop empty edges and keep useful padding"
+metaTitle: "Trim Transparent Pixels - ReelFlow Toolkit"
+metaDescription: "Learn how alpha bounds define the crop, how 0 to 100 pixel padding works, and how to turn a padded PNG or WebP into a tightly trimmed PNG."
+primaryKeyword: "Trim Transparent Pixels"
+relatedTerms:
+  - "transparent edges"
+  - "PNG"
+  - "WebP"
 description: "Learn how alpha bounds define the crop, how 0 to 100 pixel padding works, and how to turn a padded PNG or WebP into a tightly trimmed PNG."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/trim-transparent-pixels/hero.svg
 coverAlt: "ReelFlow Toolkit Trim Transparent Pixels guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Trimming removes fully transparent outer space; it does not remove the background inside the visible shape."

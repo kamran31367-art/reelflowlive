@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Number to Roman Numerals - ReelFlow Toolkit",
+  "metaTitle": "Number to Roman Numerals | ReelFlow Toolkit",
   "description": "Convert whole numbers from 1 to 3,999,999 into Roman numerals.",
   "ogTitle": "Number to Roman Numerals",
   "ogDescription": "Convert whole numbers from 1 to 3,999,999 into Roman numerals.",
   "ldDescription": "Convert whole numbers from 1 to 3,999,999 into Roman numerals.",
   "breadcrumb": "Number to Roman Numerals",
-  "kicker": "Converters tool",
+  "kicker": "Date & Time tool",
   "h1": "Number to Roman Numerals",
   "lede": "Convert whole numbers from 1 to 3,999,999 into Roman numerals.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Number to Roman Numerals",
+  "relatedTerms": [
+    "Roman numerals",
+    "whole numbers",
+    "Convert number"
   ]
 }

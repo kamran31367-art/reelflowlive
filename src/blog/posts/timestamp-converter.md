@@ -1,9 +1,16 @@
 ---
 title: "Unix Timestamp Converter: Read Dates Without Timezone Guesswork"
+metaTitle: "Timestamp Converter - ReelFlow Toolkit"
+metaDescription: "Convert Unix seconds or milliseconds to local, UTC and ISO dates, or turn a date into Unix values, with a worked example and checks for ambiguous inputs."
+primaryKeyword: "Timestamp Converter"
+relatedTerms:
+  - "Unix timestamps"
+  - "milliseconds"
+  - "readable dates"
 description: "Convert Unix seconds or milliseconds to local, UTC and ISO dates, or turn a date into Unix values, with a worked example and checks for ambiguous inputs."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/timestamp-converter/hero.svg
 coverAlt: "A developer comparing a Unix timestamp with matching UTC and local calendar dates"
 coverCaption: "A Unix value identifies an instant; the readable date depends on the unit and the timezone used to display it."

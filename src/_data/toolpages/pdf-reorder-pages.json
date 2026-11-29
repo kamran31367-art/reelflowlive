@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Reorder Pages - Arrange a PDF Locally | ReelFlow Toolkit",
+  "metaTitle": "PDF Reorder Pages | ReelFlow Toolkit",
   "description": "Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload.",
   "ogTitle": "PDF Reorder Pages - Local Page Arrangement",
   "ogDescription": "Drag page cards or enter an exact sequence to rearrange a PDF in your browser.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Merge or split documents"
     }
+  ],
+  "primaryKeyword": "PDF Reorder Pages",
+  "relatedTerms": [
+    "page order",
+    "drag and drop",
+    "preview cards"
   ]
 }

@@ -1,10 +1,17 @@
 ---
 title: "PDF to Markdown: extract text without pretending it is OCR"
+metaTitle: "PDF to Markdown Converter - ReelFlow Toolkit"
+metaDescription: "Extract an existing PDF text layer into page-labelled Markdown, with a worked example, reading-order limits and a clear explanation of why scans need OCR."
+primaryKeyword: "PDF to Markdown Converter"
+relatedTerms:
+  - "PDF text"
+  - "Markdown headings"
+  - "paragraphs"
 description: "Extract an existing PDF text layer into page-labelled Markdown, with a worked example, reading-order limits and a clear explanation of why scans need OCR."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/pdf-to-markdown/hero.svg
 coverAlt: "A digital PDF with selectable text beside a scanned page and an arrow into Markdown source"
 coverCaption: "Text extraction reads characters already stored in a PDF; it does not recognise characters shown in a scan."

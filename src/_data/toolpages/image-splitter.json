@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Splitter - ReelFlow Toolkit",
+  "metaTitle": "Image Splitter | ReelFlow Toolkit",
   "description": "Split an image into a grid of tiles and download every tile in one ZIP.",
   "ogTitle": "Image Splitter",
   "ogDescription": "Split an image into a grid of tiles and download every tile in one ZIP.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Image Splitter",
+  "relatedTerms": [
+    "Columns and rows",
+    "download every tile",
+    "one ZIP"
   ]
 }

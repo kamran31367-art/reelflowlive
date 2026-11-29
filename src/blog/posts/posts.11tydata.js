@@ -10,8 +10,7 @@ module.exports = {
   eleventyComputed: {
     permalink: (data) => (data.draft === true ? false : `/blog/${data.page.fileSlug}/`),
     eleventyExcludeFromCollections: (data) => data.draft === true,
-    metaTitle: (data) => (data.title ? `${data.title} - ReelFlow Toolkit` : "Blog - ReelFlow Toolkit"),
-    ogTitle: (data) => data.title,
-    ogDescription: (data) => data.description
+    ogTitle: (data) => data.metaTitle || data.title,
+    ogDescription: (data) => data.metaDescription || data.description
   }
 };

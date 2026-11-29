@@ -1,5 +1,5 @@
 {
-  "metaTitle": "CSS Minifier - ReelFlow Toolkit",
+  "metaTitle": "CSS Minifier | ReelFlow Toolkit",
   "description": "Remove comments and unnecessary whitespace from CSS while preserving values.",
   "ogTitle": "CSS Minifier",
   "ogDescription": "Remove comments and unnecessary whitespace from CSS while preserving values.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "CSS Minifier",
+  "relatedTerms": [
+    "Minify CSS",
+    "comments",
+    "whitespace"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Paste Image to Download - ReelFlow Toolkit",
+  "metaTitle": "Paste Image to Download | ReelFlow Toolkit",
   "description": "Paste an image from your clipboard or choose a file, then download it as PNG.",
   "ogTitle": "Paste Image to Download",
   "ogDescription": "Paste an image from your clipboard or choose a file, then download it as PNG.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Paste Image to Download",
+  "relatedTerms": [
+    "clipboard image",
+    "choose a file",
+    "PNG"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "Image Color Picker: sample a pixel and record HEX, RGB and HSL"
+metaTitle: "Image Color Picker - ReelFlow Toolkit"
+metaDescription: "Learn how percentage-based X and Y sliders map to image pixels, what the colour result includes, and how to copy or download accurate sampled values."
+primaryKeyword: "Image Color Picker"
+relatedTerms:
+  - "HEX"
+  - "RGB"
+  - "HSL"
 description: "Learn how percentage-based X and Y sliders map to image pixels, what the colour result includes, and how to copy or download accurate sampled values."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-color-picker/hero.svg
 coverAlt: "ReelFlow Toolkit Image Color Picker guide cover with an IMAGE label on a purple gradient"
 coverCaption: "The picker reads one decoded pixel at a mapped canvas position and reports its colour and alpha."

@@ -1,9 +1,16 @@
 ---
 title: "Interactive Analog Clock: read local time at a glance"
+metaTitle: "Interactive Analog Clock - ReelFlow Toolkit"
+metaDescription: "Guide: A clean live analog clock with local time and a digital readout."
+primaryKeyword: "Interactive Analog Clock"
+relatedTerms:
+  - "local time"
+  - "analog hour hand"
+  - "digital readout"
 description: "See how ReelFlow's live analog clock uses your device time, explains its three hands and digital readout, and where it fits without timezone or timer controls."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Date & Time"
 cover: assets/img/blog/analog-clock/hero.svg
 coverAlt: "A clean analog clock face with dark, blue and red hands beside a digital time display"
 coverCaption: "Two views of one local time: a hand position and a formatted readout."

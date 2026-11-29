@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Online Collage Maker - ReelFlow Toolkit",
+  "metaTitle": "Online Collage Maker | ReelFlow Toolkit",
   "description": "Arrange multiple photos into a clean grid collage with spacing and background controls.",
   "ogTitle": "Online Collage Maker",
   "ogDescription": "Arrange multiple photos into a clean grid collage with spacing and background controls.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Online Collage Maker",
+  "relatedTerms": [
+    "grid collage",
+    "spacing",
+    "background controls"
   ]
 }

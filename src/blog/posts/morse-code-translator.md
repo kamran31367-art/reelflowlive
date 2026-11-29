@@ -1,9 +1,16 @@
 ---
 title: "Morse Code Translator: Encode, Decode and Keep Word Boundaries Clear"
+metaTitle: "Morse Code Translator - ReelFlow Toolkit"
+metaDescription: "Guide: Translate text to Morse code or Morse code back to text."
+primaryKeyword: "Morse Code Translator"
+relatedTerms:
+  - "text to Morse"
+  - "Morse to text"
+  - "translation"
 description: "Translate text to Morse code and back with correct letter, word and unsupported-character handling. Includes worked SOS HELP examples and practical decoding checks."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/morse-code-translator/hero.svg
 coverAlt: "SOS HELP shown beside its Morse dots, dashes and slash word separator"
 coverCaption: "The slash marks a word boundary; it is not a Morse letter."

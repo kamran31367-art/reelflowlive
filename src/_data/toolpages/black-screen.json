@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Black Screen - ReelFlow Toolkit",
+  "metaTitle": "Black Screen | ReelFlow Toolkit",
   "description": "Open a full-screen black display for testing, lighting or presentations.",
   "ogTitle": "Black Screen",
   "ogDescription": "Open a full-screen black display for testing, lighting or presentations.",
   "ldDescription": "Open a full-screen black display for testing, lighting or presentations.",
   "breadcrumb": "Black Screen",
-  "kicker": "Misc tool",
+  "kicker": "Display tool",
   "h1": "Black Screen",
   "lede": "Open a full-screen black display for testing, lighting or presentations.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Black Screen",
+  "relatedTerms": [
+    "full screen black display",
+    "presentations",
+    "testing lighting"
   ]
 }

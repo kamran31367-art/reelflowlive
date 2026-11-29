@@ -1,10 +1,17 @@
 ---
 title: "Resize PDF Pages to Standard or Custom Sizes"
+metaTitle: "PDF Resize Pages - ReelFlow Toolkit"
+metaDescription: "Guide: Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally."
+primaryKeyword: "PDF Resize Pages"
+relatedTerms:
+  - "paper size"
+  - "custom dimensions"
+  - "fit and stretch"
 description: "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-resize-pages/hero.svg
 coverAlt: "PDF Resize Pages guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf resize pages, with examples and limits."

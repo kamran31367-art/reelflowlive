@@ -1,9 +1,16 @@
 ---
 title: "How to save a pasted image as a PNG"
+metaTitle: "Paste Image to Download - ReelFlow Toolkit"
+metaDescription: "Copy an image or screenshot, paste it into the page, and download a full-size PNG locally without hunting for a temporary clipboard file."
+primaryKeyword: "Paste Image to Download"
+relatedTerms:
+  - "clipboard image"
+  - "file chooser"
+  - "PNG"
 description: "Copy an image or screenshot, paste it into the page, and download a full-size PNG locally without hunting for a temporary clipboard file."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/paste-image-download/hero.svg
 coverAlt: "A screenshot being copied from one window and saved as a PNG file in a folder"
 coverCaption: "The clipboard is a temporary source; the downloaded PNG is the file you can keep, rename and reuse."

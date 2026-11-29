@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Repeat Text Online - ReelFlow Toolkit",
+  "metaTitle": "Repeat Text Online | ReelFlow Toolkit",
   "description": "Repeat a word, sentence or paragraph a set number of times with a custom separator.",
   "ogTitle": "Repeat Text Online",
   "ogDescription": "Repeat a word, sentence or paragraph a set number of times with a custom separator.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Repeat Text Online",
+  "relatedTerms": [
+    "custom separator",
+    "repeat count",
+    "paragraph"
   ]
 }

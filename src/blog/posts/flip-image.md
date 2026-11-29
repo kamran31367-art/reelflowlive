@@ -1,9 +1,16 @@
 ---
 title: "How to flip an image in the right direction"
+metaTitle: "Flip Image Online - ReelFlow Toolkit"
+metaDescription: "Mirror an image left to right, top to bottom or both with a local browser tool that keeps the dimensions and exports a PNG."
+primaryKeyword: "Flip Image Online"
+relatedTerms:
+  - "horizontal flip"
+  - "vertical flip"
+  - "PNG"
 description: "Mirror an image left to right, top to bottom or both with a local browser tool that keeps the dimensions and exports a PNG."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/flip-image/hero.svg
 coverAlt: "Two matching landscape panels showing horizontal and vertical mirror directions"
 coverCaption: "Horizontal and vertical flips are mirrors; choosing both produces a 180 degree rotation."

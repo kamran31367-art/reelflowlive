@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Audio Extractor - MP3 or WAV from Video (Free) | ReelFlow Toolkit",
+  "metaTitle": "Audio Extractor & Trimmer | ReelFlow Toolkit",
   "description": "Pull the audio out of a video or trim an audio file, preview it and save WAV or MP3. Everything runs in your browser.",
   "ogTitle": "Audio Extractor - Sound from Any Video",
   "ogDescription": "Extract or trim audio and download it as WAV or MP3 without uploading the file.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "audio-speed-pitch", "letter": "S", "tone": "", "note": "Change speed or pitch" },
-    { "slug": "video-trimmer", "letter": "T", "tone": "mint", "note": "Cut the video itself" },
-    { "slug": "video-frame-grabber", "letter": "F", "tone": "amber", "note": "Save a still frame" }
+    {
+      "slug": "audio-speed-pitch",
+      "letter": "S",
+      "tone": "",
+      "note": "Change speed or pitch"
+    },
+    {
+      "slug": "video-trimmer",
+      "letter": "T",
+      "tone": "mint",
+      "note": "Cut the video itself"
+    },
+    {
+      "slug": "video-frame-grabber",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Save a still frame"
+    }
+  ],
+  "primaryKeyword": "Audio Extractor & Trimmer",
+  "relatedTerms": [
+    "Download WAV",
+    "MP3 export",
+    "Start and end"
   ]
 }

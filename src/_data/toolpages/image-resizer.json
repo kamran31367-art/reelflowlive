@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Resizer for YouTube, Shorts, Reels and Instagram (Free) | ReelFlow Toolkit",
+  "metaTitle": "Image Resizer | ReelFlow Toolkit",
   "description": "Resize photos to exact YouTube, Shorts, Reels, TikTok, Instagram and X sizes in your browser. Crop to fill or fit inside, then download JPG, PNG or WebP.",
   "ogTitle": "Image Resizer - Exact Sizes for YouTube, Shorts, Reels and Instagram",
   "ogDescription": "Resize a photo with creator presets or exact pixels. Everything runs on your device.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-compressor", "letter": "C", "tone": "mint", "note": "Shrink the resized image before upload" },
-    { "slug": "youtube-thumbnail-downloader", "letter": "T", "tone": "rose", "note": "Save the original thumbnail first" },
-    { "slug": "youtube-chapters", "letter": "Y", "tone": "amber", "note": "Add timestamps to your description" }
+    {
+      "slug": "image-compressor",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Shrink the resized image before upload"
+    },
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "letter": "T",
+      "tone": "rose",
+      "note": "Save the original thumbnail first"
+    },
+    {
+      "slug": "youtube-chapters",
+      "letter": "Y",
+      "tone": "amber",
+      "note": "Add timestamps to your description"
+    }
+  ],
+  "primaryKeyword": "Image Resizer",
+  "relatedTerms": [
+    "Preset",
+    "crop to fill",
+    "exact pixels"
   ]
 }

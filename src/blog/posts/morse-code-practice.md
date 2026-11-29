@@ -1,10 +1,17 @@
 ---
 title: "Morse Code Practice: a listening drill with reveal and sound"
+metaTitle: "Morse Code Practice - ReelFlow Toolkit"
+metaDescription: "Guide: Practise Morse code with random words, sound playback and a reveal button."
+primaryKeyword: "Morse Code Practice"
+relatedTerms:
+  - "random words"
+  - "sound playback"
+  - "reveal button"
 description: "Learn the ReelFlow Morse Code Practice controls, fixed word pools, 620 Hz playback, reveal behavior and text output, with a worked HELLO example and a practical drill checklist."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/morse-code-practice/hero.svg
 coverAlt: "Morse Code Practice guide cover with the tool title on a dark green gradient"
 coverCaption: "A short listening drill is more useful than rushing through a word list."

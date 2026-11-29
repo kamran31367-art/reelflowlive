@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Random Emoji Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Emoji Generator | ReelFlow Toolkit",
   "description": "Pick random emoji from faces, animals, food, nature, objects and symbols.",
   "ogTitle": "Random Emoji Generator",
   "ogDescription": "Pick random emoji from faces, animals, food, nature, objects and symbols.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Emoji Generator",
+  "relatedTerms": [
+    "random emoji",
+    "faces, animals, food",
+    "nature, objects, symbols"
   ]
 }

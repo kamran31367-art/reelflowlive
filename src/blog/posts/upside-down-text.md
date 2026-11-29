@@ -1,10 +1,17 @@
 ---
 title: "Upside Down Text Generator: flip word order and substitute Unicode"
+metaTitle: "Upside Down Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Flip and rotate text into upside-down Unicode."
+primaryKeyword: "Upside Down Text Generator"
+relatedTerms:
+  - "upside-down text"
+  - "Unicode"
+  - "flipped words"
 description: "Learn how ReelFlow reverses and rotates supported text with Unicode, using exact ReelFlow and Hello 123 examples plus limits for punctuation, emoji and copy-paste."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/upside-down-text/hero.svg
 coverAlt: "Upside Down Text Generator guide cover with the tool title on a dark rose gradient"
 coverCaption: "Flipping text changes both character shapes and the order in which they are read."

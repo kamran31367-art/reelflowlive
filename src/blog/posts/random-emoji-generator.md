@@ -1,9 +1,16 @@
 ---
 title: "Random Emoji Generator: A Practical Guide for Captions and Games"
+metaTitle: "Random Emoji Generator - ReelFlow Toolkit"
+metaDescription: "Learn how to generate 1-200 random emoji by category, read the space-separated output, and avoid common mistakes in captions, decks and games."
+primaryKeyword: "Random Emoji Generator"
+relatedTerms:
+  - "random emoji"
+  - "faces, animals, food"
+  - "nature, objects, symbols"
 description: "Learn how to generate 1-200 random emoji by category, read the space-separated output, and avoid common mistakes in captions, decks and games."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/random-emoji-generator/hero.svg
 coverAlt: "A colourful collection of emoji-style faces, animals, food and symbols arranged around a generator panel"
 coverCaption: "Random emoji are useful prompts, but the final selection still needs a human check."

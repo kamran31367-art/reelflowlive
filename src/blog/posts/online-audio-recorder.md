@@ -1,9 +1,16 @@
 ---
 title: "Record, replay and download a microphone take"
+metaTitle: "Online Audio Recorder - ReelFlow Toolkit"
+metaDescription: "Capture microphone audio locally, watch the elapsed timer, replay the take and download a browser-supported WebM or M4A recording without an upload."
+primaryKeyword: "Online Audio Recorder"
+relatedTerms:
+  - "microphone audio"
+  - "audio playback"
+  - "download recording"
 description: "Capture microphone audio locally, watch the elapsed timer, replay the take and download a browser-supported WebM or M4A recording without an upload."
 date: 2026-11-27
 categories:
-  - Video & Audio
+  - "Video & Audio"
 cover: assets/img/blog/online-audio-recorder/hero.svg
 coverAlt: "A microphone feeding a local browser recorder with a timer, playback controls and a download"
 coverCaption: "The recorder captures a live microphone stream in memory. A useful take still depends on permission, a quiet room and downloading it before the session ends."

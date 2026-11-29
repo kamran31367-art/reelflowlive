@@ -1,5 +1,5 @@
 {
-  "metaTitle": "UTF-8 Byte Counter - ReelFlow Toolkit",
+  "metaTitle": "UTF-8 Byte Counter | ReelFlow Toolkit",
   "description": "Count Unicode characters, code points and exact UTF-8 byte length.",
   "ogTitle": "UTF-8 Byte Counter",
   "ogDescription": "Count Unicode characters, code points and exact UTF-8 byte length.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "UTF-8 Byte Counter",
+  "relatedTerms": [
+    "code points",
+    "byte length",
+    "Unicode characters"
   ]
 }

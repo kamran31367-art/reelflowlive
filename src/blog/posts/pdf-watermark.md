@@ -1,10 +1,17 @@
 ---
 title: "Add a Text Watermark to a PDF Locally"
+metaTitle: "PDF Watermark - ReelFlow Toolkit"
+metaDescription: "Guide: Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls."
+primaryKeyword: "PDF Watermark"
+relatedTerms:
+  - "text watermark"
+  - "Watermark text"
+  - "opacity"
 description: "Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-watermark/hero.svg
 coverAlt: "PDF Watermark guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf watermark, with examples and limits."

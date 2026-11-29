@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Contact Sheet - Thumbnail Overview PDF | ReelFlow Toolkit",
+  "metaTitle": "PDF Contact Sheet | ReelFlow Toolkit",
   "description": "Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels.",
   "ogTitle": "PDF Contact Sheet - Local Thumbnail Builder",
   "ogDescription": "Arrange PDF page thumbnails into compact contact sheets with labels and layout controls.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Export individual page images"
     }
+  ],
+  "primaryKeyword": "PDF Contact Sheet",
+  "relatedTerms": [
+    "compact thumbnail",
+    "thumbnail pages",
+    "visual indexing"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF to ZIP of Images - PNG or JPG Export | ReelFlow Toolkit",
+  "metaTitle": "PDF to ZIP of Images | ReelFlow Toolkit",
   "description": "Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload.",
   "ogTitle": "PDF to ZIP of Images - Local Page Export",
   "ogDescription": "Turn PDF pages into PNG or JPEG files and pack them into one ZIP in your browser.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Create a grayscale PDF"
     }
+  ],
+  "primaryKeyword": "PDF to ZIP of Images",
+  "relatedTerms": [
+    "page images",
+    "PNG or JPEG",
+    "ZIP download"
   ]
 }

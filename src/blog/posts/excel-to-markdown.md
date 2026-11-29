@@ -1,10 +1,17 @@
 ---
 title: "Excel to Markdown: turn the first worksheet into a table"
+metaTitle: "Excel to Markdown Table Converter - ReelFlow Toolkit"
+metaDescription: "Convert the first XLSX sheet into a Markdown table, with header rules, formula and date limits, size caps and a worked spreadsheet example."
+primaryKeyword: "Excel to Markdown Table Converter"
+relatedTerms:
+  - "XLSX workbook"
+  - "Markdown table"
+  - "first sheet"
 description: "Convert the first XLSX sheet into a Markdown table, with header rules, formula and date limits, size caps and a worked spreadsheet example."
 date: 2026-11-27
 draft: false
 categories:
-  - Converters
+  - "Converters"
 cover: assets/img/blog/excel-to-markdown/hero.svg
 coverAlt: "An Excel worksheet grid flowing into a Markdown pipe table with matching rows and columns"
 coverCaption: "The converter reads stored cell values; it does not reproduce the workbook's visual formatting."

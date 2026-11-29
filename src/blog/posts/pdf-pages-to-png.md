@@ -1,10 +1,17 @@
 ---
 title: "PDF pages to PNG: pick the pages, then the sharpness"
+metaTitle: "PDF to PNG - ReelFlow Toolkit"
+metaDescription: "Render selected PDF pages to PNG locally, choose resolution and page ranges, and download sharp images without uploading the document."
+primaryKeyword: "PDF to PNG"
+relatedTerms:
+  - "PNG export"
+  - "three scales"
+  - "text layer"
 description: "A three-page report becomes PNGs at 596, 1192 or 1788 pixels wide; what each scale costs in bytes, how the page range field behaves, and why a scanned page has no text to copy."
 date: 2026-11-27
 categories:
-  - PDF
-  - Images
+  - "PDF"
+  - "Images"
 cover: assets/img/blog/pdf-pages-to-png/hero.webp
 coverAlt: "Tall stacks of taped paper files and folders piled across an office desk"
 coverCaption: "Long documents are the usual reason to need one page as an image instead of the whole file."
@@ -27,7 +34,7 @@ faq:
     a: "Because the tool saves each page as its own file, spaced 180 milliseconds apart, and browsers treat a burst of automatic saves as something to confirm. The page warns about this above the download button. Allow the many-file mode once and the rest arrive, or use the small PNG button on each page card and skip the burst entirely."
 ---
 
-A PDF stores a page as instructions: this text in this font at this position, this line here, that image there. Nothing inside the file is a finished picture, which is why turning page 23 into a PNG means rendering it, and rendering means choosing a size. The [PDF to Images & Text tool](/pdf-to-images/) does that in the browser: one file, a page range, three sharpness levels, and a text tab that reads the document's own text layer rather than guessing at pixels.
+A PDF to PNG workflow starts by rendering each chosen page at the size you need. A PDF stores a page as instructions: this text in this font at this position, this line here, that image there. Nothing inside the file is a finished picture, which is why turning page 23 into a PNG means rendering it, and rendering means choosing a size. The [PDF to Images & Text tool](/pdf-to-images/) does that in the browser: one file, a page range, three sharpness levels, and a text tab that reads the document's own text layer rather than guessing at pixels.
 
 ## Why a PDF is not already an image
 

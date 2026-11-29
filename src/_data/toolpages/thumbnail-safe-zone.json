@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Thumbnail Safe-Zone Tester - Check YouTube Crops Before Upload | ReelFlow Toolkit",
+  "metaTitle": "Thumbnail Safe-Zone Tester | ReelFlow Toolkit",
   "description": "Load a thumbnail and overlay the crops and badges YouTube adds in search, on phones and on TV. See what text survives before you publish.",
   "ogTitle": "Thumbnail Safe-Zone Tester - See Every Crop",
   "ogDescription": "Overlay the YouTube player, search card, phone and TV crops on your thumbnail to keep text inside the safe area.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "youtube-thumbnail-downloader", "letter": "T", "tone": "rose", "note": "Grab the thumbnail to test" },
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Fix the 1280 x 720 size" },
-    { "slug": "title-preview", "letter": "P", "tone": "mint", "note": "Preview the title beside it" }
+    {
+      "slug": "youtube-thumbnail-downloader",
+      "letter": "T",
+      "tone": "rose",
+      "note": "Grab the thumbnail to test"
+    },
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Fix the 1280 x 720 size"
+    },
+    {
+      "slug": "title-preview",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Preview the title beside it"
+    }
+  ],
+  "primaryKeyword": "Thumbnail Safe-Zone Tester",
+  "relatedTerms": [
+    "safe margin",
+    "phone crop lines",
+    "duration badge"
   ]
 }

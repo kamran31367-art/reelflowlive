@@ -1,10 +1,17 @@
 ---
 title: "Meme text that still reads at feed size"
+metaTitle: "Meme text - ReelFlow Toolkit"
+metaDescription: "Make meme text readable at feed size with bold caps, a dark outline, short lines and measured font settings."
+primaryKeyword: "meme text"
+relatedTerms:
+  - "dark outline"
+  - "feed preview"
+  - "font size"
 description: "Bold caps, a hard outline and short lines are not decoration; they are what keeps a meme legible when the preview shrinks. Rules, measured settings and the rights question."
 date: 2026-11-27
 categories:
-  - Social
-  - Images
+  - "Social"
+  - "Images"
 cover: assets/img/blog/meme-text-readable/hero.webp
 coverAlt: "Rows of metal letterpress printing blocks packing the frame with reversed letters"
 coverCaption: "Heavy letters, tight spacing, hard edges. The old print trade solved the same problem."
@@ -27,7 +34,7 @@ faq:
     a: "Yes. The canvas is set to the image's natural pixel size and the preview shows that canvas scaled down, so the download is the full-resolution render with the same text, colour and outline. The PNG is written at that size with no watermark and no resampling, which is why an 800 x 534 meme arrives at 800 x 534 and roughly 562 KB."
 ---
 
-A meme is a picture with a joke on it, and the joke only lands if the words are readable. The place to judge that is the feed: a chat or a comment column can show the image at 200 pixels wide, and text that seems huge on a 27-inch monitor can turn into grey mush at that size. The [Meme Generator](/meme-generator/) is built around that gap, with one image, two captions, and defaults chosen for the small version.
+Meme text is the joke on the picture, and it only lands if the words are readable. The place to judge that is the feed: a chat or a comment column can show the image at 200 pixels wide, and text that seems huge on a 27-inch monitor can turn into grey mush at that size. The [Meme Generator](/meme-generator/) is built around that gap, with one image, two captions, and defaults chosen for the small version.
 
 <figure>
   <img src="/assets/img/blog/meme-text-readable/feed-size.webp" alt="Two people sitting outside laughing together while one of them holds a phone, seen from the side" width="1200" height="675" loading="lazy">

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Merge Images Online - ReelFlow Toolkit",
+  "metaTitle": "Merge Images Online | ReelFlow Toolkit",
   "description": "Combine multiple images horizontally, vertically or in a grid.",
   "ogTitle": "Merge Images Online",
   "ogDescription": "Combine multiple images horizontally, vertically or in a grid.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Merge Images Online",
+  "relatedTerms": [
+    "horizontally",
+    "vertically",
+    "grid layout"
   ]
 }

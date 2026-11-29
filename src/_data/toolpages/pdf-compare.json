@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Compare - Visual PDF Difference Checker | ReelFlow Toolkit",
+  "metaTitle": "PDF Compare / Visual Diff | ReelFlow Toolkit",
   "description": "Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload.",
   "ogTitle": "PDF Compare - Local Visual Difference Report",
   "ogDescription": "Compare two PDF versions page by page and highlight visible changes in your browser.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Inspect document properties"
     }
+  ],
+  "primaryKeyword": "PDF Compare / Visual Diff",
+  "relatedTerms": [
+    "visual diff",
+    "rendered pixels",
+    "difference report"
   ]
 }

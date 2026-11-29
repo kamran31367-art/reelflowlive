@@ -1,10 +1,17 @@
 ---
 title: "Reorder PDF Pages Locally with Drag and Drop"
+metaTitle: "PDF Reorder Pages - ReelFlow Toolkit"
+metaDescription: "Guide: Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload."
+primaryKeyword: "PDF Reorder Pages"
+relatedTerms:
+  - "page order"
+  - "arrow buttons"
+  - "preview cards"
 description: "Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-reorder-pages/hero.svg
 coverAlt: "PDF Reorder Pages guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf reorder pages, with examples and limits."

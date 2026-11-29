@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF to Images & Text - PNG Pages, Copied Text (Free) | ReelFlow Toolkit",
+  "metaTitle": "PDF to Images & Text | ReelFlow Toolkit",
   "description": "Render PDF pages as PNG images or copy the extracted text, page by page. Runs in your browser with no upload.",
   "ogTitle": "PDF to Images & Text - Local Export",
   "ogDescription": "Turn PDF pages into PNG images or copy their text without sending the file anywhere.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "pdf-tools", "letter": "M", "tone": "mint", "note": "Merge or split PDFs" },
-    { "slug": "image-converter", "letter": "C", "tone": "", "note": "Convert the PNG pages" },
-    { "slug": "image-to-base64", "letter": "B", "tone": "rose", "note": "Embed a page image" }
+    {
+      "slug": "pdf-tools",
+      "letter": "M",
+      "tone": "mint",
+      "note": "Merge or split PDFs"
+    },
+    {
+      "slug": "image-converter",
+      "letter": "C",
+      "tone": "",
+      "note": "Convert the PNG pages"
+    },
+    {
+      "slug": "image-to-base64",
+      "letter": "B",
+      "tone": "rose",
+      "note": "Embed a page image"
+    }
+  ],
+  "primaryKeyword": "PDF to Images & Text",
+  "relatedTerms": [
+    "Download PNG",
+    "render pages",
+    "copy text"
   ]
 }

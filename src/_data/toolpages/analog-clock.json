@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Interactive Analog Clock - ReelFlow Toolkit",
+  "metaTitle": "Interactive Analog Clock | ReelFlow Toolkit",
   "description": "A clean live analog clock with local time and a digital readout.",
   "ogTitle": "Interactive Analog Clock",
   "ogDescription": "A clean live analog clock with local time and a digital readout.",
   "ldDescription": "A clean live analog clock with local time and a digital readout.",
   "breadcrumb": "Interactive Analog Clock",
-  "kicker": "Misc tool",
+  "kicker": "Date & Time tool",
   "h1": "Interactive Analog Clock",
   "lede": "A clean live analog clock with local time and a digital readout.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Interactive Analog Clock",
+  "relatedTerms": [
+    "local time",
+    "live clock",
+    "digital readout"
   ]
 }

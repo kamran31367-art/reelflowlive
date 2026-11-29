@@ -1,10 +1,17 @@
 ---
 title: "OKLCH colour conversion: from HEX to perceptually spaced CSS"
+metaTitle: "OKLCH Color Picker and Converter - ReelFlow Toolkit"
+metaDescription: "Convert HEX, RGB, HSL and OKLCH locally, understand the copy and preview behavior, and account for alpha, gamut and rounding limits."
+primaryKeyword: "OKLCH Color Picker and Converter"
+relatedTerms:
+  - "OKLCH"
+  - "colour conversion"
+  - "live swatch"
 description: "Convert HEX, RGB, HSL and OKLCH locally, understand the copy and preview behavior, and account for alpha, gamut and rounding limits."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/oklch-color-converter/hero.svg
 coverAlt: "Illustration of one colour swatch with HEX, RGB, HSL and OKLCH labels"
 coverCaption: "Each notation describes a colour differently; conversion also exposes rounding and gamut boundaries."

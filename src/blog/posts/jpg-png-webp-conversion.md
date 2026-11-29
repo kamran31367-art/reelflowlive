@@ -1,9 +1,16 @@
 ---
 title: "JPG, PNG or WebP: choosing a format per image"
+metaTitle: "Image format - ReelFlow Toolkit"
+metaDescription: "Choose JPG, PNG or WebP for each image, compare file size and transparency, then convert locally without losing the original."
+primaryKeyword: "image format"
+relatedTerms:
+  - "image format converter"
+  - "transparent background"
+  - "WebP"
 description: "When a photo belongs in JPG, when a screenshot needs PNG, and when WebP saves the most bytes, with measured examples, the transparency trap and the files conversion cannot fix."
 date: 2026-11-27
 categories:
-  - Images
+  - "Images"
 cover: assets/img/blog/jpg-png-webp-conversion/hero.webp
 coverAlt: "A stack of instant photo prints and patterned paper envelopes resting on a dark wooden table"
 coverCaption: "One picture, several containers. The container decides the size, and sometimes the background."

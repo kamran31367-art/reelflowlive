@@ -1,9 +1,16 @@
 ---
 title: "How to convert an image to readable ASCII art"
+metaTitle: "Image to ASCII Converter - ReelFlow Toolkit"
+metaDescription: "Turn a photo into monospaced text with adjustable width, four character sets and a plain-text download, all processed locally."
+primaryKeyword: "Image to ASCII Converter"
+relatedTerms:
+  - "text art"
+  - "character sets"
+  - "output width"
 description: "Turn a photo into monospaced text with adjustable width, four character sets and a plain-text download, all processed locally."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-to-ascii/hero.svg
 coverAlt: "A detailed landscape represented by rows of ASCII characters on a dark terminal"
 coverCaption: "Readable text art depends as much on a monospaced font and preserved spaces as on the image itself."

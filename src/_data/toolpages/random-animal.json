@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Random Animal Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Animal Generator | ReelFlow Toolkit",
   "description": "Discover random animals with a short fact about each one.",
   "ogTitle": "Random Animal Generator",
   "ogDescription": "Discover random animals with a short fact about each one.",
   "ldDescription": "Discover random animals with a short fact about each one.",
   "breadcrumb": "Random Animal Generator",
-  "kicker": "Misc tool",
+  "kicker": "Randomizer tool",
   "h1": "Random Animal Generator",
   "lede": "Discover random animals with a short fact about each one.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Animal Generator",
+  "relatedTerms": [
+    "random animals",
+    "short fact",
+    "Generate animals"
   ]
 }

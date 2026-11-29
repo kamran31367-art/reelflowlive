@@ -1,10 +1,17 @@
 ---
 title: "Small Text Generator: superscript, subscript and full-width Unicode"
+metaTitle: "Small Text Generator - ReelFlow Toolkit"
+metaDescription: "Guide: Convert normal text into small superscript, subscript or full-width Unicode."
+primaryKeyword: "Small Text Generator"
+relatedTerms:
+  - "superscript"
+  - "subscript"
+  - "full-width Unicode"
 description: "Compare ReelFlow's three small-text styles, see exact Ab12 outputs, and learn which letters, digits and punctuation change or remain unchanged in each Unicode mode."
 date: 2026-11-27
 draft: false
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/small-text-generator/hero.svg
 coverAlt: "Small Text Generator guide cover with the tool title on a dark mint gradient"
 coverCaption: "Small-looking text is still text, with all the usual copying and compatibility questions."

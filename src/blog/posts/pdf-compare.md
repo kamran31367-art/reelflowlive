@@ -1,10 +1,17 @@
 ---
 title: "Compare Two PDFs with Visual Differences"
+metaTitle: "PDF Compare / Visual Diff - ReelFlow Toolkit"
+metaDescription: "Guide: Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload."
+primaryKeyword: "PDF Compare / Visual Diff"
+relatedTerms:
+  - "visual diff"
+  - "changed pixels"
+  - "difference report"
 description: "Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-compare/hero.svg
 coverAlt: "PDF Compare / Visual Diff guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf compare / visual diff, with examples and limits."

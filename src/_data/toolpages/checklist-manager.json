@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Checklist Creator and Manager - ReelFlow Toolkit",
+  "metaTitle": "Checklist Creator and Manager | ReelFlow Toolkit",
   "description": "Create, complete and organise a checklist that saves automatically in your browser.",
   "ogTitle": "Checklist Creator and Manager",
   "ogDescription": "Create, complete and organise a checklist that saves automatically in your browser.",
   "ldDescription": "Create, complete and organise a checklist that saves automatically in your browser.",
   "breadcrumb": "Checklist Creator and Manager",
-  "kicker": "Misc tool",
+  "kicker": "Productivity tool",
   "h1": "Checklist Creator and Manager",
   "lede": "Create, complete and organise a checklist that saves automatically in your browser.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Checklist Creator and Manager",
+  "relatedTerms": [
+    "checklist items",
+    "Save checklist",
+    "saves automatically"
   ]
 }

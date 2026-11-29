@@ -1,10 +1,17 @@
 ---
 title: "Checklist Manager: edit, complete and keep a list locally"
+metaTitle: "Checklist Creator and Manager - ReelFlow Toolkit"
+metaDescription: "Guide: Create, complete and organise a checklist that saves automatically in your browser."
+primaryKeyword: "Checklist Creator and Manager"
+relatedTerms:
+  - "checklist items"
+  - "completion checkbox"
+  - "saves automatically"
 description: "Create a browser-saved checklist with ReelFlow's Checklist Manager, then edit, add, complete, delete and download items while avoiding its storage and list-identity traps."
 date: 2026-11-27
 categories:
-  - Misc
-  - Workflow
+  - "Productivity"
+  - "Workflow"
 cover: assets/img/blog/checklist-manager/hero.svg
 coverAlt: "A working checklist with completion boxes, editable item text and an add-item field"
 coverCaption: "A useful checklist changes as the work changes, but its saved identity needs to stay stable."

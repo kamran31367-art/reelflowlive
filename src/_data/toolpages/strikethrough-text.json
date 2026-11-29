@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Strikethrough Text Generator - ReelFlow Toolkit",
+  "metaTitle": "Strikethrough Text Generator | ReelFlow Toolkit",
   "description": "Add Unicode strikethrough styling to text for social posts and messages.",
   "ogTitle": "Strikethrough Text Generator",
   "ogDescription": "Add Unicode strikethrough styling to text for social posts and messages.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Strikethrough Text Generator",
+  "relatedTerms": [
+    "strikethrough styling",
+    "social posts",
+    "Unicode"
   ]
 }

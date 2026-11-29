@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Add Signature Image - Local Signature Placement | ReelFlow Toolkit",
+  "metaTitle": "PDF Add Signature Image | ReelFlow Toolkit",
   "description": "Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls.",
   "ogTitle": "PDF Add Signature Image - Browser Placement",
   "ogDescription": "Draw or upload a signature image and place it on a PDF locally with no upload to a server.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Add a presentation backdrop"
     }
+  ],
+  "primaryKeyword": "PDF Add Signature Image",
+  "relatedTerms": [
+    "draw a signature",
+    "signature image",
+    "transparent PNG"
   ]
 }

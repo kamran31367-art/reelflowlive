@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Acronym Generator and Expander - ReelFlow Toolkit",
+  "metaTitle": "Acronym Generator and Expander | ReelFlow Toolkit",
   "description": "Create an acronym from a phrase or brainstorm expansions for an acronym.",
   "ogTitle": "Acronym Generator and Expander",
   "ogDescription": "Create an acronym from a phrase or brainstorm expansions for an acronym.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Acronym Generator and Expander",
+  "relatedTerms": [
+    "acronym generator",
+    "Phrase to acronym",
+    "acronym expansions"
   ]
 }

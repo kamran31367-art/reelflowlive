@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Morse Code Practice - ReelFlow Toolkit",
+  "metaTitle": "Morse Code Practice | ReelFlow Toolkit",
   "description": "Practise Morse code with random words, sound playback and a reveal button.",
   "ogTitle": "Morse Code Practice",
   "ogDescription": "Practise Morse code with random words, sound playback and a reveal button.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Morse Code Practice",
+  "relatedTerms": [
+    "random words",
+    "sound playback",
+    "reveal button"
   ]
 }

@@ -1,9 +1,16 @@
 ---
 title: "UTF-8 Byte Counter: characters, code points and bytes explained"
+metaTitle: "UTF-8 Byte Counter - ReelFlow Toolkit"
+metaDescription: "Measure exact UTF-8 bytes, Unicode code points, UTF-16 units and words, with a Café and emoji example and a clear explanation of what each count means."
+primaryKeyword: "UTF-8 Byte Counter"
+relatedTerms:
+  - "code points"
+  - "byte length"
+  - "Unicode characters"
 description: "Measure exact UTF-8 bytes, Unicode code points, UTF-16 units and words, with a Café and emoji example and a clear explanation of what each count means."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/utf8-byte-counter/hero.svg
 coverAlt: "Comparison diagram showing one visible text sample measured as bytes, code points, UTF-16 units and words"
 coverCaption: "A byte counter answers a storage question, not a visual one: accented letters and emoji can make the numbers diverge."

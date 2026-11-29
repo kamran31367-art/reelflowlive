@@ -1,9 +1,16 @@
 ---
 title: "Laser Eyes Meme Generator: align the glow to a real face"
+metaTitle: "Laser Eyes Meme Generator - ReelFlow Toolkit"
+metaDescription: "A practical guide to the Laser Eyes Meme Generator, including percentage-based eye controls, a worked photo example, PNG output and alignment checks."
+primaryKeyword: "Laser Eyes Meme Generator"
+relatedTerms:
+  - "laser eyes"
+  - "laser colour and glow"
+  - "eye position"
 description: "A practical guide to the Laser Eyes Meme Generator, including percentage-based eye controls, a worked photo example, PNG output and alignment checks."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/laser-eyes-meme/hero.svg
 coverAlt: "ReelFlow Toolkit Laser Eyes Meme Generator guide cover with an IMAGE label on a purple gradient"
 coverCaption: "The effect works best when both eye origins sit on the face and the beams have room to travel."

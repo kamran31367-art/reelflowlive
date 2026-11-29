@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Number to Words Converter - ReelFlow Toolkit",
+  "metaTitle": "Number to Words Converter | ReelFlow Toolkit",
   "description": "Convert whole numbers into English words, including large values and optional currency.",
   "ogTitle": "Number to Words Converter",
   "ogDescription": "Convert whole numbers into English words, including large values and optional currency.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Number to Words Converter",
+  "relatedTerms": [
+    "English words",
+    "currency",
+    "whole numbers"
   ]
 }

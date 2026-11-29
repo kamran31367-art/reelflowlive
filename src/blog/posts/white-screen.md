@@ -1,9 +1,16 @@
 ---
 title: "White Screen: a clean field for display checks and fill light"
+metaTitle: "White Screen - ReelFlow Toolkit"
+metaDescription: "Guide: Open a full-screen white display for testing, lighting or presentations."
+primaryKeyword: "White Screen"
+relatedTerms:
+  - "full-screen display"
+  - "solid white"
+  - "fill light"
 description: "Open ReelFlow's White Screen for a viewport-filling field, learn its controls and close actions, and use it for monitor checks or practical fill light without overclaiming."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Display"
 cover: assets/img/blog/white-screen/hero.svg
 coverAlt: "A bright white screen filling a laptop display in a darkened room"
 coverCaption: "A plain field removes content from the test, not the limitations of the display."

@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind CSS Shadow Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind CSS Shadow Generator | ReelFlow Toolkit",
   "description": "Create layered CSS shadows and copy the matching Tailwind arbitrary-value classes.",
   "ogTitle": "Tailwind CSS Shadow Generator",
   "ogDescription": "Create layered CSS shadows and copy the matching Tailwind arbitrary-value classes.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind CSS Shadow Generator",
+  "relatedTerms": [
+    "CSS shadows",
+    "Tailwind CSS",
+    "layered CSS shadows"
   ]
 }

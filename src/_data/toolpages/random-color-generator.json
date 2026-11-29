@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Random Color Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Color Generator | ReelFlow Toolkit",
   "description": "Generate random colours and copy them as HEX, RGB or HSL.",
   "ogTitle": "Random Color Generator",
   "ogDescription": "Generate random colours and copy them as HEX, RGB or HSL.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Color Generator",
+  "relatedTerms": [
+    "random colours",
+    "HEX",
+    "RGB"
   ]
 }

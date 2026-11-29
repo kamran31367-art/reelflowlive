@@ -1,10 +1,17 @@
 ---
 title: "Video to GIF: the numbers behind a file that still loads"
+metaTitle: "Video to GIF - ReelFlow Toolkit"
+metaDescription: "Balance GIF dimensions, frame rate and colour quality to reduce file size while keeping the animation readable."
+primaryKeyword: "video to GIF"
+relatedTerms:
+  - "frame rate"
+  - "loop speed"
+  - "width settings"
 description: "Four measured runs of the Video to GIF converter: 30 frames at 480 px came out at 516.6 KB, 45 frames at 640 px at 1.2 MB, and the quality slider barely moved the size. What each dial really costs."
 date: 2026-11-27
 categories:
-  - Video
-  - Social
+  - "Video"
+  - "Social"
 cover: assets/img/blog/video-to-gif-size-guide/hero.webp
 coverAlt: "White and blue spiral lines drawn on a dark background, a visual shorthand for a looping animation"
 coverCaption: "A GIF is a loop of still frames. Everything about its file size follows from how many frames you ask for and how many pixels each one carries."

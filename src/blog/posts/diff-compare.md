@@ -1,9 +1,16 @@
 ---
 title: "Compare Two Text Versions Line by Line"
+metaTitle: "Diff Compare Tool - ReelFlow Toolkit"
+metaDescription: "Use the Diff Compare Tool to spot additions, removals and unchanged lines, with a worked example and clear limits for large or reordered text."
+primaryKeyword: "Diff Compare Tool"
+relatedTerms:
+  - "line diff"
+  - "added lines"
+  - "removed lines"
 description: "Use the Diff Compare Tool to spot additions, removals and unchanged lines, with a worked example and clear limits for large or reordered text."
 date: 2026-11-27
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/diff-compare/hero.svg
 coverAlt: "Two versions of a text file aligned with added, removed and unchanged lines"
 coverCaption: "A line diff shows where two versions differ, but it does not decide whether a change is correct or safe to merge."

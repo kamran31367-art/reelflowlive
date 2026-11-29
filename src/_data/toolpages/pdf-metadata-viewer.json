@@ -1,5 +1,5 @@
 {
-  "metaTitle": "PDF Metadata Viewer - Inspect Document Properties | ReelFlow Toolkit",
+  "metaTitle": "PDF Metadata Viewer | ReelFlow Toolkit",
   "description": "View PDF document properties, dates, author, producer and page count locally, then copy a report.",
   "ogTitle": "PDF Metadata Viewer - Local Document Properties",
   "ogDescription": "Read PDF title, author, dates, creator and producer in your browser.",
@@ -41,5 +41,11 @@
       "tone": "amber",
       "note": "Remove selected pages"
     }
+  ],
+  "primaryKeyword": "PDF Metadata Viewer",
+  "relatedTerms": [
+    "PDF metadata",
+    "document properties",
+    "XMP metadata"
   ]
 }

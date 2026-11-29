@@ -1,10 +1,17 @@
 ---
 title: "Add a Colour Background or Border to a PDF"
+metaTitle: "PDF Background - ReelFlow Toolkit"
+metaDescription: "Guide: Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode."
+primaryKeyword: "PDF Background"
+relatedTerms:
+  - "coloured margin"
+  - "background settings"
+  - "coloured canvas"
 description: "Add coloured margins around PDF pages locally. Expand the canvas or keep the original size with fit mode."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-background/hero.svg
 coverAlt: "PDF Background guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf background, with examples and limits."

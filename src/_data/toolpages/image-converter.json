@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Image Format Converter - PNG, JPG and WebP in Your Browser | ReelFlow Toolkit",
+  "metaTitle": "Image Format Converter | ReelFlow Toolkit",
   "description": "Convert PNG, JPG and WebP images to another format in one batch. Choose the output format and quality, compare sizes and download every file.",
   "ogTitle": "Image Format Converter - PNG, JPG and WebP",
   "ogDescription": "Convert a batch of images between PNG, JPG and WebP on your device and compare the real output sizes.",
@@ -23,8 +23,29 @@
     }
   ],
   "related": [
-    { "slug": "image-compressor", "letter": "C", "tone": "mint", "note": "Shrink the converted files" },
-    { "slug": "image-resizer", "letter": "R", "tone": "", "note": "Resize before converting" },
-    { "slug": "favicon-generator", "letter": "F", "tone": "amber", "note": "Turn one image into icons" }
+    {
+      "slug": "image-compressor",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Shrink the converted files"
+    },
+    {
+      "slug": "image-resizer",
+      "letter": "R",
+      "tone": "",
+      "note": "Resize before converting"
+    },
+    {
+      "slug": "favicon-generator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Turn one image into icons"
+    }
+  ],
+  "primaryKeyword": "Image Format Converter",
+  "relatedTerms": [
+    "output format",
+    "transparent background",
+    "converts a batch"
   ]
 }

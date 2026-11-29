@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Random Letter Generator - ReelFlow Toolkit",
+  "metaTitle": "Random Letter Generator | ReelFlow Toolkit",
   "description": "Generate random letters with optional vowels and uppercase styling.",
   "ogTitle": "Random Letter Generator",
   "ogDescription": "Generate random letters with optional vowels and uppercase styling.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Random Letter Generator",
+  "relatedTerms": [
+    "random letters",
+    "vowels",
+    "uppercase"
   ]
 }

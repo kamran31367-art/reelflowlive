@@ -1,5 +1,5 @@
 {
-  "metaTitle": "SVG Blob Generator - ReelFlow Toolkit",
+  "metaTitle": "SVG Blob Generator | ReelFlow Toolkit",
   "description": "Generate unique organic SVG blob shapes with adjustable complexity and contrast.",
   "ogTitle": "SVG Blob Generator",
   "ogDescription": "Generate unique organic SVG blob shapes with adjustable complexity and contrast.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "SVG Blob Generator",
+  "relatedTerms": [
+    "organic SVG",
+    "blob shapes",
+    "complexity"
   ]
 }

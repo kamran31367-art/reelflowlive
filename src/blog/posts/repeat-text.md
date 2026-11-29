@@ -1,9 +1,16 @@
 ---
 title: "Repeat Text Online: counts, separators and safe limits"
+metaTitle: "Repeat Text Online - ReelFlow Toolkit"
+metaDescription: "Repeat a word, sentence or paragraph with a custom separator, plus a worked example, exact output rules, browser privacy and safeguards for large counts."
+primaryKeyword: "Repeat Text Online"
+relatedTerms:
+  - "literal separator"
+  - "repeat count"
+  - "paragraph"
 description: "Repeat a word, sentence or paragraph with a custom separator, plus a worked example, exact output rules, browser privacy and safeguards for large counts."
 date: 2026-11-27
 categories:
-  - Text
+  - "Text"
 cover: assets/img/blog/repeat-text/hero.svg
 coverAlt: "Diagram showing one text block repeated five times with a visible separator between each copy"
 coverCaption: "A separator is inserted between copies, not after the final one, so the output length depends on both the repeat count and the chosen gap."

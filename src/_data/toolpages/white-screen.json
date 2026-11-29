@@ -1,11 +1,11 @@
 {
-  "metaTitle": "White Screen - ReelFlow Toolkit",
+  "metaTitle": "White Screen | ReelFlow Toolkit",
   "description": "Open a full-screen white display for testing, lighting or presentations.",
   "ogTitle": "White Screen",
   "ogDescription": "Open a full-screen white display for testing, lighting or presentations.",
   "ldDescription": "Open a full-screen white display for testing, lighting or presentations.",
   "breadcrumb": "White Screen",
-  "kicker": "Misc tool",
+  "kicker": "Display tool",
   "h1": "White Screen",
   "lede": "Open a full-screen white display for testing, lighting or presentations.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "White Screen",
+  "relatedTerms": [
+    "full-screen display",
+    "white display",
+    "testing lighting"
   ]
 }

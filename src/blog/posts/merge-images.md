@@ -1,9 +1,16 @@
 ---
 title: "How to merge images without stretching or cropping"
+metaTitle: "Merge Images Online - ReelFlow Toolkit"
+metaDescription: "Combine photos horizontally, vertically or in a grid with exact native-size placement, configurable gaps and a locally exported PNG."
+primaryKeyword: "Merge Images Online"
+relatedTerms:
+  - "horizontally"
+  - "vertically"
+  - "grid layout"
 description: "Combine photos horizontally, vertically or in a grid with exact native-size placement, configurable gaps and a locally exported PNG."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/merge-images/hero.svg
 coverAlt: "Three different landscape photographs joined into one wide panoramic image"
 coverCaption: "Merging places whole images side by side; it does not quietly resize them to fill matching boxes."

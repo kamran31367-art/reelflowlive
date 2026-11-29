@@ -1,10 +1,17 @@
 ---
 title: "CSS Unit Converter: px, rem, em and physical units explained"
+metaTitle: "CSS Unit Converter - ReelFlow Toolkit"
+metaDescription: "Convert eight CSS length units with a configurable root size, understand fixed CSS ratios and avoid treating em as a root-relative unit."
+primaryKeyword: "CSS Unit Converter"
+relatedTerms:
+  - "px"
+  - "rem"
+  - "root font size"
 description: "Convert eight CSS length units with a configurable root size, understand fixed CSS ratios and avoid treating em as a root-relative unit."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
+  - "Developer"
 cover: assets/img/blog/css-unit-converter/hero.svg
 coverAlt: "Illustration of a ruler comparing pixels, rems, points and physical CSS lengths"
 coverCaption: "Absolute CSS ratios are fixed; rem and em depend on font context."

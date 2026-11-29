@@ -1,10 +1,16 @@
 ---
 title: "Work hours without the spreadsheet: breaks, decimals and pay"
+metaTitle: "Work Hours Calculator - ReelFlow Toolkit"
+metaDescription: "Guide: Calculate paid work hours after breaks and show the total in decimal hours."
+primaryKeyword: "Work Hours Calculator"
+relatedTerms:
+  - "paid work hours"
+  - "paid breaks"
+  - "decimal hours"
 description: "Use ReelFlow's Work Hours Calculator to subtract one unpaid break, handle overnight shifts and estimate pay, with a worked 09:00-17:30 example and clear limits."
 date: 2026-11-27
 categories:
-  - Misc
-  - Workflow
+  - "Productivity"
 cover: assets/img/blog/work-hours-calculator/hero.svg
 coverAlt: "A work schedule with a clock, break interval and decimal-hours total arranged on a desk"
 coverCaption: "A shift becomes useful recordkeeping only when the break and the time format are unambiguous."

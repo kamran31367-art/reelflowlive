@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Filter Lines Online - ReelFlow Toolkit",
+  "metaTitle": "Filter Lines Online | ReelFlow Toolkit",
   "description": "Keep or remove lines using contains, starts-with, ends-with or regular-expression rules.",
   "ogTitle": "Filter Lines Online",
   "ogDescription": "Keep or remove lines using contains, starts-with, ends-with or regular-expression rules.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Filter Lines Online",
+  "relatedTerms": [
+    "regular expressions",
+    "contains",
+    "starts with"
   ]
 }

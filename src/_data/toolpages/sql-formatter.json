@@ -1,5 +1,5 @@
 {
-  "metaTitle": "SQL Online Formatter - ReelFlow Toolkit",
+  "metaTitle": "SQL Online Formatter | ReelFlow Toolkit",
   "description": "Format SQL queries with consistent indentation and several database dialects.",
   "ogTitle": "SQL Online Formatter",
   "ogDescription": "Format SQL queries with consistent indentation and several database dialects.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "SQL Online Formatter",
+  "relatedTerms": [
+    "SQL queries",
+    "database dialects",
+    "indentation"
   ]
 }

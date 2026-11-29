@@ -1,9 +1,16 @@
 ---
 title: "How to view and remove image metadata locally"
+metaTitle: "Image EXIF Viewer and Metadata Remover - ReelFlow Toolkit"
+metaDescription: "Inspect camera and EXIF details as text, or create a clean PNG by re-encoding the image without copying the source metadata block."
+primaryKeyword: "Image EXIF Viewer and Metadata Remover"
+relatedTerms:
+  - "EXIF metadata"
+  - "GPS coordinates"
+  - "metadata removal"
 description: "Inspect camera and EXIF details as text, or create a clean PNG by re-encoding the image without copying the source metadata block."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-exif-tool/hero.svg
 coverAlt: "A photograph beside a list of metadata fields including camera model and capture date"
 coverCaption: "Metadata describes a file; removing it changes the export, not the visible information inside the photo."

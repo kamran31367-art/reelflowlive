@@ -1,10 +1,17 @@
 ---
 title: "Add Page Numbers to a PDF Without Uploading It"
+metaTitle: "PDF Page Numbers - ReelFlow Toolkit"
+metaDescription: "Guide: Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix."
+primaryKeyword: "PDF Page Numbers"
+relatedTerms:
+  - "page numbers"
+  - "font size"
+  - "number position"
 description: "Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix."
 date: 2026-11-28
 categories:
-  - PDF
-  - Workflow
+  - "PDF"
+  - "Workflow"
 cover: assets/img/blog/pdf-page-numbers/hero.svg
 coverAlt: "PDF Page Numbers guide cover with a local PDF workflow illustration"
 coverCaption: "A practical browser workflow for pdf page numbers, with examples and limits."

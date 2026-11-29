@@ -1,9 +1,16 @@
 ---
 title: "Turn a video into a step-by-step guide with timed frames"
+metaTitle: "Video to Step-by-Step Guide - ReelFlow Toolkit"
+metaDescription: "Sample a local video at fixed intervals, add one note per step, and download a self-contained HTML guide with embedded frames and timestamps."
+primaryKeyword: "Video to Step-by-Step Guide"
+relatedTerms:
+  - "fixed intervals"
+  - "step-by-step guide"
+  - "frame sampling"
 description: "Sample a local video at fixed intervals, add one note per step, and download a self-contained HTML guide with embedded frames and timestamps."
 date: 2026-11-27
 categories:
-  - Video & Audio
+  - "Video & Audio"
 cover: assets/img/blog/video-to-step-guide/hero.svg
 coverAlt: "A sequence of video frames connected to numbered steps in a browser-based guide"
 coverCaption: "The guide is built by sampling time, not by understanding actions. Your notes turn a regular sequence of frames into instructions."

@@ -1,11 +1,11 @@
 {
-  "metaTitle": "Minecraft Circle Generator - ReelFlow Toolkit",
+  "metaTitle": "Minecraft Circle Generator | ReelFlow Toolkit",
   "description": "Generate a pixel-perfect Minecraft circle template with block coordinates.",
   "ogTitle": "Minecraft Circle Generator",
   "ogDescription": "Generate a pixel-perfect Minecraft circle template with block coordinates.",
   "ldDescription": "Generate a pixel-perfect Minecraft circle template with block coordinates.",
   "breadcrumb": "Minecraft Circle Generator",
-  "kicker": "Misc tool",
+  "kicker": "Math tool",
   "h1": "Minecraft Circle Generator",
   "lede": "Generate a pixel-perfect Minecraft circle template with block coordinates.",
   "faq": [
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Minecraft Circle Generator",
+  "relatedTerms": [
+    "pixel-perfect Minecraft circle",
+    "block coordinates",
+    "circle template"
   ]
 }

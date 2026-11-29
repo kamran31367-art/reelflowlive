@@ -1,5 +1,5 @@
 {
-  "metaTitle": "Tailwind CSS Grid Generator - ReelFlow Toolkit",
+  "metaTitle": "Tailwind CSS Grid Generator | ReelFlow Toolkit",
   "description": "Design a responsive CSS grid and export Tailwind grid utilities with exact columns, rows and gaps.",
   "ogTitle": "Tailwind CSS Grid Generator",
   "ogDescription": "Design a responsive CSS grid and export Tailwind grid utilities with exact columns, rows and gaps.",
@@ -37,5 +37,11 @@
       "tone": "amber",
       "note": "Related browser tool"
     }
+  ],
+  "primaryKeyword": "Tailwind CSS Grid Generator",
+  "relatedTerms": [
+    "CSS Grid",
+    "exact columns",
+    "responsive CSS grid"
   ]
 }

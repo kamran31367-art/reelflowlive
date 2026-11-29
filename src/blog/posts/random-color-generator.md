@@ -1,9 +1,16 @@
 ---
 title: "Random Color Generator: turn chance into a usable colour shortlist"
+metaTitle: "Random Color Generator - ReelFlow Toolkit"
+metaDescription: "Generate one to 100 random colours in HEX, RGB or HSL, copy individual values or the full list, and refine the results into a practical palette."
+primaryKeyword: "Random Color Generator"
+relatedTerms:
+  - "random colours"
+  - "HEX"
+  - "RGB"
 description: "Generate one to 100 random colours in HEX, RGB or HSL, copy individual values or the full list, and refine the results into a practical palette."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/random-color-generator/hero.svg
 coverAlt: "ReelFlow Toolkit Random Color Generator guide cover with an IMAGE label on a purple gradient"
 coverCaption: "Random colours are starting points, not a coordinated palette; selection and contrast checks still matter."

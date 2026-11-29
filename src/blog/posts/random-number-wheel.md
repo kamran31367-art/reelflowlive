@@ -1,9 +1,16 @@
 ---
 title: "Random Number Wheel: understand the range behind the spin"
+metaTitle: "Random Number Wheel - ReelFlow Toolkit"
+metaDescription: "Learn how minimum and maximum values become up to 12 wheel segments, why wide ranges are sampled, and what the winner and text download actually contain."
+primaryKeyword: "Random Number Wheel"
+relatedTerms:
+  - "number range"
+  - "spin a wheel"
+  - "random number"
 description: "Learn how minimum and maximum values become up to 12 wheel segments, why wide ranges are sampled, and what the winner and text download actually contain."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Randomizers"
 cover: assets/img/blog/random-number-wheel/hero.svg
 coverAlt: "A wheel displaying evenly spaced numbers inside a minimum and maximum range"
 coverCaption: "A wide numerical range does not put every integer on the wheel; the visible segments define the actual draw."

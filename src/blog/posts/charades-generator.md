@@ -1,9 +1,16 @@
 ---
 title: "Charades Generator: quick acting prompts for parties and classrooms"
+metaTitle: "Charades Generator - ReelFlow Toolkit"
+metaDescription: "Create random charades prompts by category and count, then copy or download a plain-text list for parties, classrooms and team games."
+primaryKeyword: "Charades Generator"
+relatedTerms:
+  - "charades prompts"
+  - "classroom game"
+  - "team games"
 description: "Create random charades prompts by category and count, then copy or download a plain-text list for parties, classrooms and team games."
 date: 2026-11-27
 categories:
-  - Misc
+  - "Games"
 cover: assets/img/blog/charades-generator/hero.svg
 coverAlt: "A person acting out a prompt on a small stage while teammates hold up guessed answers"
 coverCaption: "A clear acting prompt gives the performer a task and the team a fair guessing window."

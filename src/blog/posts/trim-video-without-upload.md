@@ -1,10 +1,17 @@
 ---
 title: "Trimming without uploading: what the recorder really saves"
+metaTitle: "Video trimmer - ReelFlow Toolkit"
+metaDescription: "Trim a local video in real time with MediaRecorder, then download the result without uploading the source or using a server."
+primaryKeyword: "video trimmer"
+relatedTerms:
+  - "start and end"
+  - "MP4"
+  - "H.264 video"
 description: "A 3-second cut from a 12-second clip finished in 3.3 seconds and produced a 2,691,049-byte MP4 with H.264 video and mono AAC audio at 6.9 Mbps. A measured walk through the Video Trimmer, including the quiet corrections it makes to typed times."
 date: 2026-11-27
 categories:
-  - Video
-  - Editing
+  - "Video"
+  - "Workflow"
 cover: assets/img/blog/trim-video-without-upload/hero.webp
 coverAlt: "A video editing timeline on a large monitor, with coloured clips stacked across several tracks"
 coverCaption: "A trim tool promises to keep the file on your device. The interesting part is how the output is made: not by copying bytes, but by playing the section once and recording it again."

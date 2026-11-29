@@ -1,9 +1,16 @@
 ---
 title: "Image Watermark: place readable text without uploading the photo"
+metaTitle: "Image Watermark - ReelFlow Toolkit"
+metaDescription: "Learn how to add a text watermark with exact position, size, opacity and colour controls, plus a worked example and a practical export checklist."
+primaryKeyword: "Image Watermark"
+relatedTerms:
+  - "text watermark"
+  - "opacity and size"
+  - "exact position"
 description: "Learn how to add a text watermark with exact position, size, opacity and colour controls, plus a worked example and a practical export checklist."
 date: 2026-11-27
 categories:
-  - Image
+  - "Images"
 cover: assets/img/blog/image-watermark/hero.svg
 coverAlt: "ReelFlow Toolkit Image Watermark guide cover with an IMAGE label on a purple gradient"
 coverCaption: "A useful watermark identifies the work without hiding the subject or overwhelming the image."

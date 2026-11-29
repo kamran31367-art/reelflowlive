@@ -1,11 +1,18 @@
 ---
 title: "Phone Parser and Formatter: normalize numbers with E.164"
+metaTitle: "Phone Parser and Formatter - ReelFlow Toolkit"
+metaDescription: "Parse international and national phone numbers locally, compare E.164 and display formats, and understand country, type and validity limits."
+primaryKeyword: "Phone Parser and Formatter"
+relatedTerms:
+  - "E.164"
+  - "international numbers"
+  - "international calling code"
 description: "Parse international and national phone numbers locally, compare E.164 and display formats, and understand country, type and validity limits."
 date: 2026-11-27
 draft: false
 categories:
-  - Developer
-  - Workflow
+  - "Developer"
+  - "Workflow"
 cover: assets/img/blog/phone-parser/hero.svg
 coverAlt: "Illustration of one phone number shown in national, international and E.164 formats"
 coverCaption: "Store a normalized number for routing; keep a readable format for people."
