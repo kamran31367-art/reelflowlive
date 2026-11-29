@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Chemistry Unit Converter | ReelFlow Toolkit",
+  "description": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry.",
+  "primaryKeyword": "Chemistry Unit Converter",
+  "relatedTerms": [
+    "pressure conversion",
+    "energy conversion",
+    "amount of substance"
+  ],
+  "ogTitle": "Chemistry Unit Converter",
+  "ogDescription": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry.",
+  "ldDescription": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry.",
+  "breadcrumb": "Chemistry Unit Converter",
+  "kicker": "Chemistry calculator",
+  "h1": "Chemistry Unit Converter",
+  "lede": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry.",
+  "faq": [
+    {
+      "q": "Is Chemistry Unit Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "ideal-gas-calculator",
+      "letter": "I",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "reaction-enthalpy-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

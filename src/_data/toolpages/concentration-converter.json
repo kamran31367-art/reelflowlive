@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Concentration Converter | ReelFlow",
+  "description": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions.",
+  "primaryKeyword": "Concentration Converter",
+  "relatedTerms": [
+    "mass percent",
+    "parts per million",
+    "solution density"
+  ],
+  "ogTitle": "Concentration Converter",
+  "ogDescription": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions.",
+  "ldDescription": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions.",
+  "breadcrumb": "Concentration Converter",
+  "kicker": "Chemistry calculator",
+  "h1": "Concentration Converter",
+  "lede": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions.",
+  "faq": [
+    {
+      "q": "Is Concentration Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "solution-preparation-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "chemistry-unit-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}
