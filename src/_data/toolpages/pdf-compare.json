@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Compare - Visual PDF Difference Checker | ReelFlow Toolkit",
+  "description": "Compare PDF pages visually, highlight changed pixels and create a difference report locally with no upload.",
+  "ogTitle": "PDF Compare - Local Visual Difference Report",
+  "ogDescription": "Compare two PDF versions page by page and highlight visible changes in your browser.",
+  "ldDescription": "Compare two PDFs visually using local page rendering, pixel differences and a downloadable report.",
+  "breadcrumb": "PDF Compare / Visual Diff",
+  "kicker": "PDF tool",
+  "h1": "Compare PDFs Visually",
+  "lede": "Find pages that look different between two PDF versions and download a visual difference report.",
+  "faq": [
+    {
+      "q": "Does this compare text meaning?",
+      "a": "No. It compares rendered page pixels, so it finds visible changes rather than semantic wording differences."
+    },
+    {
+      "q": "What if the PDFs have different page counts?",
+      "a": "Missing or extra pages are reported as count differences."
+    },
+    {
+      "q": "Why can unchanged pages appear different?",
+      "a": "Font substitution, antialiasing, annotations or rendering engines can produce small pixel differences. Adjust the threshold."
+    }
+  ],
+  "related": [
+    {
+      "slug": "diff-compare",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Compare two blocks of text"
+    },
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Check geometry differences"
+    },
+    {
+      "slug": "pdf-metadata-viewer",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Inspect document properties"
+    }
+  ]
+}

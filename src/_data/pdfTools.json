@@ -1,0 +1,287 @@
+{
+  "pdf-delete-pages": {
+    "runLabel": "Delete selected pages",
+    "inputLabel": "PDF file",
+    "outputName": "pages-removed.pdf",
+    "libraries": ["pdflib", "pdfjs"],
+    "preview": "delete",
+    "resultKind": "pdf",
+    "note": "Pages are copied into a fresh PDF. Bookmarks and form fields are not carried over.",
+    "fields": [
+      { "id": "range", "label": "Pages to delete", "type": "text", "value": "", "placeholder": "Click pages below or type 2,4-6", "hint": "Counted from 1. Leave empty when selecting page cards below." }
+    ]
+  },
+  "pdf-page-numbers": {
+    "runLabel": "Add page numbers",
+    "inputLabel": "PDF file",
+    "outputName": "numbered.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Uses a built-in standard font with Latin characters. Existing content is not re-rendered.",
+    "fields": [
+      { "id": "range", "label": "Pages to number", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7. Numbering follows the selected page order." },
+      { "id": "start", "label": "Start at", "type": "number", "value": 1, "min": 0, "step": 1 },
+      { "id": "prefix", "label": "Prefix", "type": "text", "value": "", "placeholder": "Page ", "maxlength": 40 },
+      { "id": "suffix", "label": "Suffix", "type": "text", "value": "", "placeholder": "Optional", "maxlength": 40 },
+      { "id": "position", "label": "Position", "type": "select", "value": "bottom-center", "options": [
+        { "value": "bottom-center", "label": "Bottom centre" },
+        { "value": "bottom-right", "label": "Bottom right" },
+        { "value": "top-center", "label": "Top centre" },
+        { "value": "top-right", "label": "Top right" }
+      ] },
+      { "id": "font", "label": "Font", "type": "select", "value": "Helvetica", "options": [
+        { "value": "Helvetica", "label": "Helvetica" },
+        { "value": "HelveticaBold", "label": "Helvetica Bold" },
+        { "value": "TimesRoman", "label": "Times Roman" },
+        { "value": "Courier", "label": "Courier" }
+      ] },
+      { "id": "fontSize", "label": "Font size", "type": "number", "value": 11, "min": 6, "max": 72, "step": 1 },
+      { "id": "color", "label": "Text colour", "type": "color", "value": "#334155" }
+    ]
+  },
+  "pdf-metadata-viewer": {
+    "runLabel": "View metadata",
+    "inputLabel": "PDF file",
+    "outputName": "",
+    "libraries": ["pdflib"],
+    "resultKind": "report",
+    "note": "Reads the document information dictionary and XMP metadata in this tab. The report can be copied; no PDF is uploaded or rewritten.",
+    "fields": []
+  },
+  "pdf-metadata-cleaner": {
+    "runLabel": "Clean metadata",
+    "inputLabel": "PDF file",
+    "outputName": "metadata-cleaned.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Removes the document information dictionary and XMP metadata stream. Embedded attachments and visible content are not inspected.",
+    "fields": []
+  },
+  "pdf-page-size-inspector": {
+    "runLabel": "Inspect page sizes",
+    "inputLabel": "PDF file",
+    "outputName": "",
+    "libraries": ["pdflib"],
+    "resultKind": "report",
+    "note": "Reports visible CropBox dimensions in points, inches and millimetres, including page rotation and UserUnit. One point is 1/72 inch.",
+    "fields": []
+  },
+  "pdf-to-zip": {
+    "runLabel": "Create image ZIP",
+    "inputLabel": "PDF file",
+    "outputName": "pdf-pages.zip",
+    "libraries": ["pdfjs", "jszip"],
+    "resultKind": "zip",
+    "note": "Pages become images locally; no OCR is used. Limits: 250 MB input, 300 selected pages, 40M pixels per page, 64M total pixels and 256 MB encoded images.",
+    "fields": [
+      { "id": "range", "label": "Pages to export", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7. Higher DPI creates larger images and uses more memory." },
+      { "id": "dpi", "label": "Resolution", "type": "select", "value": 150, "options": [
+        { "value": 72, "label": "72 DPI - screen" },
+        { "value": 150, "label": "150 DPI - balanced" },
+        { "value": 200, "label": "200 DPI - print" },
+        { "value": 300, "label": "300 DPI - high detail" }
+      ] },
+      { "id": "format", "label": "Image format", "type": "select", "value": "png", "options": [
+        { "value": "png", "label": "PNG - lossless" },
+        { "value": "jpeg", "label": "JPEG - smaller" }
+      ] },
+      { "id": "quality", "label": "JPEG quality", "type": "number", "value": 0.9, "min": 0.5, "max": 1, "step": 0.05, "hint": "Used only for JPEG output." }
+    ]
+  },
+  "pdf-reorder-pages": {
+    "runLabel": "Save new page order",
+    "inputLabel": "PDF file",
+    "outputName": "reordered.pdf",
+    "libraries": ["pdflib", "pdfjs"],
+    "preview": "reorder",
+    "resultKind": "pdf",
+    "note": "Drag page cards or use the arrow buttons. Pages are copied in the exact order shown.",
+    "fields": [
+      { "id": "order", "label": "Exact page order", "type": "text", "value": "", "placeholder": "Empty = use the cards below", "hint": "Optional. Example: 3,1,2,4. Every page must appear exactly once." }
+    ]
+  },
+  "pdf-watermark": {
+    "runLabel": "Add watermark",
+    "inputLabel": "PDF file",
+    "outputName": "watermarked.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "A visible text layer is added; it does not lock the PDF or prevent determined removal.",
+    "fields": [
+      { "id": "range", "label": "Pages to mark", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "text", "label": "Watermark text", "type": "text", "value": "CONFIDENTIAL", "maxlength": 100 },
+      { "id": "opacity", "label": "Opacity", "type": "number", "value": 0.18, "min": 0.05, "max": 1, "step": 0.05 },
+      { "id": "fontSize", "label": "Font size", "type": "number", "value": 48, "min": 8, "max": 160, "step": 1 },
+      { "id": "rotation", "label": "Rotation (degrees)", "type": "number", "value": -30, "min": -180, "max": 180, "step": 5, "hint": "Used only for Diagonal centre. Other positions stay horizontal." },
+      { "id": "color", "label": "Colour", "type": "color", "value": "#64748b" },
+      { "id": "position", "label": "Position", "type": "select", "value": "center", "options": [
+        { "value": "center", "label": "Centre" },
+        { "value": "diagonal", "label": "Diagonal centre" },
+        { "value": "top", "label": "Across the top" },
+        { "value": "bottom", "label": "Across the bottom" }
+      ] },
+      { "id": "font", "label": "Font", "type": "select", "value": "HelveticaBold", "options": [
+        { "value": "Helvetica", "label": "Helvetica" },
+        { "value": "HelveticaBold", "label": "Helvetica Bold" },
+        { "value": "TimesRomanBold", "label": "Times Roman Bold" },
+        { "value": "CourierBold", "label": "Courier Bold" }
+      ] }
+    ]
+  },
+  "pdf-resize-pages": {
+    "runLabel": "Resize pages",
+    "inputLabel": "PDF file",
+    "outputName": "resized.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Creates new pages and scales the original page content. Selectable text and vectors are retained where supported.",
+    "fields": [
+      { "id": "range", "label": "Pages to resize", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "preset", "label": "Page size", "type": "select", "value": "a4", "options": [
+        { "value": "a4", "label": "A4 - 210 x 297 mm" },
+        { "value": "letter", "label": "Letter - 8.5 x 11 in" },
+        { "value": "legal", "label": "Legal - 8.5 x 14 in" },
+        { "value": "a5", "label": "A5 - 148 x 210 mm" },
+        { "value": "custom", "label": "Custom size" }
+      ] },
+      { "id": "customWidth", "label": "Custom width (points)", "type": "number", "value": 595, "min": 36, "max": 5000, "step": 1 },
+      { "id": "customHeight", "label": "Custom height (points)", "type": "number", "value": 842, "min": 36, "max": 5000, "step": 1 },
+      { "id": "scaleMode", "label": "Scaling", "type": "select", "value": "fit", "options": [
+        { "value": "fit", "label": "Fit - keep proportions" },
+        { "value": "stretch", "label": "Stretch - fill the page" }
+      ] },
+      { "id": "margin", "label": "Margin (points)", "type": "number", "value": 0, "min": 0, "max": 500, "step": 1 }
+    ]
+  },
+  "pdf-crop-pages": {
+    "runLabel": "Crop pages",
+    "inputLabel": "PDF file",
+    "outputName": "cropped.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Crop and media boxes hide the outside area, but cropped-away content remains recoverable from the PDF data.",
+    "fields": [
+      { "id": "range", "label": "Pages to crop", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Margins follow the visible page edges, including rotation. 72 points = 1 inch." },
+      { "id": "top", "label": "Top (points)", "type": "number", "value": 36, "min": 0, "max": 2000, "step": 1 },
+      { "id": "right", "label": "Right (points)", "type": "number", "value": 36, "min": 0, "max": 2000, "step": 1 },
+      { "id": "bottom", "label": "Bottom (points)", "type": "number", "value": 36, "min": 0, "max": 2000, "step": 1 },
+      { "id": "left", "label": "Left (points)", "type": "number", "value": 36, "min": 0, "max": 2000, "step": 1 }
+    ]
+  },
+  "pdf-contact-sheet": {
+    "runLabel": "Create contact sheet",
+    "inputLabel": "PDF file",
+    "outputName": "contact-sheet.pdf",
+    "libraries": ["pdflib", "pdfjs"],
+    "resultKind": "pdf",
+    "note": "Thumbnails are rendered into a new PDF, so the contact sheet is image-based and usually larger than a compact index.",
+    "fields": [
+      { "id": "range", "label": "Pages to include", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "pageSize", "label": "Sheet size", "type": "select", "value": "a4", "options": [
+        { "value": "a4", "label": "A4 portrait" },
+        { "value": "letter", "label": "Letter portrait" },
+        { "value": "a4-landscape", "label": "A4 landscape" }
+      ] },
+      { "id": "columns", "label": "Columns", "type": "number", "value": 3, "min": 1, "max": 6, "step": 1 },
+      { "id": "margin", "label": "Outer margin (points)", "type": "number", "value": 28, "min": 12, "max": 120, "step": 1 },
+      { "id": "gap", "label": "Gap (points)", "type": "number", "value": 14, "min": 4, "max": 80, "step": 1 },
+      { "id": "showLabels", "label": "Show page numbers", "type": "checkbox", "value": true }
+    ]
+  },
+  "pdf-compare": {
+    "runLabel": "Compare PDFs",
+    "inputLabel": "Original PDF",
+    "secondInputLabel": "Revised PDF",
+    "outputName": "visual-compare.pdf",
+    "libraries": ["pdflib", "pdfjs"],
+    "secondInput": true,
+    "resultKind": "pdf",
+    "note": "Compares rendered pixels, not text meaning. Different fonts, anti-aliasing and compression can create visible differences.",
+    "fields": [
+      { "id": "threshold", "label": "Difference threshold", "type": "number", "value": 32, "min": 1, "max": 255, "step": 1, "hint": "Higher values ignore smaller colour changes." }
+    ]
+  },
+  "pdf-add-signature": {
+    "runLabel": "Place signature",
+    "inputLabel": "PDF file",
+    "outputName": "signed.pdf",
+    "libraries": ["pdflib"],
+    "signature": true,
+    "resultKind": "pdf",
+    "note": "Places a signature image. This is not a certificate-based cryptographic digital signature.",
+    "fields": [
+      { "id": "range", "label": "Pages to sign", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "widthPercent", "label": "Signature width", "type": "number", "value": 28, "min": 5, "max": 70, "step": 1, "hint": "Percentage of visible page width. Transparent margins are trimmed; JPG backgrounds remain." },
+      { "id": "position", "label": "Position", "type": "select", "value": "bottom-right", "options": [
+        { "value": "bottom-right", "label": "Bottom right" },
+        { "value": "bottom-center", "label": "Bottom centre" },
+        { "value": "bottom-left", "label": "Bottom left" },
+        { "value": "top-right", "label": "Top right" },
+        { "value": "center", "label": "Centre" }
+      ] },
+      { "id": "opacity", "label": "Opacity", "type": "number", "value": 1, "min": 0.1, "max": 1, "step": 0.1 },
+      { "id": "margin", "label": "Edge margin (points)", "type": "number", "value": 36, "min": 0, "max": 300, "step": 1 }
+    ]
+  },
+  "pdf-grayscale": {
+    "runLabel": "Convert to grayscale",
+    "inputLabel": "PDF file",
+    "outputName": "grayscale.pdf",
+    "libraries": ["pdflib", "pdfjs"],
+    "resultKind": "pdf",
+    "note": "Rebuilds pages as images. Selectable text, links, forms and vector sharpness are lost; keep the original PDF.",
+    "fields": [
+      { "id": "range", "label": "Pages to convert", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "dpi", "label": "Resolution", "type": "select", "value": 150, "options": [
+        { "value": 100, "label": "100 DPI - smaller" },
+        { "value": 150, "label": "150 DPI - balanced" },
+        { "value": 200, "label": "200 DPI - sharper" },
+        { "value": 300, "label": "300 DPI - high detail" }
+      ] },
+      { "id": "mode", "label": "Appearance", "type": "select", "value": "grayscale", "options": [
+        { "value": "grayscale", "label": "Grayscale" },
+        { "value": "blackwhite", "label": "Black and white" }
+      ] },
+      { "id": "threshold", "label": "Black/white threshold", "type": "number", "value": 160, "min": 1, "max": 254, "step": 1, "hint": "Used only for black and white output." }
+    ]
+  },
+  "pdf-header-footer": {
+    "runLabel": "Add header and footer",
+    "inputLabel": "PDF file",
+    "outputName": "header-footer.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Adds a standard-font text layer. Use Latin characters and check that the margin does not cover existing content.",
+    "fields": [
+      { "id": "range", "label": "Pages to update", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7. Selected pages are numbered 1 to N in page order." },
+      { "id": "headerText", "label": "Header text", "type": "text", "value": "", "placeholder": "Optional header", "maxlength": 120 },
+      { "id": "footerText", "label": "Footer text", "type": "text", "value": "", "placeholder": "Optional footer", "maxlength": 120 },
+      { "id": "showPageNumbers", "label": "Show page numbers", "type": "checkbox", "value": true },
+      { "id": "numberFormat", "label": "Page number format", "type": "select", "value": "page-of-total", "options": [
+        { "value": "page-of-total", "label": "Page X of N" },
+        { "value": "page", "label": "Page X" },
+        { "value": "number", "label": "X" }
+      ] },
+      { "id": "fontSize", "label": "Font size", "type": "number", "value": 9, "min": 6, "max": 36, "step": 1 },
+      { "id": "margin", "label": "Margin (points)", "type": "number", "value": 24, "min": 6, "max": 250, "step": 1 },
+      { "id": "color", "label": "Text colour", "type": "color", "value": "#475569" }
+    ]
+  },
+  "pdf-background": {
+    "runLabel": "Add background",
+    "inputLabel": "PDF file",
+    "outputName": "background.pdf",
+    "libraries": ["pdflib"],
+    "resultKind": "pdf",
+    "note": "Expand adds a coloured border around a larger page. Fit keeps the visible page size and scales the original content inside a coloured margin.",
+    "fields": [
+      { "id": "range", "label": "Pages to update", "type": "text", "value": "", "placeholder": "Empty = all pages", "hint": "Example: 1-3,7." },
+      { "id": "color", "label": "Background colour", "type": "color", "value": "#e2e8f0" },
+      { "id": "mode", "label": "Sizing", "type": "select", "value": "expand", "options": [
+        { "value": "expand", "label": "Expand - add a coloured border" },
+        { "value": "fit", "label": "Fit - keep the original page size" }
+      ] },
+      { "id": "border", "label": "Border or margin (points)", "type": "number", "value": 24, "min": 0, "max": 300, "step": 1 }
+    ]
+  }
+}

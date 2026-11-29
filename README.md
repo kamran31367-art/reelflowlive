@@ -30,9 +30,27 @@ npm run build     # writes _site/
 npm run check     # link + SEO checks against _site (run after build)
 ```
 
+## PDF suite generation
+
+The shared PDF definitions live in `scripts/generate-pdf-tools.mjs`, with controls
+in `src/_data/pdfTools.json` and runtime code in `src/assets/js/tools/pdfsuite.js`.
+
+```bash
+node scripts/generate-pdf-tools.mjs             # create missing pages; update registry/CMS fields
+node scripts/generate-pdf-tools.mjs --force     # also replace generated page copy and guides
+node scripts/generate-guide-support.mjs --pdf-assets
+npm run build
+npm run check
+```
+
+Without `--force`, existing tool pages, page JSON and Markdown guides are preserved.
+Use `--force` only after changing the definitions and intending to replace that
+editable content. The second command refreshes only the 16 PDF guide image sets
+and their related-tool lists.
+
 ## Tools
 
-139 tools, each a page plus a script in `src/assets/js/tools/`; the list and card
+155 tools, each a page plus a script in `src/assets/js/tools/`; the list and card
 text live in `src/_data/tools.json`, the page copy in `src/_data/toolpages/`.
 
 Core tools include:
@@ -81,8 +99,8 @@ After publishing a post, open Google Search Console > URL Inspection, paste the 
 article URL and choose **Request indexing**. The sitemap updates automatically, so a
 resubmission is not needed.
 
-The posts are in `src/blog/posts/`: one long-form guide per tool - all 139 tools have a
-published article, 139 in total. Every post is published right now; the draft switch still
+The posts are in `src/blog/posts/`: one long-form guide per tool - all 155 tools have a
+published article, 155 in total. Every post is published right now; the draft switch still
 works as described above.
 
 ## Advertising (Monetag)
@@ -139,7 +157,7 @@ DNS keeps pointing at GitHub Pages.
 ```
 src/
   index.njk                  homepage template
-  <tool-slug>.njk            139 tool pages (tool UI markup)
+  <tool-slug>.njk            155 tool pages (tool UI markup)
   privacy.njk, 404.njk
   sitemap.njk
   blog/

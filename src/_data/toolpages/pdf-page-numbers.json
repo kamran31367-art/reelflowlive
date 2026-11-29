@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Page Numbers - Add Numbering Locally | ReelFlow Toolkit",
+  "description": "Add custom page numbers to a PDF locally. Choose the start number, position, font, size, prefix and suffix.",
+  "ogTitle": "PDF Page Numbers - Browser-Based Numbering",
+  "ogDescription": "Add page numbers to selected PDF pages with custom placement and formatting.",
+  "ldDescription": "Add configurable page numbers to all or selected pages of a PDF locally in the browser.",
+  "breadcrumb": "PDF Page Numbers",
+  "kicker": "PDF tool",
+  "h1": "Add Page Numbers to PDF",
+  "lede": "Number a report, packet or manuscript directly in the browser and download the updated PDF.",
+  "faq": [
+    {
+      "q": "Can I start numbering at zero?",
+      "a": "Yes. Set Start at to 0. Selected pages are numbered in selection order, starting with that value."
+    },
+    {
+      "q": "Can I use an Urdu or emoji font?",
+      "a": "No. This tool uses built-in standard PDF fonts and supports Latin characters. Use a desktop PDF editor for complex scripts."
+    },
+    {
+      "q": "Does adding numbers flatten the PDF?",
+      "a": "No. Existing page content is kept and a new text layer is drawn on top."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-header-footer",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Add a running header or footer"
+    },
+    {
+      "slug": "pdf-watermark",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Mark pages with a label"
+    },
+    {
+      "slug": "pdf-delete-pages",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Remove unwanted pages"
+    }
+  ]
+}

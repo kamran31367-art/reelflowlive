@@ -2061,6 +2061,246 @@
       "icon": "clock",
       "tone": "mint",
       "category": "Misc"
+    },
+    {
+      "slug": "pdf-delete-pages",
+      "url": "/pdf-delete-pages/",
+      "name": "PDF Delete Pages",
+      "footerName": "PDF Delete Pages",
+      "desc": "Remove selected pages or page ranges from a PDF locally in your browser.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "scissors",
+      "tone": "rose",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-page-numbers",
+      "url": "/pdf-page-numbers/",
+      "name": "PDF Page Numbers",
+      "footerName": "PDF Page Numbers",
+      "desc": "Add page numbers to all or selected PDF pages with position, font and numbering controls.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "text",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-metadata-viewer",
+      "url": "/pdf-metadata-viewer/",
+      "name": "PDF Metadata Viewer",
+      "footerName": "PDF Metadata Viewer",
+      "desc": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "preview",
+      "tone": "mint",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-metadata-cleaner",
+      "url": "/pdf-metadata-cleaner/",
+      "name": "PDF Metadata Cleaner",
+      "footerName": "PDF Metadata Cleaner",
+      "desc": "Remove PDF document properties and XMP metadata locally before sharing a file.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "eraser",
+      "tone": "amber",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-page-size-inspector",
+      "url": "/pdf-page-size-inspector/",
+      "name": "PDF Page Size Inspector",
+      "footerName": "PDF Page Size Inspector",
+      "desc": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "pages",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-to-zip",
+      "url": "/pdf-to-zip/",
+      "name": "PDF to ZIP of Images",
+      "footerName": "PDF to ZIP of Images",
+      "desc": "Render PDF pages to PNG or JPEG images and download them together in a ZIP file.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "download",
+      "tone": "mint",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-reorder-pages",
+      "url": "/pdf-reorder-pages/",
+      "name": "PDF Reorder Pages",
+      "footerName": "PDF Reorder Pages",
+      "desc": "Rearrange PDF pages by dragging preview cards or typing an exact page order.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "pages",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-watermark",
+      "url": "/pdf-watermark/",
+      "name": "PDF Watermark",
+      "footerName": "PDF Watermark",
+      "desc": "Add a diagonal or positioned text watermark to selected PDF pages locally.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "text",
+      "tone": "rose",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-resize-pages",
+      "url": "/pdf-resize-pages/",
+      "name": "PDF Resize Pages",
+      "footerName": "PDF Resize Pages",
+      "desc": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "resize",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-crop-pages",
+      "url": "/pdf-crop-pages/",
+      "name": "PDF Crop Pages",
+      "footerName": "PDF Crop Pages",
+      "desc": "Trim PDF page edges by entering top, right, bottom and left margins in points.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "crop",
+      "tone": "amber",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-contact-sheet",
+      "url": "/pdf-contact-sheet/",
+      "name": "PDF Contact Sheet",
+      "footerName": "PDF Contact Sheet",
+      "desc": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "preview",
+      "tone": "mint",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-compare",
+      "url": "/pdf-compare/",
+      "name": "PDF Compare / Visual Diff",
+      "footerName": "PDF Compare / Visual Diff",
+      "desc": "Compare two PDFs visually, highlight changed pixels and produce a difference report.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "contrast",
+      "tone": "rose",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-add-signature",
+      "url": "/pdf-add-signature/",
+      "name": "PDF Add Signature Image",
+      "footerName": "PDF Add Signature Image",
+      "desc": "Draw or upload a signature image and place it on selected PDF pages locally.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "text",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-grayscale",
+      "url": "/pdf-grayscale/",
+      "name": "PDF Grayscale / Black & White",
+      "footerName": "PDF Grayscale / Black & White",
+      "desc": "Convert PDF pages to grayscale or thresholded black-and-white images locally.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "contrast",
+      "tone": "",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-header-footer",
+      "url": "/pdf-header-footer/",
+      "name": "PDF Header & Footer",
+      "footerName": "PDF Header & Footer",
+      "desc": "Add centred running headers, footers and optional page numbers to selected PDF pages.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "text",
+      "tone": "amber",
+      "category": "Converters"
+    },
+    {
+      "slug": "pdf-background",
+      "url": "/pdf-background/",
+      "name": "PDF Background",
+      "footerName": "PDF Background",
+      "desc": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas.",
+      "tags": [
+        "PDF",
+        "No file upload",
+        "Browser-based"
+      ],
+      "icon": "pages",
+      "tone": "mint",
+      "category": "Converters"
     }
   ]
 }

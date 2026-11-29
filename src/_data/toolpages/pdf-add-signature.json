@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Add Signature Image - Local Signature Placement | ReelFlow Toolkit",
+  "description": "Draw or upload a signature and place it on selected PDF pages with size, position, opacity and margin controls.",
+  "ogTitle": "PDF Add Signature Image - Browser Placement",
+  "ogDescription": "Draw or upload a signature image and place it on a PDF locally with no upload to a server.",
+  "ldDescription": "Place a drawn or uploaded signature image on selected PDF pages locally with configurable size and position.",
+  "breadcrumb": "PDF Add Signature Image",
+  "kicker": "PDF tool",
+  "h1": "Add a Signature Image to PDF",
+  "lede": "Draw a signature or upload a transparent PNG, then place it on a PDF without sending the document anywhere.",
+  "faq": [
+    {
+      "q": "Is this a cryptographic digital signature?",
+      "a": "No. It places a visible image overlay and does not create a certificate-based digital signature."
+    },
+    {
+      "q": "Can I draw directly on the page?",
+      "a": "No. Draw in the signature box, then choose a position such as bottom right."
+    },
+    {
+      "q": "Which image formats can I upload?",
+      "a": "PNG and JPG are accepted. A transparent PNG usually gives the cleanest result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-watermark",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Add a text status mark"
+    },
+    {
+      "slug": "pdf-header-footer",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Add names and dates"
+    },
+    {
+      "slug": "pdf-background",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Add a presentation backdrop"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF to ZIP of Images - PNG or JPG Export | ReelFlow Toolkit",
+  "description": "Render PDF pages to PNG or JPEG at 72-300 DPI and download a ZIP, all in your browser with no upload.",
+  "ogTitle": "PDF to ZIP of Images - Local Page Export",
+  "ogDescription": "Turn PDF pages into PNG or JPEG files and pack them into one ZIP in your browser.",
+  "ldDescription": "Render selected PDF pages to PNG or JPEG images and package them in a ZIP locally.",
+  "breadcrumb": "PDF to ZIP of Images",
+  "kicker": "PDF tool",
+  "h1": "PDF to ZIP of Images",
+  "lede": "Export selected PDF pages as sharp image files, packed into one local ZIP download.",
+  "faq": [
+    {
+      "q": "Which image formats are available?",
+      "a": "PNG is lossless and good for text-heavy pages; JPEG is smaller and includes a quality setting."
+    },
+    {
+      "q": "Can I export only some pages?",
+      "a": "Yes. Use ranges such as 1-3,7, or leave the field empty to export every page."
+    },
+    {
+      "q": "Does this perform OCR?",
+      "a": "No. It creates page images. Scanned text remains part of the image and is not converted into selectable text."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-images",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Download pages one by one"
+    },
+    {
+      "slug": "image-converter",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Convert the exported images"
+    },
+    {
+      "slug": "pdf-grayscale",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Create a grayscale PDF"
+    }
+  ]
+}

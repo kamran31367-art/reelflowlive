@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Metadata Cleaner - Remove Document Properties | ReelFlow Toolkit",
+  "description": "Clean PDF title, author, subject, keywords, creator, producer, dates and XMP metadata in your browser.",
+  "ogTitle": "PDF Metadata Cleaner - Local Privacy Pass",
+  "ogDescription": "Clear document information and XMP metadata from a PDF before publishing or sharing it.",
+  "ldDescription": "Remove PDF document information fields and XMP metadata locally while preserving visible pages.",
+  "breadcrumb": "PDF Metadata Cleaner",
+  "kicker": "PDF tool",
+  "h1": "Clean PDF Metadata",
+  "lede": "Clear title, author, creator, producer and date properties from a PDF without uploading it.",
+  "faq": [
+    {
+      "q": "What does the cleaner remove?",
+      "a": "It clears the document information dictionary and removes the XMP metadata stream from the PDF catalog."
+    },
+    {
+      "q": "Does it remove names visible on the page?",
+      "a": "No. Visible text, images and scanned signatures are page content and are not changed."
+    },
+    {
+      "q": "Can it clean embedded attachments?",
+      "a": "No. Files embedded inside the PDF are not inspected or cleaned; remove them with a full PDF editor if necessary."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-metadata-viewer",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Verify the cleaned properties"
+    },
+    {
+      "slug": "pdf-compare",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Check pages for visual changes"
+    },
+    {
+      "slug": "pdf-background",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Add a clean presentation layer"
+    }
+  ]
+}

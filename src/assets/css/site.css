@@ -807,3 +807,53 @@ body.has-consent { padding-bottom: 84px; }
 .page-cell img { width: 100%; height: auto; border-radius: 6px; display: block; background: #f1f5f9; }
 .page-cell span { display: block; font-size: 12px; color: var(--muted); margin-top: 6px; }
 
+/* Shared PDF suite */
+.pdf-workspace { align-items: stretch; }
+.pdf-workspace .pane { min-width: 0; }
+.pdf-dropzone { border-width: 2px; background: linear-gradient(135deg, #f8fbff, #eef5ff); }
+.pdf-dropzone.dragover { border-color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+.pdf-file-name { margin: 8px 2px 16px; overflow-wrap: anywhere; }
+.pdf-options { display: grid; gap: 14px; margin-top: 16px; }
+.pdf-options .field { margin: 0; }
+.pdf-options .field-hint { margin-bottom: 0; }
+.pdf-actions { flex-wrap: wrap; }
+.pdf-result { margin-top: 18px; min-height: 170px; max-height: 620px; overflow: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 14px; }
+.pdf-result:has(.empty-muted:only-child) { display: grid; place-items: center; border-style: dashed; background: #fbfdff; }
+.pdf-result img, .pdf-result canvas { max-width: 100%; height: auto; display: block; }
+.pdf-result table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.pdf-result th, .pdf-result td { padding: 8px; border-bottom: 1px solid #e8eef7; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.pdf-result th { color: var(--muted); font-weight: 650; background: #f8fafc; }
+.pdf-report { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--mono); font-size: 12px; line-height: 1.6; }
+.pdf-page-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; }
+.pdf-page-card { position: relative; border: 1px solid var(--line); border-radius: 10px; padding: 7px; background: #fff; text-align: center; min-width: 0; }
+.pdf-page-card.selected { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); background: #f5f9ff; }
+.pdf-page-card.dragging { opacity: .45; }
+.pdf-page-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: contain; background: #f1f5f9; border-radius: 6px; }
+.pdf-page-card label { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 7px; font-size: 12px; font-weight: 650; cursor: pointer; }
+.pdf-page-card input { width: 16px; height: 16px; accent-color: var(--accent); }
+.pdf-order-actions { display: flex; justify-content: center; gap: 5px; margin-top: 7px; }
+.pdf-order-actions .btn { padding: 3px 8px; font-size: 11px; }
+.pdf-preview-tools { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.pdf-signature { display: grid; gap: 10px; margin-top: 16px; }
+.pdf-signature canvas { width: 100%; height: auto; background: #fff; border-radius: 8px; touch-action: none; cursor: crosshair; }
+.pdf-signature[hidden] { display: none; }
+.pdf-diff-summary { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.pdf-diff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.pdf-diff-card { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; min-width: 0; }
+.pdf-diff-card b { display: block; padding: 8px 10px; font-size: 12.5px; background: #f8fafc; }
+.pdf-diff-card img { width: 100%; max-height: 300px; object-fit: contain; background: #e2e8f0; }
+.pdf-diff-card small { display: block; padding: 7px 10px; color: var(--muted); }
+.pdf-faq { margin-top: 12px; }
+.pdf-faq details { padding: 10px 12px; }
+.pdf-faq summary { font-size: 13.5px; }
+@media (max-width: 920px) {
+  .pdf-workspace { grid-template-columns: 1fr; }
+  .pdf-result { max-height: 520px; }
+}
+@media (max-width: 560px) {
+  .pdf-result { padding: 10px; min-height: 140px; }
+  .pdf-page-grid { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+  .pdf-page-card { padding: 5px; }
+  .pdf-actions .btn { flex: 1 1 auto; }
+}
+

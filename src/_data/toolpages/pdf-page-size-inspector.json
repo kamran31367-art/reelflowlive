@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Page Size Inspector - Measure PDF Pages | ReelFlow Toolkit",
+  "description": "Inspect PDF page dimensions, rotation, media and crop boxes in points, inches and millimetres locally.",
+  "ogTitle": "PDF Page Size Inspector - Local Measurements",
+  "ogDescription": "Measure PDF pages in points, inches and millimetres and inspect rotation and page boxes.",
+  "ldDescription": "Inspect PDF page sizes, rotations, media boxes and crop boxes locally with printable unit conversions.",
+  "breadcrumb": "PDF Page Size Inspector",
+  "kicker": "PDF tool",
+  "h1": "Inspect PDF Page Sizes",
+  "lede": "Check every page’s dimensions, orientation, rotation and PDF boxes before printing or resizing.",
+  "faq": [
+    {
+      "q": "Which units are shown?",
+      "a": "Every page is reported in PDF points, inches and millimetres. One point equals 1/72 inch."
+    },
+    {
+      "q": "Why can one PDF contain different page sizes?",
+      "a": "PDFs support mixed page geometry, often because they combine documents, scans or fold-out inserts."
+    },
+    {
+      "q": "Does this tool change the page size?",
+      "a": "No. It only reads page boxes and creates a copyable report."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-resize-pages",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Convert pages to a standard size"
+    },
+    {
+      "slug": "pdf-crop-pages",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Trim page margins"
+    },
+    {
+      "slug": "pdf-contact-sheet",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Build a thumbnail overview"
+    }
+  ]
+}

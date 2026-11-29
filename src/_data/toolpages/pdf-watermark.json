@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Watermark - Add Text Marks Locally | ReelFlow Toolkit",
+  "description": "Add a configurable text watermark to PDF pages with font, rotation, position, colour and opacity controls.",
+  "ogTitle": "PDF Watermark - Local Draft and Confidential Labels",
+  "ogDescription": "Place custom text watermarks on selected PDF pages without uploading the document.",
+  "ldDescription": "Add text watermarks to PDF pages locally with configurable placement, rotation, opacity and standard fonts.",
+  "breadcrumb": "PDF Watermark",
+  "kicker": "PDF tool",
+  "h1": "Watermark a PDF",
+  "lede": "Label pages as draft, confidential or sample with custom text, angle, size and opacity.",
+  "faq": [
+    {
+      "q": "Is a watermark a security control?",
+      "a": "No. A visible watermark labels a document but does not prevent copying, printing or removal by a PDF editor."
+    },
+    {
+      "q": "Can I use a logo image?",
+      "a": "No. This tool adds text using standard PDF fonts. Use PDF Add Signature Image for an image overlay."
+    },
+    {
+      "q": "Can I watermark only selected pages?",
+      "a": "Yes. Enter page ranges, or leave the range empty for the whole document."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-header-footer",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Add running text instead"
+    },
+    {
+      "slug": "pdf-add-signature",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Place an image on a page"
+    },
+    {
+      "slug": "pdf-background",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Add a colour or page backdrop"
+    }
+  ]
+}

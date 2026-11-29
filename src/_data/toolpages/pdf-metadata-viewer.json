@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Metadata Viewer - Inspect Document Properties | ReelFlow Toolkit",
+  "description": "View PDF document properties, dates, author, producer and page count locally, then copy a report.",
+  "ogTitle": "PDF Metadata Viewer - Local Document Properties",
+  "ogDescription": "Read PDF title, author, dates, creator and producer in your browser.",
+  "ldDescription": "Inspect PDF metadata and document properties locally without uploading or rewriting the file.",
+  "breadcrumb": "PDF Metadata Viewer",
+  "kicker": "PDF tool",
+  "h1": "View PDF Metadata",
+  "lede": "See the document properties stored inside a PDF and copy a clean report without uploading the file.",
+  "faq": [
+    {
+      "q": "What metadata can this tool read?",
+      "a": "It reads document information and XMP properties, including title, author, subject, keywords, creator, producer, dates, page count and file size."
+    },
+    {
+      "q": "Does viewing metadata change the PDF?",
+      "a": "No. The tool opens a copy in memory and creates a text report; it does not save changes to the document."
+    },
+    {
+      "q": "Why are some fields empty?",
+      "a": "The original PDF may not contain those properties, or its creator may have removed them."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-metadata-cleaner",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Remove document properties"
+    },
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Inspect page dimensions"
+    },
+    {
+      "slug": "pdf-delete-pages",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Remove selected pages"
+    }
+  ]
+}

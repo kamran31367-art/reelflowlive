@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">PDF Resize Pages worked example</title>
+  <desc id="desc">Fit mixed source pages onto Letter while preserving proportions.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#065f46"/></linearGradient></defs>
+  <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+  <text x="70" y="82" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#34d399" letter-spacing="2">WORKED EXAMPLE</text>
+  <text x="70" y="145" font-size="48" fill="#ffffff" text-anchor="start">PDF Resize Pages</text>
+  <g opacity="1"><rect x="130" y="280" width="210" height="270" rx="12" fill="#ffffff" fill-opacity=".92"/><path d="M152 324 H318 M152 346 H302 M152 368 H312" stroke="#334155" stroke-width="7" stroke-linecap="round"/><text x="152" y="530" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">Mixed</text></g><path d="M385 415 H475" stroke="#34d399" stroke-width="6"/><g opacity="1"><rect x="520" y="265" width="230" height="300" rx="12" fill="#ffffff" fill-opacity=".92"/><path d="M542 309 H728 M542 331 H712 M542 353 H722" stroke="#334155" stroke-width="7" stroke-linecap="round"/><text x="542" y="545" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#475569">Letter</text></g><path d="M805 415 H875" stroke="#34d399" stroke-width="6"/><text x="935" y="410" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">Fit</text>
+  <rect x="70" y="600" width="1060" height="48" rx="16" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".5"/>
+  <text x="96" y="631" font-family="Arial, sans-serif" font-size="20" fill="#fbbf24">Fit mixed source pages onto Letter while preserving proportions.</text>
+</svg>

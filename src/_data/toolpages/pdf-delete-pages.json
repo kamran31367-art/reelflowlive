@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Delete Pages - Free Online Page Remover | ReelFlow Toolkit",
+  "description": "Delete selected PDF pages or ranges in your browser. No upload, no account and no server-side processing.",
+  "ogTitle": "PDF Delete Pages - Local Page Remover",
+  "ogDescription": "Remove unwanted PDF pages locally and keep the rest in their original order.",
+  "ldDescription": "Delete selected pages from a PDF in the browser with page previews and range selection.",
+  "breadcrumb": "PDF Delete Pages",
+  "kicker": "PDF tool",
+  "h1": "Delete PDF Pages",
+  "lede": "Pick the pages you do not need and download a clean copy without uploading the document.",
+  "faq": [
+    {
+      "q": "Can I delete pages from a scanned PDF?",
+      "a": "Yes. Scanned pages can be removed without OCR because the tool copies or edits page objects, not the text inside them."
+    },
+    {
+      "q": "Can every page be deleted?",
+      "a": "No. A PDF must keep at least one page. Select fewer pages or create a new document if you need an empty file."
+    },
+    {
+      "q": "Will the remaining pages keep their quality?",
+      "a": "Yes. Kept pages are copied as PDF page objects, so text and vectors are not re-rendered as screenshots."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-reorder-pages",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Arrange the pages you keep"
+    },
+    {
+      "slug": "pdf-crop-pages",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Trim the edges of a page"
+    },
+    {
+      "slug": "pdf-tools",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Merge, split or rotate PDFs"
+    }
+  ]
+}

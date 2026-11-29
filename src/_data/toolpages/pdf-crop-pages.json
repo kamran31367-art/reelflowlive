@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Crop Pages - Trim Page Edges Locally | ReelFlow Toolkit",
+  "description": "Crop PDF page edges locally with top, right, bottom and left margins measured in PDF points.",
+  "ogTitle": "PDF Crop Pages - Local Edge Trimming",
+  "ogDescription": "Trim scanner borders and extra whitespace from selected PDF pages without uploading the file.",
+  "ldDescription": "Crop PDF pages locally by changing media and crop boxes with configurable edge margins.",
+  "breadcrumb": "PDF Crop Pages",
+  "kicker": "PDF tool",
+  "h1": "Crop PDF Pages",
+  "lede": "Remove scanner borders, extra whitespace or unwanted edges from selected PDF pages locally.",
+  "faq": [
+    {
+      "q": "Does cropping delete the hidden content?",
+      "a": "No. It changes the visible crop and media boxes; cropped-away objects can remain inside the file."
+    },
+    {
+      "q": "What units are the margins?",
+      "a": "Margins are in PDF points. One point equals 1/72 inch."
+    },
+    {
+      "q": "Can I crop only selected pages?",
+      "a": "Yes. Enter page ranges or leave the field empty to crop every page."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Measure before cropping"
+    },
+    {
+      "slug": "pdf-resize-pages",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Move content to a new canvas"
+    },
+    {
+      "slug": "pdf-delete-pages",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Remove whole pages"
+    }
+  ]
+}

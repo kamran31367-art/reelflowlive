@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Reorder Pages - Arrange a PDF Locally | ReelFlow Toolkit",
+  "description": "Arrange PDF pages using preview cards or an exact page order list. Runs locally in your browser with no upload.",
+  "ogTitle": "PDF Reorder Pages - Local Page Arrangement",
+  "ogDescription": "Drag page cards or enter an exact sequence to rearrange a PDF in your browser.",
+  "ldDescription": "Reorder PDF pages locally with visual drag-and-drop controls or a precise page number list.",
+  "breadcrumb": "PDF Reorder Pages",
+  "kicker": "PDF tool",
+  "h1": "Reorder PDF Pages",
+  "lede": "Put scanned pages, report sections or presentation sheets in the right sequence without uploading the file.",
+  "faq": [
+    {
+      "q": "Can I repeat or remove a page while reordering?",
+      "a": "Every page must appear exactly once in the exact order list. Repeat or remove pages in a separate step."
+    },
+    {
+      "q": "What happens beyond the preview limit?",
+      "a": "Use the exact order field for documents longer than the rendered preview. The tool still reads every page."
+    },
+    {
+      "q": "Does dragging change page quality?",
+      "a": "No. Pages are copied as PDF objects, so text and vectors are not rasterised."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-delete-pages",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Remove pages you do not need"
+    },
+    {
+      "slug": "pdf-contact-sheet",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Review page order visually"
+    },
+    {
+      "slug": "pdf-tools",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Merge or split documents"
+    }
+  ]
+}

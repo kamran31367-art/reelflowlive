@@ -1,0 +1,111 @@
+{% set c = toolpages[contentKey] %}
+{% set t = toolList | toolBySlug(contentKey) %}
+{% set p = pdfTools[contentKey] %}
+{% from "partials/icons.njk" import icon %}
+<div class="breadcrumb"><a href="/">Toolkit</a><span aria-hidden="true">/</span><span>{{ c.breadcrumb }}</span></div>
+
+<section class="tool-hero">
+  <div class="hero-row">
+    <span class="icon-tile icon-hero {{ t.tone }}" aria-hidden="true">{{ icon(t.icon) }}</span>
+    <div class="hero-copy">
+      <span class="kicker">{{ c.kicker }}</span>
+      <h1>{{ c.h1 }}</h1>
+      <p>{{ c.lede }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="workspace pdf-workspace" id="pdfSuite">
+  <div class="pane">
+    <div class="pane-head"><h2>Task</h2><span class="hint">local browser processing</span></div>
+
+    <div class="dropzone pdf-dropzone" id="pdfDropzone" tabindex="0" role="button" aria-label="Choose or drop {{ p.inputLabel | lower }}">
+      <div class="dz-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+      </div>
+      <b>Drop PDF here or click to choose</b>
+      <span class="mini">{{ p.inputLabel }} · processed on your device</span>
+    </div>
+    <input class="visually-hidden" id="pdfFile" type="file" accept="application/pdf,.pdf" tabindex="-1" aria-hidden="true">
+    <p class="field-hint pdf-file-name" id="pdfFileName">No file chosen</p>
+
+    <div id="pdfSecondInput" hidden>
+      <div class="dropzone pdf-dropzone" id="pdfSecondDropzone" tabindex="0" role="button" aria-label="Choose or drop the second PDF">
+        <div class="dz-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+        </div>
+        <b>Drop the second PDF here</b>
+        <span class="mini">{{ p.secondInputLabel }} · no upload</span>
+      </div>
+      <input class="visually-hidden" id="pdfSecondFile" type="file" accept="application/pdf,.pdf" tabindex="-1" aria-hidden="true">
+      <p class="field-hint pdf-file-name" id="pdfSecondName">No second file chosen</p>
+    </div>
+
+    <div id="pdfOptions" class="pdf-options"></div>
+
+    <div class="pdf-signature" id="pdfSignaturePanel" hidden>
+      <span class="field-label">Draw or upload a signature</span>
+      <div class="checker">
+        <canvas id="pdfSignatureCanvas" width="900" height="300" role="img" aria-label="Signature drawing area" aria-describedby="pdfSignatureHint"></canvas>
+      </div>
+      <div class="split-actions">
+        <button class="btn btn-sm" id="pdfSignatureUpload" type="button">Upload PNG or JPG</button>
+        <button class="btn btn-ghost btn-sm" id="pdfSignatureClear" type="button">Clear</button>
+      </div>
+      <input class="visually-hidden" id="pdfSignatureFile" type="file" accept="image/png,image/jpeg,.png,.jpg,.jpeg" tabindex="-1" aria-hidden="true">
+      <p class="field-hint" id="pdfSignatureHint">Draw with a mouse, pen or finger. A transparent PNG is created locally.</p>
+    </div>
+
+    <div class="note"><span class="pin">i</span><span>Files never leave your device. Password-protected PDFs must be unlocked in another app before they open here.</span></div>
+  </div>
+
+  <div class="pane">
+    <div class="pane-head"><h2>Output</h2><span class="hint" id="pdfHint">Waiting for input</span></div>
+
+    <div class="progress-track" id="pdfProgress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="PDF task progress" aria-describedby="pdfProgressLabel" aria-valuetext="Not running" hidden><div class="progress-fill" id="pdfProgressFill"></div></div>
+    <p class="progress-label" id="pdfProgressLabel" hidden></p>
+
+    <div class="meta-stack" id="pdfMeta">
+      <div class="meta-row"><span>Pages in result</span><b id="pdfPages">—</b></div>
+      <div class="meta-row"><span>File size</span><b id="pdfSize">—</b></div>
+    </div>
+
+    <p class="field-hint err" id="pdfError" role="alert" hidden></p>
+
+    <div class="split-actions pdf-actions">
+      <button class="btn btn-primary" id="pdfRun" type="button">{{ p.runLabel }}</button>
+      <button class="btn btn-ghost" id="pdfDownload" type="button" disabled>Download</button>
+      <button class="btn btn-ghost" id="pdfCopy" type="button" hidden>Copy report</button>
+    </div>
+
+    <div class="pdf-result" id="pdfResult" aria-live="polite">
+      <p class="empty-muted" id="pdfEmpty">Your preview and result will appear here.</p>
+    </div>
+
+    <div class="note"><span class="pin">i</span><span>{{ p.note }}</span></div>
+  </div>
+</section>
+
+{% include "partials/support.njk" %}
+
+<section class="below">
+  <aside class="aside">
+    <h2>Next tools</h2>
+    <div class="related">
+      {% for r in c.related %}{% set rt = toolList | toolBySlug(r.slug) %}
+      <a href="{{ rt.url }}"><span class="icon-tile {{ r.tone }}" aria-hidden="true">{{ icon(rt.icon) }}</span><span><b>{{ rt.relatedName or rt.footerName or rt.name }}</b><small>{{ r.note }}</small></span></a>
+      {% endfor %}
+    </div>
+  </aside>
+  <aside class="aside">
+    <h2>Quick questions</h2>
+    <div class="post-faq pdf-faq">
+      {% for item in c.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}
+    </div>
+  </aside>
+</section>
+
+<script type="application/json" id="pdfSuiteConfig">{{ p | dump | safe }}</script>
+{% if "pdflib" in p.libraries %}<script src="/assets/js/vendor/pdf-lib.min.js"></script>{% endif %}
+{% if "pdfjs" in p.libraries %}<script src="/assets/js/vendor/pdfjs/pdf.min.js"></script>{% endif %}
+{% if "jszip" in p.libraries %}<script src="/assets/js/vendor/jszip.min.js"></script>{% endif %}

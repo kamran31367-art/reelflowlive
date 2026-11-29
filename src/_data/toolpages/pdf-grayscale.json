@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Grayscale - Black and White PDF Converter | ReelFlow Toolkit",
+  "description": "Turn PDF pages into grayscale or high-contrast black-and-white images and download a new PDF locally.",
+  "ogTitle": "PDF Grayscale and Black-and-White Conversion",
+  "ogDescription": "Convert PDF pages to grayscale or thresholded black-and-white locally without uploading the file.",
+  "ldDescription": "Convert PDF pages to grayscale or thresholded black-and-white images locally and rebuild a PDF.",
+  "breadcrumb": "PDF Grayscale / Black & White",
+  "kicker": "PDF tool",
+  "h1": "Convert PDF to Grayscale or Black & White",
+  "lede": "Create a monochrome PDF for economical printing, archival previews or a cleaner visual style.",
+  "faq": [
+    {
+      "q": "Does this preserve selectable text?",
+      "a": "No. Pages are rebuilt from images, so text, links, forms and vectors become part of the rendered picture."
+    },
+    {
+      "q": "What does the threshold do?",
+      "a": "It sets the brightness cutoff between black and white when Black & White mode is selected."
+    },
+    {
+      "q": "Can I convert only some pages?",
+      "a": "Yes. Use page ranges or leave the field empty for the whole document."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-to-zip",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Export page images instead"
+    },
+    {
+      "slug": "scanned-pdf",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Create a scanned-style PDF"
+    },
+    {
+      "slug": "pdf-resize-pages",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Adjust page size before conversion"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Resize Pages - Change PDF Paper Size | ReelFlow Toolkit",
+  "description": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit or stretch scaling, locally.",
+  "ogTitle": "PDF Resize Pages - Local Paper Size Conversion",
+  "ogDescription": "Convert PDF pages to standard paper sizes or a custom canvas without uploading the document.",
+  "ldDescription": "Resize PDF pages locally to A4, Letter, Legal, A5 or custom dimensions with proportional fit or stretch modes.",
+  "breadcrumb": "PDF Resize Pages",
+  "kicker": "PDF tool",
+  "h1": "Resize PDF Pages",
+  "lede": "Convert mixed PDF page sizes to a standard paper format or a custom canvas in your browser.",
+  "faq": [
+    {
+      "q": "What is the difference between fit and stretch?",
+      "a": "Fit preserves the original proportions and leaves margin space; stretch changes the content independently in width and height."
+    },
+    {
+      "q": "Are custom dimensions in points?",
+      "a": "Yes. Use 595 by 842 for roughly A4 or 612 by 792 for US Letter."
+    },
+    {
+      "q": "Does resizing reduce PDF quality?",
+      "a": "No. Source pages are embedded as PDF content, not rendered into low-resolution screenshots."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Measure the current pages"
+    },
+    {
+      "slug": "pdf-crop-pages",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Trim margins instead"
+    },
+    {
+      "slug": "pdf-contact-sheet",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Create a thumbnail sheet"
+    }
+  ]
+}

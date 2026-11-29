@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Contact Sheet - Thumbnail Overview PDF | ReelFlow Toolkit",
+  "description": "Build PDF contact sheets locally with adjustable columns, paper size, margins, gaps and page labels.",
+  "ogTitle": "PDF Contact Sheet - Local Thumbnail Builder",
+  "ogDescription": "Arrange PDF page thumbnails into compact contact sheets with labels and layout controls.",
+  "ldDescription": "Create PDF contact sheets from rendered page thumbnails locally with configurable columns and labels.",
+  "breadcrumb": "PDF Contact Sheet",
+  "kicker": "PDF tool",
+  "h1": "Create a PDF Contact Sheet",
+  "lede": "Turn a long PDF into compact thumbnail pages for review, handoff or visual indexing.",
+  "faq": [
+    {
+      "q": "Are the thumbnails searchable?",
+      "a": "No. Contact sheet pages are built from rendered images, so the original text is not selectable in the new PDF."
+    },
+    {
+      "q": "Can I choose the number of columns?",
+      "a": "Yes. Choose between 1 and 6 columns; rows are calculated to fit the page."
+    },
+    {
+      "q": "Can I include only selected pages?",
+      "a": "Yes. Use a page range, or leave it empty to include the whole document."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Check the source geometry"
+    },
+    {
+      "slug": "pdf-compare",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Compare two versions visually"
+    },
+    {
+      "slug": "pdf-to-zip",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Export individual page images"
+    }
+  ]
+}

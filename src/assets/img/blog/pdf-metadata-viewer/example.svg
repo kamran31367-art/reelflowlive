@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">PDF Metadata Viewer worked example</title>
+  <desc id="desc">Read document properties and XMP, then copy the local report.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#065f46"/></linearGradient></defs>
+  <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
+  <text x="70" y="82" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#34d399" letter-spacing="2">WORKED EXAMPLE</text>
+  <text x="70" y="145" font-size="48" fill="#ffffff" text-anchor="start">PDF Metadata Viewer</text>
+  <rect x="225" y="260" width="750" height="300" rx="20" fill="#ffffff" fill-opacity=".94"/><text x="270" y="315" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Document properties + XMP</text><text x="270" y="365" font-family="Arial, sans-serif" font-size="22" fill="#475569">Title: Proposal</text><text x="270" y="410" font-family="Arial, sans-serif" font-size="22" fill="#475569">Author: Not set</text><text x="270" y="455" font-family="Arial, sans-serif" font-size="22" fill="#475569">Producer: Office suite</text><text x="270" y="500" font-family="Arial, sans-serif" font-size="22" fill="#475569">Pages: 12</text>
+  <rect x="70" y="600" width="1060" height="48" rx="16" fill="#34d399" fill-opacity=".14" stroke="#34d399" stroke-opacity=".5"/>
+  <text x="96" y="631" font-family="Arial, sans-serif" font-size="20" fill="#fbbf24">Read document properties and XMP, then copy the local report.</text>
+</svg>

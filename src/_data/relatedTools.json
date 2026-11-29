@@ -7643,5 +7643,885 @@
       "note": "Accessible interaction-pattern guidance.",
       "external": true
     }
+  ],
+  "pdf-delete-pages": [
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Reorder Pages",
+      "href": "/pdf-reorder-pages/",
+      "note": "Rearrange PDF pages by dragging preview cards or typing an exact page order."
+    },
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Trim PDF page edges by entering top, right, bottom and left margins in points."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Metadata Viewer",
+      "href": "/pdf-metadata-viewer/",
+      "note": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-page-numbers": [
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Header & Footer",
+      "href": "/pdf-header-footer/",
+      "note": "Add centred running headers, footers and optional page numbers to selected PDF pages."
+    },
+    {
+      "name": "PDF Watermark",
+      "href": "/pdf-watermark/",
+      "note": "Add a diagonal or positioned text watermark to selected PDF pages locally."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Trim PDF page edges by entering top, right, bottom and left margins in points."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-metadata-viewer": [
+    {
+      "name": "PDF Metadata Viewer",
+      "href": "/pdf-metadata-viewer/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Metadata Cleaner",
+      "href": "/pdf-metadata-cleaner/",
+      "note": "Remove PDF document properties and XMP metadata locally before sharing a file."
+    },
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Compare two PDFs visually, highlight changed pixels and produce a difference report."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-metadata-cleaner": [
+    {
+      "name": "PDF Metadata Cleaner",
+      "href": "/pdf-metadata-cleaner/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Metadata Viewer",
+      "href": "/pdf-metadata-viewer/",
+      "note": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally."
+    },
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Compare two PDFs visually, highlight changed pixels and produce a difference report."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-page-size-inspector": [
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes."
+    },
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Trim PDF page edges by entering top, right, bottom and left margins in points."
+    },
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas."
+    },
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-to-zip": [
+    {
+      "name": "PDF to ZIP of Images",
+      "href": "/pdf-to-zip/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF to Images & Text",
+      "href": "/pdf-to-images/",
+      "note": "Render PDF pages as PNG images or copy the extracted text, page by page."
+    },
+    {
+      "name": "Image Format Converter",
+      "href": "/image-converter/",
+      "note": "Convert PNG, JPG and WebP images to another format in one batch, on your device."
+    },
+    {
+      "name": "PDF Grayscale / Black & White",
+      "href": "/pdf-grayscale/",
+      "note": "Convert PDF pages to grayscale or thresholded black-and-white images locally."
+    },
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-reorder-pages": [
+    {
+      "name": "PDF Reorder Pages",
+      "href": "/pdf-reorder-pages/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels."
+    },
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Compare two PDFs visually, highlight changed pixels and produce a difference report."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Metadata Viewer",
+      "href": "/pdf-metadata-viewer/",
+      "note": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-watermark": [
+    {
+      "name": "PDF Watermark",
+      "href": "/pdf-watermark/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Header & Footer",
+      "href": "/pdf-header-footer/",
+      "note": "Add centred running headers, footers and optional page numbers to selected PDF pages."
+    },
+    {
+      "name": "PDF Add Signature Image",
+      "href": "/pdf-add-signature/",
+      "note": "Draw or upload a signature image and place it on selected PDF pages locally."
+    },
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-resize-pages": [
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Trim PDF page edges by entering top, right, bottom and left margins in points."
+    },
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas."
+    },
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Create thumbnail contact sheets from PDF pages with adjustable columns, margins and labels."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-crop-pages": [
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-contact-sheet": [
+    {
+      "name": "PDF Contact Sheet",
+      "href": "/pdf-contact-sheet/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Reorder Pages",
+      "href": "/pdf-reorder-pages/",
+      "note": "Rearrange PDF pages by dragging preview cards or typing an exact page order."
+    },
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Compare two PDFs visually, highlight changed pixels and produce a difference report."
+    },
+    {
+      "name": "PDF to ZIP of Images",
+      "href": "/pdf-to-zip/",
+      "note": "Render PDF pages to PNG or JPEG images and download them together in a ZIP file."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-compare": [
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Metadata Viewer",
+      "href": "/pdf-metadata-viewer/",
+      "note": "Inspect PDF title, author, subject, keywords, creator, producer and dates locally."
+    },
+    {
+      "name": "PDF Reorder Pages",
+      "href": "/pdf-reorder-pages/",
+      "note": "Rearrange PDF pages by dragging preview cards or typing an exact page order."
+    },
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-add-signature": [
+    {
+      "name": "PDF Add Signature Image",
+      "href": "/pdf-add-signature/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Watermark",
+      "href": "/pdf-watermark/",
+      "note": "Add a diagonal or positioned text watermark to selected PDF pages locally."
+    },
+    {
+      "name": "PDF Header & Footer",
+      "href": "/pdf-header-footer/",
+      "note": "Add centred running headers, footers and optional page numbers to selected PDF pages."
+    },
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Add a coloured margin around selected PDF pages or place the original content inside a same-size coloured canvas."
+    },
+    {
+      "name": "PDF Grayscale / Black & White",
+      "href": "/pdf-grayscale/",
+      "note": "Convert PDF pages to grayscale or thresholded black-and-white images locally."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-grayscale": [
+    {
+      "name": "PDF Grayscale / Black & White",
+      "href": "/pdf-grayscale/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF to ZIP of Images",
+      "href": "/pdf-to-zip/",
+      "note": "Render PDF pages to PNG or JPEG images and download them together in a ZIP file."
+    },
+    {
+      "name": "Image Format Converter",
+      "href": "/image-converter/",
+      "note": "Convert PNG, JPG and WebP images to another format in one batch, on your device."
+    },
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes."
+    },
+    {
+      "name": "PDF Compare / Visual Diff",
+      "href": "/pdf-compare/",
+      "note": "Compare two PDFs visually, highlight changed pixels and produce a difference report."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-header-footer": [
+    {
+      "name": "PDF Header & Footer",
+      "href": "/pdf-header-footer/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Page Numbers",
+      "href": "/pdf-page-numbers/",
+      "note": "Add page numbers to all or selected PDF pages with position, font and numbering controls."
+    },
+    {
+      "name": "PDF Watermark",
+      "href": "/pdf-watermark/",
+      "note": "Add a diagonal or positioned text watermark to selected PDF pages locally."
+    },
+    {
+      "name": "PDF Page Size Inspector",
+      "href": "/pdf-page-size-inspector/",
+      "note": "Measure PDF page width, height, rotation, media box and crop box in points, inches and millimetres."
+    },
+    {
+      "name": "PDF Add Signature Image",
+      "href": "/pdf-add-signature/",
+      "note": "Draw or upload a signature image and place it on selected PDF pages locally."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
+  ],
+  "pdf-background": [
+    {
+      "name": "PDF Background",
+      "href": "/pdf-background/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "PDF Watermark",
+      "href": "/pdf-watermark/",
+      "note": "Add a diagonal or positioned text watermark to selected PDF pages locally."
+    },
+    {
+      "name": "PDF Resize Pages",
+      "href": "/pdf-resize-pages/",
+      "note": "Resize PDF pages to A4, Letter, Legal, A5 or custom dimensions with fit and stretch modes."
+    },
+    {
+      "name": "PDF Crop Pages",
+      "href": "/pdf-crop-pages/",
+      "note": "Trim PDF page edges by entering top, right, bottom and left margins in points."
+    },
+    {
+      "name": "PDF Add Signature Image",
+      "href": "/pdf-add-signature/",
+      "note": "Draw or upload a signature image and place it on selected PDF pages locally."
+    },
+    {
+      "name": "PDF Merge & Split",
+      "href": "/pdf-tools/",
+      "note": "Merge PDFs, extract page ranges, rotate pages or turn a set of images into one PDF."
+    },
+    {
+      "name": "PDF Delete Pages",
+      "href": "/pdf-delete-pages/",
+      "note": "Remove selected pages or page ranges from a PDF locally in your browser."
+    },
+    {
+      "name": "Adobe PDF reference architecture",
+      "href": "https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf",
+      "note": "Formal PDF objects, page boxes, rotation and rendering reference.",
+      "external": true
+    },
+    {
+      "name": "MDN Canvas API reference",
+      "href": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API",
+      "note": "Browser rendering, image export and pixel-processing reference.",
+      "external": true
+    },
+    {
+      "name": "PDF.js documentation",
+      "href": "https://mozilla.github.io/pdf.js/",
+      "note": "PDF.js page rendering, viewport and worker guidance.",
+      "external": true
+    }
   ]
 }

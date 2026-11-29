@@ -1,0 +1,45 @@
+{
+  "metaTitle": "PDF Header and Footer - Add Running Text | ReelFlow Toolkit",
+  "description": "Add centred headers, footers and page numbers to PDF pages with margin, font size, colour and format controls.",
+  "ogTitle": "PDF Header and Footer - Local Running Text",
+  "ogDescription": "Add document titles, confidentiality notes and page sequences to PDF margins locally.",
+  "ldDescription": "Add custom headers, footers and optional page numbers to PDF pages locally with configurable placement.",
+  "breadcrumb": "PDF Header & Footer",
+  "kicker": "PDF tool",
+  "h1": "Add Headers and Footers to PDF",
+  "lede": "Place a document title, confidentiality note or page sequence in the margins of a PDF.",
+  "faq": [
+    {
+      "q": "Can I add only a header or only a footer?",
+      "a": "Yes. Leave either text field empty to skip it. Page numbers can also be switched off."
+    },
+    {
+      "q": "Can I use a custom page-number format?",
+      "a": "Yes. Page X, X and Page X of N are available. Selected pages are numbered from 1 in document order."
+    },
+    {
+      "q": "Does this support arbitrary fonts?",
+      "a": "No. It uses built-in Helvetica with common Latin characters."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pdf-page-numbers",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Add numbers without other text"
+    },
+    {
+      "slug": "pdf-watermark",
+      "letter": "D",
+      "tone": "rose",
+      "note": "Add a diagonal status label"
+    },
+    {
+      "slug": "pdf-page-size-inspector",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Check margin space"
+    }
+  ]
+}
