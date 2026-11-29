@@ -1,0 +1,2088 @@
+{
+  "molar-mass-calculator": {
+    "engine": "chemistry",
+    "operation": "molar-mass-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "formula",
+        "label": "Chemical formula",
+        "type": "text",
+        "value": "C6H12O6",
+        "placeholder": "C6H12O6 or Ca(OH)2",
+        "spellcheck": false
+      }
+    ],
+    "actionLabel": "Calculate molar mass",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Molar mass report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses standard atomic weights. Hydrates and bracketed groups are supported.",
+    "downloadExt": "txt"
+  },
+  "chemical-formula-parser": {
+    "engine": "chemistry",
+    "operation": "chemical-formula-parser",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "formula",
+        "label": "Chemical formula",
+        "type": "text",
+        "value": "Ca(OH)2",
+        "placeholder": "Al2(SO4)3 or CuSO4·5H2O",
+        "spellcheck": false
+      }
+    ],
+    "actionLabel": "Parse formula",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Parsed formula",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Supports brackets, parentheses, hydrate dots and common charge notation.",
+    "downloadExt": "txt"
+  },
+  "percent-composition-calculator": {
+    "engine": "chemistry",
+    "operation": "percent-composition-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "formula",
+        "label": "Chemical formula",
+        "type": "text",
+        "value": "H2O",
+        "spellcheck": false
+      },
+      {
+        "id": "precision",
+        "label": "Decimal places",
+        "type": "number",
+        "value": 4,
+        "min": 0,
+        "max": 8,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate composition",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Mass percentages",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Percentages may differ slightly from 100% because of atomic-weight precision and rounding.",
+    "downloadExt": "txt"
+  },
+  "empirical-formula-calculator": {
+    "engine": "chemistry",
+    "operation": "empirical-formula-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "percentages",
+        "label": "Element percentages",
+        "type": "textarea",
+        "value": "C=40.00, H=6.71, O=53.29",
+        "rows": 3,
+        "placeholder": "C=40.00, H=6.71, O=53.29",
+        "spellcheck": false
+      },
+      {
+        "id": "molarMass",
+        "label": "Molar mass (optional, g/mol)",
+        "type": "number",
+        "value": "",
+        "min": 0.001,
+        "max": 1000000,
+        "step": "any",
+        "placeholder": "Leave blank for empirical formula only"
+      }
+    ],
+    "actionLabel": "Find empirical formula",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Formula report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Enter symbol=percentage pairs. Percentages should total approximately 100%.",
+    "downloadExt": "txt"
+  },
+  "chemical-equation-balancer": {
+    "engine": "chemistry",
+    "operation": "chemical-equation-balancer",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "equation",
+        "label": "Unbalanced equation",
+        "type": "textarea",
+        "value": "H2 + O2 -> H2O",
+        "rows": 3,
+        "placeholder": "H2 + O2 -> H2O",
+        "spellcheck": false
+      }
+    ],
+    "actionLabel": "Balance equation",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Balanced equation",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Balances atom counts and ionic charge when charged species are present. It does not predict whether a reaction occurs or identify products.",
+    "downloadExt": "txt"
+  },
+  "stoichiometry-calculator": {
+    "engine": "chemistry",
+    "operation": "stoichiometry-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "equation",
+        "label": "Balanced equation",
+        "type": "textarea",
+        "value": "2H2 + O2 -> 2H2O",
+        "rows": 3,
+        "spellcheck": false
+      },
+      {
+        "id": "knownAmount",
+        "label": "Known amount",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "knownUnit",
+        "label": "Known unit",
+        "type": "select",
+        "value": "g",
+        "options": [
+          {
+            "value": "g",
+            "label": "grams"
+          },
+          {
+            "value": "mol",
+            "label": "moles"
+          }
+        ]
+      },
+      {
+        "id": "targetFormula",
+        "label": "Target product formula",
+        "type": "text",
+        "value": "H2O",
+        "placeholder": "H2O",
+        "spellcheck": false
+      }
+    ],
+    "actionLabel": "Calculate product amount",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Stoichiometry result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "The equation must already be balanced. The known amount applies to the first reactant; the target formula must appear on the product side.",
+    "downloadExt": "txt"
+  },
+  "limiting-reagent-calculator": {
+    "engine": "chemistry",
+    "operation": "limiting-reagent-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "equation",
+        "label": "Balanced equation",
+        "type": "textarea",
+        "value": "2H2 + O2 -> 2H2O",
+        "rows": 3,
+        "spellcheck": false
+      },
+      {
+        "id": "reactantAmounts",
+        "label": "Reactant amounts in equation order",
+        "type": "text",
+        "value": "4, 32",
+        "placeholder": "4, 32",
+        "spellcheck": false
+      },
+      {
+        "id": "unit",
+        "label": "Amount unit",
+        "type": "select",
+        "value": "g",
+        "options": [
+          {
+            "value": "g",
+            "label": "grams"
+          },
+          {
+            "value": "mol",
+            "label": "moles"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Find limiting reactant",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Limiting reagent report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "The equation must already be balanced. Enter one amount per reactant, in equation order, separated by commas.",
+    "downloadExt": "txt"
+  },
+  "percent-yield-calculator": {
+    "engine": "chemistry",
+    "operation": "percent-yield-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "theoreticalYield",
+        "label": "Theoretical yield",
+        "type": "number",
+        "value": 18,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "actualYield",
+        "label": "Actual yield",
+        "type": "number",
+        "value": 15,
+        "min": 0,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "unit",
+        "label": "Yield unit",
+        "type": "select",
+        "value": "g",
+        "options": [
+          {
+            "value": "g",
+            "label": "grams"
+          },
+          {
+            "value": "mol",
+            "label": "moles"
+          },
+          {
+            "value": "mg",
+            "label": "milligrams"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate percent yield",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Yield report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Actual yield above 100% is reported with a warning because it usually indicates measurement or purity error.",
+    "downloadExt": "txt"
+  },
+  "molarity-calculator": {
+    "engine": "chemistry",
+    "operation": "molarity-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "inputMode",
+        "label": "Solute input",
+        "type": "select",
+        "value": "mass",
+        "options": [
+          {
+            "value": "mass",
+            "label": "Mass"
+          },
+          {
+            "value": "moles",
+            "label": "Moles"
+          }
+        ]
+      },
+      {
+        "id": "amount",
+        "label": "Solute mass (g) or moles",
+        "type": "number",
+        "value": 10,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "molarMass",
+        "label": "Molar mass (g/mol)",
+        "type": "number",
+        "value": 40,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "volume",
+        "label": "Solution volume",
+        "type": "number",
+        "value": 500,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "volumeUnit",
+        "label": "Volume unit",
+        "type": "select",
+        "value": "mL",
+        "options": [
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "L",
+            "label": "litres"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate molarity",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Concentration result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Solution volume is the final volume after the solute dissolves, not the solvent volume.",
+    "downloadExt": "txt"
+  },
+  "dilution-calculator": {
+    "engine": "chemistry",
+    "operation": "dilution-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "v2",
+        "options": [
+          {
+            "value": "c1",
+            "label": "Initial concentration C1"
+          },
+          {
+            "value": "v1",
+            "label": "Initial volume V1"
+          },
+          {
+            "value": "c2",
+            "label": "Final concentration C2"
+          },
+          {
+            "value": "v2",
+            "label": "Final volume V2"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "label": "Initial concentration C1",
+        "type": "number",
+        "value": 2,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "c2",
+        "label": "Final concentration C2",
+        "type": "number",
+        "value": 0.5,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "v1",
+        "label": "Initial volume V1",
+        "type": "number",
+        "value": 100,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "v2",
+        "label": "Final volume V2",
+        "type": "number",
+        "value": "",
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "concentrationUnit",
+        "label": "Concentration unit",
+        "type": "select",
+        "value": "mol/L",
+        "options": [
+          {
+            "value": "mol/L",
+            "label": "mol/L"
+          },
+          {
+            "value": "mmol/L",
+            "label": "mmol/L"
+          },
+          {
+            "value": "g/L",
+            "label": "g/L"
+          },
+          {
+            "value": "%",
+            "label": "% w/v"
+          }
+        ]
+      },
+      {
+        "id": "volumeUnit",
+        "label": "Volume unit",
+        "type": "select",
+        "value": "mL",
+        "options": [
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "L",
+            "label": "litres"
+          },
+          {
+            "value": "uL",
+            "label": "microlitres"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Solve dilution",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Dilution result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Both concentration values must use the same unit. Both volume values must use the same unit.",
+    "downloadExt": "txt"
+  },
+  "solution-preparation-calculator": {
+    "engine": "chemistry",
+    "operation": "solution-preparation-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Preparation method",
+        "type": "select",
+        "value": "solid",
+        "options": [
+          {
+            "value": "solid",
+            "label": "Dissolve a solid"
+          },
+          {
+            "value": "stock",
+            "label": "Dilute a stock solution"
+          }
+        ]
+      },
+      {
+        "id": "concentration",
+        "label": "Target concentration (mol/L)",
+        "type": "number",
+        "value": 0.1,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "volume",
+        "label": "Final solution volume",
+        "type": "number",
+        "value": 250,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "volumeUnit",
+        "label": "Volume unit",
+        "type": "select",
+        "value": "mL",
+        "options": [
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "L",
+            "label": "litres"
+          }
+        ]
+      },
+      {
+        "id": "molarMass",
+        "label": "Solute molar mass (g/mol)",
+        "type": "number",
+        "value": 40,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "stockConcentration",
+        "label": "Stock concentration (mol/L)",
+        "type": "number",
+        "value": 1,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate preparation amounts",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Preparation recipe",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "For a solid, dissolve the calculated mass and then make up to the final volume.",
+    "downloadExt": "txt"
+  },
+  "concentration-converter": {
+    "engine": "chemistry",
+    "operation": "concentration-converter",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Concentration value",
+        "type": "number",
+        "value": 1,
+        "min": 0,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "mol/L",
+        "options": [
+          {
+            "value": "mol/L",
+            "label": "mol/L (molarity)"
+          },
+          {
+            "value": "mmol/L",
+            "label": "mmol/L"
+          },
+          {
+            "value": "umol/L",
+            "label": "umol/L"
+          },
+          {
+            "value": "g/L",
+            "label": "g/L"
+          },
+          {
+            "value": "mg/L",
+            "label": "mg/L"
+          },
+          {
+            "value": "ug/L",
+            "label": "ug/L"
+          },
+          {
+            "value": "%",
+            "label": "mass percent"
+          },
+          {
+            "value": "ppm",
+            "label": "ppm"
+          },
+          {
+            "value": "ppb",
+            "label": "ppb"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "mmol/L",
+        "options": [
+          {
+            "value": "mol/L",
+            "label": "mol/L (molarity)"
+          },
+          {
+            "value": "mmol/L",
+            "label": "mmol/L"
+          },
+          {
+            "value": "umol/L",
+            "label": "umol/L"
+          },
+          {
+            "value": "g/L",
+            "label": "g/L"
+          },
+          {
+            "value": "mg/L",
+            "label": "mg/L"
+          },
+          {
+            "value": "ug/L",
+            "label": "ug/L"
+          },
+          {
+            "value": "%",
+            "label": "mass percent"
+          },
+          {
+            "value": "ppm",
+            "label": "ppm"
+          },
+          {
+            "value": "ppb",
+            "label": "ppb"
+          }
+        ]
+      },
+      {
+        "id": "molarMass",
+        "label": "Molar mass (g/mol)",
+        "type": "number",
+        "value": 40,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "density",
+        "label": "Solution density (g/mL)",
+        "type": "number",
+        "value": 1,
+        "min": 1e-9,
+        "max": 100,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Convert concentration",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted concentration",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Conversions between mass fraction and mass or molar concentration use density. Fraction-to-fraction conversions do not need density.",
+    "downloadExt": "txt"
+  },
+  "ph-calculator": {
+    "engine": "chemistry",
+    "operation": "ph-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Solution type",
+        "type": "select",
+        "value": "strong-acid",
+        "options": [
+          {
+            "value": "strong-acid",
+            "label": "Strong acid"
+          },
+          {
+            "value": "strong-base",
+            "label": "Strong base"
+          },
+          {
+            "value": "weak-acid",
+            "label": "Weak acid"
+          },
+          {
+            "value": "weak-base",
+            "label": "Weak base"
+          }
+        ]
+      },
+      {
+        "id": "concentration",
+        "label": "Formal concentration (mol/L)",
+        "type": "number",
+        "value": 0.1,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "ka",
+        "label": "Ka or Kb",
+        "type": "number",
+        "value": 0.000018,
+        "min": 1e-27,
+        "max": 1000000,
+        "step": "any",
+        "placeholder": "Required for weak acid or base"
+      },
+      {
+        "id": "temperatureC",
+        "label": "Temperature (C)",
+        "type": "number",
+        "value": 25,
+        "min": -50,
+        "max": 200,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate pH",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "pH report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Ignores activity coefficients. Strong and weak electrolyte calculations include water autoionization through charge balance.",
+    "downloadExt": "txt"
+  },
+  "buffer-ph-calculator": {
+    "engine": "chemistry",
+    "operation": "buffer-ph-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "pka",
+        "label": "Acid pKa",
+        "type": "number",
+        "value": 4.76,
+        "min": -20,
+        "max": 30,
+        "step": "any"
+      },
+      {
+        "id": "acidConcentration",
+        "label": "Weak acid concentration (mol/L)",
+        "type": "number",
+        "value": 0.1,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "baseConcentration",
+        "label": "Conjugate base concentration (mol/L)",
+        "type": "number",
+        "value": 0.1,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "temperatureC",
+        "label": "Temperature (C)",
+        "type": "number",
+        "value": 25,
+        "min": -50,
+        "max": 200,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate buffer pH",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Buffer report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses equilibrium concentrations. Temperature changes can shift pKa, so the entered pKa must match the experiment.",
+    "downloadExt": "txt"
+  },
+  "ideal-gas-calculator": {
+    "engine": "chemistry",
+    "operation": "ideal-gas-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "n",
+        "options": [
+          {
+            "value": "n",
+            "label": "Moles n"
+          },
+          {
+            "value": "p",
+            "label": "Pressure P"
+          },
+          {
+            "value": "v",
+            "label": "Volume V"
+          },
+          {
+            "value": "t",
+            "label": "Temperature T"
+          }
+        ]
+      },
+      {
+        "id": "n",
+        "label": "Moles n",
+        "type": "number",
+        "value": 1,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "p",
+        "label": "Pressure P",
+        "type": "number",
+        "value": 101.325,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "pUnit",
+        "label": "Pressure unit",
+        "type": "select",
+        "value": "kPa",
+        "options": [
+          {
+            "value": "kPa",
+            "label": "kPa"
+          },
+          {
+            "value": "Pa",
+            "label": "Pa"
+          },
+          {
+            "value": "atm",
+            "label": "atm"
+          },
+          {
+            "value": "bar",
+            "label": "bar"
+          },
+          {
+            "value": "mmHg",
+            "label": "mmHg"
+          }
+        ]
+      },
+      {
+        "id": "v",
+        "label": "Volume V",
+        "type": "number",
+        "value": 24.465,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "vUnit",
+        "label": "Volume unit",
+        "type": "select",
+        "value": "L",
+        "options": [
+          {
+            "value": "L",
+            "label": "litres"
+          },
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "m3",
+            "label": "cubic metres"
+          }
+        ]
+      },
+      {
+        "id": "t",
+        "label": "Temperature T",
+        "type": "number",
+        "value": 25,
+        "min": -273.149,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "tUnit",
+        "label": "Temperature unit",
+        "type": "select",
+        "value": "C",
+        "options": [
+          {
+            "value": "C",
+            "label": "degrees Celsius"
+          },
+          {
+            "value": "K",
+            "label": "kelvin"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Solve ideal gas law",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Ideal gas result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Temperature is converted to kelvin. The ideal gas model is approximate at high pressure or low temperature.",
+    "downloadExt": "txt"
+  },
+  "gas-law-converter": {
+    "engine": "chemistry",
+    "operation": "gas-law-converter",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "law",
+        "label": "Gas law",
+        "type": "select",
+        "value": "combined",
+        "options": [
+          {
+            "value": "combined",
+            "label": "Combined gas law"
+          },
+          {
+            "value": "boyle",
+            "label": "Boyle law"
+          },
+          {
+            "value": "charles",
+            "label": "Charles law"
+          },
+          {
+            "value": "gay-lussac",
+            "label": "Gay-Lussac law"
+          }
+        ]
+      },
+      {
+        "id": "p1",
+        "label": "Initial pressure P1",
+        "type": "number",
+        "value": 100,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "pUnit1",
+        "label": "Initial pressure unit",
+        "type": "select",
+        "value": "kPa",
+        "options": [
+          {
+            "value": "kPa",
+            "label": "kPa"
+          },
+          {
+            "value": "Pa",
+            "label": "Pa"
+          },
+          {
+            "value": "atm",
+            "label": "atm"
+          },
+          {
+            "value": "bar",
+            "label": "bar"
+          },
+          {
+            "value": "mmHg",
+            "label": "mmHg"
+          }
+        ]
+      },
+      {
+        "id": "v1",
+        "label": "Initial volume V1",
+        "type": "number",
+        "value": 10,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "vUnit1",
+        "label": "Initial volume unit",
+        "type": "select",
+        "value": "L",
+        "options": [
+          {
+            "value": "L",
+            "label": "litres"
+          },
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "m3",
+            "label": "cubic metres"
+          }
+        ]
+      },
+      {
+        "id": "t1",
+        "label": "Initial temperature T1",
+        "type": "number",
+        "value": 25,
+        "min": -273.149,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "tUnit1",
+        "label": "Initial temperature unit",
+        "type": "select",
+        "value": "C",
+        "options": [
+          {
+            "value": "C",
+            "label": "degrees Celsius"
+          },
+          {
+            "value": "K",
+            "label": "kelvin"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "label": "Final pressure P2",
+        "type": "number",
+        "value": 120,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "pUnit2",
+        "label": "Final pressure unit",
+        "type": "select",
+        "value": "kPa",
+        "options": [
+          {
+            "value": "kPa",
+            "label": "kPa"
+          },
+          {
+            "value": "Pa",
+            "label": "Pa"
+          },
+          {
+            "value": "atm",
+            "label": "atm"
+          },
+          {
+            "value": "bar",
+            "label": "bar"
+          },
+          {
+            "value": "mmHg",
+            "label": "mmHg"
+          }
+        ]
+      },
+      {
+        "id": "v2",
+        "label": "Final volume V2",
+        "type": "number",
+        "value": "",
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "vUnit2",
+        "label": "Final volume unit",
+        "type": "select",
+        "value": "L",
+        "options": [
+          {
+            "value": "L",
+            "label": "litres"
+          },
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "m3",
+            "label": "cubic metres"
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "label": "Final temperature T2",
+        "type": "number",
+        "value": 50,
+        "min": -273.149,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "tUnit2",
+        "label": "Final temperature unit",
+        "type": "select",
+        "value": "C",
+        "options": [
+          {
+            "value": "C",
+            "label": "degrees Celsius"
+          },
+          {
+            "value": "K",
+            "label": "kelvin"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert gas state",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted gas state",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Leave one relevant final value blank to solve for it, or fill every relevant value to check the state. Temperature uses kelvin.",
+    "downloadExt": "txt"
+  },
+  "chemistry-unit-converter": {
+    "engine": "chemistry",
+    "operation": "chemistry-unit-converter",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value to convert",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "m",
+        "options": [
+          {
+            "value": "g",
+            "label": "Mass: gram"
+          },
+          {
+            "value": "mg",
+            "label": "Mass: milligram"
+          },
+          {
+            "value": "ug",
+            "label": "Mass: microgram"
+          },
+          {
+            "value": "kg",
+            "label": "Mass: kilogram"
+          },
+          {
+            "value": "mol",
+            "label": "Amount: mole"
+          },
+          {
+            "value": "mmol",
+            "label": "Amount: millimole"
+          },
+          {
+            "value": "umol",
+            "label": "Amount: micromole"
+          },
+          {
+            "value": "m",
+            "label": "Length: metre"
+          },
+          {
+            "value": "cm",
+            "label": "Length: centimetre"
+          },
+          {
+            "value": "mm",
+            "label": "Length: millimetre"
+          },
+          {
+            "value": "um",
+            "label": "Length: micrometre"
+          },
+          {
+            "value": "nm",
+            "label": "Length: nanometre"
+          },
+          {
+            "value": "A",
+            "label": "Length: angstrom"
+          },
+          {
+            "value": "Pa",
+            "label": "Pressure: pascal"
+          },
+          {
+            "value": "kPa",
+            "label": "Pressure: kilopascal"
+          },
+          {
+            "value": "bar",
+            "label": "Pressure: bar"
+          },
+          {
+            "value": "atm",
+            "label": "Pressure: atmosphere"
+          },
+          {
+            "value": "mmHg",
+            "label": "Pressure: millimetre mercury"
+          },
+          {
+            "value": "torr",
+            "label": "Pressure: torr"
+          },
+          {
+            "value": "J",
+            "label": "Energy: joule"
+          },
+          {
+            "value": "kJ",
+            "label": "Energy: kilojoule"
+          },
+          {
+            "value": "cal",
+            "label": "Energy: calorie"
+          },
+          {
+            "value": "kcal",
+            "label": "Energy: kilocalorie"
+          },
+          {
+            "value": "eV",
+            "label": "Energy: electronvolt"
+          },
+          {
+            "value": "C",
+            "label": "Temperature: Celsius"
+          },
+          {
+            "value": "K",
+            "label": "Temperature: kelvin"
+          },
+          {
+            "value": "F",
+            "label": "Temperature: Fahrenheit"
+          },
+          {
+            "value": "L",
+            "label": "Volume: litre"
+          },
+          {
+            "value": "mL",
+            "label": "Volume: millilitre"
+          },
+          {
+            "value": "uL",
+            "label": "Volume: microlitre"
+          },
+          {
+            "value": "m3",
+            "label": "Volume: cubic metre"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "cm",
+        "options": [
+          {
+            "value": "g",
+            "label": "Mass: gram"
+          },
+          {
+            "value": "mg",
+            "label": "Mass: milligram"
+          },
+          {
+            "value": "ug",
+            "label": "Mass: microgram"
+          },
+          {
+            "value": "kg",
+            "label": "Mass: kilogram"
+          },
+          {
+            "value": "mol",
+            "label": "Amount: mole"
+          },
+          {
+            "value": "mmol",
+            "label": "Amount: millimole"
+          },
+          {
+            "value": "umol",
+            "label": "Amount: micromole"
+          },
+          {
+            "value": "m",
+            "label": "Length: metre"
+          },
+          {
+            "value": "cm",
+            "label": "Length: centimetre"
+          },
+          {
+            "value": "mm",
+            "label": "Length: millimetre"
+          },
+          {
+            "value": "um",
+            "label": "Length: micrometre"
+          },
+          {
+            "value": "nm",
+            "label": "Length: nanometre"
+          },
+          {
+            "value": "A",
+            "label": "Length: angstrom"
+          },
+          {
+            "value": "Pa",
+            "label": "Pressure: pascal"
+          },
+          {
+            "value": "kPa",
+            "label": "Pressure: kilopascal"
+          },
+          {
+            "value": "bar",
+            "label": "Pressure: bar"
+          },
+          {
+            "value": "atm",
+            "label": "Pressure: atmosphere"
+          },
+          {
+            "value": "mmHg",
+            "label": "Pressure: millimetre mercury"
+          },
+          {
+            "value": "torr",
+            "label": "Pressure: torr"
+          },
+          {
+            "value": "J",
+            "label": "Energy: joule"
+          },
+          {
+            "value": "kJ",
+            "label": "Energy: kilojoule"
+          },
+          {
+            "value": "cal",
+            "label": "Energy: calorie"
+          },
+          {
+            "value": "kcal",
+            "label": "Energy: kilocalorie"
+          },
+          {
+            "value": "eV",
+            "label": "Energy: electronvolt"
+          },
+          {
+            "value": "C",
+            "label": "Temperature: Celsius"
+          },
+          {
+            "value": "K",
+            "label": "Temperature: kelvin"
+          },
+          {
+            "value": "F",
+            "label": "Temperature: Fahrenheit"
+          },
+          {
+            "value": "L",
+            "label": "Volume: litre"
+          },
+          {
+            "value": "mL",
+            "label": "Volume: millilitre"
+          },
+          {
+            "value": "uL",
+            "label": "Volume: microlitre"
+          },
+          {
+            "value": "m3",
+            "label": "Volume: cubic metre"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert units",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Unit conversion",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Conversions use recognised unit factors and exact Celsius, Kelvin and Fahrenheit offsets.",
+    "downloadExt": "txt"
+  },
+  "titration-calculator": {
+    "engine": "chemistry",
+    "operation": "titration-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Calculation",
+        "type": "select",
+        "value": "find-analyte",
+        "options": [
+          {
+            "value": "find-analyte",
+            "label": "Find analyte concentration"
+          },
+          {
+            "value": "find-titrant",
+            "label": "Find required titrant volume"
+          }
+        ]
+      },
+      {
+        "id": "titrantConcentration",
+        "label": "Titrant concentration (mol/L)",
+        "type": "number",
+        "value": 0.1,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "titrantVolume",
+        "label": "Titrant volume used",
+        "type": "number",
+        "value": 25,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "volumeUnit",
+        "label": "Volume unit",
+        "type": "select",
+        "value": "mL",
+        "options": [
+          {
+            "value": "mL",
+            "label": "millilitres"
+          },
+          {
+            "value": "L",
+            "label": "litres"
+          }
+        ]
+      },
+      {
+        "id": "analyteVolume",
+        "label": "Analyte solution volume",
+        "type": "number",
+        "value": 50,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "analyteConcentration",
+        "label": "Analyte concentration (mol/L)",
+        "type": "number",
+        "value": "",
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      },
+      {
+        "id": "protonRatio",
+        "label": "Acid-to-base equivalence ratio",
+        "type": "number",
+        "value": 1,
+        "min": 1e-9,
+        "max": 1000,
+        "step": "any",
+        "help": "Use 2 for H2SO4 titrated with NaOH and 1 for a monoprotic acid."
+      }
+    ],
+    "actionLabel": "Calculate titration",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Titration result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Assumes the equivalence point, complete reaction and the entered stoichiometric ratio.",
+    "downloadExt": "txt"
+  },
+  "half-life-calculator": {
+    "engine": "chemistry",
+    "operation": "half-life-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "remaining",
+        "options": [
+          {
+            "value": "remaining",
+            "label": "Remaining amount"
+          },
+          {
+            "value": "elapsed",
+            "label": "Elapsed time"
+          },
+          {
+            "value": "halfLife",
+            "label": "Half-life"
+          },
+          {
+            "value": "initial",
+            "label": "Initial amount"
+          }
+        ]
+      },
+      {
+        "id": "halfLife",
+        "label": "Half-life",
+        "type": "number",
+        "value": 10,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "time",
+        "label": "Elapsed time",
+        "type": "number",
+        "value": 20,
+        "min": 0,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "timeUnit",
+        "label": "Time unit",
+        "type": "select",
+        "value": "day",
+        "options": [
+          {
+            "value": "second",
+            "label": "seconds"
+          },
+          {
+            "value": "minute",
+            "label": "minutes"
+          },
+          {
+            "value": "hour",
+            "label": "hours"
+          },
+          {
+            "value": "day",
+            "label": "days"
+          },
+          {
+            "value": "year",
+            "label": "years"
+          }
+        ]
+      },
+      {
+        "id": "initialAmount",
+        "label": "Initial amount",
+        "type": "number",
+        "value": 100,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "remainingAmount",
+        "label": "Remaining amount",
+        "type": "number",
+        "value": "",
+        "min": 0,
+        "max": 1000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Solve decay",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Decay result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses first-order exponential decay. The time unit applies to both half-life and elapsed time.",
+    "downloadExt": "txt"
+  },
+  "boiling-freezing-point-calculator": {
+    "engine": "chemistry",
+    "operation": "boiling-freezing-point-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Effect",
+        "type": "select",
+        "value": "boiling",
+        "options": [
+          {
+            "value": "boiling",
+            "label": "Boiling-point elevation"
+          },
+          {
+            "value": "freezing",
+            "label": "Freezing-point depression"
+          }
+        ]
+      },
+      {
+        "id": "solvent",
+        "label": "Solvent",
+        "type": "select",
+        "value": "water",
+        "options": [
+          {
+            "value": "water",
+            "label": "Water"
+          },
+          {
+            "value": "benzene",
+            "label": "Benzene"
+          },
+          {
+            "value": "ethanol",
+            "label": "Ethanol"
+          },
+          {
+            "value": "custom",
+            "label": "Custom solvent"
+          }
+        ]
+      },
+      {
+        "id": "soluteMass",
+        "label": "Solute mass (g)",
+        "type": "number",
+        "value": 10,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "solventMass",
+        "label": "Solvent mass (kg)",
+        "type": "number",
+        "value": 0.5,
+        "min": 1e-9,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "vanthoff",
+        "label": "Van t Hoff factor i",
+        "type": "number",
+        "value": 1,
+        "min": 1e-9,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "purePoint",
+        "label": "Pure solvent point (C)",
+        "type": "number",
+        "value": 100,
+        "min": -273.149,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "constantValue",
+        "label": "Kb or Kf (C kg/mol)",
+        "type": "number",
+        "value": 0.512,
+        "min": 1e-9,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "soluteMolarMass",
+        "label": "Solute molar mass (g/mol)",
+        "type": "number",
+        "value": 58.44,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate solution point",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Colligative result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses the entered solute molar mass. Ideal dilute behaviour is assumed.",
+    "downloadExt": "txt"
+  },
+  "arrhenius-equation-calculator": {
+    "engine": "chemistry",
+    "operation": "arrhenius-equation-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Solve for",
+        "type": "select",
+        "value": "find-k2",
+        "options": [
+          {
+            "value": "find-k2",
+            "label": "Find final rate constant k2"
+          },
+          {
+            "value": "find-ea",
+            "label": "Find activation energy Ea"
+          },
+          {
+            "value": "find-t2",
+            "label": "Find final temperature T2"
+          }
+        ]
+      },
+      {
+        "id": "k1",
+        "label": "Initial rate constant k1",
+        "type": "number",
+        "value": 0.01,
+        "min": 1e-21,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "t1",
+        "label": "Initial temperature T1",
+        "type": "number",
+        "value": 298,
+        "min": 0.001,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "k2",
+        "label": "Final rate constant k2",
+        "type": "number",
+        "value": "",
+        "min": 1e-21,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "t2",
+        "label": "Final temperature T2",
+        "type": "number",
+        "value": 308,
+        "min": 0.001,
+        "max": 100000,
+        "step": "any"
+      },
+      {
+        "id": "activationEnergy",
+        "label": "Activation energy Ea (J/mol)",
+        "type": "number",
+        "value": 50000,
+        "min": 0.001,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "tempUnit",
+        "label": "Temperature unit",
+        "type": "select",
+        "value": "K",
+        "options": [
+          {
+            "value": "K",
+            "label": "kelvin"
+          },
+          {
+            "value": "C",
+            "label": "degrees Celsius"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Solve Arrhenius equation",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Arrhenius result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Activation energy must be in J/mol. Temperatures are converted to kelvin before calculation.",
+    "downloadExt": "txt"
+  },
+  "reaction-enthalpy-calculator": {
+    "engine": "chemistry",
+    "operation": "reaction-enthalpy-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Method",
+        "type": "select",
+        "value": "formation",
+        "options": [
+          {
+            "value": "formation",
+            "label": "Standard formation enthalpies"
+          },
+          {
+            "value": "bonds",
+            "label": "Bond energies"
+          }
+        ]
+      },
+      {
+        "id": "equation",
+        "label": "Reaction equation",
+        "type": "textarea",
+        "value": "2H2 + O2 -> 2H2O",
+        "rows": 3,
+        "spellcheck": false
+      },
+      {
+        "id": "formationValues",
+        "label": "Formation enthalpies in term order",
+        "type": "text",
+        "value": "0, 0, -285.83",
+        "placeholder": "0, 0, -285.83",
+        "spellcheck": false
+      },
+      {
+        "id": "bondsBroken",
+        "label": "Total energy of bonds broken (kJ/mol)",
+        "type": "number",
+        "value": "",
+        "min": 0,
+        "max": 1000000000,
+        "step": "any"
+      },
+      {
+        "id": "bondsFormed",
+        "label": "Total energy of bonds formed (kJ/mol)",
+        "type": "number",
+        "value": "",
+        "min": 0,
+        "max": 1000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate reaction enthalpy",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Enthalpy result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Formation values must match every term from left to right. Bond energies are positive magnitudes and results are estimates.",
+    "downloadExt": "txt"
+  },
+  "radioactive-decay-calculator": {
+    "engine": "chemistry",
+    "operation": "radioactive-decay-calculator",
+    "autoRun": true,
+    "fields": [
+      {
+        "id": "isotope",
+        "label": "Isotope",
+        "type": "select",
+        "value": "carbon-14",
+        "options": [
+          {
+            "value": "carbon-14",
+            "label": "Carbon-14"
+          },
+          {
+            "value": "potassium-40",
+            "label": "Potassium-40"
+          },
+          {
+            "value": "uranium-238",
+            "label": "Uranium-238"
+          },
+          {
+            "value": "iodine-131",
+            "label": "Iodine-131"
+          },
+          {
+            "value": "cobalt-60",
+            "label": "Cobalt-60"
+          },
+          {
+            "value": "tritium",
+            "label": "Tritium"
+          },
+          {
+            "value": "custom",
+            "label": "Custom isotope"
+          }
+        ]
+      },
+      {
+        "id": "halfLife",
+        "label": "Custom half-life",
+        "type": "number",
+        "value": "",
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "time",
+        "label": "Elapsed time",
+        "type": "number",
+        "value": 5730,
+        "min": 0,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "timeUnit",
+        "label": "Time unit",
+        "type": "select",
+        "value": "year",
+        "options": [
+          {
+            "value": "second",
+            "label": "seconds"
+          },
+          {
+            "value": "minute",
+            "label": "minutes"
+          },
+          {
+            "value": "hour",
+            "label": "hours"
+          },
+          {
+            "value": "day",
+            "label": "days"
+          },
+          {
+            "value": "year",
+            "label": "years"
+          }
+        ]
+      },
+      {
+        "id": "initialValue",
+        "label": "Initial amount or activity",
+        "type": "number",
+        "value": 100,
+        "min": 1e-9,
+        "max": 1000000000000,
+        "step": "any"
+      },
+      {
+        "id": "valueUnit",
+        "label": "Value unit",
+        "type": "select",
+        "value": "g",
+        "options": [
+          {
+            "value": "g",
+            "label": "grams"
+          },
+          {
+            "value": "Bq",
+            "label": "becquerels"
+          },
+          {
+            "value": "kBq",
+            "label": "kilobecquerels"
+          },
+          {
+            "value": "MBq",
+            "label": "megabecquerels"
+          },
+          {
+            "value": "atoms",
+            "label": "atoms"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate radioactive decay",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Decay report",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Preset half-lives are rounded reference values. Use a measured half-life for precise laboratory work.",
+    "downloadExt": "txt"
+  }
+}

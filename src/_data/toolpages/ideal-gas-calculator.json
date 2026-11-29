@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Ideal Gas Calculator | ReelFlow Toolkit",
+  "description": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT.",
+  "primaryKeyword": "Ideal Gas Calculator",
+  "relatedTerms": [
+    "gas constant",
+    "absolute temperature",
+    "pressure volume"
+  ],
+  "ogTitle": "Ideal Gas Calculator",
+  "ogDescription": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT.",
+  "ldDescription": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT.",
+  "breadcrumb": "Ideal Gas Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Ideal Gas Calculator",
+  "lede": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT.",
+  "faq": [
+    {
+      "q": "Is Ideal Gas Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "gas-law-converter",
+      "letter": "G",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "chemistry-unit-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "arrhenius-equation-calculator",
+      "letter": "A",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

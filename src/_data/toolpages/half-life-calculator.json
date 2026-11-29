@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Half-Life Calculator | ReelFlow Toolkit",
+  "description": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay.",
+  "primaryKeyword": "Half-Life Calculator",
+  "relatedTerms": [
+    "decay constant",
+    "elapsed time",
+    "remaining amount"
+  ],
+  "ogTitle": "Half-Life Calculator",
+  "ogDescription": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay.",
+  "ldDescription": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay.",
+  "breadcrumb": "Half-Life Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Half-Life Calculator",
+  "lede": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay.",
+  "faq": [
+    {
+      "q": "Is Half-Life Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "radioactive-decay-calculator",
+      "letter": "R",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "arrhenius-equation-calculator",
+      "letter": "A",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "chemistry-unit-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

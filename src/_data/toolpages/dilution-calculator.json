@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Dilution Calculator | ReelFlow Toolkit",
+  "description": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor.",
+  "primaryKeyword": "Dilution Calculator",
+  "relatedTerms": [
+    "stock solution",
+    "final concentration",
+    "dilution factor"
+  ],
+  "ogTitle": "Dilution Calculator",
+  "ogDescription": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor.",
+  "ldDescription": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor.",
+  "breadcrumb": "Dilution Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Dilution Calculator",
+  "lede": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor.",
+  "faq": [
+    {
+      "q": "Is Dilution Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "solution-preparation-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

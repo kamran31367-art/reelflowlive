@@ -116,6 +116,13 @@
       "description": "Calculate digit sums, find vanity phone words and generate Minecraft circle templates."
     },
     {
+      "name": "Chemistry",
+      "heading": "Chemistry calculators",
+      "slug": "chemistry-tools",
+      "icon": "flask",
+      "description": "Calculate molar mass, balance equations, solve concentrations and explore common chemistry problems in your browser."
+    },
+    {
       "name": "Productivity",
       "slug": "productivity-tools",
       "icon": "chapters",

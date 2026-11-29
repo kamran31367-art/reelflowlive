@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Chemical Formula Parser | ReelFlow Toolkit",
+  "description": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge.",
+  "primaryKeyword": "Chemical Formula Parser",
+  "relatedTerms": [
+    "element counts",
+    "molecular formula",
+    "hydrate formula"
+  ],
+  "ogTitle": "Chemical Formula Parser",
+  "ogDescription": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge.",
+  "ldDescription": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge.",
+  "breadcrumb": "Chemical Formula Parser",
+  "kicker": "Chemistry calculator",
+  "h1": "Chemical Formula Parser",
+  "lede": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge.",
+  "faq": [
+    {
+      "q": "Is Chemical Formula Parser free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molar-mass-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "percent-composition-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "empirical-formula-calculator",
+      "letter": "E",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

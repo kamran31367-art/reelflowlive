@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Empirical Formula Calculator | ReelFlow",
+  "description": "Convert element percentages into an empirical formula and optional molecular formula.",
+  "primaryKeyword": "Empirical Formula Calculator",
+  "relatedTerms": [
+    "simplest ratio",
+    "molecular formula",
+    "mass percent"
+  ],
+  "ogTitle": "Empirical Formula Calculator",
+  "ogDescription": "Convert element percentages into an empirical formula and optional molecular formula.",
+  "ldDescription": "Convert element percentages into an empirical formula and optional molecular formula.",
+  "breadcrumb": "Empirical Formula Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Empirical Formula Calculator",
+  "lede": "Convert element percentages into an empirical formula and optional molecular formula.",
+  "faq": [
+    {
+      "q": "Is Empirical Formula Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "percent-composition-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "molar-mass-calculator",
+      "letter": "M",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "chemical-formula-parser",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

@@ -4,15 +4,18 @@ import path from 'node:path';
 const root = process.cwd();
 const tools = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/tools.json'), 'utf8')).tools;
 const utilities = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/utilityTools.json'), 'utf8'));
+const chemistryConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/chemistryTools.json'), 'utf8'));
 const pdfConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/pdfTools.json'), 'utf8'));
 const pdfSlugs = new Set(Object.keys(pdfConfig));
+const chemistrySlugs = new Set(Object.keys(chemistryConfig));
 const pdfAssets = process.argv.includes('--pdf-assets');
+const chemistryAssets = process.argv.includes('--chemistry-assets');
 const relatedPath = path.join(root, 'src/_data/relatedTools.json');
 const related = JSON.parse(fs.readFileSync(relatedPath, 'utf8'));
 const existingPrimary = new Set(Object.values(related).map((items) => items[0]?.href).filter(Boolean));
 const missing = tools.filter((tool) => !existingPrimary.has(tool.url));
 const forceAssets = process.argv.includes('--force-assets');
-const assetTools = pdfAssets ? tools.filter((tool) => pdfSlugs.has(tool.slug)) : forceAssets ? tools.filter((tool) => Array.isArray(related[tool.slug])) : missing;
+const assetTools = chemistryAssets ? tools.filter((tool) => chemistrySlugs.has(tool.slug)) : pdfAssets ? tools.filter((tool) => pdfSlugs.has(tool.slug)) : forceAssets ? tools.filter((tool) => Array.isArray(related[tool.slug])) : missing;
 
 const palettes = {
   Tailwind: ['#0f172a', '#155e75', '#22d3ee', '#a78bfa'],
@@ -22,6 +25,7 @@ const palettes = {
   Text: ['#111827', '#3730a3', '#818cf8', '#f0abfc'],
   'Video & Audio': ['#0f172a', '#7f1d1d', '#fb7185', '#f59e0b'],
   Converters: ['#111827', '#065f46', '#34d399', '#fbbf24'],
+  Chemistry: ['#052e2b', '#115e59', '#5eead4', '#fbbf24'],
   Misc: ['#0f172a', '#92400e', '#fbbf24', '#fb7185']
 };
 
@@ -60,6 +64,11 @@ const externals = {
     { name: 'PDF reference architecture', href: 'https://www.adobe.com/devnet/acrobat/pdfs/pdf_reference_archives/PDFReference.pdf', note: 'Formal PDF format reference.' },
     { name: 'MDN FileReader API reference', href: 'https://developer.mozilla.org/en-US/docs/Web/API/FileReader', note: 'Local browser file-reading reference.' },
     { name: 'RFC 4180 CSV format', href: 'https://www.rfc-editor.org/rfc/rfc4180', note: 'Common CSV interchange format reference.' }
+  ],
+  Chemistry: [
+    { name: 'PubChem Periodic Table', href: 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/', note: 'Element reference data from the U.S. National Library of Medicine.' },
+    { name: 'NIST Chemistry WebBook', href: 'https://webbook.nist.gov/chemistry/', note: 'Thermochemical and physical-property reference data.' },
+    { name: 'IUPAC Periodic Table of the Elements', href: 'https://iupac.org/what-we-do/periodic-table-of-elements/', note: 'Standard atomic weights and periodic-table reference.' }
   ],
   Misc: [
     { name: 'RFC 5545 calendar format', href: 'https://www.rfc-editor.org/rfc/rfc5545', note: 'iCalendar data format reference.' },
@@ -170,7 +179,7 @@ const workflowSvg = (tool, config, category) => {
   const input = config?.inputTitle || 'Your input';
   const output = config?.outputTitle || 'Your result';
   const resultKind = pdfConfig[tool.slug]?.resultKind;
-  const nextStep = resultKind === 'report' ? 'review and copy the report' : resultKind === 'zip' ? 'download the ZIP' : 'review and download the PDF';
+  const nextStep = category === 'Chemistry' ? 'copy or download the report' : resultKind === 'report' ? 'review and copy the report' : resultKind === 'zip' ? 'download the ZIP' : 'review and download the PDF';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
   <title id="title">${escapeXml(tool.name)} workflow</title>
   <desc id="desc">Input, browser processing and output workflow for ${escapeXml(tool.name)}.</desc>
@@ -216,7 +225,7 @@ const exampleSvg = (tool, config, category) => {
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
   <title id="title">${escapeXml(tool.name)} worked example</title>
-  <desc id="desc">Example settings and expected result for ${escapeXml(tool.name)}.</desc>
+  <desc id="desc">Example inputs and report layout for ${escapeXml(tool.name)}.</desc>
   <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${dark}"/><stop offset="1" stop-color="${mid}"/></linearGradient></defs>
   <rect width="1200" height="675" rx="32" fill="url(#bg)"/>
   <text x="70" y="82" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="${bright}" letter-spacing="2">WORKED EXAMPLE</text>
@@ -224,7 +233,7 @@ const exampleSvg = (tool, config, category) => {
   ${textLines(tool.desc, 70, 235, 82, 2, 24, '#ffffff', 'start').replaceAll('fill="#ffffff"', 'fill="#ffffff" fill-opacity=".72"')}
   ${chips}
   <rect x="70" y="520" width="1060" height="92" rx="22" fill="${bright}" fill-opacity=".14" stroke="${bright}" stroke-opacity=".5"/>
-  <text x="96" y="558" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="${accent}">EXPECTED RESULT</text>
+  <text x="96" y="558" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="${accent}">RESULT PANE</text>
   ${textLines(config?.outputTitle || 'Review the generated result', 96, 590, 70, 1, 24, '#ffffff')}
 </svg>`;
 };
@@ -297,10 +306,10 @@ const chooseRelated = (tool, index) => {
   ];
 };
 
-for (const [index, tool] of assetTools.entries()) {
+for (const tool of assetTools) {
   const slug = tool.slug;
   const category = tool.category || 'Misc';
-  const config = utilities[slug];
+  const config = utilities[slug] || chemistryConfig[slug] || pdfConfig[slug];
   const dir = path.join(root, 'src/assets/img/blog', slug);
   fs.mkdirSync(dir, { recursive: true });
   const cleanSvg = (svg) => svg.replace(/[ \t]+$/gm, '');
@@ -308,9 +317,12 @@ for (const [index, tool] of assetTools.entries()) {
   fs.writeFileSync(path.join(dir, 'workflow.svg'), cleanSvg(workflowSvg(tool, config, category)));
   fs.writeFileSync(path.join(dir, 'example.svg'), cleanSvg(pdfSlugs.has(slug) ? pdfExampleSvg(tool) : exampleSvg(tool, config, category)));
   if (pdfSlugs.has(slug)) related[slug] = choosePdfRelated(tool);
-  else if (!related[slug]) related[slug] = chooseRelated(tool, index);
+  else if (!related[slug]) {
+    const stableIndex = tools.filter((item) => item.category === category).findIndex((item) => item.slug === slug);
+    related[slug] = chooseRelated(tool, stableIndex);
+  }
 }
 
 fs.writeFileSync(relatedPath, JSON.stringify(related, null, 2) + '\n');
-console.log(`${pdfAssets ? 'Refreshed PDF' : forceAssets ? 'Refreshed' : 'Prepared'} ${assetTools.length} guide asset sets and related-tool lists.`);
+console.log(`${chemistryAssets ? 'Refreshed Chemistry' : pdfAssets ? 'Refreshed PDF' : forceAssets ? 'Refreshed' : 'Prepared'} ${assetTools.length} guide asset sets and related-tool lists.`);
 console.log(`Related post keys: ${Object.keys(related).length}.`);

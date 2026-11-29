@@ -65,7 +65,7 @@ module.exports = function (eleventyConfig) {
           "url": canonical,
           "description": content.ldDescription || content.metaDescription || content.description,
           "keywords": keywords.join(", "),
-          "applicationCategory": "MultimediaApplication",
+          "applicationCategory": tool.category === "Chemistry" ? "EducationalApplication" : "MultimediaApplication",
           "operatingSystem": "Any (web browser)",
           "browserRequirements": "Requires JavaScript",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }

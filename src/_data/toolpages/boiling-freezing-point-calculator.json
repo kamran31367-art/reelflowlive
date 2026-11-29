@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Boiling & Freezing Point Calculator | ReelFlow",
+  "description": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution.",
+  "primaryKeyword": "Boiling & Freezing Point Calculator",
+  "relatedTerms": [
+    "colligative properties",
+    "van t Hoff factor",
+    "solution molality"
+  ],
+  "ogTitle": "Boiling & Freezing Point Calculator",
+  "ogDescription": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution.",
+  "ldDescription": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution.",
+  "breadcrumb": "Boiling & Freezing Point Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Boiling & Freezing Point Calculator",
+  "lede": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution.",
+  "faq": [
+    {
+      "q": "Is Boiling & Freezing Point Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "solution-preparation-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

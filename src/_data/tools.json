@@ -3257,6 +3257,489 @@
       "icon": "pages",
       "tone": "mint",
       "category": "PDF"
+    },
+    {
+      "slug": "molar-mass-calculator",
+      "url": "/molar-mass-calculator/",
+      "name": "Molar Mass Calculator",
+      "footerName": "Molar Mass Calculator",
+      "desc": "Calculate the molar mass of a chemical formula with element counts, total atoms and units.",
+      "tags": [
+        "molecular weight",
+        "chemical formula",
+        "atomic mass"
+      ],
+      "primaryKeyword": "Molar Mass Calculator",
+      "relatedTerms": [
+        "molecular weight",
+        "chemical formula",
+        "atomic mass"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "chemical-formula-parser",
+      "url": "/chemical-formula-parser/",
+      "name": "Chemical Formula Parser",
+      "footerName": "Chemical Formula Parser",
+      "desc": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge.",
+      "tags": [
+        "element counts",
+        "molecular formula",
+        "hydrate formula"
+      ],
+      "primaryKeyword": "Chemical Formula Parser",
+      "relatedTerms": [
+        "element counts",
+        "molecular formula",
+        "hydrate formula"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "percent-composition-calculator",
+      "url": "/percent-composition-calculator/",
+      "name": "Percent Composition Calculator",
+      "footerName": "Percent Composition Calculator",
+      "desc": "Find the mass percent of each element in a compound from its chemical formula.",
+      "tags": [
+        "mass percent",
+        "element mass",
+        "molecular formula"
+      ],
+      "primaryKeyword": "Percent Composition Calculator",
+      "relatedTerms": [
+        "mass percent",
+        "element mass",
+        "molecular formula"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "empirical-formula-calculator",
+      "url": "/empirical-formula-calculator/",
+      "name": "Empirical Formula Calculator",
+      "footerName": "Empirical Formula Calculator",
+      "desc": "Convert element percentages into an empirical formula and optional molecular formula.",
+      "tags": [
+        "simplest ratio",
+        "molecular formula",
+        "mass percent"
+      ],
+      "primaryKeyword": "Empirical Formula Calculator",
+      "relatedTerms": [
+        "simplest ratio",
+        "molecular formula",
+        "mass percent"
+      ],
+      "icon": "flask",
+      "tone": "rose",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "chemical-equation-balancer",
+      "url": "/chemical-equation-balancer/",
+      "name": "Chemical Equation Balancer",
+      "footerName": "Chemical Equation Balancer",
+      "desc": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals.",
+      "tags": [
+        "reaction coefficients",
+        "stoichiometry",
+        "balanced equation"
+      ],
+      "primaryKeyword": "Chemical Equation Balancer",
+      "relatedTerms": [
+        "reaction coefficients",
+        "stoichiometry",
+        "balanced equation"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "stoichiometry-calculator",
+      "url": "/stoichiometry-calculator/",
+      "name": "Stoichiometry Calculator",
+      "footerName": "Stoichiometry Calculator",
+      "desc": "Use a balanced equation to convert a known reactant amount into product moles and mass.",
+      "tags": [
+        "mole ratio",
+        "theoretical yield",
+        "balanced equation"
+      ],
+      "primaryKeyword": "Stoichiometry Calculator",
+      "relatedTerms": [
+        "mole ratio",
+        "theoretical yield",
+        "balanced equation"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "limiting-reagent-calculator",
+      "url": "/limiting-reagent-calculator/",
+      "name": "Limiting Reagent Calculator",
+      "footerName": "Limiting Reagent Calculator",
+      "desc": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation.",
+      "tags": [
+        "excess reactant",
+        "mole ratio",
+        "theoretical yield"
+      ],
+      "primaryKeyword": "Limiting Reagent Calculator",
+      "relatedTerms": [
+        "excess reactant",
+        "mole ratio",
+        "theoretical yield"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "percent-yield-calculator",
+      "url": "/percent-yield-calculator/",
+      "name": "Percent Yield Calculator",
+      "footerName": "Percent Yield Calculator",
+      "desc": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield.",
+      "tags": [
+        "actual yield",
+        "theoretical yield",
+        "reaction efficiency"
+      ],
+      "primaryKeyword": "Percent Yield Calculator",
+      "relatedTerms": [
+        "actual yield",
+        "theoretical yield",
+        "reaction efficiency"
+      ],
+      "icon": "flask",
+      "tone": "rose",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "molarity-calculator",
+      "url": "/molarity-calculator/",
+      "name": "Molarity Calculator",
+      "footerName": "Molarity Calculator",
+      "desc": "Calculate solution molarity from solute mass or moles and a chosen solution volume.",
+      "tags": [
+        "solution volume",
+        "moles of solute",
+        "concentration"
+      ],
+      "primaryKeyword": "Molarity Calculator",
+      "relatedTerms": [
+        "solution volume",
+        "moles of solute",
+        "concentration"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "dilution-calculator",
+      "url": "/dilution-calculator/",
+      "name": "Dilution Calculator",
+      "footerName": "Dilution Calculator",
+      "desc": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor.",
+      "tags": [
+        "stock solution",
+        "final concentration",
+        "dilution factor"
+      ],
+      "primaryKeyword": "Dilution Calculator",
+      "relatedTerms": [
+        "stock solution",
+        "final concentration",
+        "dilution factor"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "solution-preparation-calculator",
+      "url": "/solution-preparation-calculator/",
+      "name": "Solution Preparation Calculator",
+      "footerName": "Solution Preparation Calculator",
+      "desc": "Calculate the solid mass or stock-solution volume needed to prepare a target solution.",
+      "tags": [
+        "solute mass",
+        "stock solution",
+        "molarity"
+      ],
+      "primaryKeyword": "Solution Preparation Calculator",
+      "relatedTerms": [
+        "solute mass",
+        "stock solution",
+        "molarity"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "concentration-converter",
+      "url": "/concentration-converter/",
+      "name": "Concentration Converter",
+      "footerName": "Concentration Converter",
+      "desc": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions.",
+      "tags": [
+        "mass percent",
+        "parts per million",
+        "solution density"
+      ],
+      "primaryKeyword": "Concentration Converter",
+      "relatedTerms": [
+        "mass percent",
+        "parts per million",
+        "solution density"
+      ],
+      "icon": "flask",
+      "tone": "rose",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "ph-calculator",
+      "url": "/ph-calculator/",
+      "name": "pH Calculator",
+      "footerName": "pH Calculator",
+      "desc": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions.",
+      "tags": [
+        "hydrogen ion concentration",
+        "weak acid",
+        "pKa"
+      ],
+      "primaryKeyword": "pH Calculator",
+      "relatedTerms": [
+        "hydrogen ion concentration",
+        "weak acid",
+        "pKa"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "buffer-ph-calculator",
+      "url": "/buffer-ph-calculator/",
+      "name": "Buffer pH Calculator",
+      "footerName": "Buffer pH Calculator",
+      "desc": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio.",
+      "tags": [
+        "conjugate base",
+        "pKa",
+        "buffer capacity"
+      ],
+      "primaryKeyword": "Buffer pH Calculator",
+      "relatedTerms": [
+        "conjugate base",
+        "pKa",
+        "buffer capacity"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "ideal-gas-calculator",
+      "url": "/ideal-gas-calculator/",
+      "name": "Ideal Gas Calculator",
+      "footerName": "Ideal Gas Calculator",
+      "desc": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT.",
+      "tags": [
+        "gas constant",
+        "absolute temperature",
+        "pressure volume"
+      ],
+      "primaryKeyword": "Ideal Gas Calculator",
+      "relatedTerms": [
+        "gas constant",
+        "absolute temperature",
+        "pressure volume"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "gas-law-converter",
+      "url": "/gas-law-converter/",
+      "name": "Gas Law Converter",
+      "footerName": "Gas Law Converter",
+      "desc": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law.",
+      "tags": [
+        "Boyle law",
+        "Charles law",
+        "combined gas law"
+      ],
+      "primaryKeyword": "Gas Law Converter",
+      "relatedTerms": [
+        "Boyle law",
+        "Charles law",
+        "combined gas law"
+      ],
+      "icon": "flask",
+      "tone": "rose",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "chemistry-unit-converter",
+      "url": "/chemistry-unit-converter/",
+      "name": "Chemistry Unit Converter",
+      "footerName": "Chemistry Unit Converter",
+      "desc": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry.",
+      "tags": [
+        "pressure conversion",
+        "energy conversion",
+        "amount of substance"
+      ],
+      "primaryKeyword": "Chemistry Unit Converter",
+      "relatedTerms": [
+        "pressure conversion",
+        "energy conversion",
+        "amount of substance"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "titration-calculator",
+      "url": "/titration-calculator/",
+      "name": "Titration Calculator",
+      "footerName": "Titration Calculator",
+      "desc": "Find an unknown analyte concentration or the titrant volume required at the equivalence point.",
+      "tags": [
+        "equivalence point",
+        "analyte concentration",
+        "titrant volume"
+      ],
+      "primaryKeyword": "Titration Calculator",
+      "relatedTerms": [
+        "equivalence point",
+        "analyte concentration",
+        "titrant volume"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "half-life-calculator",
+      "url": "/half-life-calculator/",
+      "name": "Half-Life Calculator",
+      "footerName": "Half-Life Calculator",
+      "desc": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay.",
+      "tags": [
+        "decay constant",
+        "elapsed time",
+        "remaining amount"
+      ],
+      "primaryKeyword": "Half-Life Calculator",
+      "relatedTerms": [
+        "decay constant",
+        "elapsed time",
+        "remaining amount"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "boiling-freezing-point-calculator",
+      "url": "/boiling-freezing-point-calculator/",
+      "name": "Boiling & Freezing Point Calculator",
+      "footerName": "Boiling & Freezing Point Calculator",
+      "desc": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution.",
+      "tags": [
+        "colligative properties",
+        "van t Hoff factor",
+        "solution molality"
+      ],
+      "primaryKeyword": "Boiling & Freezing Point Calculator",
+      "relatedTerms": [
+        "colligative properties",
+        "van t Hoff factor",
+        "solution molality"
+      ],
+      "icon": "flask",
+      "tone": "rose",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "arrhenius-equation-calculator",
+      "url": "/arrhenius-equation-calculator/",
+      "name": "Arrhenius Equation Calculator",
+      "footerName": "Arrhenius Equation Calculator",
+      "desc": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation.",
+      "tags": [
+        "activation energy",
+        "rate constant",
+        "temperature dependence"
+      ],
+      "primaryKeyword": "Arrhenius Equation Calculator",
+      "relatedTerms": [
+        "activation energy",
+        "rate constant",
+        "temperature dependence"
+      ],
+      "icon": "flask",
+      "tone": "",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "reaction-enthalpy-calculator",
+      "url": "/reaction-enthalpy-calculator/",
+      "name": "Reaction Enthalpy Calculator",
+      "footerName": "Reaction Enthalpy Calculator",
+      "desc": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed.",
+      "tags": [
+        "formation enthalpy",
+        "bond energy",
+        "thermochemistry"
+      ],
+      "primaryKeyword": "Reaction Enthalpy Calculator",
+      "relatedTerms": [
+        "formation enthalpy",
+        "bond energy",
+        "thermochemistry"
+      ],
+      "icon": "flask",
+      "tone": "mint",
+      "category": "Chemistry"
+    },
+    {
+      "slug": "radioactive-decay-calculator",
+      "url": "/radioactive-decay-calculator/",
+      "name": "Radioactive Decay Calculator",
+      "footerName": "Radioactive Decay Calculator",
+      "desc": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time.",
+      "tags": [
+        "isotope half-life",
+        "remaining activity",
+        "decay constant"
+      ],
+      "primaryKeyword": "Radioactive Decay Calculator",
+      "relatedTerms": [
+        "isotope half-life",
+        "remaining activity",
+        "decay constant"
+      ],
+      "icon": "flask",
+      "tone": "amber",
+      "category": "Chemistry"
     }
   ]
 }

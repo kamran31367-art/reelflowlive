@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Limiting Reagent Calculator | ReelFlow",
+  "description": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation.",
+  "primaryKeyword": "Limiting Reagent Calculator",
+  "relatedTerms": [
+    "excess reactant",
+    "mole ratio",
+    "theoretical yield"
+  ],
+  "ogTitle": "Limiting Reagent Calculator",
+  "ogDescription": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation.",
+  "ldDescription": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation.",
+  "breadcrumb": "Limiting Reagent Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Limiting Reagent Calculator",
+  "lede": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation.",
+  "faq": [
+    {
+      "q": "Is Limiting Reagent Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "stoichiometry-calculator",
+      "letter": "S",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "chemical-equation-balancer",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "percent-yield-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

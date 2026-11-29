@@ -6,7 +6,8 @@
   "scripts": {
     "build": "eleventy",
     "serve": "eleventy --serve",
-    "check": "node tests/check-links.mjs"
+    "check:chemistry": "node tests/check-chemistry.mjs",
+    "check": "node tests/check-chemistry.mjs && node tests/check-links.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",

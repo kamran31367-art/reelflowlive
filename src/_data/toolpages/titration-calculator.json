@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Titration Calculator | ReelFlow Toolkit",
+  "description": "Find an unknown analyte concentration or the titrant volume required at the equivalence point.",
+  "primaryKeyword": "Titration Calculator",
+  "relatedTerms": [
+    "equivalence point",
+    "analyte concentration",
+    "titrant volume"
+  ],
+  "ogTitle": "Titration Calculator",
+  "ogDescription": "Find an unknown analyte concentration or the titrant volume required at the equivalence point.",
+  "ldDescription": "Find an unknown analyte concentration or the titrant volume required at the equivalence point.",
+  "breadcrumb": "Titration Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Titration Calculator",
+  "lede": "Find an unknown analyte concentration or the titrant volume required at the equivalence point.",
+  "faq": [
+    {
+      "q": "Is Titration Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "buffer-ph-calculator",
+      "letter": "B",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

@@ -8523,5 +8523,1270 @@
       "note": "PDF.js page rendering, viewport and worker guidance.",
       "external": true
     }
+  ],
+  "molar-mass-calculator": [
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "chemical-formula-parser": [
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "percent-composition-calculator": [
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "empirical-formula-calculator": [
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "chemical-equation-balancer": [
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "stoichiometry-calculator": [
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Identify the limiting reactant, excess reactant and theoretical products from a balanced equation."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "limiting-reagent-calculator": [
+    {
+      "name": "Limiting Reagent Calculator",
+      "href": "/limiting-reagent-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Calculate reaction percent yield, product loss and the difference between actual and theoretical yield."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "percent-yield-calculator": [
+    {
+      "name": "Percent Yield Calculator",
+      "href": "/percent-yield-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Calculate solution molarity from solute mass or moles and a chosen solution volume."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "molarity-calculator": [
+    {
+      "name": "Molarity Calculator",
+      "href": "/molarity-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Solve a dilution problem with C1V1 equals C2V2 and show the dilution factor."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "dilution-calculator": [
+    {
+      "name": "Dilution Calculator",
+      "href": "/dilution-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Calculate the solid mass or stock-solution volume needed to prepare a target solution."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "solution-preparation-calculator": [
+    {
+      "name": "Solution Preparation Calculator",
+      "href": "/solution-preparation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Convert molarity, mass concentration, mass percent, ppm and ppb with explicit assumptions."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "concentration-converter": [
+    {
+      "name": "Concentration Converter",
+      "href": "/concentration-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "ph-calculator": [
+    {
+      "name": "pH Calculator",
+      "href": "/ph-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "buffer-ph-calculator": [
+    {
+      "name": "Buffer pH Calculator",
+      "href": "/buffer-ph-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Solve for pressure, volume, temperature or moles with the ideal gas law PV equals nRT."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "ideal-gas-calculator": [
+    {
+      "name": "Ideal Gas Calculator",
+      "href": "/ideal-gas-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Convert gas states with Boyle, Charles, Gay-Lussac or the combined gas law."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "gas-law-converter": [
+    {
+      "name": "Gas Law Converter",
+      "href": "/gas-law-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Convert mass, amount, length, pressure, energy, temperature and volume units used in chemistry."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "chemistry-unit-converter": [
+    {
+      "name": "Chemistry Unit Converter",
+      "href": "/chemistry-unit-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Find an unknown analyte concentration or the titrant volume required at the equivalence point."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "titration-calculator": [
+    {
+      "name": "Titration Calculator",
+      "href": "/titration-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Solve half-life, elapsed time, initial amount or remaining amount for first-order decay."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "half-life-calculator": [
+    {
+      "name": "Half-Life Calculator",
+      "href": "/half-life-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Calculate boiling-point elevation or freezing-point depression for an ideal dilute solution."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "boiling-freezing-point-calculator": [
+    {
+      "name": "Boiling & Freezing Point Calculator",
+      "href": "/boiling-freezing-point-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Calculate a rate constant, activation energy or temperature with the Arrhenius equation."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "arrhenius-equation-calculator": [
+    {
+      "name": "Arrhenius Equation Calculator",
+      "href": "/arrhenius-equation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Estimate reaction enthalpy from formation enthalpies or from bonds broken and formed."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "reaction-enthalpy-calculator": [
+    {
+      "name": "Reaction Enthalpy Calculator",
+      "href": "/reaction-enthalpy-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Calculate the remaining amount, fraction and activity of a radioactive isotope after elapsed time."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
+  ],
+  "radioactive-decay-calculator": [
+    {
+      "name": "Radioactive Decay Calculator",
+      "href": "/radioactive-decay-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Molar Mass Calculator",
+      "href": "/molar-mass-calculator/",
+      "note": "Calculate the molar mass of a chemical formula with element counts, total atoms and units."
+    },
+    {
+      "name": "Chemical Formula Parser",
+      "href": "/chemical-formula-parser/",
+      "note": "Parse a chemical formula into element counts, total atoms, molar mass and net ionic charge."
+    },
+    {
+      "name": "Percent Composition Calculator",
+      "href": "/percent-composition-calculator/",
+      "note": "Find the mass percent of each element in a compound from its chemical formula."
+    },
+    {
+      "name": "Empirical Formula Calculator",
+      "href": "/empirical-formula-calculator/",
+      "note": "Convert element percentages or masses into an empirical formula and optional molecular formula."
+    },
+    {
+      "name": "Chemical Equation Balancer",
+      "href": "/chemical-equation-balancer/",
+      "note": "Balance a chemical equation with the smallest whole-number coefficients and check atom totals."
+    },
+    {
+      "name": "Stoichiometry Calculator",
+      "href": "/stoichiometry-calculator/",
+      "note": "Use a balanced equation to convert a known reactant amount into product moles and mass."
+    },
+    {
+      "name": "PubChem Periodic Table",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "note": "Element reference data from the U.S. National Library of Medicine.",
+      "external": true
+    },
+    {
+      "name": "NIST Chemistry WebBook",
+      "href": "https://webbook.nist.gov/chemistry/",
+      "note": "Thermochemical and physical-property reference data.",
+      "external": true
+    },
+    {
+      "name": "IUPAC Periodic Table of the Elements",
+      "href": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "note": "Standard atomic weights and periodic-table reference.",
+      "external": true
+    }
   ]
 }

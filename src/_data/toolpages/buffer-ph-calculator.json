@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Buffer pH Calculator | ReelFlow Toolkit",
+  "description": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio.",
+  "primaryKeyword": "Buffer pH Calculator",
+  "relatedTerms": [
+    "conjugate base",
+    "pKa",
+    "buffer capacity"
+  ],
+  "ogTitle": "Buffer pH Calculator",
+  "ogDescription": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio.",
+  "ldDescription": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio.",
+  "breadcrumb": "Buffer pH Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Buffer pH Calculator",
+  "lede": "Calculate buffer pH with the Henderson-Hasselbalch equation and review the acid-to-base ratio.",
+  "faq": [
+    {
+      "q": "Is Buffer pH Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "ph-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "titration-calculator",
+      "letter": "T",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Solution Preparation Calculator | ReelFlow",
+  "description": "Calculate the solid mass or stock-solution volume needed to prepare a target solution.",
+  "primaryKeyword": "Solution Preparation Calculator",
+  "relatedTerms": [
+    "solute mass",
+    "stock solution",
+    "molarity"
+  ],
+  "ogTitle": "Solution Preparation Calculator",
+  "ogDescription": "Calculate the solid mass or stock-solution volume needed to prepare a target solution.",
+  "ldDescription": "Calculate the solid mass or stock-solution volume needed to prepare a target solution.",
+  "breadcrumb": "Solution Preparation Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Solution Preparation Calculator",
+  "lede": "Calculate the solid mass or stock-solution volume needed to prepare a target solution.",
+  "faq": [
+    {
+      "q": "Is Solution Preparation Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "dilution-calculator",
+      "letter": "D",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

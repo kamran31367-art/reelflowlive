@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Chemistry pH Calculator | ReelFlow Toolkit",
+  "description": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions.",
+  "primaryKeyword": "pH Calculator",
+  "relatedTerms": [
+    "hydrogen ion concentration",
+    "weak acid",
+    "pKa"
+  ],
+  "ogTitle": "pH Calculator",
+  "ogDescription": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions.",
+  "ldDescription": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions.",
+  "breadcrumb": "pH Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "pH Calculator",
+  "lede": "Calculate pH for strong acids, strong bases, weak acids and weak bases with stated assumptions.",
+  "faq": [
+    {
+      "q": "Is pH Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "buffer-ph-calculator",
+      "letter": "B",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "molarity-calculator",
+      "letter": "M",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}

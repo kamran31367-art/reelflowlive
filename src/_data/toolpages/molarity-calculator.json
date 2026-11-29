@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Molarity Calculator | ReelFlow Toolkit",
+  "description": "Calculate solution molarity from solute mass or moles and a chosen solution volume.",
+  "primaryKeyword": "Molarity Calculator",
+  "relatedTerms": [
+    "solution volume",
+    "moles of solute",
+    "concentration"
+  ],
+  "ogTitle": "Molarity Calculator",
+  "ogDescription": "Calculate solution molarity from solute mass or moles and a chosen solution volume.",
+  "ldDescription": "Calculate solution molarity from solute mass or moles and a chosen solution volume.",
+  "breadcrumb": "Molarity Calculator",
+  "kicker": "Chemistry calculator",
+  "h1": "Molarity Calculator",
+  "lede": "Calculate solution molarity from solute mass or moles and a chosen solution volume.",
+  "faq": [
+    {
+      "q": "Is Molarity Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or lab work?",
+      "a": "Use it to check calculations, but verify units, assumptions and significant figures before reporting a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "dilution-calculator",
+      "letter": "D",
+      "tone": "",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "solution-preparation-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related chemistry calculator"
+    },
+    {
+      "slug": "concentration-converter",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related chemistry calculator"
+    }
+  ]
+}
