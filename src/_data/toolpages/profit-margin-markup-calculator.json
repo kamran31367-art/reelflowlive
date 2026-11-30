@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Profit Margin and Markup Calculator - Cost Price",
+  "description": "Calculate profit, gross margin percentage and markup percentage from cost and selling price.",
+  "primaryKeyword": "profit margin and markup calculator",
+  "relatedTerms": [
+    "margin vs markup",
+    "gross margin",
+    "markup formula"
+  ],
+  "ogTitle": "Profit Margin and Markup Calculator",
+  "ogDescription": "Calculate profit, gross margin percentage and markup percentage from cost and selling price.",
+  "ldDescription": "Calculate profit, gross margin percentage and markup percentage from cost and selling price.",
+  "breadcrumb": "Profit Margin and Markup Calculator",
+  "kicker": "Math calculator",
+  "h1": "Profit Margin and Markup Calculator",
+  "lede": "Calculate profit, gross margin percentage and markup percentage from cost and selling price.",
+  "faq": [
+    {
+      "q": "Is this Profit Margin and Markup Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "roi-calculator",
+      "letter": "R",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "discount-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

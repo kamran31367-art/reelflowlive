@@ -1,0 +1,51 @@
+{
+  "metaTitle": "System of Equations Solver - Two Linear Equations",
+  "description": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.",
+  "primaryKeyword": "system of equations solver",
+  "relatedTerms": [
+    "two equations solver",
+    "simultaneous equations",
+    "Cramer rule"
+  ],
+  "ogTitle": "System of Equations Solver",
+  "ogDescription": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.",
+  "ldDescription": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.",
+  "breadcrumb": "System of Equations Solver",
+  "kicker": "Math calculator",
+  "h1": "System of Equations Solver",
+  "lede": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.",
+  "faq": [
+    {
+      "q": "Is this System of Equations Solver free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "linear-equation-solver",
+      "letter": "L",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "2x2-matrix-calculator",
+      "letter": "2",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "quadratic-equation-calculator",
+      "letter": "Q",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

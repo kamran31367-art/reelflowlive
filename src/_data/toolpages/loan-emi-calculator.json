@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Loan EMI Calculator - Monthly Payment and Interest",
+  "description": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.",
+  "primaryKeyword": "loan EMI calculator",
+  "relatedTerms": [
+    "EMI calculator",
+    "monthly loan payment",
+    "loan repayment"
+  ],
+  "ogTitle": "Loan EMI Calculator",
+  "ogDescription": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.",
+  "ldDescription": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.",
+  "breadcrumb": "Loan EMI Calculator",
+  "kicker": "Math calculator",
+  "h1": "Loan EMI Calculator",
+  "lede": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.",
+  "faq": [
+    {
+      "q": "Is this Loan EMI Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "compound-interest-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "simple-interest-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "roi-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

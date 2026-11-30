@@ -1,0 +1,51 @@
+{
+  "metaTitle": "2x2 Matrix Determinant and Inverse Calculator",
+  "description": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.",
+  "primaryKeyword": "2x2 matrix calculator",
+  "relatedTerms": [
+    "matrix determinant",
+    "matrix inverse",
+    "2 by 2 matrix"
+  ],
+  "ogTitle": "2x2 Matrix Determinant and Inverse Calculator",
+  "ogDescription": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.",
+  "ldDescription": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.",
+  "breadcrumb": "2x2 Matrix Determinant and Inverse Calculator",
+  "kicker": "Math calculator",
+  "h1": "2x2 Matrix Determinant and Inverse Calculator",
+  "lede": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.",
+  "faq": [
+    {
+      "q": "Is this 2x2 Matrix Determinant and Inverse Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "system-of-equations-solver",
+      "letter": "S",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "linear-equation-solver",
+      "letter": "L",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "quadratic-equation-calculator",
+      "letter": "Q",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Distance Between Points Calculator - 2D and 3D",
+  "description": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions.",
+  "primaryKeyword": "distance between points calculator",
+  "relatedTerms": [
+    "2D 3D distance",
+    "coordinate distance",
+    "Euclidean distance"
+  ],
+  "ogTitle": "Distance Between Points Calculator",
+  "ogDescription": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions.",
+  "ldDescription": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions.",
+  "breadcrumb": "Distance Between Points Calculator",
+  "kicker": "Math calculator",
+  "h1": "Distance Between Points Calculator",
+  "lede": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions.",
+  "faq": [
+    {
+      "q": "Is this Distance Between Points Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "midpoint-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "slope-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "pythagorean-theorem-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

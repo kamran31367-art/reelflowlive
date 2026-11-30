@@ -12791,9 +12791,9 @@
       "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
     },
     {
-      "name": "Cross Sum Calculator",
-      "href": "/cross-sum-calculator/",
-      "note": "Calculate the digit sum and digital root of any whole number."
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
     },
     {
       "name": "Wolfram MathWorld",
@@ -12841,14 +12841,14 @@
       "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
     },
     {
-      "name": "Cross Sum Calculator",
-      "href": "/cross-sum-calculator/",
-      "note": "Calculate the digit sum and digital root of any whole number."
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
     },
     {
-      "name": "Vanity Number Calculator",
-      "href": "/vanity-number-calculator/",
-      "note": "Find memorable phone words from a number using the standard keypad mapping."
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
     },
     {
       "name": "Wolfram MathWorld",
@@ -12891,19 +12891,19 @@
       "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
     },
     {
-      "name": "Cross Sum Calculator",
-      "href": "/cross-sum-calculator/",
-      "note": "Calculate the digit sum and digital root of any whole number."
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
     },
     {
-      "name": "Vanity Number Calculator",
-      "href": "/vanity-number-calculator/",
-      "note": "Find memorable phone words from a number using the standard keypad mapping."
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
     },
     {
-      "name": "Minecraft Circle Generator",
-      "href": "/minecraft-circle-generator/",
-      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
     },
     {
       "name": "Wolfram MathWorld",
@@ -12939,6 +12939,1216 @@
       "name": "Slope Calculator",
       "href": "/slope-calculator/",
       "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
+    },
+    {
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
+    },
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "quadratic-equation-calculator": [
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
+    },
+    {
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
+    },
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "slope-calculator": [
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Solve a one-variable linear equation and check the result with a clear step-by-step report."
+    },
+    {
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
+    },
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "linear-equation-solver": [
+    {
+      "name": "Linear Equation Solver",
+      "href": "/linear-equation-solver/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases."
+    },
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "system-of-equations-solver": [
+    {
+      "name": "System of Equations Solver",
+      "href": "/system-of-equations-solver/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "circle-calculator": [
+    {
+      "name": "Circle Calculator",
+      "href": "/circle-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "triangle-calculator": [
+    {
+      "name": "Triangle Calculator",
+      "href": "/triangle-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "pythagorean-theorem-calculator": [
+    {
+      "name": "Pythagorean Theorem Calculator",
+      "href": "/pythagorean-theorem-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "distance-between-points-calculator": [
+    {
+      "name": "Distance Between Points Calculator",
+      "href": "/distance-between-points-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "midpoint-calculator": [
+    {
+      "name": "Midpoint Calculator",
+      "href": "/midpoint-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "rectangle-calculator": [
+    {
+      "name": "Rectangle Calculator",
+      "href": "/rectangle-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "trapezoid-calculator": [
+    {
+      "name": "Trapezoid Calculator",
+      "href": "/trapezoid-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "regular-polygon-calculator": [
+    {
+      "name": "Regular Polygon Calculator",
+      "href": "/regular-polygon-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Calculate right circular cylinder volume, base area, lateral area and total surface area."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "cylinder-calculator": [
+    {
+      "name": "Cylinder Calculator",
+      "href": "/cylinder-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Calculate sphere diameter, surface area and volume from its radius with clear formulas."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "sphere-calculator": [
+    {
+      "name": "Sphere Calculator",
+      "href": "/sphere-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Calculate right circular cone slant height, volume, lateral area and total surface area."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "cone-calculator": [
+    {
+      "name": "Cone Calculator",
+      "href": "/cone-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "right-triangle-trigonometry-calculator": [
+    {
+      "name": "Right Triangle Trigonometry Calculator",
+      "href": "/right-triangle-trigonometry-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "logarithm-calculator": [
+    {
+      "name": "Logarithm Calculator",
+      "href": "/logarithm-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "number-base-converter": [
+    {
+      "name": "Number Base Converter",
+      "href": "/number-base-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "2x2-matrix-calculator": [
+    {
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "href": "/2x2-matrix-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Calculate simple interest and total repayment from principal, annual rate and time in years."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "simple-interest-calculator": [
+    {
+      "name": "Simple Interest Calculator",
+      "href": "/simple-interest-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Calculate compound interest, final amount and effective annual rate with selectable compounding."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "compound-interest-calculator": [
+    {
+      "name": "Compound Interest Calculator",
+      "href": "/compound-interest-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Minecraft Circle Generator",
+      "href": "/minecraft-circle-generator/",
+      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "loan-emi-calculator": [
+    {
+      "name": "Loan EMI Calculator",
+      "href": "/loan-emi-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
+      "note": "Calculate net profit, ROI and annualized return from an initial investment and final value."
+    },
+    {
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
     },
     {
       "name": "Cross Sum Calculator",
@@ -12979,16 +14189,16 @@
       "external": true
     }
   ],
-  "quadratic-equation-calculator": [
+  "roi-calculator": [
     {
-      "name": "Quadratic Equation Calculator",
-      "href": "/quadratic-equation-calculator/",
+      "name": "ROI Calculator",
+      "href": "/roi-calculator/",
       "note": "Start here for this guide."
     },
     {
-      "name": "Slope Calculator",
-      "href": "/slope-calculator/",
-      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
+      "note": "Calculate profit, gross margin percentage and markup percentage from cost and selling price."
     },
     {
       "name": "Cross Sum Calculator",
@@ -13034,10 +14244,10 @@
       "external": true
     }
   ],
-  "slope-calculator": [
+  "profit-margin-markup-calculator": [
     {
-      "name": "Slope Calculator",
-      "href": "/slope-calculator/",
+      "name": "Profit Margin and Markup Calculator",
+      "href": "/profit-margin-markup-calculator/",
       "note": "Start here for this guide."
     },
     {

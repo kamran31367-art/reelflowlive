@@ -5000,6 +5000,468 @@
       "icon": "counter",
       "tone": "mint",
       "category": "Math"
+    },
+    {
+      "slug": "linear-equation-solver",
+      "url": "/linear-equation-solver/",
+      "name": "Linear Equation Solver",
+      "footerName": "Linear Equation Solver",
+      "desc": "Solve a one-variable linear equation and check the result with a clear step-by-step report.",
+      "tags": [
+        "solve linear equation",
+        "ax plus b equals c",
+        "one variable equation"
+      ],
+      "primaryKeyword": "linear equation solver",
+      "relatedTerms": [
+        "solve linear equation",
+        "ax plus b equals c",
+        "one variable equation"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "system-of-equations-solver",
+      "url": "/system-of-equations-solver/",
+      "name": "System of Equations Solver",
+      "footerName": "System of Equations Solver",
+      "desc": "Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.",
+      "tags": [
+        "two equations solver",
+        "simultaneous equations",
+        "Cramer rule"
+      ],
+      "primaryKeyword": "system of equations solver",
+      "relatedTerms": [
+        "two equations solver",
+        "simultaneous equations",
+        "Cramer rule"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "circle-calculator",
+      "url": "/circle-calculator/",
+      "name": "Circle Calculator",
+      "footerName": "Circle Calculator",
+      "desc": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions.",
+      "tags": [
+        "area of circle",
+        "circumference calculator",
+        "circle radius"
+      ],
+      "primaryKeyword": "circle calculator",
+      "relatedTerms": [
+        "area of circle",
+        "circumference calculator",
+        "circle radius"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "triangle-calculator",
+      "url": "/triangle-calculator/",
+      "name": "Triangle Calculator",
+      "footerName": "Triangle Calculator",
+      "desc": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.",
+      "tags": [
+        "triangle area",
+        "SSS SAS ASA triangle",
+        "triangle angles"
+      ],
+      "primaryKeyword": "triangle calculator",
+      "relatedTerms": [
+        "triangle area",
+        "SSS SAS ASA triangle",
+        "triangle angles"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "pythagorean-theorem-calculator",
+      "url": "/pythagorean-theorem-calculator/",
+      "name": "Pythagorean Theorem Calculator",
+      "footerName": "Pythagorean Theorem Calculator",
+      "desc": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.",
+      "tags": [
+        "find hypotenuse",
+        "missing leg",
+        "right triangle side"
+      ],
+      "primaryKeyword": "pythagorean theorem calculator",
+      "relatedTerms": [
+        "find hypotenuse",
+        "missing leg",
+        "right triangle side"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "distance-between-points-calculator",
+      "url": "/distance-between-points-calculator/",
+      "name": "Distance Between Points Calculator",
+      "footerName": "Distance Between Points Calculator",
+      "desc": "Calculate straight-line distance and coordinate changes between two points in two or three dimensions.",
+      "tags": [
+        "2D 3D distance",
+        "coordinate distance",
+        "Euclidean distance"
+      ],
+      "primaryKeyword": "distance between points calculator",
+      "relatedTerms": [
+        "2D 3D distance",
+        "coordinate distance",
+        "Euclidean distance"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "midpoint-calculator",
+      "url": "/midpoint-calculator/",
+      "name": "Midpoint Calculator",
+      "footerName": "Midpoint Calculator",
+      "desc": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.",
+      "tags": [
+        "midpoint formula",
+        "segment midpoint",
+        "3D midpoint"
+      ],
+      "primaryKeyword": "midpoint calculator",
+      "relatedTerms": [
+        "midpoint formula",
+        "segment midpoint",
+        "3D midpoint"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "rectangle-calculator",
+      "url": "/rectangle-calculator/",
+      "name": "Rectangle Calculator",
+      "footerName": "Rectangle Calculator",
+      "desc": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.",
+      "tags": [
+        "rectangle area",
+        "rectangle perimeter",
+        "diagonal of rectangle"
+      ],
+      "primaryKeyword": "rectangle calculator",
+      "relatedTerms": [
+        "rectangle area",
+        "rectangle perimeter",
+        "diagonal of rectangle"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "trapezoid-calculator",
+      "url": "/trapezoid-calculator/",
+      "name": "Trapezoid Calculator",
+      "footerName": "Trapezoid Calculator",
+      "desc": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.",
+      "tags": [
+        "trapezoid area",
+        "trapezoid perimeter",
+        "trapezoid midsegment"
+      ],
+      "primaryKeyword": "trapezoid calculator",
+      "relatedTerms": [
+        "trapezoid area",
+        "trapezoid perimeter",
+        "trapezoid midsegment"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "regular-polygon-calculator",
+      "url": "/regular-polygon-calculator/",
+      "name": "Regular Polygon Calculator",
+      "footerName": "Regular Polygon Calculator",
+      "desc": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.",
+      "tags": [
+        "polygon area",
+        "apothem calculator",
+        "interior angle"
+      ],
+      "primaryKeyword": "regular polygon calculator",
+      "relatedTerms": [
+        "polygon area",
+        "apothem calculator",
+        "interior angle"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "cylinder-calculator",
+      "url": "/cylinder-calculator/",
+      "name": "Cylinder Calculator",
+      "footerName": "Cylinder Calculator",
+      "desc": "Calculate right circular cylinder volume, base area, lateral area and total surface area.",
+      "tags": [
+        "cylinder volume",
+        "cylinder surface area",
+        "right circular cylinder"
+      ],
+      "primaryKeyword": "cylinder calculator",
+      "relatedTerms": [
+        "cylinder volume",
+        "cylinder surface area",
+        "right circular cylinder"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "sphere-calculator",
+      "url": "/sphere-calculator/",
+      "name": "Sphere Calculator",
+      "footerName": "Sphere Calculator",
+      "desc": "Calculate sphere diameter, surface area and volume from its radius with clear formulas.",
+      "tags": [
+        "sphere volume",
+        "sphere surface area",
+        "ball volume"
+      ],
+      "primaryKeyword": "sphere calculator",
+      "relatedTerms": [
+        "sphere volume",
+        "sphere surface area",
+        "ball volume"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "cone-calculator",
+      "url": "/cone-calculator/",
+      "name": "Cone Calculator",
+      "footerName": "Cone Calculator",
+      "desc": "Calculate right circular cone slant height, volume, lateral area and total surface area.",
+      "tags": [
+        "cone volume",
+        "cone surface area",
+        "slant height"
+      ],
+      "primaryKeyword": "cone calculator",
+      "relatedTerms": [
+        "cone volume",
+        "cone surface area",
+        "slant height"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "right-triangle-trigonometry-calculator",
+      "url": "/right-triangle-trigonometry-calculator/",
+      "name": "Right Triangle Trigonometry Calculator",
+      "footerName": "Right Triangle Trigonometry Calculator",
+      "desc": "Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle.",
+      "tags": [
+        "SOH CAH TOA",
+        "trig ratios",
+        "acute angle triangle"
+      ],
+      "primaryKeyword": "right triangle trigonometry calculator",
+      "relatedTerms": [
+        "SOH CAH TOA",
+        "trig ratios",
+        "acute angle triangle"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "logarithm-calculator",
+      "url": "/logarithm-calculator/",
+      "name": "Logarithm Calculator",
+      "footerName": "Logarithm Calculator",
+      "desc": "Calculate a logarithm in any valid base and compare it with natural log and base-10 log.",
+      "tags": [
+        "log calculator",
+        "natural logarithm",
+        "change of base"
+      ],
+      "primaryKeyword": "logarithm calculator",
+      "relatedTerms": [
+        "log calculator",
+        "natural logarithm",
+        "change of base"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "number-base-converter",
+      "url": "/number-base-converter/",
+      "name": "Number Base Converter",
+      "footerName": "Number Base Converter",
+      "desc": "Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases.",
+      "tags": [
+        "binary to hex",
+        "decimal to octal",
+        "base 2 converter"
+      ],
+      "primaryKeyword": "number base converter",
+      "relatedTerms": [
+        "binary to hex",
+        "decimal to octal",
+        "base 2 converter"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "2x2-matrix-calculator",
+      "url": "/2x2-matrix-calculator/",
+      "name": "2x2 Matrix Determinant and Inverse Calculator",
+      "footerName": "2x2 Matrix Determinant and Inverse Calculator",
+      "desc": "Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.",
+      "tags": [
+        "matrix determinant",
+        "matrix inverse",
+        "2 by 2 matrix"
+      ],
+      "primaryKeyword": "2x2 matrix calculator",
+      "relatedTerms": [
+        "matrix determinant",
+        "matrix inverse",
+        "2 by 2 matrix"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "simple-interest-calculator",
+      "url": "/simple-interest-calculator/",
+      "name": "Simple Interest Calculator",
+      "footerName": "Simple Interest Calculator",
+      "desc": "Calculate simple interest and total repayment from principal, annual rate and time in years.",
+      "tags": [
+        "interest formula",
+        "simple interest loan",
+        "principal rate time"
+      ],
+      "primaryKeyword": "simple interest calculator",
+      "relatedTerms": [
+        "interest formula",
+        "simple interest loan",
+        "principal rate time"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "compound-interest-calculator",
+      "url": "/compound-interest-calculator/",
+      "name": "Compound Interest Calculator",
+      "footerName": "Compound Interest Calculator",
+      "desc": "Calculate compound interest, final amount and effective annual rate with selectable compounding.",
+      "tags": [
+        "compounding calculator",
+        "compound growth",
+        "effective annual rate"
+      ],
+      "primaryKeyword": "compound interest calculator",
+      "relatedTerms": [
+        "compounding calculator",
+        "compound growth",
+        "effective annual rate"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "loan-emi-calculator",
+      "url": "/loan-emi-calculator/",
+      "name": "Loan EMI Calculator",
+      "footerName": "Loan EMI Calculator",
+      "desc": "Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.",
+      "tags": [
+        "EMI calculator",
+        "monthly loan payment",
+        "loan repayment"
+      ],
+      "primaryKeyword": "loan EMI calculator",
+      "relatedTerms": [
+        "EMI calculator",
+        "monthly loan payment",
+        "loan repayment"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "roi-calculator",
+      "url": "/roi-calculator/",
+      "name": "ROI Calculator",
+      "footerName": "ROI Calculator",
+      "desc": "Calculate net profit, ROI and annualized return from an initial investment and final value.",
+      "tags": [
+        "return on investment",
+        "annualized ROI",
+        "investment return"
+      ],
+      "primaryKeyword": "ROI calculator",
+      "relatedTerms": [
+        "return on investment",
+        "annualized ROI",
+        "investment return"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "profit-margin-markup-calculator",
+      "url": "/profit-margin-markup-calculator/",
+      "name": "Profit Margin and Markup Calculator",
+      "footerName": "Profit Margin and Markup Calculator",
+      "desc": "Calculate profit, gross margin percentage and markup percentage from cost and selling price.",
+      "tags": [
+        "margin vs markup",
+        "gross margin",
+        "markup formula"
+      ],
+      "primaryKeyword": "profit margin and markup calculator",
+      "relatedTerms": [
+        "margin vs markup",
+        "gross margin",
+        "markup formula"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
     }
   ]
 }

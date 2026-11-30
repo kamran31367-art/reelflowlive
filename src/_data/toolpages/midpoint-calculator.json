@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Midpoint Calculator - 2D and 3D Coordinates",
+  "description": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.",
+  "primaryKeyword": "midpoint calculator",
+  "relatedTerms": [
+    "midpoint formula",
+    "segment midpoint",
+    "3D midpoint"
+  ],
+  "ogTitle": "Midpoint Calculator",
+  "ogDescription": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.",
+  "ldDescription": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.",
+  "breadcrumb": "Midpoint Calculator",
+  "kicker": "Math calculator",
+  "h1": "Midpoint Calculator",
+  "lede": "Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.",
+  "faq": [
+    {
+      "q": "Is this Midpoint Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "distance-between-points-calculator",
+      "letter": "D",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "slope-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "rectangle-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

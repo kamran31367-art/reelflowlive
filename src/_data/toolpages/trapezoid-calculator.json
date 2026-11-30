@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Trapezoid Calculator - Area Perimeter and Midsegment",
+  "description": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.",
+  "primaryKeyword": "trapezoid calculator",
+  "relatedTerms": [
+    "trapezoid area",
+    "trapezoid perimeter",
+    "trapezoid midsegment"
+  ],
+  "ogTitle": "Trapezoid Calculator",
+  "ogDescription": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.",
+  "ldDescription": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.",
+  "breadcrumb": "Trapezoid Calculator",
+  "kicker": "Math calculator",
+  "h1": "Trapezoid Calculator",
+  "lede": "Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.",
+  "faq": [
+    {
+      "q": "Is this Trapezoid Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "rectangle-calculator",
+      "letter": "R",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "triangle-calculator",
+      "letter": "T",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "regular-polygon-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

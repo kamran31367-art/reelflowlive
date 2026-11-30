@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Simple Interest Calculator - Principal Rate Time",
+  "description": "Calculate simple interest and total repayment from principal, annual rate and time in years.",
+  "primaryKeyword": "simple interest calculator",
+  "relatedTerms": [
+    "interest formula",
+    "simple interest loan",
+    "principal rate time"
+  ],
+  "ogTitle": "Simple Interest Calculator",
+  "ogDescription": "Calculate simple interest and total repayment from principal, annual rate and time in years.",
+  "ldDescription": "Calculate simple interest and total repayment from principal, annual rate and time in years.",
+  "breadcrumb": "Simple Interest Calculator",
+  "kicker": "Math calculator",
+  "h1": "Simple Interest Calculator",
+  "lede": "Calculate simple interest and total repayment from principal, annual rate and time in years.",
+  "faq": [
+    {
+      "q": "Is this Simple Interest Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "compound-interest-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "loan-emi-calculator",
+      "letter": "L",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "roi-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

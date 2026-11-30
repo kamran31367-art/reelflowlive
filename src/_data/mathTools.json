@@ -31,7 +31,14 @@
         "value": 20,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "part",
+            "whole"
+          ]
+        }
       },
       {
         "id": "part",
@@ -40,7 +47,14 @@
         "value": 25,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "percentage",
+            "whole"
+          ]
+        }
       },
       {
         "id": "whole",
@@ -49,7 +63,14 @@
         "value": 125,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "part",
+            "percentage"
+          ]
+        }
       }
     ],
     "actionLabel": "Calculate percentage",
@@ -345,7 +366,15 @@
         "value": 3,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "second",
+            "third",
+            "fourth"
+          ]
+        }
       },
       {
         "id": "second",
@@ -354,7 +383,15 @@
         "value": 4,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "first",
+            "third",
+            "fourth"
+          ]
+        }
       },
       {
         "id": "third",
@@ -363,7 +400,15 @@
         "value": 9,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "first",
+            "second",
+            "fourth"
+          ]
+        }
       },
       {
         "id": "fourth",
@@ -372,7 +417,15 @@
         "value": 12,
         "min": -1000000000000000,
         "max": 1000000000000000,
-        "step": "any"
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "first",
+            "second",
+            "third"
+          ]
+        }
       }
     ],
     "actionLabel": "Solve proportion",
@@ -612,7 +665,13 @@
         "value": -3,
         "min": -1000,
         "max": 1000,
-        "step": 1
+        "step": 1,
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "toStandard"
+          ]
+        }
       }
     ],
     "actionLabel": "Convert notation",
@@ -1145,6 +1204,1213 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Slope = change in y / change in x; identical points are rejected and vertical lines have undefined slope.",
+    "downloadExt": "txt"
+  },
+  "linear-equation-solver": {
+    "engine": "math",
+    "operation": "linear-equation-solver",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "a",
+        "label": "Coefficient a",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "b",
+        "label": "Constant b",
+        "type": "number",
+        "value": -8,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "c",
+        "label": "Right side c",
+        "type": "number",
+        "value": 6,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Solve linear equation",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Linear equation result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "For ax + b = c, x = (c - b) / a; coefficient a cannot be zero.",
+    "downloadExt": "txt"
+  },
+  "system-of-equations-solver": {
+    "engine": "math",
+    "operation": "system-of-equations-solver",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "a1",
+        "label": "Equation 1 coefficient a",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "b1",
+        "label": "Equation 1 coefficient b",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "c1",
+        "label": "Equation 1 right side",
+        "type": "number",
+        "value": 7,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "a2",
+        "label": "Equation 2 coefficient a",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "b2",
+        "label": "Equation 2 coefficient b",
+        "type": "number",
+        "value": -1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "c2",
+        "label": "Equation 2 right side",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Solve system",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "System solution",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Uses determinant a1*b2 - a2*b1 and Cramer’s rule; a zero determinant is classified by consistency.",
+    "downloadExt": "txt"
+  },
+  "circle-calculator": {
+    "engine": "math",
+    "operation": "circle-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "radius",
+        "label": "Radius",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate circle",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Circle result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Diameter = 2r; circumference = 2*pi*r; area = pi*r^2. All lengths must use the same unit.",
+    "downloadExt": "txt"
+  },
+  "triangle-calculator": {
+    "engine": "math",
+    "operation": "triangle-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Known measurements",
+        "type": "select",
+        "value": "sss",
+        "options": [
+          {
+            "value": "sss",
+            "label": "Three sides (SSS)"
+          },
+          {
+            "value": "sas",
+            "label": "Two sides and included angle (SAS)"
+          },
+          {
+            "value": "asa",
+            "label": "Two angles and a side (ASA)"
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": "Side a",
+        "type": "number",
+        "value": 3,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "sss",
+            "sas"
+          ]
+        }
+      },
+      {
+        "id": "b",
+        "label": "Side b",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "sss",
+            "sas"
+          ]
+        }
+      },
+      {
+        "id": "c",
+        "label": "Side c",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "sss",
+            "asa"
+          ]
+        }
+      },
+      {
+        "id": "angleA",
+        "label": "Angle A (degrees)",
+        "type": "number",
+        "value": 36.86989765,
+        "min": 0,
+        "max": 180,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "asa"
+          ]
+        }
+      },
+      {
+        "id": "angleB",
+        "label": "Angle B (degrees)",
+        "type": "number",
+        "value": 53.13010235,
+        "min": 0,
+        "max": 180,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "asa"
+          ]
+        }
+      },
+      {
+        "id": "includedAngleC",
+        "label": "Included angle C (degrees)",
+        "type": "number",
+        "value": 90,
+        "min": 0,
+        "max": 180,
+        "step": "any",
+        "activeWhen": {
+          "field": "mode",
+          "values": [
+            "sas"
+          ]
+        }
+      }
+    ],
+    "actionLabel": "Calculate triangle",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Triangle result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "SSS uses the cosine rule and Heron’s formula; SAS uses the included angle; ASA uses the angle sum and sine rule. Angles are in degrees.",
+    "downloadExt": "txt"
+  },
+  "pythagorean-theorem-calculator": {
+    "engine": "math",
+    "operation": "pythagorean-theorem-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "hypotenuse",
+        "options": [
+          {
+            "value": "hypotenuse",
+            "label": "Hypotenuse (c)"
+          },
+          {
+            "value": "legA",
+            "label": "Leg a"
+          },
+          {
+            "value": "legB",
+            "label": "Leg b"
+          }
+        ]
+      },
+      {
+        "id": "a",
+        "label": "Leg a",
+        "type": "number",
+        "value": 3,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "hypotenuse",
+            "legB"
+          ]
+        }
+      },
+      {
+        "id": "b",
+        "label": "Leg b",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "hypotenuse",
+            "legA"
+          ]
+        }
+      },
+      {
+        "id": "c",
+        "label": "Hypotenuse c",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "solveFor",
+          "values": [
+            "legA",
+            "legB"
+          ]
+        }
+      }
+    ],
+    "actionLabel": "Calculate triangle side",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Pythagorean result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "For a right triangle, c^2 = a^2 + b^2; the hypotenuse must be longer than either leg.",
+    "downloadExt": "txt"
+  },
+  "distance-between-points-calculator": {
+    "engine": "math",
+    "operation": "distance-between-points-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "dimensions",
+        "label": "Dimensions",
+        "type": "select",
+        "value": "2d",
+        "options": [
+          {
+            "value": "2d",
+            "label": "2D (x and y)"
+          },
+          {
+            "value": "3d",
+            "label": "3D (x, y and z)"
+          }
+        ]
+      },
+      {
+        "id": "x1",
+        "label": "First point x",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y1",
+        "label": "First point y",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "z1",
+        "label": "First point z",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "dimensions",
+          "values": [
+            "3d"
+          ]
+        }
+      },
+      {
+        "id": "x2",
+        "label": "Second point x",
+        "type": "number",
+        "value": 4,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y2",
+        "label": "Second point y",
+        "type": "number",
+        "value": 6,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "z2",
+        "label": "Second point z",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "dimensions",
+          "values": [
+            "3d"
+          ]
+        }
+      }
+    ],
+    "actionLabel": "Calculate distance",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Distance result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Distance is the square root of the sum of squared coordinate changes; 2D mode ignores z.",
+    "downloadExt": "txt"
+  },
+  "midpoint-calculator": {
+    "engine": "math",
+    "operation": "midpoint-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "dimensions",
+        "label": "Dimensions",
+        "type": "select",
+        "value": "2d",
+        "options": [
+          {
+            "value": "2d",
+            "label": "2D (x and y)"
+          },
+          {
+            "value": "3d",
+            "label": "3D (x, y and z)"
+          }
+        ]
+      },
+      {
+        "id": "x1",
+        "label": "First point x",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y1",
+        "label": "First point y",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "z1",
+        "label": "First point z",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "dimensions",
+          "values": [
+            "3d"
+          ]
+        }
+      },
+      {
+        "id": "x2",
+        "label": "Second point x",
+        "type": "number",
+        "value": 5,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y2",
+        "label": "Second point y",
+        "type": "number",
+        "value": 10,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "z2",
+        "label": "Second point z",
+        "type": "number",
+        "value": 9,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any",
+        "activeWhen": {
+          "field": "dimensions",
+          "values": [
+            "3d"
+          ]
+        }
+      }
+    ],
+    "actionLabel": "Calculate midpoint",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Midpoint result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Each midpoint coordinate is the average of the two matching endpoints; 2D mode ignores z.",
+    "downloadExt": "txt"
+  },
+  "rectangle-calculator": {
+    "engine": "math",
+    "operation": "rectangle-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "width",
+        "label": "Width",
+        "type": "number",
+        "value": 8,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "length",
+        "label": "Length",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate rectangle",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Rectangle result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Area = width x length; perimeter = 2(width + length); diagonal = sqrt(width^2 + length^2).",
+    "downloadExt": "txt"
+  },
+  "trapezoid-calculator": {
+    "engine": "math",
+    "operation": "trapezoid-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "baseA",
+        "label": "First parallel base",
+        "type": "number",
+        "value": 8,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "baseB",
+        "label": "Second parallel base",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "height",
+        "label": "Height",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "legC",
+        "label": "Leg c",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "legD",
+        "label": "Leg d",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate trapezoid",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Trapezoid result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Area = average of the parallel bases x height; perimeter adds both bases and both legs.",
+    "downloadExt": "txt"
+  },
+  "regular-polygon-calculator": {
+    "engine": "math",
+    "operation": "regular-polygon-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "sides",
+        "label": "Number of sides",
+        "type": "number",
+        "value": 6,
+        "min": 3,
+        "max": 10000,
+        "step": 1
+      },
+      {
+        "id": "sideLength",
+        "label": "Side length",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate polygon",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Regular polygon result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Supports 3 through 10,000 sides; all sides and angles are equal in a regular polygon.",
+    "downloadExt": "txt"
+  },
+  "cylinder-calculator": {
+    "engine": "math",
+    "operation": "cylinder-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "radius",
+        "label": "Radius",
+        "type": "number",
+        "value": 3,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "height",
+        "label": "Height",
+        "type": "number",
+        "value": 10,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate cylinder",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Cylinder result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Volume = pi*r^2*h; lateral area = 2*pi*r*h; total surface area includes both circular bases.",
+    "downloadExt": "txt"
+  },
+  "sphere-calculator": {
+    "engine": "math",
+    "operation": "sphere-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "radius",
+        "label": "Radius",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate sphere",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Sphere result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Surface area = 4*pi*r^2; volume = 4/3*pi*r^3. Radius and height use the same length unit.",
+    "downloadExt": "txt"
+  },
+  "cone-calculator": {
+    "engine": "math",
+    "operation": "cone-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "radius",
+        "label": "Base radius",
+        "type": "number",
+        "value": 3,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "height",
+        "label": "Perpendicular height",
+        "type": "number",
+        "value": 4,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate cone",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Cone result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Slant height = sqrt(r^2 + h^2); volume = pi*r^2*h/3; total area includes the base.",
+    "downloadExt": "txt"
+  },
+  "right-triangle-trigonometry-calculator": {
+    "engine": "math",
+    "operation": "right-triangle-trigonometry-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "angleUnit",
+        "label": "Angle unit",
+        "type": "select",
+        "value": "radians",
+        "options": [
+          {
+            "value": "radians",
+            "label": "Radians"
+          },
+          {
+            "value": "degrees",
+            "label": "Degrees"
+          }
+        ]
+      },
+      {
+        "id": "angle",
+        "label": "Acute angle",
+        "type": "number",
+        "value": 0.5,
+        "min": 1e-9,
+        "max": 89.999999999,
+        "step": "any"
+      },
+      {
+        "id": "knownSide",
+        "label": "Known side",
+        "type": "select",
+        "value": "opposite",
+        "options": [
+          {
+            "value": "opposite",
+            "label": "Opposite side"
+          },
+          {
+            "value": "adjacent",
+            "label": "Adjacent side"
+          },
+          {
+            "value": "hypotenuse",
+            "label": "Hypotenuse"
+          }
+        ]
+      },
+      {
+        "id": "sideLength",
+        "label": "Known side length",
+        "type": "number",
+        "value": 5,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate trigonometry",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Trigonometry result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "The selected angle must be acute. Sine, cosine and tangent use the opposite, adjacent and hypotenuse sides.",
+    "downloadExt": "txt"
+  },
+  "logarithm-calculator": {
+    "engine": "math",
+    "operation": "logarithm-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Number (x)",
+        "type": "number",
+        "value": 100,
+        "min": 1e-12,
+        "max": 1e+300,
+        "step": "any"
+      },
+      {
+        "id": "base",
+        "label": "Logarithm base",
+        "type": "number",
+        "value": 10,
+        "min": 1e-12,
+        "max": 1e+300,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate logarithm",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Logarithm result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "log base b of x = ln(x) / ln(b); x must be positive and b must be positive and not equal to 1.",
+    "downloadExt": "txt"
+  },
+  "number-base-converter": {
+    "engine": "math",
+    "operation": "number-base-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Whole number",
+        "type": "text",
+        "value": "101010",
+        "maxlength": 257,
+        "help": "Enter up to 256 digits without a 0x, 0o or 0b prefix. Fractions are not supported."
+      },
+      {
+        "id": "fromBase",
+        "label": "Input base",
+        "type": "select",
+        "value": "2",
+        "options": [
+          {
+            "value": "2",
+            "label": "Binary (base 2)"
+          },
+          {
+            "value": "8",
+            "label": "Octal (base 8)"
+          },
+          {
+            "value": "10",
+            "label": "Decimal (base 10)"
+          },
+          {
+            "value": "16",
+            "label": "Hexadecimal (base 16)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert number base",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Base conversion result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Exact BigInt conversion supports signed whole numbers; hexadecimal output uses uppercase digits.",
+    "downloadExt": "txt"
+  },
+  "2x2-matrix-calculator": {
+    "engine": "math",
+    "operation": "2x2-matrix-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "a",
+        "label": "Row 1 column 1 (a)",
+        "type": "number",
+        "value": 4,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "b",
+        "label": "Row 1 column 2 (b)",
+        "type": "number",
+        "value": 7,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "c",
+        "label": "Row 2 column 1 (c)",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "d",
+        "label": "Row 2 column 2 (d)",
+        "type": "number",
+        "value": 6,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate matrix",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Matrix result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Determinant = ad - bc; a zero determinant means the matrix is singular and has no inverse.",
+    "downloadExt": "txt"
+  },
+  "simple-interest-calculator": {
+    "engine": "math",
+    "operation": "simple-interest-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "principal",
+        "label": "Principal amount",
+        "type": "number",
+        "value": 1000,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "annualRate",
+        "label": "Annual interest rate (%)",
+        "type": "number",
+        "value": 5,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "years",
+        "label": "Time (years)",
+        "type": "number",
+        "value": 2,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate simple interest",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Simple interest result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Interest = principal x annual rate x years / 100; no currency conversion or fees are included.",
+    "downloadExt": "txt"
+  },
+  "compound-interest-calculator": {
+    "engine": "math",
+    "operation": "compound-interest-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "principal",
+        "label": "Principal amount",
+        "type": "number",
+        "value": 1000,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "annualRate",
+        "label": "Annual interest rate (%)",
+        "type": "number",
+        "value": 5,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "years",
+        "label": "Time (years)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "compoundsPerYear",
+        "label": "Compounding periods per year",
+        "type": "select",
+        "value": "12",
+        "options": [
+          {
+            "value": "1",
+            "label": "Annually"
+          },
+          {
+            "value": "2",
+            "label": "Semiannually"
+          },
+          {
+            "value": "4",
+            "label": "Quarterly"
+          },
+          {
+            "value": "12",
+            "label": "Monthly"
+          },
+          {
+            "value": "365",
+            "label": "Daily"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate compound interest",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Compound interest result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Amount = P(1 + r/n)^(n*t); fees, taxes, deposits and withdrawals are excluded.",
+    "downloadExt": "txt"
+  },
+  "loan-emi-calculator": {
+    "engine": "math",
+    "operation": "loan-emi-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "principal",
+        "label": "Loan principal",
+        "type": "number",
+        "value": 200000,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "annualRate",
+        "label": "Annual interest rate (%)",
+        "type": "number",
+        "value": 9,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "months",
+        "label": "Loan tenure (months)",
+        "type": "number",
+        "value": 240,
+        "min": 1,
+        "max": 1200,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate EMI",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Loan EMI result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Uses a fixed monthly rate and equal monthly payments; fees and insurance are excluded.",
+    "downloadExt": "txt"
+  },
+  "roi-calculator": {
+    "engine": "math",
+    "operation": "roi-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "initialInvestment",
+        "label": "Initial investment",
+        "type": "number",
+        "value": 1000,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "finalValue",
+        "label": "Final value",
+        "type": "number",
+        "value": 1250,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "years",
+        "label": "Investment period (years)",
+        "type": "number",
+        "value": 2,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate ROI",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "ROI result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "ROI = (final - initial) / initial x 100; annualized return assumes a positive initial and final value.",
+    "downloadExt": "txt"
+  },
+  "profit-margin-markup-calculator": {
+    "engine": "math",
+    "operation": "profit-margin-markup-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "cost",
+        "label": "Cost price",
+        "type": "number",
+        "value": 80,
+        "min": 1e-9,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "sellingPrice",
+        "label": "Selling price",
+        "type": "number",
+        "value": 100,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate margin and markup",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Margin and markup result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Markup divides profit by cost; margin divides profit by selling price. Margin is undefined at a zero selling price.",
     "downloadExt": "txt"
   }
 }

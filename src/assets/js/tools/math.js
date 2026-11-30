@@ -19,6 +19,11 @@
     return value;
   }
 
+  function meanPair(first, second, label) {
+    const sum = first + second;
+    return finiteResult(Number.isFinite(sum) ? sum / 2 : first / 2 + second / 2, label);
+  }
+
   function scaledRatioParts(numerators, denominators, label) {
     let mantissa = 1;
     let exponent = 0;
@@ -36,7 +41,7 @@
       const magnitude = Math.abs(value);
       let power = Math.floor(Math.log2(magnitude));
       if (power > 1023) power = 1023;
-      if (power < -1074) power = -1074;
+      if (power < -1022) power = -1022;
       const part = magnitude / Math.pow(2, power);
       mantissa = invert ? mantissa / part : mantissa * part;
       exponent += invert ? -power : power;
@@ -132,6 +137,23 @@
     return { mantissa: mantissa, exponent: exponent, sign: 1, zero: false };
   }
 
+  function scaledPartsLog(parts) {
+    return parts.zero ? -Infinity : Math.log(parts.mantissa) + parts.exponent * Math.LN2;
+  }
+
+  function scaledSineAcuteDegreesParts(degrees, label) {
+    if (degrees === 0) return { mantissa: 0, exponent: 0, sign: 1, zero: true };
+    const radiansParts = scaledRatioParts([degrees, Math.PI], [180], label);
+    const radians = scaledPartsNumber(radiansParts);
+    if (radians === 0) return radiansParts;
+    return scaledRatioParts([Math.sin(radians)], [], label);
+  }
+
+  function scaledSineAngleParts(degrees, label) {
+    const acuteDegrees = degrees > 90 ? decimalToNumber(decimalSum([180, -degrees], label), label) : degrees;
+    return scaledSineAcuteDegreesParts(acuteDegrees, label);
+  }
+
   function compensatedSum(values) {
     let sum = 0;
     let compensation = 0;
@@ -142,6 +164,115 @@
       sum = next;
     });
     return sum + compensation;
+  }
+
+  function decimalParts(value, label) {
+    const number = Number(value);
+    if (!Number.isFinite(number)) fail((label || 'Value') + ' must be a finite number.');
+    if (number === 0) return { digits: 0n, exponent: 0 };
+    const pieces = Math.abs(number).toString().toLowerCase().split('e');
+    const mantissa = pieces[0].split('.');
+    let digits = BigInt(mantissa[0] + (mantissa[1] || ''));
+    let exponent = Number(pieces[1] || 0) - (mantissa[1] || '').length;
+    if (number < 0) digits = -digits;
+    while (digits !== 0n && digits % 10n === 0n) {
+      digits /= 10n;
+      exponent += 1;
+    }
+    return { digits: digits, exponent: exponent };
+  }
+
+  function normaliseDecimal(parts) {
+    let digits = parts.digits;
+    let exponent = parts.exponent;
+    while (digits !== 0n && digits % 10n === 0n) {
+      digits /= 10n;
+      exponent += 1;
+    }
+    return { digits: digits, exponent: exponent };
+  }
+
+  function decimalAdd(left, right) {
+    const exponent = Math.min(left.exponent, right.exponent);
+    return normaliseDecimal({
+      digits: left.digits * pow10(left.exponent - exponent) + right.digits * pow10(right.exponent - exponent),
+      exponent: exponent
+    });
+  }
+
+  function decimalSubtract(left, right) {
+    return decimalAdd(left, { digits: -right.digits, exponent: right.exponent });
+  }
+
+  function decimalNegate(parts) {
+    return { digits: -parts.digits, exponent: parts.exponent };
+  }
+
+  function decimalMultiply(left, right) {
+    return normaliseDecimal({ digits: left.digits * right.digits, exponent: left.exponent + right.exponent });
+  }
+
+  function decimalSumParts(parts) {
+    return parts.reduce(function (sum, part) { return decimalAdd(sum, part); }, { digits: 0n, exponent: 0 });
+  }
+
+  function decimalSum(values, label) {
+    return decimalSumParts(values.map(function (value) { return decimalParts(value, label); }));
+  }
+
+  function decimalToNumber(parts, label) {
+    if (parts.digits === 0n) return 0;
+    return finiteResult(Number(parts.digits.toString() + 'e' + parts.exponent), label || 'decimal result');
+  }
+
+  function decimalText(parts) {
+    if (parts.digits === 0n) return '0';
+    const number = Number(parts.digits.toString() + 'e' + parts.exponent);
+    if (Number.isFinite(number) && number !== 0) return fmt(number);
+    const negative = parts.digits < 0n;
+    const digits = (negative ? -parts.digits : parts.digits).toString();
+    const exponent = digits.length - 1 + parts.exponent;
+    const coefficientDigits = digits.slice(0, 9);
+    let coefficient = Number(coefficientDigits) / Math.pow(10, coefficientDigits.length - 1);
+    coefficient = Number(coefficient.toPrecision(8));
+    if (coefficient >= 10) {
+      coefficient /= 10;
+      const roundedExponent = exponent + 1;
+      return (negative ? '-' : '') + coefficient + (roundedExponent >= 0 ? 'e+' : 'e') + roundedExponent;
+    }
+    return (negative ? '-' : '') + coefficient + 'e' + (exponent >= 0 ? '+' : '') + exponent;
+  }
+
+  function decimalRatioText(numerator, denominator, label) {
+    if (denominator.digits === 0n) fail('The calculation produced a non-finite ' + (label || 'ratio') + '.');
+    if (numerator.digits === 0n) return '0';
+    const negative = (numerator.digits < 0n) !== (denominator.digits < 0n);
+    const top = (numerator.digits < 0n ? -numerator.digits : numerator.digits).toString();
+    const bottom = (denominator.digits < 0n ? -denominator.digits : denominator.digits).toString();
+    const topDigits = top.slice(0, 17);
+    const bottomDigits = bottom.slice(0, 17);
+    const mantissa = Number(topDigits) / Number(bottomDigits);
+    const shift = numerator.exponent - denominator.exponent + top.length - topDigits.length - bottom.length + bottomDigits.length;
+    const logarithm = Math.log10(mantissa) + shift;
+    const exponent = Math.floor(logarithm);
+    const coefficient = Math.pow(10, logarithm - exponent);
+    if (exponent >= -308 && exponent <= 308) {
+      const number = mantissa * Math.pow(10, shift);
+      if (Number.isFinite(number) && number !== 0) return fmt(negative ? -number : number);
+    }
+    let rounded = Number(coefficient.toPrecision(8));
+    let finalExponent = exponent;
+    if (rounded >= 10) {
+      rounded /= 10;
+      finalExponent += 1;
+    }
+    return (negative ? '-' : '') + rounded + 'e' + (finalExponent >= 0 ? '+' : '') + finalExponent;
+  }
+
+  function exactProductDifference(first, second, third, fourth, label) {
+    const left = decimalMultiply(decimalParts(first, label), decimalParts(second, label));
+    const right = decimalMultiply(decimalParts(third, label), decimalParts(fourth, label));
+    return decimalSubtract(left, right);
   }
 
   function scaledPowerProduct(first, base, exponent, label) {
@@ -1096,6 +1227,620 @@
     ]);
   });
 
+  register('linear-equation-solver', function (values) {
+    const a = requiredNumber(values.a, 'coefficient a');
+    const b = requiredNumber(values.b, 'constant b');
+    const c = requiredNumber(values.c, 'right side c');
+    if (a === 0) fail('Coefficient a cannot be zero in a linear equation.');
+    const x = finiteResult((c - b) / a, 'solution x');
+    const check = finiteResult(a * x + b, 'left side check');
+    return report('Linear equation result', [
+      ['Equation', fmt(a) + 'x + ' + fmt(b) + ' = ' + fmt(c)],
+      ['Coefficient a', fmt(a)],
+      ['Constant b', fmt(b)],
+      ['Right side c', fmt(c)],
+      ['x', fmt(x)],
+      ['Left side check', fmt(check)]
+    ], [
+      'Formula: x = (c - b) / a for ax + b = c.',
+      'Assumption: a is nonzero and all values are finite real numbers.'
+    ]);
+  });
+
+  register('system-of-equations-solver', function (values) {
+    const a1 = requiredNumber(values.a1, 'equation 1 coefficient a');
+    const b1 = requiredNumber(values.b1, 'equation 1 coefficient b');
+    const c1 = requiredNumber(values.c1, 'equation 1 right side');
+    const a2 = requiredNumber(values.a2, 'equation 2 coefficient a');
+    const b2 = requiredNumber(values.b2, 'equation 2 coefficient b');
+    const c2 = requiredNumber(values.c2, 'equation 2 right side');
+    const determinant = exactProductDifference(a1, b2, a2, b1, 'determinant');
+    const rows = [
+      ['Equation 1', fmt(a1) + 'x + ' + fmt(b1) + 'y = ' + fmt(c1)],
+      ['Equation 2', fmt(a2) + 'x + ' + fmt(b2) + 'y = ' + fmt(c2)],
+      ['Determinant', decimalText(determinant)]
+    ];
+    if (determinant.digits !== 0n) {
+      const xNumerator = exactProductDifference(c1, b2, b1, c2, 'solution x');
+      const yNumerator = exactProductDifference(a1, c2, c1, a2, 'solution y');
+      rows.push(['Solution type', 'unique']);
+      rows.push(['x', decimalRatioText(xNumerator, determinant, 'solution x')]);
+      rows.push(['y', decimalRatioText(yNumerator, determinant, 'solution y')]);
+    } else {
+      const firstRowZero = a1 === 0 && b1 === 0;
+      const secondRowZero = a2 === 0 && b2 === 0;
+      let consistent;
+      if (firstRowZero && secondRowZero) consistent = c1 === 0 && c2 === 0;
+      else if (firstRowZero) consistent = c1 === 0;
+      else if (secondRowZero) consistent = c2 === 0;
+      else {
+        consistent = exactProductDifference(a1, c2, a2, c1, 'consistency check').digits === 0n &&
+          exactProductDifference(b1, c2, b2, c1, 'consistency check').digits === 0n;
+      }
+      rows.push(['Solution type', consistent ? 'infinitely many' : 'none']);
+    }
+    return report('System solution', rows, [
+      'Formula: determinant = a1*b2 - a2*b1; Cramer’s rule gives x = (c1*b2 - b1*c2)/det and y = (a1*c2 - c1*a2)/det.',
+      'Assumption: both equations are linear; exact decimal arithmetic classifies zero determinants and cross-products determine consistency.'
+    ]);
+  });
+
+  register('circle-calculator', function (values) {
+    const radius = requiredNumber(values.radius, 'radius', { positive: true });
+    return report('Circle result', [
+      ['Radius', fmt(radius)],
+      ['Diameter', fmt(finiteResult(2 * radius, 'diameter'))],
+      ['Circumference', fmt(finiteResult(2 * Math.PI * radius, 'circumference'))],
+      ['Area', fmt(finiteResult(Math.PI * radius * radius, 'area'))]
+    ], [
+      'Formula: diameter = 2r; circumference = 2*pi*r; area = pi*r^2.',
+      'Assumption: this is a Euclidean circle with a positive radius; length units must be consistent and area uses squared units.'
+    ]);
+  });
+
+  register('triangle-calculator', function (values) {
+    const mode = requiredChoice(values.mode, 'triangle mode', ['sss', 'sas', 'asa']);
+    const a = mode === 'asa' ? 0 : requiredNumber(values.a, 'side a', { positive: true });
+    const b = mode === 'asa' ? 0 : requiredNumber(values.b, 'side b', { positive: true });
+    const c = mode === 'sas' ? 0 : requiredNumber(values.c, 'side c', { positive: true });
+    const angleADegrees = mode === 'asa' ? requiredNumber(values.angleA, 'angle A', { positive: true }) : 0;
+    const angleBDegrees = mode === 'asa' ? requiredNumber(values.angleB, 'angle B', { positive: true }) : 0;
+    const includedCDegrees = mode === 'sas' ? requiredNumber(values.includedAngleC, 'included angle C', { positive: true }) : 0;
+    let sideA = a;
+    let sideB = b;
+    let sideC = c;
+    let radiansA;
+    let radiansB;
+    let radiansC;
+    let area;
+    if (mode === 'sss') {
+      const ordered = [sideA, sideB, sideC].sort(function (left, right) { return left - right; });
+      const shortest = ordered[0];
+      const middle = ordered[1];
+      const longest = ordered[2];
+      const factors = [
+        decimalToNumber(decimalSum([shortest, middle, longest], 'triangle area'), 'triangle area'),
+        decimalToNumber(decimalSum([-shortest, middle, longest], 'triangle area'), 'triangle area'),
+        decimalToNumber(decimalSum([shortest, -middle, longest], 'triangle area'), 'triangle area'),
+        decimalToNumber(decimalSum([shortest, middle, -longest], 'triangle area'), 'triangle area')
+      ];
+      if (factors[3] <= 0) fail('The three sides do not satisfy the strict triangle inequalities.');
+      area = 0.25 * Math.sqrt(factors[0] * factors[1] * factors[2] * factors[3]);
+      const square = function (value) { return decimalMultiply(decimalParts(value), decimalParts(value)); };
+      const squareA = square(sideA);
+      const squareB = square(sideB);
+      const squareC = square(sideC);
+      radiansA = Math.atan2(4 * area, decimalToNumber(decimalSumParts([squareB, squareC, decimalNegate(squareA)]), 'angle A'));
+      radiansB = Math.atan2(4 * area, decimalToNumber(decimalSumParts([squareA, squareC, decimalNegate(squareB)]), 'angle B'));
+      radiansC = Math.atan2(4 * area, decimalToNumber(decimalSumParts([squareA, squareB, decimalNegate(squareC)]), 'angle C'));
+    } else if (mode === 'sas') {
+      if (includedCDegrees >= 180) fail('The included angle must be less than 180 degrees.');
+      radiansC = includedCDegrees * Math.PI / 180;
+      const halfSineParts = scaledSineAcuteDegreesParts(includedCDegrees / 2, 'side c');
+      const difference = sideA - sideB;
+      const logDifferenceSquare = difference === 0 ? -Infinity : 2 * Math.log(Math.abs(difference));
+      const logSineSquare = Math.log(4) + Math.log(sideA) + Math.log(sideB) + 2 * scaledPartsLog(halfSineParts);
+      const largerLog = Math.max(logDifferenceSquare, logSineSquare);
+      const logSquare = largerLog + Math.log(
+        Math.exp(logDifferenceSquare - largerLog) + Math.exp(logSineSquare - largerLog)
+      );
+      sideC = scaledLogValue(1, logSquare / 2, 'side c');
+      const sineCDegrees = includedCDegrees > 90
+        ? decimalToNumber(decimalSum([180, -includedCDegrees], 'included angle C'), 'included angle C')
+        : includedCDegrees;
+      const sineCParts = scaledSineAcuteDegreesParts(sineCDegrees, 'area');
+      const sineC = scaledPartsNumber(sineCParts);
+      if (sineC === 0) {
+        radiansA = sideA < sideB ? 0 : sideA > sideB ? Math.PI : Math.PI / 2;
+        radiansB = Math.PI - radiansA;
+      } else {
+        radiansA = Math.atan2(sideA * sineC, sideB - sideA * Math.cos(radiansC));
+        radiansB = Math.atan2(sideB * sineC, sideA - sideB * Math.cos(radiansC));
+      }
+      area = scaledLogValue(
+        1,
+        Math.log(0.5) + Math.log(sideA) + Math.log(sideB) + scaledPartsLog(sineCParts),
+        'area'
+      );
+    } else {
+      const remainingAngle = decimalSum([180, -angleADegrees, -angleBDegrees], 'angle C');
+      if (remainingAngle.digits <= 0n) fail('Angles A and B must have a sum below 180 degrees.');
+      const angleCDegrees = decimalToNumber(remainingAngle, 'angle C');
+      const angleSum = decimalSum([angleADegrees, angleBDegrees], 'angle sum');
+      const angleSumDegrees = decimalToNumber(angleSum, 'angle sum');
+      radiansA = angleADegrees * Math.PI / 180;
+      radiansB = angleBDegrees * Math.PI / 180;
+      radiansC = angleCDegrees * Math.PI / 180;
+      const sineCDegrees = angleSumDegrees <= 90 ? angleSumDegrees : angleCDegrees;
+      const sineCParts = scaledSineAcuteDegreesParts(sineCDegrees, 'triangle scale');
+      const sineAParts = scaledSineAngleParts(angleADegrees, 'side a');
+      const sineBParts = scaledSineAngleParts(angleBDegrees, 'side b');
+      const logScale = Math.log(sideC) - scaledPartsLog(sineCParts);
+      sideA = scaledLogValue(1, logScale + scaledPartsLog(sineAParts), 'side a');
+      sideB = scaledLogValue(1, logScale + scaledPartsLog(sineBParts), 'side b');
+      area = scaledLogValue(
+        1,
+        Math.log(0.5) + Math.log(sideA) + Math.log(sideB) + scaledPartsLog(sineCParts),
+        'area'
+      );
+    }
+    const degreesA = finiteResult(radiansA * 180 / Math.PI, 'angle A');
+    const degreesB = finiteResult(radiansB * 180 / Math.PI, 'angle B');
+    const degreesC = finiteResult(radiansC * 180 / Math.PI, 'angle C');
+    return report('Triangle result', [
+      ['Mode', mode.toUpperCase()],
+      ['Side a', fmt(sideA)],
+      ['Side b', fmt(sideB)],
+      ['Side c', fmt(sideC)],
+      ['Angle A', fmt(degreesA) + ' degrees'],
+      ['Angle B', fmt(degreesB) + ' degrees'],
+      ['Angle C', fmt(degreesC) + ' degrees'],
+      ['Area', fmt(finiteResult(area, 'area'))],
+      ['Perimeter', fmt(finiteResult(sideA + sideB + sideC, 'perimeter'))]
+    ], [
+      'Formula: SSS uses the cosine rule and Heron’s formula; SAS uses c^2 = a^2 + b^2 - 2ab*cos(C); ASA uses A + B + C = 180 degrees and the sine rule.',
+      'Assumption: angles are in degrees, side lengths share one unit, and the selected measurements define a nondegenerate triangle.'
+    ]);
+  });
+
+  register('pythagorean-theorem-calculator', function (values) {
+    const solveFor = requiredChoice(values.solveFor, 'side to solve', ['hypotenuse', 'legA', 'legB']);
+    let a = solveFor === 'legA' ? 0 : requiredNumber(values.a, 'leg a', { positive: true });
+    let b = solveFor === 'legB' ? 0 : requiredNumber(values.b, 'leg b', { positive: true });
+    let c = solveFor === 'hypotenuse' ? 0 : requiredNumber(values.c, 'hypotenuse c', { positive: true });
+    if (solveFor === 'hypotenuse') c = Math.hypot(a, b);
+    else if (solveFor === 'legA') {
+      if (c <= b) fail('The hypotenuse must be greater than leg b.');
+      a = Math.sqrt((c - b) * (c + b));
+    } else {
+      if (c <= a) fail('The hypotenuse must be greater than leg a.');
+      b = Math.sqrt((c - a) * (c + a));
+    }
+    return report('Pythagorean result', [
+      ['Solve for', solveFor],
+      ['Leg a', fmt(a)],
+      ['Leg b', fmt(b)],
+      ['Hypotenuse c', fmt(c)],
+      ['Area', fmt(finiteResult(0.5 * a * b, 'area'))]
+    ], [
+      'Formula: c^2 = a^2 + b^2 for a right triangle.',
+      'Assumption: the legs are perpendicular, the hypotenuse is opposite the right angle, and all sides use the same unit.'
+    ]);
+  });
+
+  register('distance-between-points-calculator', function (values) {
+    const dimensions = requiredChoice(values.dimensions, 'dimensions', ['2d', '3d']);
+    const x1 = requiredNumber(values.x1, 'first x');
+    const y1 = requiredNumber(values.y1, 'first y');
+    const z1 = dimensions === '3d' ? requiredNumber(values.z1, 'first z') : 0;
+    const x2 = requiredNumber(values.x2, 'second x');
+    const y2 = requiredNumber(values.y2, 'second y');
+    const z2 = dimensions === '3d' ? requiredNumber(values.z2, 'second z') : 0;
+    const dx = finiteResult(x2 - x1, 'x change');
+    const dy = finiteResult(y2 - y1, 'y change');
+    const dz = dimensions === '3d' ? finiteResult(z2 - z1, 'z change') : 0;
+    const distance = dimensions === '3d' ? Math.hypot(dx, dy, dz) : Math.hypot(dx, dy);
+    return report('Distance result', [
+      ['Dimensions', dimensions.toUpperCase()],
+      ['Change x', fmt(dx)],
+      ['Change y', fmt(dy)],
+      ['Change z', fmt(dz)],
+      ['Distance', fmt(finiteResult(distance, 'distance'))]
+    ], [
+      'Formula: distance = sqrt((x2-x1)^2 + (y2-y1)^2 + (z2-z1)^2); omit z in 2D mode.',
+      'Assumption: coordinates use the same unit and the result is straight-line Euclidean distance.'
+    ]);
+  });
+
+  register('midpoint-calculator', function (values) {
+    const dimensions = requiredChoice(values.dimensions, 'dimensions', ['2d', '3d']);
+    const x1 = requiredNumber(values.x1, 'first x');
+    const y1 = requiredNumber(values.y1, 'first y');
+    const z1 = dimensions === '3d' ? requiredNumber(values.z1, 'first z') : 0;
+    const x2 = requiredNumber(values.x2, 'second x');
+    const y2 = requiredNumber(values.y2, 'second y');
+    const z2 = dimensions === '3d' ? requiredNumber(values.z2, 'second z') : 0;
+    return report('Midpoint result', [
+      ['Dimensions', dimensions.toUpperCase()],
+      ['Midpoint x', fmt(meanPair(x1, x2, 'midpoint x'))],
+      ['Midpoint y', fmt(meanPair(y1, y2, 'midpoint y'))],
+      ['Midpoint z', fmt(dimensions === '3d' ? meanPair(z1, z2, 'midpoint z') : 0)]
+    ], [
+      'Formula: midpoint = ((x1+x2)/2, (y1+y2)/2, (z1+z2)/2); omit z in 2D mode.',
+      'Assumption: the two points are endpoints of a line segment and matching coordinates use the same unit.'
+    ]);
+  });
+
+  register('rectangle-calculator', function (values) {
+    const width = requiredNumber(values.width, 'width', { positive: true });
+    const length = requiredNumber(values.length, 'length', { positive: true });
+    return report('Rectangle result', [
+      ['Width', fmt(width)],
+      ['Length', fmt(length)],
+      ['Area', fmt(finiteResult(width * length, 'area'))],
+      ['Perimeter', fmt(finiteResult(2 * (width + length), 'perimeter'))],
+      ['Diagonal', fmt(finiteResult(Math.hypot(width, length), 'diagonal'))],
+      ['Length / width', fmt(finiteResult(length / width, 'length to width ratio'))]
+    ], [
+      'Formula: area = width*length; perimeter = 2(width+length); diagonal = sqrt(width^2+length^2).',
+      'Assumption: this is a rectangle with positive sides in one length unit; area is reported in squared units.'
+    ]);
+  });
+
+  register('trapezoid-calculator', function (values) {
+    const baseA = requiredNumber(values.baseA, 'first base', { positive: true });
+    const baseB = requiredNumber(values.baseB, 'second base', { positive: true });
+    const height = requiredNumber(values.height, 'height', { positive: true });
+    const legC = requiredNumber(values.legC, 'leg c', { positive: true });
+    const legD = requiredNumber(values.legD, 'leg d', { positive: true });
+    const midsegment = finiteResult((baseA + baseB) / 2, 'midsegment');
+    return report('Trapezoid result', [
+      ['Base A', fmt(baseA)],
+      ['Base B', fmt(baseB)],
+      ['Height', fmt(height)],
+      ['Leg C', fmt(legC)],
+      ['Leg D', fmt(legD)],
+      ['Midsegment', fmt(midsegment)],
+      ['Area', fmt(finiteResult(midsegment * height, 'area'))],
+      ['Perimeter', fmt(finiteResult(baseA + baseB + legC + legD, 'perimeter'))]
+    ], [
+      'Formula: midsegment = (baseA+baseB)/2; area = midsegment*height; perimeter = baseA+baseB+legC+legD.',
+      'Assumption: baseA and baseB are parallel, height is perpendicular to them, and the supplied leg lengths form the stated trapezoid.'
+    ]);
+  });
+
+  register('regular-polygon-calculator', function (values) {
+    const sides = integerNumber(values.sides, 'number of sides', { min: 3, max: 10000 });
+    const sideLength = requiredNumber(values.sideLength, 'side length', { positive: true });
+    const tangent = Math.tan(Math.PI / sides);
+    const sine = Math.sin(Math.PI / sides);
+    return report('Regular polygon result', [
+      ['Sides', String(sides)],
+      ['Side length', fmt(sideLength)],
+      ['Perimeter', fmt(finiteResult(sides * sideLength, 'perimeter'))],
+      ['Apothem', fmt(finiteResult(sideLength / (2 * tangent), 'apothem'))],
+      ['Circumradius', fmt(finiteResult(sideLength / (2 * sine), 'circumradius'))],
+      ['Interior angle', fmt(finiteResult((sides - 2) * 180 / sides, 'interior angle')) + ' degrees'],
+      ['Exterior angle', fmt(finiteResult(360 / sides, 'exterior angle')) + ' degrees'],
+      ['Area', fmt(finiteResult(sides * sideLength * sideLength / (4 * tangent), 'area'))]
+    ], [
+      'Formula: perimeter = n*s; apothem = s/(2*tan(pi/n)); circumradius = s/(2*sin(pi/n)); area = n*s^2/(4*tan(pi/n)).',
+      'Assumption: the polygon is regular, convex and planar, with 3 through 10,000 equal sides in one length unit.'
+    ]);
+  });
+
+  register('cylinder-calculator', function (values) {
+    const radius = requiredNumber(values.radius, 'radius', { positive: true });
+    const height = requiredNumber(values.height, 'height', { positive: true });
+    const baseArea = finiteResult(Math.PI * radius * radius, 'base area');
+    return report('Cylinder result', [
+      ['Radius', fmt(radius)],
+      ['Height', fmt(height)],
+      ['Base area', fmt(baseArea)],
+      ['Volume', fmt(finiteResult(baseArea * height, 'volume'))],
+      ['Lateral area', fmt(finiteResult(2 * Math.PI * radius * height, 'lateral area'))],
+      ['Total surface area', fmt(finiteResult(2 * Math.PI * radius * (radius + height), 'total surface area'))]
+    ], [
+      'Formula: base area = pi*r^2; volume = pi*r^2*h; lateral area = 2*pi*r*h; total surface area = 2*pi*r*(r+h).',
+      'Assumption: this is a right circular cylinder; radius and height share one length unit and surface areas use squared units.'
+    ]);
+  });
+
+  register('sphere-calculator', function (values) {
+    const radius = requiredNumber(values.radius, 'radius', { positive: true });
+    return report('Sphere result', [
+      ['Radius', fmt(radius)],
+      ['Diameter', fmt(finiteResult(2 * radius, 'diameter'))],
+      ['Surface area', fmt(finiteResult(4 * Math.PI * radius * radius, 'surface area'))],
+      ['Volume', fmt(finiteResult(4 * Math.PI * radius * radius * radius / 3, 'volume'))]
+    ], [
+      'Formula: diameter = 2r; surface area = 4*pi*r^2; volume = (4/3)*pi*r^3.',
+      'Assumption: this is a Euclidean sphere with positive radius in one length unit; surface area is squared and volume is cubed.'
+    ]);
+  });
+
+  register('cone-calculator', function (values) {
+    const radius = requiredNumber(values.radius, 'radius', { positive: true });
+    const height = requiredNumber(values.height, 'height', { positive: true });
+    const slant = finiteResult(Math.hypot(radius, height), 'slant height');
+    return report('Cone result', [
+      ['Radius', fmt(radius)],
+      ['Height', fmt(height)],
+      ['Slant height', fmt(slant)],
+      ['Base area', fmt(finiteResult(Math.PI * radius * radius, 'base area'))],
+      ['Volume', fmt(finiteResult(Math.PI * radius * radius * height / 3, 'volume'))],
+      ['Lateral area', fmt(finiteResult(Math.PI * radius * slant, 'lateral area'))],
+      ['Total surface area', fmt(finiteResult(Math.PI * radius * (radius + slant), 'total surface area'))]
+    ], [
+      'Formula: slant = sqrt(r^2+h^2); volume = pi*r^2*h/3; lateral area = pi*r*slant; total area = pi*r*(r+slant).',
+      'Assumption: this is a right circular cone with perpendicular height and positive radius, all in one length unit.'
+    ]);
+  });
+
+  register('right-triangle-trigonometry-calculator', function (values) {
+    const angleUnit = requiredChoice(values.angleUnit, 'angle unit', ['radians', 'degrees']);
+    const inputAngle = requiredNumber(values.angle, 'acute angle', { positive: true });
+    const knownSide = requiredChoice(values.knownSide, 'known side', ['opposite', 'adjacent', 'hypotenuse']);
+    const sideLength = requiredNumber(values.sideLength, 'known side length', { positive: true });
+    const radians = angleUnit === 'degrees' ? inputAngle * Math.PI / 180 : inputAngle;
+    if (radians >= Math.PI / 2) fail('The angle must be acute: less than 90 degrees or pi/2 radians.');
+    const sine = Math.sin(radians);
+    const cosine = Math.cos(radians);
+    let opposite;
+    let adjacent;
+    let hypotenuse;
+    if (knownSide === 'opposite') {
+      opposite = sideLength;
+      hypotenuse = finiteResult(sideLength / sine, 'hypotenuse');
+      adjacent = finiteResult(sideLength / Math.tan(radians), 'adjacent side');
+    } else if (knownSide === 'adjacent') {
+      adjacent = sideLength;
+      hypotenuse = finiteResult(sideLength / cosine, 'hypotenuse');
+      opposite = finiteResult(sideLength * Math.tan(radians), 'opposite side');
+    } else {
+      hypotenuse = sideLength;
+      opposite = finiteResult(sideLength * sine, 'opposite side');
+      adjacent = finiteResult(sideLength * cosine, 'adjacent side');
+    }
+    const tangent = finiteResult(opposite / adjacent, 'tangent');
+    return report('Trigonometry result', [
+      ['Angle unit', angleUnit],
+      ['Angle radians', fmt(radians)],
+      ['Angle degrees', fmt(finiteResult(radians * 180 / Math.PI, 'angle degrees'))],
+      ['Opposite', fmt(opposite)],
+      ['Adjacent', fmt(adjacent)],
+      ['Hypotenuse', fmt(hypotenuse)],
+      ['sin', fmt(sine)],
+      ['cos', fmt(cosine)],
+      ['tan', fmt(tangent)],
+      ['csc', fmt(finiteResult(1 / sine, 'cosecant'))],
+      ['sec', fmt(finiteResult(1 / cosine, 'secant'))],
+      ['cot', fmt(finiteResult(1 / tangent, 'cotangent'))]
+    ], [
+      'Formula: sin = opposite/hypotenuse; cos = adjacent/hypotenuse; tan = opposite/adjacent; reciprocal ratios use the corresponding denominator.',
+      'Assumption: the triangle is right, the selected angle is acute, and the known side and all derived sides use one length unit.'
+    ]);
+  });
+
+  register('logarithm-calculator', function (values) {
+    const value = requiredNumber(values.value, 'number', { positive: true });
+    const base = requiredNumber(values.base, 'logarithm base', { positive: true });
+    if (base === 1) fail('Logarithm base cannot be 1.');
+    const natural = Math.log(value);
+    return report('Logarithm result', [
+      ['Number', fmt(value)],
+      ['Base', fmt(base)],
+      ['Logarithm', fmt(finiteResult(natural / Math.log(base), 'logarithm'))],
+      ['Natural logarithm', fmt(finiteResult(natural, 'natural logarithm'))],
+      ['Base 10 logarithm', fmt(finiteResult(Math.log10(value), 'base 10 logarithm'))]
+    ], [
+      'Formula: log base b of x = ln(x) / ln(b).',
+      'Assumption: x is positive and b is positive and not equal to 1; results use natural logarithms and compact significant-digit formatting.'
+    ]);
+  });
+
+  register('number-base-converter', function (values) {
+    const input = requiredText(values.value, 'whole number');
+    const fromBase = requiredChoice(values.fromBase, 'input base', ['2', '8', '10', '16']);
+    const negative = input[0] === '-';
+    const unsigned = /^[+-]/.test(input) ? input.slice(1) : input;
+    if (unsigned.length > 256) fail('The whole number can contain at most 256 digits.');
+    const base = Number(fromBase);
+    const patterns = { 2: /^[01]+$/, 8: /^[0-7]+$/, 10: /^\d+$/, 16: /^[0-9a-fA-F]+$/ };
+    if (!patterns[base].test(unsigned)) fail('The input contains a digit that is not valid in base ' + base + '.');
+    let decimal = 0n;
+    for (const digit of unsigned.toUpperCase()) {
+      const code = digit.charCodeAt(0);
+      const value = code >= 65 ? code - 55 : code - 48;
+      decimal = decimal * BigInt(base) + BigInt(value);
+    }
+    if (negative && decimal !== 0n) decimal = -decimal;
+    return report('Base conversion result', [
+      ['Input base', fromBase],
+      ['Input value', (negative && decimal !== 0n ? '-' : '') + unsigned.toUpperCase()],
+      ['Binary', decimal.toString(2)],
+      ['Octal', decimal.toString(8)],
+      ['Decimal', decimal.toString(10)],
+      ['Hexadecimal', decimal.toString(16).toUpperCase()]
+    ], [
+      'Formula: repeatedly multiply the accumulated value by the input base and add each digit value; output bases use positional expansion.',
+      'Assumption: input is a signed whole number with no prefix or fractional part, up to 256 digits; exact BigInt arithmetic preserves every digit.'
+    ]);
+  });
+
+  register('2x2-matrix-calculator', function (values) {
+    const a = requiredNumber(values.a, 'matrix entry a');
+    const b = requiredNumber(values.b, 'matrix entry b');
+    const c = requiredNumber(values.c, 'matrix entry c');
+    const d = requiredNumber(values.d, 'matrix entry d');
+    const determinant = exactProductDifference(a, d, b, c, 'determinant');
+    if (determinant.digits === 0n) fail('The determinant is zero, so the matrix is singular and has no inverse.');
+    return report('Matrix result', [
+      ['Matrix', '[' + fmt(a) + ', ' + fmt(b) + '; ' + fmt(c) + ', ' + fmt(d) + ']'],
+      ['Determinant', decimalText(determinant)],
+      ['Inverse row 1', decimalRatioText(decimalParts(d), determinant, 'inverse entry') + ', ' + decimalRatioText(decimalNegate(decimalParts(b)), determinant, 'inverse entry')],
+      ['Inverse row 2', decimalRatioText(decimalNegate(decimalParts(c)), determinant, 'inverse entry') + ', ' + decimalRatioText(decimalParts(a), determinant, 'inverse entry')]
+    ], [
+      'Formula: determinant = ad - bc; inverse = 1/(ad-bc) * [[d, -b], [-c, a]].',
+      'Assumption: entries are finite real numbers; exact decimal arithmetic detects zero determinants without product-rounding cancellation.'
+    ]);
+  });
+
+  register('simple-interest-calculator', function (values) {
+    const principal = requiredNumber(values.principal, 'principal amount', { nonNegative: true });
+    const annualRate = requiredNumber(values.annualRate, 'annual interest rate', { nonNegative: true });
+    const years = requiredNumber(values.years, 'time in years', { nonNegative: true });
+    if (annualRate > 100) fail('Annual interest rate cannot be greater than 100 percent.');
+    if (years > 100) fail('Time cannot be greater than 100 years.');
+    const interest = finiteResult(principal * annualRate * years / 100, 'simple interest');
+    return report('Simple interest result', [
+      ['Principal', fmt(principal)],
+      ['Annual rate', fmt(annualRate) + '%'],
+      ['Years', fmt(years)],
+      ['Interest', fmt(interest)],
+      ['Total amount', fmt(finiteResult(principal + interest, 'total amount'))]
+    ], [
+      'Formula: simple interest = principal x annual rate x years / 100; total = principal + interest.',
+      'Assumption: the rate is annual, the principal is unchanged, and no compounding, fees, taxes or currency conversion is included.'
+    ]);
+  });
+
+  register('compound-interest-calculator', function (values) {
+    const principal = requiredNumber(values.principal, 'principal amount', { nonNegative: true });
+    const annualRate = requiredNumber(values.annualRate, 'annual interest rate', { nonNegative: true });
+    const years = requiredNumber(values.years, 'time in years', { nonNegative: true });
+    const frequencyText = requiredChoice(values.compoundsPerYear, 'compounding frequency', ['1', '2', '4', '12', '365']);
+    const frequency = Number(frequencyText);
+    if (annualRate > 100) fail('Annual interest rate cannot be greater than 100 percent.');
+    if (years > 100) fail('Time cannot be greater than 100 years.');
+    const periodicRate = annualRate / 100 / frequency;
+    const periods = frequency * years;
+    const periodicLog = periodicRate === 0 ? 0 : Math.log1p(periodicRate);
+    const effectiveAnnual = periodicLog === 0 && annualRate > 0
+      ? annualRate
+      : finiteResult(Math.expm1(frequency * periodicLog) * 100, 'effective annual rate');
+    let interest = 0;
+    if (principal > 0 && annualRate > 0) {
+      const logGrowth = periods * periodicLog;
+      if (logGrowth === 0) {
+        const linearInterest = decimalMultiply(
+          decimalMultiply(decimalParts(principal, 'principal amount'), decimalParts(annualRate, 'annual interest rate')),
+          decimalParts(years, 'time in years')
+        );
+        linearInterest.exponent -= 2;
+        interest = decimalToNumber(linearInterest, 'compound interest');
+      } else interest = finiteResult(principal * Math.expm1(logGrowth), 'compound interest');
+    }
+    const amount = finiteResult(principal + interest, 'compound amount');
+    return report('Compound interest result', [
+      ['Principal', fmt(principal)],
+      ['Annual rate', fmt(annualRate) + '%'],
+      ['Years', fmt(years)],
+      ['Compounding periods per year', String(frequency)],
+      ['Interest', fmt(interest)],
+      ['Amount', fmt(amount)],
+      ['Effective annual rate', fmt(effectiveAnnual) + '%']
+    ], [
+      'Formula: amount = P(1 + r/n)^(n*t), where r is the annual decimal rate, n is compounding frequency and t is years.',
+      'Assumption: the rate is fixed and nonnegative; no deposits, withdrawals, fees, taxes or currency conversion is included.'
+    ]);
+  });
+
+  register('loan-emi-calculator', function (values) {
+    const principal = requiredNumber(values.principal, 'loan principal', { nonNegative: true });
+    const annualRate = requiredNumber(values.annualRate, 'annual interest rate', { nonNegative: true });
+    const months = integerNumber(values.months, 'loan tenure in months', { min: 1, max: 1200 });
+    if (annualRate > 100) fail('Annual interest rate cannot be greater than 100 percent.');
+    const monthlyRate = annualRate / 1200;
+    let payment;
+    let totalInterest;
+    if (annualRate === 0) {
+      payment = finiteResult(principal / months, 'monthly payment');
+      totalInterest = 0;
+    } else {
+      const logX = Math.log(months) + Math.log(annualRate) - Math.log(1200);
+      const x = months * monthlyRate;
+      const y = x === 0 ? 0 : months * Math.log1p(monthlyRate);
+      const denominator = y === 0 ? 0 : -Math.expm1(-y);
+      const logDenominator = denominator === 0 ? logX : Math.log(denominator);
+      let logPayment;
+      let logInterest;
+      if (x < 0.00001) {
+        const leadingFactor = 1 + 1 / months;
+        const correction = 1 + x * (1 / 6 - 1 / (6 * months));
+        logPayment = Math.log(principal) - Math.log(months) + Math.log1p(x * leadingFactor / 2);
+        logInterest = Math.log(principal) + logX - Math.LN2 + Math.log(leadingFactor) + Math.log(correction);
+      } else {
+        const complement = x + Math.expm1(-y);
+        logPayment = Math.log(principal) - Math.log(months) + logX - logDenominator;
+        logInterest = Math.log(principal) + Math.log(complement) - logDenominator;
+      }
+      payment = scaledLogValue(1, logPayment, 'monthly payment');
+      totalInterest = scaledLogValue(1, logInterest, 'total interest');
+    }
+    const total = finiteResult(principal + totalInterest, 'total payment');
+    return report('Loan EMI result', [
+      ['Principal', fmt(principal)],
+      ['Annual rate', fmt(annualRate) + '%'],
+      ['Months', String(months)],
+      ['Monthly rate', scaledRatioText(scaledRatioParts([annualRate], [1200], 'monthly rate'), 'monthly rate')],
+      ['Monthly payment', fmt(payment)],
+      ['Total payment', fmt(total)],
+      ['Total interest', fmt(totalInterest)]
+    ], [
+      'Formula: EMI = P*r*(1+r)^m / ((1+r)^m - 1), with monthly rate r = annual rate/1200 and m payments; zero interest uses P/m.',
+      'Assumption: payments are equal and monthly, the annual rate is fixed, and fees, insurance, taxes and extra payments are excluded.'
+    ]);
+  });
+
+  register('roi-calculator', function (values) {
+    const initial = requiredNumber(values.initialInvestment, 'initial investment', { positive: true });
+    const finalValue = requiredNumber(values.finalValue, 'final value', { nonNegative: true });
+    const years = requiredNumber(values.years, 'investment period in years', { nonNegative: true });
+    if (years > 100) fail('Investment period cannot be greater than 100 years.');
+    const profit = finiteResult(finalValue - initial, 'net profit');
+    const roi = finiteResult(profit / initial * 100, 'ROI');
+    let annualized = 'not calculated';
+    if (years > 0) {
+      const relativeChange = profit / initial;
+      const logGrowth = finalValue === 0
+        ? -Infinity
+        : Math.abs(relativeChange) < 0.5
+          ? Math.log1p(relativeChange)
+          : Math.log(finalValue) - Math.log(initial);
+      annualized = fmt(finiteResult(Math.expm1(logGrowth / years) * 100, 'annualized return')) + '%';
+    }
+    return report('ROI result', [
+      ['Initial investment', fmt(initial)],
+      ['Final value', fmt(finalValue)],
+      ['Years', fmt(years)],
+      ['Net profit', fmt(profit)],
+      ['ROI', fmt(roi) + '%'],
+      ['Annualized return', annualized]
+    ], [
+      'Formula: ROI = (final value - initial investment) / initial investment x 100; annualized return = ((final/initial)^(1/years) - 1) x 100.',
+      'Assumption: initial investment is positive, final value is nonnegative, and annualized return is omitted when years is zero.'
+    ]);
+  });
+
+  register('profit-margin-markup-calculator', function (values) {
+    const cost = requiredNumber(values.cost, 'cost price', { positive: true });
+    const sellingPrice = requiredNumber(values.sellingPrice, 'selling price', { nonNegative: true });
+    const profit = finiteResult(sellingPrice - cost, 'profit');
+    const markup = finiteResult(profit / cost * 100, 'markup');
+    const margin = sellingPrice > 0 ? fmt(finiteResult(profit / sellingPrice * 100, 'margin')) + '%' : 'undefined';
+    return report('Margin and markup result', [
+      ['Cost price', fmt(cost)],
+      ['Selling price', fmt(sellingPrice)],
+      ['Profit', fmt(profit)],
+      ['Margin', margin],
+      ['Markup', fmt(markup) + '%']
+    ], [
+      'Formula: profit = selling price - cost; markup = profit/cost x 100; margin = profit/selling price x 100.',
+      'Assumption: cost is positive and selling price is nonnegative; margin is undefined at zero selling price, while markup remains defined.'
+    ]);
+  });
+
   root.CT_MATH_OPERATIONS = operations;
   root.CT_MATH_INTERNAL = {
     fmt: fmt,
@@ -1165,13 +1910,16 @@
         if (!element) return;
         if (field.type === 'checkbox') values[field.id] = element.checked;
         else if (field.type === 'number' || field.type === 'range') {
-          const number = element.value === '' ? '' : Number(element.value);
-          if (typeof number === 'number' && Number.isFinite(number)) {
-            if (field.min != null && number < Number(field.min)) fail((field.label || field.id) + ' must be at least ' + field.min + '.');
-            if (field.max != null && number > Number(field.max)) fail((field.label || field.id) + ' must be at most ' + field.max + '.');
-          }
-          values[field.id] = number;
+          values[field.id] = element.value === '' ? '' : Number(element.value);
         } else values[field.id] = element.value;
+      });
+      (config.fields || []).forEach(function (field) {
+        if (field.type !== 'number' && field.type !== 'range') return;
+        const number = values[field.id];
+        if (typeof number !== 'number' || !Number.isFinite(number)) return;
+        if (field.activeWhen && !field.activeWhen.values.includes(values[field.activeWhen.field])) return;
+        if (field.min != null && number < Number(field.min)) fail((field.label || field.id) + ' must be at least ' + field.min + '.');
+        if (field.max != null && number > Number(field.max)) fail((field.label || field.id) + ' must be at most ' + field.max + '.');
       });
       return values;
     }

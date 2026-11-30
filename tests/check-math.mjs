@@ -46,7 +46,29 @@ const slugs = [
   'permutation-calculator',
   'probability-calculator',
   'quadratic-equation-calculator',
-  'slope-calculator'
+  'slope-calculator',
+  'linear-equation-solver',
+  'system-of-equations-solver',
+  'circle-calculator',
+  'triangle-calculator',
+  'pythagorean-theorem-calculator',
+  'distance-between-points-calculator',
+  'midpoint-calculator',
+  'rectangle-calculator',
+  'trapezoid-calculator',
+  'regular-polygon-calculator',
+  'cylinder-calculator',
+  'sphere-calculator',
+  'cone-calculator',
+  'right-triangle-trigonometry-calculator',
+  'logarithm-calculator',
+  'number-base-converter',
+  '2x2-matrix-calculator',
+  'simple-interest-calculator',
+  'compound-interest-calculator',
+  'loan-emi-calculator',
+  'roi-calculator',
+  'profit-margin-markup-calculator'
 ];
 
 function test(name, callback) {
@@ -88,7 +110,7 @@ function rejects(slug, values, pattern) {
 
 const defaults = (slug) => Object.fromEntries(configs[slug].fields.map((entry) => [entry.id, entry.value]));
 
-test('all 30 math operations are registered and return labeled reports', () => {
+test('all 52 math operations are registered and return labeled reports', () => {
   assert.deepEqual(Array.from(Object.keys(operations)).sort(), slugs.slice().sort());
   slugs.forEach((slug) => run(slug, defaults(slug)));
 });
@@ -414,6 +436,230 @@ test('slope calculator handles positive, negative, horizontal, vertical and iden
   rejects('slope-calculator', { x1: 1, y1: 2, x2: 1, y2: 2 }, /identical points/);
 });
 
+test('linear and system equation solvers classify and calculate solutions', () => {
+  const linear = run('linear-equation-solver', { a: 2, b: -8, c: 6 });
+  assert.equal(field(linear, 'x'), '7');
+  assert.equal(field(linear, 'Left side check'), '6');
+  rejects('linear-equation-solver', { a: 0, b: 1, c: 2 }, /cannot be zero/);
+  const unique = run('system-of-equations-solver', { a1: 2, b1: 3, c1: 7, a2: 1, b2: -1, c2: 1 });
+  assert.equal(field(unique, 'Solution type'), 'unique');
+  assert.equal(field(unique, 'x'), '2');
+  assert.equal(field(unique, 'y'), '1');
+  const infinite = run('system-of-equations-solver', { a1: 1, b1: 1, c1: 3, a2: 2, b2: 2, c2: 6 });
+  assert.equal(field(infinite, 'Solution type'), 'infinitely many');
+  const none = run('system-of-equations-solver', { a1: 1, b1: 1, c1: 3, a2: 2, b2: 2, c2: 7 });
+  assert.equal(field(none, 'Solution type'), 'none');
+  assert.equal(field(run('system-of-equations-solver', { a1: 0, b1: 0, c1: 0, a2: 0, b2: 0, c2: 0 }), 'Solution type'), 'infinitely many');
+  assert.equal(field(run('system-of-equations-solver', { a1: 0, b1: 0, c1: 0, a2: 0, b2: 0, c2: 1 }), 'Solution type'), 'none');
+  assert.equal(field(run('system-of-equations-solver', { a1: 0, b1: 0, c1: 1, a2: 1, b2: 1, c2: 2 }), 'Solution type'), 'none');
+  const exactDeterminant = run('system-of-equations-solver', { a1: 499999999999999, b1: 5e14, c1: 0, a2: 5e14, b2: 500000000000001, c2: 0 });
+  assert.equal(field(exactDeterminant, 'Determinant'), '-1');
+  assert.equal(field(exactDeterminant, 'Solution type'), 'unique');
+});
+
+test('circle and rectangle geometry match independent formulas', () => {
+  const circle = run('circle-calculator', { radius: 5 });
+  assert.equal(field(circle, 'Diameter'), '10');
+  close(numberField(circle, 'Circumference'), 10 * Math.PI);
+  close(numberField(circle, 'Area'), 25 * Math.PI);
+  const rectangle = run('rectangle-calculator', { width: 8, length: 5 });
+  assert.equal(field(rectangle, 'Area'), '40');
+  assert.equal(field(rectangle, 'Perimeter'), '26');
+  close(numberField(rectangle, 'Diagonal'), Math.sqrt(89));
+  rejects('circle-calculator', { radius: 0 }, /greater than zero/);
+  rejects('rectangle-calculator', { width: -1, length: 5 }, /greater than zero/);
+});
+
+test('triangle calculator supports valid SSS SAS and ASA inputs', () => {
+  const sss = run('triangle-calculator', { mode: 'sss', a: 3, b: 4, c: 5 });
+  assert.equal(field(sss, 'Area'), '6');
+  assert.equal(field(sss, 'Perimeter'), '12');
+  close(numberField(sss, 'Angle A'), 36.86989765);
+  close(numberField(sss, 'Angle B'), 53.13010235);
+  assert.equal(field(sss, 'Angle C'), '90 degrees');
+  const sas = run('triangle-calculator', { mode: 'sas', a: 3, b: 4, includedAngleC: 90 });
+  assert.equal(field(sas, 'Side c'), '5');
+  assert.equal(field(sas, 'Area'), '6');
+  const asa = run('triangle-calculator', { mode: 'asa', c: 5, angleA: 30, angleB: 60 });
+  close(numberField(asa, 'Side a'), 2.5);
+  close(numberField(asa, 'Side b'), 5 * Math.sqrt(3) / 2);
+  assert.equal(field(asa, 'Angle C'), '90 degrees');
+  rejects('triangle-calculator', { mode: 'sss', a: 1, b: 2, c: 3 }, /strict triangle inequalities/);
+  rejects('triangle-calculator', { mode: 'sas', a: 3, b: 4, includedAngleC: 180 }, /less than 180/);
+  rejects('triangle-calculator', { mode: 'asa', c: 5, angleA: 100, angleB: 90 }, /sum below 180/);
+  const thinSss = run('triangle-calculator', { mode: 'sss', a: 1e-9, b: 1e15, c: 1e15 });
+  assert.equal(field(thinSss, 'Area'), '500000');
+  const thinSas = run('triangle-calculator', { mode: 'sas', a: 1, b: 1, includedAngleC: 179.999999999 });
+  close(numberField(thinSas, 'Side c'), 2 * Math.sin(179.999999999 * Math.PI / 360), 1e-6, 0);
+  const thinAsa = run('triangle-calculator', { mode: 'asa', c: 5, angleA: 90, angleB: 89.99999999999999 });
+  close(numberField(thinAsa, 'Angle C'), 1e-14, 1e-6, 0);
+  assert.ok(numberField(thinAsa, 'Angle C') > 0);
+  const tinySas = run('triangle-calculator', { mode: 'sas', a: 1, b: 1, includedAngleC: 1e-200 });
+  close(numberField(tinySas, 'Side c'), 1.7453293e-202, 1e-6, 0);
+  const flatAsa = run('triangle-calculator', { mode: 'asa', c: 5, angleA: 1e-16, angleB: 1e-16 });
+  assert.equal(field(flatAsa, 'Side a'), '2.5');
+  assert.equal(field(flatAsa, 'Side b'), '2.5');
+  assert.equal(field(flatAsa, 'Area'), '1.0908308e-17');
+});
+
+test('Pythagorean, distance and midpoint calculators handle every mode', () => {
+  const pythagorean = run('pythagorean-theorem-calculator', { solveFor: 'hypotenuse', a: 3, b: 4 });
+  assert.equal(field(pythagorean, 'Hypotenuse c'), '5');
+  assert.equal(field(run('pythagorean-theorem-calculator', { solveFor: 'legA', b: 4, c: 5 }), 'Leg a'), '3');
+  assert.equal(field(run('pythagorean-theorem-calculator', { solveFor: 'legB', a: 3, c: 5 }), 'Leg b'), '4');
+  rejects('pythagorean-theorem-calculator', { solveFor: 'legA', b: 5, c: 5 }, /greater than leg b/);
+  const distance2d = run('distance-between-points-calculator', { dimensions: '2d', x1: 1, y1: 2, x2: 4, y2: 6 });
+  assert.equal(field(distance2d, 'Distance'), '5');
+  assert.equal(field(distance2d, 'Change z'), '0');
+  const distance3d = run('distance-between-points-calculator', { dimensions: '3d', x1: 0, y1: 0, z1: 0, x2: 1, y2: 2, z2: 2 });
+  assert.equal(field(distance3d, 'Distance'), '3');
+  const midpoint = run('midpoint-calculator', { dimensions: '3d', x1: 1, y1: 2, z1: 3, x2: 5, y2: 10, z2: 9 });
+  assert.equal(field(midpoint, 'Midpoint x'), '3');
+  assert.equal(field(midpoint, 'Midpoint y'), '6');
+  assert.equal(field(midpoint, 'Midpoint z'), '6');
+  assert.equal(field(run('midpoint-calculator', { dimensions: '2d', x1: 1, y1: 2, x2: 5, y2: 10 }), 'Midpoint z'), '0');
+  const subnormalMidpoint = run('midpoint-calculator', { dimensions: '2d', x1: Number.MIN_VALUE, y1: Number.MIN_VALUE, x2: Number.MIN_VALUE, y2: Number.MIN_VALUE });
+  assert.equal(field(subnormalMidpoint, 'Midpoint x'), '5e-324');
+  assert.equal(field(subnormalMidpoint, 'Midpoint y'), '5e-324');
+});
+
+test('trapezoid and regular polygon geometry match reference formulas', () => {
+  const trapezoid = run('trapezoid-calculator', { baseA: 8, baseB: 5, height: 4, legC: 5, legD: 5 });
+  assert.equal(field(trapezoid, 'Midsegment'), '6.5');
+  assert.equal(field(trapezoid, 'Area'), '26');
+  assert.equal(field(trapezoid, 'Perimeter'), '23');
+  const hexagon = run('regular-polygon-calculator', { sides: 6, sideLength: 4 });
+  assert.equal(field(hexagon, 'Perimeter'), '24');
+  close(numberField(hexagon, 'Area'), 24 * Math.sqrt(3));
+  assert.equal(field(hexagon, 'Interior angle'), '120 degrees');
+  assert.equal(field(hexagon, 'Exterior angle'), '60 degrees');
+  rejects('regular-polygon-calculator', { sides: 2, sideLength: 4 }, /at least 3/);
+  rejects('regular-polygon-calculator', { sides: 10001, sideLength: 4 }, /at most 10000/);
+});
+
+test('cylinder sphere and cone calculate volume and surface measures', () => {
+  const cylinder = run('cylinder-calculator', { radius: 3, height: 10 });
+  close(numberField(cylinder, 'Volume'), 90 * Math.PI);
+  close(numberField(cylinder, 'Total surface area'), 78 * Math.PI);
+  const sphere = run('sphere-calculator', { radius: 3 });
+  close(numberField(sphere, 'Surface area'), 36 * Math.PI);
+  close(numberField(sphere, 'Volume'), 36 * Math.PI);
+  const cone = run('cone-calculator', { radius: 3, height: 4 });
+  assert.equal(field(cone, 'Slant height'), '5');
+  close(numberField(cone, 'Volume'), 12 * Math.PI);
+  close(numberField(cone, 'Total surface area'), 24 * Math.PI);
+});
+
+test('right triangle trigonometry derives sides and ratios from every known side', () => {
+  const opposite = run('right-triangle-trigonometry-calculator', { angleUnit: 'radians', angle: 0.5, knownSide: 'opposite', sideLength: 5 });
+  close(numberField(opposite, 'sin'), Math.sin(0.5));
+  close(numberField(opposite, 'cos'), Math.cos(0.5));
+  close(numberField(opposite, 'tan'), Math.tan(0.5));
+  close(numberField(opposite, 'Hypotenuse'), 5 / Math.sin(0.5));
+  const adjacent = run('right-triangle-trigonometry-calculator', { angleUnit: 'degrees', angle: 30, knownSide: 'adjacent', sideLength: 3 });
+  assert.equal(field(adjacent, 'Opposite'), '1.7320508');
+  assert.equal(field(adjacent, 'Hypotenuse'), '3.4641016');
+  const hypotenuse = run('right-triangle-trigonometry-calculator', { angleUnit: 'radians', angle: Math.PI / 6, knownSide: 'hypotenuse', sideLength: 2 });
+  assert.equal(field(hypotenuse, 'Opposite'), '1');
+  close(numberField(hypotenuse, 'Adjacent'), Math.sqrt(3));
+  rejects('right-triangle-trigonometry-calculator', { angleUnit: 'radians', angle: Math.PI / 2, knownSide: 'opposite', sideLength: 5 }, /acute/);
+  rejects('right-triangle-trigonometry-calculator', { angleUnit: 'degrees', angle: 90, knownSide: 'adjacent', sideLength: 5 }, /acute/);
+});
+
+test('logarithms and exact base conversion respect domains', () => {
+  const logarithm = run('logarithm-calculator', { value: 100, base: 10 });
+  assert.equal(field(logarithm, 'Logarithm'), '2');
+  close(numberField(logarithm, 'Natural logarithm'), Math.log(100));
+  assert.equal(field(run('logarithm-calculator', { value: 8, base: 2 }), 'Logarithm'), '3');
+  rejects('logarithm-calculator', { value: 0, base: 10 }, /greater than zero/);
+  rejects('logarithm-calculator', { value: 10, base: 1 }, /cannot be 1/);
+  const conversion = run('number-base-converter', { value: '101010', fromBase: 2 });
+  assert.equal(field(conversion, 'Decimal'), '42');
+  assert.equal(field(conversion, 'Octal'), '52');
+  assert.equal(field(conversion, 'Hexadecimal'), '2A');
+  assert.equal(field(run('number-base-converter', { value: '-ff', fromBase: 16 }), 'Decimal'), '-255');
+  assert.equal(field(run('number-base-converter', { value: '000', fromBase: 2 }), 'Decimal'), '0');
+  rejects('number-base-converter', { value: '102', fromBase: 2 }, /not valid in base 2/);
+  rejects('number-base-converter', { value: '1.5', fromBase: 10 }, /not valid in base 10/);
+  rejects('number-base-converter', { value: '1'.repeat(257), fromBase: 10 }, /at most 256/);
+  const signedLimit = '-' + '9'.repeat(256);
+  assert.equal(field(run('number-base-converter', { value: signedLimit, fromBase: 10 }), 'Decimal'), signedLimit);
+  assert.equal(configs['number-base-converter'].fields.find((entry) => entry.id === 'value').maxlength, 257);
+});
+
+test('2x2 matrix determinant and inverse reject singular matrices', () => {
+  const matrix = run('2x2-matrix-calculator', { a: 4, b: 7, c: 2, d: 6 });
+  assert.equal(field(matrix, 'Determinant'), '10');
+  assert.equal(field(matrix, 'Inverse row 1'), '0.6, -0.7');
+  assert.equal(field(matrix, 'Inverse row 2'), '-0.2, 0.4');
+  rejects('2x2-matrix-calculator', { a: 1, b: 2, c: 2, d: 4 }, /singular/);
+  const exactMatrix = run('2x2-matrix-calculator', { a: 499999999999999, b: 5e14, c: 5e14, d: 500000000000001 });
+  assert.equal(field(exactMatrix, 'Determinant'), '-1');
+  assert.equal(field(exactMatrix, 'Inverse row 1'), '-500000000000000, 500000000000000');
+  assert.equal(field(exactMatrix, 'Inverse row 2'), '500000000000000, -500000000000000');
+  const hugeMatrix = run('2x2-matrix-calculator', { a: 1e308, b: 0, c: 0, d: 1e308 });
+  assert.equal(field(hugeMatrix, 'Determinant'), '1e+616');
+  assert.equal(field(hugeMatrix, 'Inverse row 1'), '1e-308, 0');
+  const tinyMatrix = run('2x2-matrix-calculator', { a: 1e-200, b: 0, c: 0, d: 9.999999999e-200 });
+  assert.equal(field(tinyMatrix, 'Determinant'), '1e-399');
+});
+
+test('simple and compound interest match independent growth formulas', () => {
+  const simple = run('simple-interest-calculator', { principal: 1000, annualRate: 5, years: 2 });
+  assert.equal(field(simple, 'Interest'), '100');
+  assert.equal(field(simple, 'Total amount'), '1100');
+  const compound = run('compound-interest-calculator', { principal: 1000, annualRate: 5, years: 10, compoundsPerYear: 12 });
+  close(numberField(compound, 'Amount'), 1000 * Math.pow(1 + 0.05 / 12, 120));
+  close(numberField(compound, 'Effective annual rate'), (Math.pow(1 + 0.05 / 12, 12) - 1) * 100);
+  assert.equal(field(run('compound-interest-calculator', { principal: 1000, annualRate: 0, years: 10, compoundsPerYear: '12' }), 'Amount'), '1000');
+  const tinyCompound = run('compound-interest-calculator', { principal: 1e15, annualRate: 1e-10, years: 1e-10, compoundsPerYear: '12' });
+  close(numberField(tinyCompound, 'Interest'), 1e-7, 1e-6, 0);
+  const tinyDailyCompound = run('compound-interest-calculator', { principal: 1e15, annualRate: 1e-320, years: 100, compoundsPerYear: '365' });
+  close(numberField(tinyDailyCompound, 'Interest'), 1e-305, 1e-6, 0);
+  rejects('simple-interest-calculator', { principal: 1000, annualRate: -1, years: 2 }, /cannot be negative/);
+  rejects('compound-interest-calculator', { principal: 1e300, annualRate: 100, years: 100, compoundsPerYear: '365' }, /non-finite/);
+});
+
+test('loan EMI handles interest and zero-rate amortization', () => {
+  const loan = run('loan-emi-calculator', { principal: 200000, annualRate: 9, months: 240 });
+  const rate = 0.09 / 12;
+  const expectedPayment = 200000 * rate * Math.pow(1 + rate, 240) / (Math.pow(1 + rate, 240) - 1);
+  close(numberField(loan, 'Monthly payment'), expectedPayment);
+  close(numberField(loan, 'Total interest'), expectedPayment * 240 - 200000);
+  const zero = run('loan-emi-calculator', { principal: 1200, annualRate: 0, months: 12 });
+  assert.equal(field(zero, 'Monthly payment'), '100');
+  assert.equal(field(zero, 'Total interest'), '0');
+  const tinyLoan = run('loan-emi-calculator', { principal: 1e-320, annualRate: 1e-10, months: 1200 });
+  assert.ok(numberField(tinyLoan, 'Monthly payment') > 0);
+  assert.ok(numberField(tinyLoan, 'Total interest') >= 0);
+  const tinyInterestLoan = run('loan-emi-calculator', { principal: 1e15, annualRate: 1e-16, months: 1200 });
+  close(numberField(tinyInterestLoan, 'Total interest'), 0.0500416666667, 1e-7, 0);
+  const smallRateLoan = run('loan-emi-calculator', { principal: 1e15, annualRate: 0.0009, months: 12 });
+  close(numberField(smallRateLoan, 'Total interest'), 4875006703.122486, 1e-7, 0);
+  const subnormalRateLoan = run('loan-emi-calculator', { principal: 1e15, annualRate: Number.MIN_VALUE, months: 1200 });
+  close(numberField(subnormalRateLoan, 'Total interest'), Number.MIN_VALUE * 1e15 * (1201 / 2400), 1e-7, 0);
+  rejects('loan-emi-calculator', { principal: 1000, annualRate: 5, months: 0 }, /at least 1/);
+});
+
+test('ROI and margin or markup use the correct denominators', () => {
+  const roi = run('roi-calculator', { initialInvestment: 1000, finalValue: 1250, years: 2 });
+  assert.equal(field(roi, 'Net profit'), '250');
+  assert.equal(field(roi, 'ROI'), '25%');
+  close(numberField(roi, 'Annualized return'), (Math.sqrt(1.25) - 1) * 100);
+  assert.equal(field(run('roi-calculator', { initialInvestment: 1000, finalValue: 1250, years: 0 }), 'Annualized return'), 'not calculated');
+  assert.equal(field(run('roi-calculator', { initialInvestment: 1000, finalValue: 0, years: 2 }), 'Annualized return'), '-100%');
+  const tinyRoi = run('roi-calculator', { initialInvestment: 1e14, finalValue: 100000000000001, years: 100 });
+  close(numberField(tinyRoi, 'Annualized return'), 1e-14, 1e-6, 0);
+  const nearTotalLoss = run('roi-calculator', { initialInvestment: 1e15, finalValue: 1e-10, years: 100 });
+  assert.equal(field(nearTotalLoss, 'Annualized return'), '-43.765867%');
+  const margin = run('profit-margin-markup-calculator', { cost: 80, sellingPrice: 100 });
+  assert.equal(field(margin, 'Profit'), '20');
+  assert.equal(field(margin, 'Margin'), '20%');
+  assert.equal(field(margin, 'Markup'), '25%');
+  assert.equal(field(run('profit-margin-markup-calculator', { cost: 80, sellingPrice: 0 }), 'Margin'), 'undefined');
+  rejects('roi-calculator', { initialInvestment: 0, finalValue: 10, years: 1 }, /greater than zero/);
+});
+
 test('numeric formatting rejects non-finite values and prints exact zero', () => {
   assert.equal(internal.fmt(0), '0');
   assert.equal(internal.fmt(-0), '0');
@@ -469,7 +715,7 @@ test('generated registry and page metadata are complete and internally consisten
 test('Math taxonomy and guide references use current descriptive SEO content', () => {
   const category = taxonomy.toolCategories.find((entry) => entry.name === 'Math');
   assert.equal(category.heading, 'Math calculators');
-  assert.match(category.description, /percentages, fractions, sequences, statistics, probability and number theory/i);
+  assert.match(category.description, /percentages, fractions, sequences, statistics, geometry, matrices, trigonometry, finance and number theory/i);
   assert.doesNotMatch(category.description, /digit sums|vanity phone|Minecraft/i);
   slugs.forEach((slug) => {
     const reference = relatedTools[slug].find((entry) => entry.href === 'https://dlmf.nist.gov/');
@@ -489,6 +735,7 @@ test('Math guides explain current numerical handling and configured limits', () 
   assert.match(guideParts('geometric-sequence-calculator').body, /ratio 1e15 and 23 terms/i);
   assert.match(guideParts('quadratic-equation-calculator').body, /4e-400/);
   assert.match(guideParts('quadratic-equation-calculator').body, /beyond ordinary Number range/i);
+  assert.match(guideParts('trapezoid-calculator').body, /8 \+ 5 \+ 5 \+ 5 = 23/);
 });
 
 function guideParts(slug) {
@@ -648,6 +895,35 @@ test('math UI enforces configured numeric bounds before running', () => {
   dom.elements.tipPercent.value = '101';
   dom.elements.mathRun.dispatch('click');
   assert.match(dom.elements.mathStatus.textContent, /at most 100/);
+});
+
+test('math UI ignores bounds on fields excluded by the selected mode', () => {
+  const pythagorean = createMathDom(configs['pythagorean-theorem-calculator']);
+  pythagorean.elements.c.value = '0';
+  pythagorean.elements.mathRun.dispatch('click');
+  assert.equal(pythagorean.elements.mathStatus.textContent, 'Complete');
+  assert.match(pythagorean.elements.mathText.textContent, /Hypotenuse c: 5/);
+  const triangle = createMathDom(configs['triangle-calculator']);
+  triangle.elements.mode.value = 'sas';
+  triangle.elements.c.value = '0';
+  triangle.elements.angleA.value = '200';
+  triangle.elements.mathRun.dispatch('click');
+  assert.equal(triangle.elements.mathStatus.textContent, 'Complete');
+  assert.match(triangle.elements.mathText.textContent, /Side c: 5/);
+  triangle.elements.mode.value = 'asa';
+  triangle.elements.c.value = '10000000000000000';
+  triangle.elements.mathRun.dispatch('click');
+  assert.match(triangle.elements.mathStatus.textContent, /Side c must be at most 1000000000000000/);
+  const percentage = createMathDom(configs['percentage-calculator']);
+  percentage.elements.solveFor.value = 'part';
+  percentage.elements.part.value = '10000000000000000';
+  percentage.elements.mathRun.dispatch('click');
+  assert.equal(percentage.elements.mathStatus.textContent, 'Complete');
+  assert.match(percentage.elements.mathText.textContent, /Part: 25/);
+  percentage.elements.solveFor.value = 'whole';
+  percentage.elements.mathRun.dispatch('click');
+  assert.match(percentage.elements.mathStatus.textContent, /Part must be at most 1000000000000000/);
+  assert.equal(percentage.elements.mathDownload.disabled, true);
 });
 
 test('math UI honors autoRun and recalculates after input changes', () => {

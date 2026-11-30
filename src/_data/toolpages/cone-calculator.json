@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Cone Calculator - Volume and Surface Area",
+  "description": "Calculate right circular cone slant height, volume, lateral area and total surface area.",
+  "primaryKeyword": "cone calculator",
+  "relatedTerms": [
+    "cone volume",
+    "cone surface area",
+    "slant height"
+  ],
+  "ogTitle": "Cone Calculator",
+  "ogDescription": "Calculate right circular cone slant height, volume, lateral area and total surface area.",
+  "ldDescription": "Calculate right circular cone slant height, volume, lateral area and total surface area.",
+  "breadcrumb": "Cone Calculator",
+  "kicker": "Math calculator",
+  "h1": "Cone Calculator",
+  "lede": "Calculate right circular cone slant height, volume, lateral area and total surface area.",
+  "faq": [
+    {
+      "q": "Is this Cone Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "cylinder-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "sphere-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "pythagorean-theorem-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

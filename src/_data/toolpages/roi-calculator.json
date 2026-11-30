@@ -1,0 +1,51 @@
+{
+  "metaTitle": "ROI Calculator - Return on Investment Percentage",
+  "description": "Calculate net profit, ROI and annualized return from an initial investment and final value.",
+  "primaryKeyword": "ROI calculator",
+  "relatedTerms": [
+    "return on investment",
+    "annualized ROI",
+    "investment return"
+  ],
+  "ogTitle": "ROI Calculator",
+  "ogDescription": "Calculate net profit, ROI and annualized return from an initial investment and final value.",
+  "ldDescription": "Calculate net profit, ROI and annualized return from an initial investment and final value.",
+  "breadcrumb": "ROI Calculator",
+  "kicker": "Math calculator",
+  "h1": "ROI Calculator",
+  "lede": "Calculate net profit, ROI and annualized return from an initial investment and final value.",
+  "faq": [
+    {
+      "q": "Is this ROI Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "profit-margin-markup-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "compound-interest-calculator",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "simple-interest-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

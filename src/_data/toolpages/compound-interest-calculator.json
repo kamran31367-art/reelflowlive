@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Compound Interest Calculator - Growth and Interest",
+  "description": "Calculate compound interest, final amount and effective annual rate with selectable compounding.",
+  "primaryKeyword": "compound interest calculator",
+  "relatedTerms": [
+    "compounding calculator",
+    "compound growth",
+    "effective annual rate"
+  ],
+  "ogTitle": "Compound Interest Calculator",
+  "ogDescription": "Calculate compound interest, final amount and effective annual rate with selectable compounding.",
+  "ldDescription": "Calculate compound interest, final amount and effective annual rate with selectable compounding.",
+  "breadcrumb": "Compound Interest Calculator",
+  "kicker": "Math calculator",
+  "h1": "Compound Interest Calculator",
+  "lede": "Calculate compound interest, final amount and effective annual rate with selectable compounding.",
+  "faq": [
+    {
+      "q": "Is this Compound Interest Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "simple-interest-calculator",
+      "letter": "S",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "loan-emi-calculator",
+      "letter": "L",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "roi-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

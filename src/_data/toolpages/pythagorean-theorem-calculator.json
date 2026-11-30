@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Pythagorean Theorem Calculator - Find a Side",
+  "description": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.",
+  "primaryKeyword": "pythagorean theorem calculator",
+  "relatedTerms": [
+    "find hypotenuse",
+    "missing leg",
+    "right triangle side"
+  ],
+  "ogTitle": "Pythagorean Theorem Calculator",
+  "ogDescription": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.",
+  "ldDescription": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.",
+  "breadcrumb": "Pythagorean Theorem Calculator",
+  "kicker": "Math calculator",
+  "h1": "Pythagorean Theorem Calculator",
+  "lede": "Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.",
+  "faq": [
+    {
+      "q": "Is this Pythagorean Theorem Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "triangle-calculator",
+      "letter": "T",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "right-triangle-trigonometry-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "distance-between-points-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

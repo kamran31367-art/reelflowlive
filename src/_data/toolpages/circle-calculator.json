@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Circle Calculator - Radius Area and Circumference",
+  "description": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions.",
+  "primaryKeyword": "circle calculator",
+  "relatedTerms": [
+    "area of circle",
+    "circumference calculator",
+    "circle radius"
+  ],
+  "ogTitle": "Circle Calculator",
+  "ogDescription": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions.",
+  "ldDescription": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions.",
+  "breadcrumb": "Circle Calculator",
+  "kicker": "Math calculator",
+  "h1": "Circle Calculator",
+  "lede": "Find circle diameter, circumference and area from the radius with formulas and unit assumptions.",
+  "faq": [
+    {
+      "q": "Is this Circle Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sphere-calculator",
+      "letter": "S",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "cylinder-calculator",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "rectangle-calculator",
+      "letter": "R",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

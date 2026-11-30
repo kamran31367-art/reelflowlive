@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Regular Polygon Calculator - Area and Angles",
+  "description": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.",
+  "primaryKeyword": "regular polygon calculator",
+  "relatedTerms": [
+    "polygon area",
+    "apothem calculator",
+    "interior angle"
+  ],
+  "ogTitle": "Regular Polygon Calculator",
+  "ogDescription": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.",
+  "ldDescription": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.",
+  "breadcrumb": "Regular Polygon Calculator",
+  "kicker": "Math calculator",
+  "h1": "Regular Polygon Calculator",
+  "lede": "Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.",
+  "faq": [
+    {
+      "q": "Is this Regular Polygon Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "rectangle-calculator",
+      "letter": "R",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "circle-calculator",
+      "letter": "C",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "triangle-calculator",
+      "letter": "T",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

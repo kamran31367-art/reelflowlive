@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Rectangle Calculator - Area Perimeter and Diagonal",
+  "description": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.",
+  "primaryKeyword": "rectangle calculator",
+  "relatedTerms": [
+    "rectangle area",
+    "rectangle perimeter",
+    "diagonal of rectangle"
+  ],
+  "ogTitle": "Rectangle Calculator",
+  "ogDescription": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.",
+  "ldDescription": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.",
+  "breadcrumb": "Rectangle Calculator",
+  "kicker": "Math calculator",
+  "h1": "Rectangle Calculator",
+  "lede": "Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.",
+  "faq": [
+    {
+      "q": "Is this Rectangle Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "trapezoid-calculator",
+      "letter": "T",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "regular-polygon-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "pythagorean-theorem-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

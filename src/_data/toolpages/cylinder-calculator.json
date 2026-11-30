@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Cylinder Calculator - Volume and Surface Area",
+  "description": "Calculate right circular cylinder volume, base area, lateral area and total surface area.",
+  "primaryKeyword": "cylinder calculator",
+  "relatedTerms": [
+    "cylinder volume",
+    "cylinder surface area",
+    "right circular cylinder"
+  ],
+  "ogTitle": "Cylinder Calculator",
+  "ogDescription": "Calculate right circular cylinder volume, base area, lateral area and total surface area.",
+  "ldDescription": "Calculate right circular cylinder volume, base area, lateral area and total surface area.",
+  "breadcrumb": "Cylinder Calculator",
+  "kicker": "Math calculator",
+  "h1": "Cylinder Calculator",
+  "lede": "Calculate right circular cylinder volume, base area, lateral area and total surface area.",
+  "faq": [
+    {
+      "q": "Is this Cylinder Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "cone-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "sphere-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "circle-calculator",
+      "letter": "C",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

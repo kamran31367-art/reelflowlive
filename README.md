@@ -13,7 +13,7 @@ deployed to GitHub Pages by GitHub Actions. All tools run in the browser.
    - **Tool page: ...** - browser title, meta description, kicker, heading, intro, FAQ, next tools.
    - **Tools list** - home cards, footer tool links and the sitemap order.
    - **Blog posts** - write, edit and publish articles (`draft` keeps a post off the site).
-   - **Advertising (Monetag)** - ad script settings (disabled until you fill them in).
+   - **Advertising (Monetag)** - ad script settings (zone and script URL already filled in).
    - **System page text** - 404 and privacy page titles.
 4. Click **Save**. Pages CMS commits to `main`; GitHub Actions rebuilds and deploys
    in about a minute.
@@ -50,7 +50,7 @@ and their related-tool lists.
 
 ## Tools
 
-155 tools, each a page plus a script in `src/assets/js/tools/`; the list and card
+260 tools, each a page plus a script in `src/assets/js/tools/`; the list and card
 text live in `src/_data/tools.json`, the page copy in `src/_data/toolpages/`.
 
 Core tools include:
@@ -67,6 +67,9 @@ Core tools include:
 - Developer: JSON/Base64/hash/password/URL tools, QR code generator (PNG/SVG),
   color contrast checker (WCAG).
 - Subtitles: SRT editor with VTT export.
+- Math, chemistry and physics: 55 math calculators (percentages, fractions, geometry,
+  interest and loans), 23 chemistry calculators and converters, 30 physics calculators
+  and unit converters, each with worked formulas and input guards.
 
 All libraries are vendored in `src/assets/js/vendor/` (no runtime CDN): qrcode-generator,
 gif.js, lamejs, pdf-lib, pdf.js, and MediaPipe tasks-vision with the selfie segmenter
@@ -99,8 +102,8 @@ After publishing a post, open Google Search Console > URL Inspection, paste the 
 article URL and choose **Request indexing**. The sitemap updates automatically, so a
 resubmission is not needed.
 
-The posts are in `src/blog/posts/`: one long-form guide per tool - all 155 tools have a
-published article, 155 in total. Every post is published right now; the draft switch still
+The posts are in `src/blog/posts/`: one long-form guide per tool - all 260 tools have a
+published article, 260 in total. Every post is published right now; the draft switch still
 works as described above.
 
 ## Advertising (Monetag)
@@ -123,6 +126,12 @@ To change or pause ads:
 The loader waits for the visitor to accept the cookie notice when
 **Wait for cookie consent** is on (recommended). If you change the cookie notice text,
 increase its **Version** in Site settings so visitors are asked again.
+
+Besides the Monetag tag, the footer carries a static Adsterra Smart Link
+(`asiafilm.org/4/`) labelled "Visit our ad partner (ad)" with
+`rel="sponsored noopener noreferrer"`. It only opens on a click, sets no cookies on this
+site, and is disclosed on the privacy page. The link lives in the footer partial, not in
+`ads.json`, so pausing ads does not remove it - edit the partial to change or drop it.
 
 ### Push notifications (`/sw.js`)
 
@@ -157,7 +166,7 @@ DNS keeps pointing at GitHub Pages.
 ```
 src/
   index.njk                  homepage template
-  <tool-slug>.njk            155 tool pages (tool UI markup)
+  <tool-slug>.njk            260 tool pages (tool UI markup)
   privacy.njk, 404.njk
   sitemap.njk
   blog/

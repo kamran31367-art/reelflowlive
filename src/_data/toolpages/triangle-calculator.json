@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Triangle Calculator - SSS SAS and ASA",
+  "description": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.",
+  "primaryKeyword": "triangle calculator",
+  "relatedTerms": [
+    "triangle area",
+    "SSS SAS ASA triangle",
+    "triangle angles"
+  ],
+  "ogTitle": "Triangle Calculator",
+  "ogDescription": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.",
+  "ldDescription": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.",
+  "breadcrumb": "Triangle Calculator",
+  "kicker": "Math calculator",
+  "h1": "Triangle Calculator",
+  "lede": "Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.",
+  "faq": [
+    {
+      "q": "Is this Triangle Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "pythagorean-theorem-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "right-triangle-trigonometry-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "distance-between-points-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

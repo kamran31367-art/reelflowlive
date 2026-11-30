@@ -8,7 +8,7 @@ const text = (id, label, value = '', extra = {}) => ({ id, label, type: 'text', 
 const num = (id, label, value, min = -1e15, max = 1e15, step = 'any', extra = {}) => ({ id, label, type: 'number', value, min, max, step, ...extra });
 const whole = (id, label, value, min = 0, max = 1000000, extra = {}) => num(id, label, value, min, max, 1, extra);
 const optionList = (options) => options.map(([value, label]) => ({ value, label }));
-const select = (id, label, value, options) => ({ id, label, type: 'select', value, options: optionList(options) });
+const select = (id, label, value, options, extra = {}) => ({ id, label, type: 'select', value, options: optionList(options), ...extra });
 
 const tools = [
   {
@@ -18,7 +18,7 @@ const tools = [
     desc: 'Find a percentage, part or whole from two known values with a clear formula and worked result.',
     primaryKeyword: 'percentage calculator',
     relatedTerms: ['find percentage', 'part percent whole', 'percentage formula'],
-    fields: [select('solveFor', 'Solve for', 'part', [['part', 'Part'], ['percentage', 'Percentage'], ['whole', 'Whole']]), num('percentage', 'Percentage (%)', 20), num('part', 'Part', 25), num('whole', 'Whole', 125)],
+    fields: [select('solveFor', 'Solve for', 'part', [['part', 'Part'], ['percentage', 'Percentage'], ['whole', 'Whole']]), num('percentage', 'Percentage (%)', 20, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['part', 'whole'] } }), num('part', 'Part', 25, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['percentage', 'whole'] } }), num('whole', 'Whole', 125, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['part', 'percentage'] } })],
     actionLabel: 'Calculate percentage',
     outputTitle: 'Percentage result',
     outputNote: 'Part = percentage x whole / 100; percentage = part x 100 / whole; whole = part x 100 / percentage.',
@@ -122,7 +122,7 @@ const tools = [
     desc: 'Solve any missing term in a proportion using cross multiplication, with an exact decimal result.',
     primaryKeyword: 'proportion calculator',
     relatedTerms: ['solve proportion', 'cross multiplication', 'missing ratio'],
-    fields: [select('solveFor', 'Solve for', 'fourth', [['first', 'First term'], ['second', 'Second term'], ['third', 'Third term'], ['fourth', 'Fourth term']]), num('first', 'First term', 3), num('second', 'Second term', 4), num('third', 'Third term', 9), num('fourth', 'Fourth term', 12)],
+    fields: [select('solveFor', 'Solve for', 'fourth', [['first', 'First term'], ['second', 'Second term'], ['third', 'Third term'], ['fourth', 'Fourth term']]), num('first', 'First term', 3, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['second', 'third', 'fourth'] } }), num('second', 'Second term', 4, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['first', 'third', 'fourth'] } }), num('third', 'Third term', 9, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['first', 'second', 'fourth'] } }), num('fourth', 'Fourth term', 12, -1e15, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['first', 'second', 'third'] } })],
     actionLabel: 'Solve proportion',
     outputTitle: 'Proportion result',
     outputNote: 'In a / b = c / d, the cross products are equal: a x d = b x c.',
@@ -187,7 +187,7 @@ const tools = [
     desc: 'Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.',
     primaryKeyword: 'scientific notation calculator',
     relatedTerms: ['scientific notation converter', 'standard notation', 'coefficient exponent'],
-    fields: [select('mode', 'Conversion', 'toScientific', [['toScientific', 'Decimal to scientific notation'], ['toStandard', 'Scientific to standard decimal']]), text('decimal', 'Decimal value', '0.00125'), text('coefficient', 'Coefficient', '1.25'), whole('exponent', 'Power of ten', -3, -1000, 1000)],
+    fields: [select('mode', 'Conversion', 'toScientific', [['toScientific', 'Decimal to scientific notation'], ['toStandard', 'Scientific to standard decimal']]), text('decimal', 'Decimal value', '0.00125'), text('coefficient', 'Coefficient', '1.25'), whole('exponent', 'Power of ten', -3, -1000, 1000, { activeWhen: { field: 'mode', values: ['toStandard'] } })],
     actionLabel: 'Convert notation',
     outputTitle: 'Scientific notation result',
     outputNote: 'Scientific notation uses coefficient x 10^exponent; exact decimal input avoids binary rounding.',
@@ -400,11 +400,297 @@ const tools = [
     outputTitle: 'Slope result',
     outputNote: 'Slope = change in y / change in x; identical points are rejected and vertical lines have undefined slope.',
     relatedSlugs: ['quadratic-equation-calculator', 'proportion-calculator', 'ratio-calculator']
+  },
+  {
+    slug: 'linear-equation-solver',
+    name: 'Linear Equation Solver',
+    metaTitle: 'Linear Equation Solver - Solve ax + b = c',
+    desc: 'Solve a one-variable linear equation and check the result with a clear step-by-step report.',
+    primaryKeyword: 'linear equation solver',
+    relatedTerms: ['solve linear equation', 'ax plus b equals c', 'one variable equation'],
+    fields: [num('a', 'Coefficient a', 2), num('b', 'Constant b', -8), num('c', 'Right side c', 6)],
+    actionLabel: 'Solve linear equation',
+    outputTitle: 'Linear equation result',
+    outputNote: 'For ax + b = c, x = (c - b) / a; coefficient a cannot be zero.',
+    relatedSlugs: ['system-of-equations-solver', 'quadratic-equation-calculator', 'proportion-calculator']
+  },
+  {
+    slug: 'system-of-equations-solver',
+    name: 'System of Equations Solver',
+    metaTitle: 'System of Equations Solver - Two Linear Equations',
+    desc: 'Solve two linear equations in x and y, including unique, no-solution and infinite-solution cases.',
+    primaryKeyword: 'system of equations solver',
+    relatedTerms: ['two equations solver', 'simultaneous equations', 'Cramer rule'],
+    fields: [num('a1', 'Equation 1 coefficient a', 2), num('b1', 'Equation 1 coefficient b', 3), num('c1', 'Equation 1 right side', 7), num('a2', 'Equation 2 coefficient a', 1), num('b2', 'Equation 2 coefficient b', -1), num('c2', 'Equation 2 right side', 1)],
+    actionLabel: 'Solve system',
+    outputTitle: 'System solution',
+    outputNote: 'Uses determinant a1*b2 - a2*b1 and Cramer’s rule; a zero determinant is classified by consistency.',
+    relatedSlugs: ['linear-equation-solver', '2x2-matrix-calculator', 'quadratic-equation-calculator']
+  },
+  {
+    slug: 'circle-calculator',
+    name: 'Circle Calculator',
+    metaTitle: 'Circle Calculator - Radius Area and Circumference',
+    desc: 'Find circle diameter, circumference and area from the radius with formulas and unit assumptions.',
+    primaryKeyword: 'circle calculator',
+    relatedTerms: ['area of circle', 'circumference calculator', 'circle radius'],
+    fields: [num('radius', 'Radius', 5, 0.000000001, 1e15)],
+    actionLabel: 'Calculate circle',
+    outputTitle: 'Circle result',
+    outputNote: 'Diameter = 2r; circumference = 2*pi*r; area = pi*r^2. All lengths must use the same unit.',
+    relatedSlugs: ['sphere-calculator', 'cylinder-calculator', 'rectangle-calculator']
+  },
+  {
+    slug: 'triangle-calculator',
+    name: 'Triangle Calculator',
+    metaTitle: 'Triangle Calculator - SSS SAS and ASA',
+    desc: 'Calculate triangle sides, angles, area and perimeter from SSS, SAS or ASA measurements.',
+    primaryKeyword: 'triangle calculator',
+    relatedTerms: ['triangle area', 'SSS SAS ASA triangle', 'triangle angles'],
+    fields: [select('mode', 'Known measurements', 'sss', [['sss', 'Three sides (SSS)'], ['sas', 'Two sides and included angle (SAS)'], ['asa', 'Two angles and a side (ASA)']]), num('a', 'Side a', 3, 0.000000001, 1e15, 'any', { activeWhen: { field: 'mode', values: ['sss', 'sas'] } }), num('b', 'Side b', 4, 0.000000001, 1e15, 'any', { activeWhen: { field: 'mode', values: ['sss', 'sas'] } }), num('c', 'Side c', 5, 0.000000001, 1e15, 'any', { activeWhen: { field: 'mode', values: ['sss', 'asa'] } }), num('angleA', 'Angle A (degrees)', 36.86989765, 0, 180, 'any', { activeWhen: { field: 'mode', values: ['asa'] } }), num('angleB', 'Angle B (degrees)', 53.13010235, 0, 180, 'any', { activeWhen: { field: 'mode', values: ['asa'] } }), num('includedAngleC', 'Included angle C (degrees)', 90, 0, 180, 'any', { activeWhen: { field: 'mode', values: ['sas'] } })],
+    actionLabel: 'Calculate triangle',
+    outputTitle: 'Triangle result',
+    outputNote: 'SSS uses the cosine rule and Heron’s formula; SAS uses the included angle; ASA uses the angle sum and sine rule. Angles are in degrees.',
+    relatedSlugs: ['pythagorean-theorem-calculator', 'right-triangle-trigonometry-calculator', 'distance-between-points-calculator']
+  },
+  {
+    slug: 'pythagorean-theorem-calculator',
+    name: 'Pythagorean Theorem Calculator',
+    metaTitle: 'Pythagorean Theorem Calculator - Find a Side',
+    desc: 'Find the hypotenuse or a missing leg of a right triangle and verify the Pythagorean relationship.',
+    primaryKeyword: 'pythagorean theorem calculator',
+    relatedTerms: ['find hypotenuse', 'missing leg', 'right triangle side'],
+    fields: [select('solveFor', 'Solve for', 'hypotenuse', [['hypotenuse', 'Hypotenuse (c)'], ['legA', 'Leg a'], ['legB', 'Leg b']]), num('a', 'Leg a', 3, 0.000000001, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['hypotenuse', 'legB'] } }), num('b', 'Leg b', 4, 0.000000001, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['hypotenuse', 'legA'] } }), num('c', 'Hypotenuse c', 5, 0.000000001, 1e15, 'any', { activeWhen: { field: 'solveFor', values: ['legA', 'legB'] } })],
+    actionLabel: 'Calculate triangle side',
+    outputTitle: 'Pythagorean result',
+    outputNote: 'For a right triangle, c^2 = a^2 + b^2; the hypotenuse must be longer than either leg.',
+    relatedSlugs: ['triangle-calculator', 'right-triangle-trigonometry-calculator', 'distance-between-points-calculator']
+  },
+  {
+    slug: 'distance-between-points-calculator',
+    name: 'Distance Between Points Calculator',
+    metaTitle: 'Distance Between Points Calculator - 2D and 3D',
+    desc: 'Calculate straight-line distance and coordinate changes between two points in two or three dimensions.',
+    primaryKeyword: 'distance between points calculator',
+    relatedTerms: ['2D 3D distance', 'coordinate distance', 'Euclidean distance'],
+    fields: [select('dimensions', 'Dimensions', '2d', [['2d', '2D (x and y)'], ['3d', '3D (x, y and z)']]), num('x1', 'First point x', 1), num('y1', 'First point y', 2), num('z1', 'First point z', 0, -1e15, 1e15, 'any', { activeWhen: { field: 'dimensions', values: ['3d'] } }), num('x2', 'Second point x', 4), num('y2', 'Second point y', 6), num('z2', 'Second point z', 0, -1e15, 1e15, 'any', { activeWhen: { field: 'dimensions', values: ['3d'] } })],
+    actionLabel: 'Calculate distance',
+    outputTitle: 'Distance result',
+    outputNote: 'Distance is the square root of the sum of squared coordinate changes; 2D mode ignores z.',
+    relatedSlugs: ['midpoint-calculator', 'slope-calculator', 'pythagorean-theorem-calculator']
+  },
+  {
+    slug: 'midpoint-calculator',
+    name: 'Midpoint Calculator',
+    metaTitle: 'Midpoint Calculator - 2D and 3D Coordinates',
+    desc: 'Find the midpoint of a line segment in two or three dimensions from its endpoint coordinates.',
+    primaryKeyword: 'midpoint calculator',
+    relatedTerms: ['midpoint formula', 'segment midpoint', '3D midpoint'],
+    fields: [select('dimensions', 'Dimensions', '2d', [['2d', '2D (x and y)'], ['3d', '3D (x, y and z)']]), num('x1', 'First point x', 1), num('y1', 'First point y', 2), num('z1', 'First point z', 3, -1e15, 1e15, 'any', { activeWhen: { field: 'dimensions', values: ['3d'] } }), num('x2', 'Second point x', 5), num('y2', 'Second point y', 10), num('z2', 'Second point z', 9, -1e15, 1e15, 'any', { activeWhen: { field: 'dimensions', values: ['3d'] } })],
+    actionLabel: 'Calculate midpoint',
+    outputTitle: 'Midpoint result',
+    outputNote: 'Each midpoint coordinate is the average of the two matching endpoints; 2D mode ignores z.',
+    relatedSlugs: ['distance-between-points-calculator', 'slope-calculator', 'rectangle-calculator']
+  },
+  {
+    slug: 'rectangle-calculator',
+    name: 'Rectangle Calculator',
+    metaTitle: 'Rectangle Calculator - Area Perimeter and Diagonal',
+    desc: 'Calculate rectangle area, perimeter, diagonal and length-to-width ratio from two side lengths.',
+    primaryKeyword: 'rectangle calculator',
+    relatedTerms: ['rectangle area', 'rectangle perimeter', 'diagonal of rectangle'],
+    fields: [num('width', 'Width', 8, 0.000000001, 1e15), num('length', 'Length', 5, 0.000000001, 1e15)],
+    actionLabel: 'Calculate rectangle',
+    outputTitle: 'Rectangle result',
+    outputNote: 'Area = width x length; perimeter = 2(width + length); diagonal = sqrt(width^2 + length^2).',
+    relatedSlugs: ['trapezoid-calculator', 'regular-polygon-calculator', 'pythagorean-theorem-calculator']
+  },
+  {
+    slug: 'trapezoid-calculator',
+    name: 'Trapezoid Calculator',
+    metaTitle: 'Trapezoid Calculator - Area Perimeter and Midsegment',
+    desc: 'Calculate trapezoid area, perimeter and midsegment from two bases, height and leg lengths.',
+    primaryKeyword: 'trapezoid calculator',
+    relatedTerms: ['trapezoid area', 'trapezoid perimeter', 'trapezoid midsegment'],
+    fields: [num('baseA', 'First parallel base', 8, 0.000000001, 1e15), num('baseB', 'Second parallel base', 5, 0.000000001, 1e15), num('height', 'Height', 4, 0.000000001, 1e15), num('legC', 'Leg c', 5, 0.000000001, 1e15), num('legD', 'Leg d', 5, 0.000000001, 1e15)],
+    actionLabel: 'Calculate trapezoid',
+    outputTitle: 'Trapezoid result',
+    outputNote: 'Area = average of the parallel bases x height; perimeter adds both bases and both legs.',
+    relatedSlugs: ['rectangle-calculator', 'triangle-calculator', 'regular-polygon-calculator']
+  },
+  {
+    slug: 'regular-polygon-calculator',
+    name: 'Regular Polygon Calculator',
+    metaTitle: 'Regular Polygon Calculator - Area and Angles',
+    desc: 'Find regular polygon area, perimeter, apothem, circumradius and interior or exterior angles.',
+    primaryKeyword: 'regular polygon calculator',
+    relatedTerms: ['polygon area', 'apothem calculator', 'interior angle'],
+    fields: [whole('sides', 'Number of sides', 6, 3, 10000), num('sideLength', 'Side length', 4, 0.000000001, 1e15)],
+    actionLabel: 'Calculate polygon',
+    outputTitle: 'Regular polygon result',
+    outputNote: 'Supports 3 through 10,000 sides; all sides and angles are equal in a regular polygon.',
+    relatedSlugs: ['rectangle-calculator', 'circle-calculator', 'triangle-calculator']
+  },
+  {
+    slug: 'cylinder-calculator',
+    name: 'Cylinder Calculator',
+    metaTitle: 'Cylinder Calculator - Volume and Surface Area',
+    desc: 'Calculate right circular cylinder volume, base area, lateral area and total surface area.',
+    primaryKeyword: 'cylinder calculator',
+    relatedTerms: ['cylinder volume', 'cylinder surface area', 'right circular cylinder'],
+    fields: [num('radius', 'Radius', 3, 0.000000001, 1e15), num('height', 'Height', 10, 0.000000001, 1e15)],
+    actionLabel: 'Calculate cylinder',
+    outputTitle: 'Cylinder result',
+    outputNote: 'Volume = pi*r^2*h; lateral area = 2*pi*r*h; total surface area includes both circular bases.',
+    relatedSlugs: ['cone-calculator', 'sphere-calculator', 'circle-calculator']
+  },
+  {
+    slug: 'sphere-calculator',
+    name: 'Sphere Calculator',
+    metaTitle: 'Sphere Calculator - Volume and Surface Area',
+    desc: 'Calculate sphere diameter, surface area and volume from its radius with clear formulas.',
+    primaryKeyword: 'sphere calculator',
+    relatedTerms: ['sphere volume', 'sphere surface area', 'ball volume'],
+    fields: [num('radius', 'Radius', 4, 0.000000001, 1e15)],
+    actionLabel: 'Calculate sphere',
+    outputTitle: 'Sphere result',
+    outputNote: 'Surface area = 4*pi*r^2; volume = 4/3*pi*r^3. Radius and height use the same length unit.',
+    relatedSlugs: ['circle-calculator', 'cylinder-calculator', 'cone-calculator']
+  },
+  {
+    slug: 'cone-calculator',
+    name: 'Cone Calculator',
+    metaTitle: 'Cone Calculator - Volume and Surface Area',
+    desc: 'Calculate right circular cone slant height, volume, lateral area and total surface area.',
+    primaryKeyword: 'cone calculator',
+    relatedTerms: ['cone volume', 'cone surface area', 'slant height'],
+    fields: [num('radius', 'Base radius', 3, 0.000000001, 1e15), num('height', 'Perpendicular height', 4, 0.000000001, 1e15)],
+    actionLabel: 'Calculate cone',
+    outputTitle: 'Cone result',
+    outputNote: 'Slant height = sqrt(r^2 + h^2); volume = pi*r^2*h/3; total area includes the base.',
+    relatedSlugs: ['cylinder-calculator', 'sphere-calculator', 'pythagorean-theorem-calculator']
+  },
+  {
+    slug: 'right-triangle-trigonometry-calculator',
+    name: 'Right Triangle Trigonometry Calculator',
+    metaTitle: 'Right Triangle Trigonometry Calculator - Ratios',
+    desc: 'Calculate right triangle sides and sine, cosine, tangent and reciprocal ratios from an acute angle.',
+    primaryKeyword: 'right triangle trigonometry calculator',
+    relatedTerms: ['SOH CAH TOA', 'trig ratios', 'acute angle triangle'],
+    fields: [select('angleUnit', 'Angle unit', 'radians', [['radians', 'Radians'], ['degrees', 'Degrees']]), num('angle', 'Acute angle', 0.5, 0.000000001, 89.999999999), select('knownSide', 'Known side', 'opposite', [['opposite', 'Opposite side'], ['adjacent', 'Adjacent side'], ['hypotenuse', 'Hypotenuse']]), num('sideLength', 'Known side length', 5, 0.000000001, 1e15)],
+    actionLabel: 'Calculate trigonometry',
+    outputTitle: 'Trigonometry result',
+    outputNote: 'The selected angle must be acute. Sine, cosine and tangent use the opposite, adjacent and hypotenuse sides.',
+    relatedSlugs: ['triangle-calculator', 'pythagorean-theorem-calculator', 'circle-calculator']
+  },
+  {
+    slug: 'logarithm-calculator',
+    name: 'Logarithm Calculator',
+    metaTitle: 'Logarithm Calculator - Any Base Natural and Base 10',
+    desc: 'Calculate a logarithm in any valid base and compare it with natural log and base-10 log.',
+    primaryKeyword: 'logarithm calculator',
+    relatedTerms: ['log calculator', 'natural logarithm', 'change of base'],
+    fields: [num('value', 'Number (x)', 100, 0.000000000001, 1e300), num('base', 'Logarithm base', 10, 0.000000000001, 1e300)],
+    actionLabel: 'Calculate logarithm',
+    outputTitle: 'Logarithm result',
+    outputNote: 'log base b of x = ln(x) / ln(b); x must be positive and b must be positive and not equal to 1.',
+    relatedSlugs: ['exponent-calculator', 'scientific-notation-calculator', 'number-base-converter']
+  },
+  {
+    slug: 'number-base-converter',
+    name: 'Number Base Converter',
+    metaTitle: 'Number Base Converter - Binary Octal Decimal Hex',
+    desc: 'Convert signed whole numbers exactly between binary, octal, decimal and hexadecimal bases.',
+    primaryKeyword: 'number base converter',
+    relatedTerms: ['binary to hex', 'decimal to octal', 'base 2 converter'],
+    fields: [text('value', 'Whole number', '101010', { maxlength: 257, help: 'Enter up to 256 digits without a 0x, 0o or 0b prefix. Fractions are not supported.' }), select('fromBase', 'Input base', '2', [['2', 'Binary (base 2)'], ['8', 'Octal (base 8)'], ['10', 'Decimal (base 10)'], ['16', 'Hexadecimal (base 16)']])],
+    actionLabel: 'Convert number base',
+    outputTitle: 'Base conversion result',
+    outputNote: 'Exact BigInt conversion supports signed whole numbers; hexadecimal output uses uppercase digits.',
+    relatedSlugs: ['decimal-to-fraction-converter', 'logarithm-calculator', 'scientific-notation-calculator']
+  },
+  {
+    slug: '2x2-matrix-calculator',
+    name: '2x2 Matrix Determinant and Inverse Calculator',
+    metaTitle: '2x2 Matrix Determinant and Inverse Calculator',
+    desc: 'Calculate a 2x2 matrix determinant and inverse, with a clear singular-matrix check.',
+    primaryKeyword: '2x2 matrix calculator',
+    relatedTerms: ['matrix determinant', 'matrix inverse', '2 by 2 matrix'],
+    fields: [num('a', 'Row 1 column 1 (a)', 4), num('b', 'Row 1 column 2 (b)', 7), num('c', 'Row 2 column 1 (c)', 2), num('d', 'Row 2 column 2 (d)', 6)],
+    actionLabel: 'Calculate matrix',
+    outputTitle: 'Matrix result',
+    outputNote: 'Determinant = ad - bc; a zero determinant means the matrix is singular and has no inverse.',
+    relatedSlugs: ['system-of-equations-solver', 'linear-equation-solver', 'quadratic-equation-calculator']
+  },
+  {
+    slug: 'simple-interest-calculator',
+    name: 'Simple Interest Calculator',
+    metaTitle: 'Simple Interest Calculator - Principal Rate Time',
+    desc: 'Calculate simple interest and total repayment from principal, annual rate and time in years.',
+    primaryKeyword: 'simple interest calculator',
+    relatedTerms: ['interest formula', 'simple interest loan', 'principal rate time'],
+    fields: [num('principal', 'Principal amount', 1000, 0, 1e15), num('annualRate', 'Annual interest rate (%)', 5, 0, 100), num('years', 'Time (years)', 2, 0, 100)],
+    actionLabel: 'Calculate simple interest',
+    outputTitle: 'Simple interest result',
+    outputNote: 'Interest = principal x annual rate x years / 100; no currency conversion or fees are included.',
+    relatedSlugs: ['compound-interest-calculator', 'loan-emi-calculator', 'roi-calculator']
+  },
+  {
+    slug: 'compound-interest-calculator',
+    name: 'Compound Interest Calculator',
+    metaTitle: 'Compound Interest Calculator - Growth and Interest',
+    desc: 'Calculate compound interest, final amount and effective annual rate with selectable compounding.',
+    primaryKeyword: 'compound interest calculator',
+    relatedTerms: ['compounding calculator', 'compound growth', 'effective annual rate'],
+    fields: [num('principal', 'Principal amount', 1000, 0, 1e15), num('annualRate', 'Annual interest rate (%)', 5, 0, 100), num('years', 'Time (years)', 10, 0, 100), select('compoundsPerYear', 'Compounding periods per year', '12', [['1', 'Annually'], ['2', 'Semiannually'], ['4', 'Quarterly'], ['12', 'Monthly'], ['365', 'Daily']])],
+    actionLabel: 'Calculate compound interest',
+    outputTitle: 'Compound interest result',
+    outputNote: 'Amount = P(1 + r/n)^(n*t); fees, taxes, deposits and withdrawals are excluded.',
+    relatedSlugs: ['simple-interest-calculator', 'loan-emi-calculator', 'roi-calculator']
+  },
+  {
+    slug: 'loan-emi-calculator',
+    name: 'Loan EMI Calculator',
+    metaTitle: 'Loan EMI Calculator - Monthly Payment and Interest',
+    desc: 'Calculate monthly loan EMI, total payment and total interest from principal, rate and tenure.',
+    primaryKeyword: 'loan EMI calculator',
+    relatedTerms: ['EMI calculator', 'monthly loan payment', 'loan repayment'],
+    fields: [num('principal', 'Loan principal', 200000, 0, 1e15), num('annualRate', 'Annual interest rate (%)', 9, 0, 100), whole('months', 'Loan tenure (months)', 240, 1, 1200)],
+    actionLabel: 'Calculate EMI',
+    outputTitle: 'Loan EMI result',
+    outputNote: 'Uses a fixed monthly rate and equal monthly payments; fees and insurance are excluded.',
+    relatedSlugs: ['compound-interest-calculator', 'simple-interest-calculator', 'roi-calculator']
+  },
+  {
+    slug: 'roi-calculator',
+    name: 'ROI Calculator',
+    metaTitle: 'ROI Calculator - Return on Investment Percentage',
+    desc: 'Calculate net profit, ROI and annualized return from an initial investment and final value.',
+    primaryKeyword: 'ROI calculator',
+    relatedTerms: ['return on investment', 'annualized ROI', 'investment return'],
+    fields: [num('initialInvestment', 'Initial investment', 1000, 0.000000001, 1e15), num('finalValue', 'Final value', 1250, 0, 1e15), num('years', 'Investment period (years)', 2, 0, 100)],
+    actionLabel: 'Calculate ROI',
+    outputTitle: 'ROI result',
+    outputNote: 'ROI = (final - initial) / initial x 100; annualized return assumes a positive initial and final value.',
+    relatedSlugs: ['profit-margin-markup-calculator', 'compound-interest-calculator', 'simple-interest-calculator']
+  },
+  {
+    slug: 'profit-margin-markup-calculator',
+    name: 'Profit Margin and Markup Calculator',
+    metaTitle: 'Profit Margin and Markup Calculator - Cost Price',
+    desc: 'Calculate profit, gross margin percentage and markup percentage from cost and selling price.',
+    primaryKeyword: 'profit margin and markup calculator',
+    relatedTerms: ['margin vs markup', 'gross margin', 'markup formula'],
+    fields: [num('cost', 'Cost price', 80, 0.000000001, 1e15), num('sellingPrice', 'Selling price', 100, 0, 1e15)],
+    actionLabel: 'Calculate margin and markup',
+    outputTitle: 'Margin and markup result',
+    outputNote: 'Markup divides profit by cost; margin divides profit by selling price. Margin is undefined at a zero selling price.',
+    relatedSlugs: ['roi-calculator', 'percentage-calculator', 'discount-calculator']
   }
 ];
 
-if (tools.length !== 30 || new Set(tools.map((tool) => tool.slug)).size !== 30) {
-  throw new Error('Math Phase 1 must contain exactly 30 unique tools.');
+if (tools.length !== 52 || new Set(tools.map((tool) => tool.slug)).size !== 52) {
+  throw new Error('Math Phases 1 and 2 must contain exactly 52 unique tools.');
 }
 
 const readJson = (relativePath, fallback) => {

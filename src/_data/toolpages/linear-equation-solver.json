@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Linear Equation Solver - Solve ax + b = c",
+  "description": "Solve a one-variable linear equation and check the result with a clear step-by-step report.",
+  "primaryKeyword": "linear equation solver",
+  "relatedTerms": [
+    "solve linear equation",
+    "ax plus b equals c",
+    "one variable equation"
+  ],
+  "ogTitle": "Linear Equation Solver",
+  "ogDescription": "Solve a one-variable linear equation and check the result with a clear step-by-step report.",
+  "ldDescription": "Solve a one-variable linear equation and check the result with a clear step-by-step report.",
+  "breadcrumb": "Linear Equation Solver",
+  "kicker": "Math calculator",
+  "h1": "Linear Equation Solver",
+  "lede": "Solve a one-variable linear equation and check the result with a clear step-by-step report.",
+  "faq": [
+    {
+      "q": "Is this Linear Equation Solver free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "system-of-equations-solver",
+      "letter": "S",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "quadratic-equation-calculator",
+      "letter": "Q",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "proportion-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}
