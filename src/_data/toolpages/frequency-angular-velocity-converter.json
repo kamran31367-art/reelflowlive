@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Frequency Converter - Hz rpm rad/s deg/s",
+  "description": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second and degrees per second.",
+  "primaryKeyword": "frequency converter",
+  "relatedTerms": [
+    "Hz to rpm",
+    "angular velocity",
+    "rad/s conversion"
+  ],
+  "ogTitle": "Frequency & Angular Velocity Converter",
+  "ogDescription": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second and degrees per second.",
+  "ldDescription": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second and degrees per second.",
+  "breadcrumb": "Frequency & Angular Velocity Converter",
+  "kicker": "Physics calculator",
+  "h1": "Frequency & Angular Velocity Converter",
+  "lede": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second and degrees per second.",
+  "faq": [
+    {
+      "q": "Is Frequency & Angular Velocity Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "time-duration-converter",
+      "letter": "T",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "pendulum-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "speed-velocity-converter",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

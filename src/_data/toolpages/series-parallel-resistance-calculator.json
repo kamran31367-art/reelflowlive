@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Series and Parallel Resistance Calculator",
+  "description": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor.",
+  "primaryKeyword": "series and parallel resistance calculator",
+  "relatedTerms": [
+    "equivalent resistance",
+    "parallel resistor calculator",
+    "series resistance"
+  ],
+  "ogTitle": "Series & Parallel Resistance Calculator",
+  "ogDescription": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor.",
+  "ldDescription": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor.",
+  "breadcrumb": "Series & Parallel Resistance Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Series & Parallel Resistance Calculator",
+  "lede": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor.",
+  "faq": [
+    {
+      "q": "Is Series & Parallel Resistance Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "ohms-law-calculator",
+      "letter": "O",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "power-converter",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "energy-work-heat-converter",
+      "letter": "E",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

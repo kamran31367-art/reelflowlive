@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Buoyancy Calculator - Archimedes Fb = rho g V",
+  "description": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle.",
+  "primaryKeyword": "buoyancy calculator",
+  "relatedTerms": [
+    "Archimedes principle",
+    "buoyant force",
+    "displaced volume"
+  ],
+  "ogTitle": "Buoyancy Calculator",
+  "ogDescription": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle.",
+  "ldDescription": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle.",
+  "breadcrumb": "Buoyancy Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Buoyancy Calculator",
+  "lede": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle.",
+  "faq": [
+    {
+      "q": "Is Buoyancy Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "hydrostatic-pressure-calculator",
+      "letter": "H",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "density-calculator",
+      "letter": "D",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "volume-capacity-converter",
+      "letter": "V",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

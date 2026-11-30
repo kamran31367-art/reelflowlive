@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Speed Converter - mph km/h m/s Knots",
+  "description": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots and centimetres per second.",
+  "primaryKeyword": "speed converter",
+  "relatedTerms": [
+    "mph to km/h",
+    "m/s converter",
+    "knots conversion"
+  ],
+  "ogTitle": "Speed & Velocity Converter",
+  "ogDescription": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots and centimetres per second.",
+  "ldDescription": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots and centimetres per second.",
+  "breadcrumb": "Speed & Velocity Converter",
+  "kicker": "Physics calculator",
+  "h1": "Speed & Velocity Converter",
+  "lede": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots and centimetres per second.",
+  "faq": [
+    {
+      "q": "Is Speed & Velocity Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "length-distance-converter",
+      "letter": "L",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "speed-distance-time-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "acceleration-calculator",
+      "letter": "A",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

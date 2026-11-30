@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Length Converter - Distance Units Online",
+  "description": "Convert length and distance between metric and imperial units, from millimetres and inches to miles and nautical miles.",
+  "primaryKeyword": "length converter",
+  "relatedTerms": [
+    "distance conversion",
+    "metric to imperial",
+    "nautical mile"
+  ],
+  "ogTitle": "Length & Distance Converter",
+  "ogDescription": "Convert length and distance between metric and imperial units, from millimetres and inches to miles and nautical miles.",
+  "ldDescription": "Convert length and distance between metric and imperial units, from millimetres and inches to miles and nautical miles.",
+  "breadcrumb": "Length & Distance Converter",
+  "kicker": "Physics calculator",
+  "h1": "Length & Distance Converter",
+  "lede": "Convert length and distance between metric and imperial units, from millimetres and inches to miles and nautical miles.",
+  "faq": [
+    {
+      "q": "Is Length & Distance Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "area-converter",
+      "letter": "A",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "volume-capacity-converter",
+      "letter": "V",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "speed-velocity-converter",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

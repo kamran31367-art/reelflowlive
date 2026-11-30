@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Power Converter - W kW hp BTU per Hour",
+  "description": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories per second.",
+  "primaryKeyword": "power converter",
+  "relatedTerms": [
+    "kilowatts to horsepower",
+    "watt conversion",
+    "BTU per hour"
+  ],
+  "ogTitle": "Power Converter",
+  "ogDescription": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories per second.",
+  "ldDescription": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories per second.",
+  "breadcrumb": "Power Converter",
+  "kicker": "Physics calculator",
+  "h1": "Power Converter",
+  "lede": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories per second.",
+  "faq": [
+    {
+      "q": "Is Power Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "energy-work-heat-converter",
+      "letter": "E",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "work-power-calculator",
+      "letter": "W",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "ohms-law-calculator",
+      "letter": "O",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

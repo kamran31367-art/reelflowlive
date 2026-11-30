@@ -1,0 +1,2949 @@
+{
+  "length-distance-converter": {
+    "engine": "physics",
+    "operation": "length-distance-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "mi",
+        "options": [
+          {
+            "value": "m",
+            "label": "Metre (m)"
+          },
+          {
+            "value": "km",
+            "label": "Kilometre (km)"
+          },
+          {
+            "value": "cm",
+            "label": "Centimetre (cm)"
+          },
+          {
+            "value": "mm",
+            "label": "Millimetre (mm)"
+          },
+          {
+            "value": "um",
+            "label": "Micrometre (um)"
+          },
+          {
+            "value": "in",
+            "label": "Inch (in)"
+          },
+          {
+            "value": "ft",
+            "label": "Foot (ft)"
+          },
+          {
+            "value": "yd",
+            "label": "Yard (yd)"
+          },
+          {
+            "value": "mi",
+            "label": "Mile (mi)"
+          },
+          {
+            "value": "nmi",
+            "label": "Nautical mile (nmi)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "km",
+        "options": [
+          {
+            "value": "m",
+            "label": "Metre (m)"
+          },
+          {
+            "value": "km",
+            "label": "Kilometre (km)"
+          },
+          {
+            "value": "cm",
+            "label": "Centimetre (cm)"
+          },
+          {
+            "value": "mm",
+            "label": "Millimetre (mm)"
+          },
+          {
+            "value": "um",
+            "label": "Micrometre (um)"
+          },
+          {
+            "value": "in",
+            "label": "Inch (in)"
+          },
+          {
+            "value": "ft",
+            "label": "Foot (ft)"
+          },
+          {
+            "value": "yd",
+            "label": "Yard (yd)"
+          },
+          {
+            "value": "mi",
+            "label": "Mile (mi)"
+          },
+          {
+            "value": "nmi",
+            "label": "Nautical mile (nmi)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert length",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted length",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses exact international inch, foot, yard, mile and nautical-mile definitions.",
+    "downloadExt": "txt"
+  },
+  "mass-weight-converter": {
+    "engine": "physics",
+    "operation": "mass-weight-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "lb",
+        "options": [
+          {
+            "value": "kg",
+            "label": "Kilogram (kg)"
+          },
+          {
+            "value": "g",
+            "label": "Gram (g)"
+          },
+          {
+            "value": "mg",
+            "label": "Milligram (mg)"
+          },
+          {
+            "value": "t",
+            "label": "Tonne (t)"
+          },
+          {
+            "value": "lb",
+            "label": "Pound (lb)"
+          },
+          {
+            "value": "oz",
+            "label": "Ounce (oz)"
+          },
+          {
+            "value": "slug",
+            "label": "Slug"
+          },
+          {
+            "value": "N",
+            "label": "Newton (N)"
+          },
+          {
+            "value": "kN",
+            "label": "Kilonewton (kN)"
+          },
+          {
+            "value": "mN",
+            "label": "Millinewton (mN)"
+          },
+          {
+            "value": "dyn",
+            "label": "Dyne (dyn)"
+          },
+          {
+            "value": "lbf",
+            "label": "Pound-force (lbf)"
+          },
+          {
+            "value": "kgf",
+            "label": "Kilogram-force (kgf)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "kg",
+        "options": [
+          {
+            "value": "kg",
+            "label": "Kilogram (kg)"
+          },
+          {
+            "value": "g",
+            "label": "Gram (g)"
+          },
+          {
+            "value": "mg",
+            "label": "Milligram (mg)"
+          },
+          {
+            "value": "t",
+            "label": "Tonne (t)"
+          },
+          {
+            "value": "lb",
+            "label": "Pound (lb)"
+          },
+          {
+            "value": "oz",
+            "label": "Ounce (oz)"
+          },
+          {
+            "value": "slug",
+            "label": "Slug"
+          },
+          {
+            "value": "N",
+            "label": "Newton (N)"
+          },
+          {
+            "value": "kN",
+            "label": "Kilonewton (kN)"
+          },
+          {
+            "value": "mN",
+            "label": "Millinewton (mN)"
+          },
+          {
+            "value": "dyn",
+            "label": "Dyne (dyn)"
+          },
+          {
+            "value": "lbf",
+            "label": "Pound-force (lbf)"
+          },
+          {
+            "value": "kgf",
+            "label": "Kilogram-force (kgf)"
+          }
+        ]
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity for mass/weight conversion (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-9,
+        "max": 1000000,
+        "step": "any",
+        "help": "Used only when converting between mass and weight. Standard Earth gravity is 9.80665 m/s2."
+      }
+    ],
+    "actionLabel": "Convert mass or weight",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted quantity",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Mass and weight are different quantities; cross-conversion uses the gravity you provide.",
+    "downloadExt": "txt"
+  },
+  "area-converter": {
+    "engine": "physics",
+    "operation": "area-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "acre",
+        "options": [
+          {
+            "value": "m2",
+            "label": "Square metre (m2)"
+          },
+          {
+            "value": "km2",
+            "label": "Square kilometre (km2)"
+          },
+          {
+            "value": "cm2",
+            "label": "Square centimetre (cm2)"
+          },
+          {
+            "value": "mm2",
+            "label": "Square millimetre (mm2)"
+          },
+          {
+            "value": "in2",
+            "label": "Square inch (in2)"
+          },
+          {
+            "value": "ft2",
+            "label": "Square foot (ft2)"
+          },
+          {
+            "value": "yd2",
+            "label": "Square yard (yd2)"
+          },
+          {
+            "value": "mi2",
+            "label": "Square mile (mi2)"
+          },
+          {
+            "value": "ha",
+            "label": "Hectare (ha)"
+          },
+          {
+            "value": "acre",
+            "label": "Acre"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "m2",
+        "options": [
+          {
+            "value": "m2",
+            "label": "Square metre (m2)"
+          },
+          {
+            "value": "km2",
+            "label": "Square kilometre (km2)"
+          },
+          {
+            "value": "cm2",
+            "label": "Square centimetre (cm2)"
+          },
+          {
+            "value": "mm2",
+            "label": "Square millimetre (mm2)"
+          },
+          {
+            "value": "in2",
+            "label": "Square inch (in2)"
+          },
+          {
+            "value": "ft2",
+            "label": "Square foot (ft2)"
+          },
+          {
+            "value": "yd2",
+            "label": "Square yard (yd2)"
+          },
+          {
+            "value": "mi2",
+            "label": "Square mile (mi2)"
+          },
+          {
+            "value": "ha",
+            "label": "Hectare (ha)"
+          },
+          {
+            "value": "acre",
+            "label": "Acre"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert area",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted area",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Square-unit conversions use the square of the corresponding exact length conversion.",
+    "downloadExt": "txt"
+  },
+  "volume-capacity-converter": {
+    "engine": "physics",
+    "operation": "volume-capacity-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "usGal",
+        "options": [
+          {
+            "value": "m3",
+            "label": "Cubic metre (m3)"
+          },
+          {
+            "value": "cm3",
+            "label": "Cubic centimetre (cm3)"
+          },
+          {
+            "value": "mm3",
+            "label": "Cubic millimetre (mm3)"
+          },
+          {
+            "value": "L",
+            "label": "Litre (L)"
+          },
+          {
+            "value": "mL",
+            "label": "Millilitre (mL)"
+          },
+          {
+            "value": "in3",
+            "label": "Cubic inch (in3)"
+          },
+          {
+            "value": "ft3",
+            "label": "Cubic foot (ft3)"
+          },
+          {
+            "value": "usGal",
+            "label": "US gallon"
+          },
+          {
+            "value": "usQt",
+            "label": "US quart"
+          },
+          {
+            "value": "usPt",
+            "label": "US pint"
+          },
+          {
+            "value": "usFlOz",
+            "label": "US fluid ounce"
+          },
+          {
+            "value": "impGal",
+            "label": "Imperial gallon"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "L",
+        "options": [
+          {
+            "value": "m3",
+            "label": "Cubic metre (m3)"
+          },
+          {
+            "value": "cm3",
+            "label": "Cubic centimetre (cm3)"
+          },
+          {
+            "value": "mm3",
+            "label": "Cubic millimetre (mm3)"
+          },
+          {
+            "value": "L",
+            "label": "Litre (L)"
+          },
+          {
+            "value": "mL",
+            "label": "Millilitre (mL)"
+          },
+          {
+            "value": "in3",
+            "label": "Cubic inch (in3)"
+          },
+          {
+            "value": "ft3",
+            "label": "Cubic foot (ft3)"
+          },
+          {
+            "value": "usGal",
+            "label": "US gallon"
+          },
+          {
+            "value": "usQt",
+            "label": "US quart"
+          },
+          {
+            "value": "usPt",
+            "label": "US pint"
+          },
+          {
+            "value": "usFlOz",
+            "label": "US fluid ounce"
+          },
+          {
+            "value": "impGal",
+            "label": "Imperial gallon"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert volume",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted volume",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "US and imperial gallon, quart, pint and fluid-ounce definitions are kept separate.",
+    "downloadExt": "txt"
+  },
+  "time-duration-converter": {
+    "engine": "physics",
+    "operation": "time-duration-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "h",
+        "options": [
+          {
+            "value": "ns",
+            "label": "Nanosecond (ns)"
+          },
+          {
+            "value": "us",
+            "label": "Microsecond (us)"
+          },
+          {
+            "value": "ms",
+            "label": "Millisecond (ms)"
+          },
+          {
+            "value": "s",
+            "label": "Second (s)"
+          },
+          {
+            "value": "min",
+            "label": "Minute (min)"
+          },
+          {
+            "value": "h",
+            "label": "Hour (h)"
+          },
+          {
+            "value": "day",
+            "label": "Day"
+          },
+          {
+            "value": "week",
+            "label": "Week"
+          },
+          {
+            "value": "year",
+            "label": "Julian year (365.25 days)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "min",
+        "options": [
+          {
+            "value": "ns",
+            "label": "Nanosecond (ns)"
+          },
+          {
+            "value": "us",
+            "label": "Microsecond (us)"
+          },
+          {
+            "value": "ms",
+            "label": "Millisecond (ms)"
+          },
+          {
+            "value": "s",
+            "label": "Second (s)"
+          },
+          {
+            "value": "min",
+            "label": "Minute (min)"
+          },
+          {
+            "value": "h",
+            "label": "Hour (h)"
+          },
+          {
+            "value": "day",
+            "label": "Day"
+          },
+          {
+            "value": "week",
+            "label": "Week"
+          },
+          {
+            "value": "year",
+            "label": "Julian year (365.25 days)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert duration",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted duration",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "A year is defined as a Julian year of exactly 365.25 days.",
+    "downloadExt": "txt"
+  },
+  "speed-velocity-converter": {
+    "engine": "physics",
+    "operation": "speed-velocity-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 60,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "mph",
+        "options": [
+          {
+            "value": "mps",
+            "label": "Metre/second (m/s)"
+          },
+          {
+            "value": "kmph",
+            "label": "Kilometre/hour (km/h)"
+          },
+          {
+            "value": "mph",
+            "label": "Mile/hour (mph)"
+          },
+          {
+            "value": "fps",
+            "label": "Foot/second (ft/s)"
+          },
+          {
+            "value": "knot",
+            "label": "Knot"
+          },
+          {
+            "value": "cmps",
+            "label": "Centimetre/second (cm/s)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "kmph",
+        "options": [
+          {
+            "value": "mps",
+            "label": "Metre/second (m/s)"
+          },
+          {
+            "value": "kmph",
+            "label": "Kilometre/hour (km/h)"
+          },
+          {
+            "value": "mph",
+            "label": "Mile/hour (mph)"
+          },
+          {
+            "value": "fps",
+            "label": "Foot/second (ft/s)"
+          },
+          {
+            "value": "knot",
+            "label": "Knot"
+          },
+          {
+            "value": "cmps",
+            "label": "Centimetre/second (cm/s)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert speed",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted speed",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Converts speed magnitude; direction is not represented.",
+    "downloadExt": "txt"
+  },
+  "acceleration-converter": {
+    "engine": "physics",
+    "operation": "acceleration-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "g",
+        "options": [
+          {
+            "value": "mps2",
+            "label": "Metre/second squared (m/s2)"
+          },
+          {
+            "value": "cmps2",
+            "label": "Centimetre/second squared (cm/s2)"
+          },
+          {
+            "value": "fps2",
+            "label": "Foot/second squared (ft/s2)"
+          },
+          {
+            "value": "g",
+            "label": "Standard gravity (g)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "mps2",
+        "options": [
+          {
+            "value": "mps2",
+            "label": "Metre/second squared (m/s2)"
+          },
+          {
+            "value": "cmps2",
+            "label": "Centimetre/second squared (cm/s2)"
+          },
+          {
+            "value": "fps2",
+            "label": "Foot/second squared (ft/s2)"
+          },
+          {
+            "value": "g",
+            "label": "Standard gravity (g)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert acceleration",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted acceleration",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "One standard gravity is exactly 9.80665 m/s2.",
+    "downloadExt": "txt"
+  },
+  "temperature-converter": {
+    "engine": "physics",
+    "operation": "temperature-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 32,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "F",
+        "options": [
+          {
+            "value": "C",
+            "label": "Celsius (C)"
+          },
+          {
+            "value": "F",
+            "label": "Fahrenheit (F)"
+          },
+          {
+            "value": "K",
+            "label": "Kelvin (K)"
+          },
+          {
+            "value": "R",
+            "label": "Rankine (R)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "C",
+        "options": [
+          {
+            "value": "C",
+            "label": "Celsius (C)"
+          },
+          {
+            "value": "F",
+            "label": "Fahrenheit (F)"
+          },
+          {
+            "value": "K",
+            "label": "Kelvin (K)"
+          },
+          {
+            "value": "R",
+            "label": "Rankine (R)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert temperature",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted temperature",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Temperature scales use offset conversions and cannot fall below absolute zero.",
+    "downloadExt": "txt"
+  },
+  "pressure-converter": {
+    "engine": "physics",
+    "operation": "pressure-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "atm",
+        "options": [
+          {
+            "value": "Pa",
+            "label": "Pascal (Pa)"
+          },
+          {
+            "value": "kPa",
+            "label": "Kilopascal (kPa)"
+          },
+          {
+            "value": "MPa",
+            "label": "Megapascal (MPa)"
+          },
+          {
+            "value": "bar",
+            "label": "Bar"
+          },
+          {
+            "value": "mbar",
+            "label": "Millibar (mbar)"
+          },
+          {
+            "value": "atm",
+            "label": "Standard atmosphere (atm)"
+          },
+          {
+            "value": "mmHg",
+            "label": "Millimetre of mercury (mmHg)"
+          },
+          {
+            "value": "Torr",
+            "label": "Torr"
+          },
+          {
+            "value": "psi",
+            "label": "Pound/square inch (psi)"
+          },
+          {
+            "value": "inHg",
+            "label": "Inch of mercury (inHg)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "kPa",
+        "options": [
+          {
+            "value": "Pa",
+            "label": "Pascal (Pa)"
+          },
+          {
+            "value": "kPa",
+            "label": "Kilopascal (kPa)"
+          },
+          {
+            "value": "MPa",
+            "label": "Megapascal (MPa)"
+          },
+          {
+            "value": "bar",
+            "label": "Bar"
+          },
+          {
+            "value": "mbar",
+            "label": "Millibar (mbar)"
+          },
+          {
+            "value": "atm",
+            "label": "Standard atmosphere (atm)"
+          },
+          {
+            "value": "mmHg",
+            "label": "Millimetre of mercury (mmHg)"
+          },
+          {
+            "value": "Torr",
+            "label": "Torr"
+          },
+          {
+            "value": "psi",
+            "label": "Pound/square inch (psi)"
+          },
+          {
+            "value": "inHg",
+            "label": "Inch of mercury (inHg)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert pressure",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted pressure",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses standard atmospheric pressure and conventional mmHg, torr and inHg definitions.",
+    "downloadExt": "txt"
+  },
+  "force-converter": {
+    "engine": "physics",
+    "operation": "force-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "lbf",
+        "options": [
+          {
+            "value": "N",
+            "label": "Newton (N)"
+          },
+          {
+            "value": "kN",
+            "label": "Kilonewton (kN)"
+          },
+          {
+            "value": "mN",
+            "label": "Millinewton (mN)"
+          },
+          {
+            "value": "dyn",
+            "label": "Dyne (dyn)"
+          },
+          {
+            "value": "lbf",
+            "label": "Pound-force (lbf)"
+          },
+          {
+            "value": "kgf",
+            "label": "Kilogram-force (kgf)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "N",
+        "options": [
+          {
+            "value": "N",
+            "label": "Newton (N)"
+          },
+          {
+            "value": "kN",
+            "label": "Kilonewton (kN)"
+          },
+          {
+            "value": "mN",
+            "label": "Millinewton (mN)"
+          },
+          {
+            "value": "dyn",
+            "label": "Dyne (dyn)"
+          },
+          {
+            "value": "lbf",
+            "label": "Pound-force (lbf)"
+          },
+          {
+            "value": "kgf",
+            "label": "Kilogram-force (kgf)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert force",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted force",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Kilogram-force and pound-force use standard gravity.",
+    "downloadExt": "txt"
+  },
+  "energy-work-heat-converter": {
+    "engine": "physics",
+    "operation": "energy-work-heat-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "kWh",
+        "options": [
+          {
+            "value": "J",
+            "label": "Joule (J)"
+          },
+          {
+            "value": "kJ",
+            "label": "Kilojoule (kJ)"
+          },
+          {
+            "value": "MJ",
+            "label": "Megajoule (MJ)"
+          },
+          {
+            "value": "cal",
+            "label": "Calorie (cal)"
+          },
+          {
+            "value": "kcal",
+            "label": "Kilocalorie (kcal)"
+          },
+          {
+            "value": "eV",
+            "label": "Electronvolt (eV)"
+          },
+          {
+            "value": "Wh",
+            "label": "Watt-hour (Wh)"
+          },
+          {
+            "value": "kWh",
+            "label": "Kilowatt-hour (kWh)"
+          },
+          {
+            "value": "BTU",
+            "label": "British thermal unit (BTU)"
+          },
+          {
+            "value": "erg",
+            "label": "Erg"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "MJ",
+        "options": [
+          {
+            "value": "J",
+            "label": "Joule (J)"
+          },
+          {
+            "value": "kJ",
+            "label": "Kilojoule (kJ)"
+          },
+          {
+            "value": "MJ",
+            "label": "Megajoule (MJ)"
+          },
+          {
+            "value": "cal",
+            "label": "Calorie (cal)"
+          },
+          {
+            "value": "kcal",
+            "label": "Kilocalorie (kcal)"
+          },
+          {
+            "value": "eV",
+            "label": "Electronvolt (eV)"
+          },
+          {
+            "value": "Wh",
+            "label": "Watt-hour (Wh)"
+          },
+          {
+            "value": "kWh",
+            "label": "Kilowatt-hour (kWh)"
+          },
+          {
+            "value": "BTU",
+            "label": "British thermal unit (BTU)"
+          },
+          {
+            "value": "erg",
+            "label": "Erg"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert energy",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted energy",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Calories use the thermochemical definition; electronvolts use the exact SI conversion.",
+    "downloadExt": "txt"
+  },
+  "power-converter": {
+    "engine": "physics",
+    "operation": "power-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "hp",
+        "options": [
+          {
+            "value": "W",
+            "label": "Watt (W)"
+          },
+          {
+            "value": "kW",
+            "label": "Kilowatt (kW)"
+          },
+          {
+            "value": "MW",
+            "label": "Megawatt (MW)"
+          },
+          {
+            "value": "hp",
+            "label": "Mechanical horsepower (hp)"
+          },
+          {
+            "value": "btuPerH",
+            "label": "BTU/hour"
+          },
+          {
+            "value": "calPerS",
+            "label": "Calorie/second (cal/s)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "W",
+        "options": [
+          {
+            "value": "W",
+            "label": "Watt (W)"
+          },
+          {
+            "value": "kW",
+            "label": "Kilowatt (kW)"
+          },
+          {
+            "value": "MW",
+            "label": "Megawatt (MW)"
+          },
+          {
+            "value": "hp",
+            "label": "Mechanical horsepower (hp)"
+          },
+          {
+            "value": "btuPerH",
+            "label": "BTU/hour"
+          },
+          {
+            "value": "calPerS",
+            "label": "Calorie/second (cal/s)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert power",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted power",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Horsepower means mechanical horsepower; power is energy transferred per unit time.",
+    "downloadExt": "txt"
+  },
+  "density-specific-gravity-converter": {
+    "engine": "physics",
+    "operation": "density-specific-gravity-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "gcm3",
+        "options": [
+          {
+            "value": "kgm3",
+            "label": "Kilogram/cubic metre (kg/m3)"
+          },
+          {
+            "value": "gcm3",
+            "label": "Gram/cubic centimetre (g/cm3)"
+          },
+          {
+            "value": "kgL",
+            "label": "Kilogram/litre (kg/L)"
+          },
+          {
+            "value": "lbmft3",
+            "label": "Pound/cubic foot (lb/ft3)"
+          },
+          {
+            "value": "lbin3",
+            "label": "Pound/cubic inch (lb/in3)"
+          },
+          {
+            "value": "SG",
+            "label": "Specific gravity (dimensionless)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "kgm3",
+        "options": [
+          {
+            "value": "kgm3",
+            "label": "Kilogram/cubic metre (kg/m3)"
+          },
+          {
+            "value": "gcm3",
+            "label": "Gram/cubic centimetre (g/cm3)"
+          },
+          {
+            "value": "kgL",
+            "label": "Kilogram/litre (kg/L)"
+          },
+          {
+            "value": "lbmft3",
+            "label": "Pound/cubic foot (lb/ft3)"
+          },
+          {
+            "value": "lbin3",
+            "label": "Pound/cubic inch (lb/in3)"
+          },
+          {
+            "value": "SG",
+            "label": "Specific gravity (dimensionless)"
+          }
+        ]
+      },
+      {
+        "id": "referenceDensity",
+        "label": "Reference density for specific gravity (kg/m3)",
+        "type": "number",
+        "value": 1000,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any",
+        "help": "Used only for specific gravity. Water at 4 C is approximately 1000 kg/m3."
+      }
+    ],
+    "actionLabel": "Convert density",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted density",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Specific gravity is dimensionless and needs a reference density when converted to or from density.",
+    "downloadExt": "txt"
+  },
+  "torque-converter": {
+    "engine": "physics",
+    "operation": "torque-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "lbfFt",
+        "options": [
+          {
+            "value": "Nm",
+            "label": "Newton metre (N m)"
+          },
+          {
+            "value": "kNm",
+            "label": "Kilonewton metre (kN m)"
+          },
+          {
+            "value": "Ncm",
+            "label": "Newton centimetre (N cm)"
+          },
+          {
+            "value": "mNm",
+            "label": "Millinewton metre (mN m)"
+          },
+          {
+            "value": "lbfFt",
+            "label": "Pound-force foot (lbf ft)"
+          },
+          {
+            "value": "lbfIn",
+            "label": "Pound-force inch (lbf in)"
+          },
+          {
+            "value": "kgfm",
+            "label": "Kilogram-force metre (kgf m)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "Nm",
+        "options": [
+          {
+            "value": "Nm",
+            "label": "Newton metre (N m)"
+          },
+          {
+            "value": "kNm",
+            "label": "Kilonewton metre (kN m)"
+          },
+          {
+            "value": "Ncm",
+            "label": "Newton centimetre (N cm)"
+          },
+          {
+            "value": "mNm",
+            "label": "Millinewton metre (mN m)"
+          },
+          {
+            "value": "lbfFt",
+            "label": "Pound-force foot (lbf ft)"
+          },
+          {
+            "value": "lbfIn",
+            "label": "Pound-force inch (lbf in)"
+          },
+          {
+            "value": "kgfm",
+            "label": "Kilogram-force metre (kgf m)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert torque",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted torque",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Torque is force multiplied by perpendicular lever-arm distance.",
+    "downloadExt": "txt"
+  },
+  "frequency-angular-velocity-converter": {
+    "engine": "physics",
+    "operation": "frequency-angular-velocity-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "value",
+        "label": "Value",
+        "type": "number",
+        "value": 60,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fromUnit",
+        "label": "From unit",
+        "type": "select",
+        "value": "rpm",
+        "options": [
+          {
+            "value": "Hz",
+            "label": "Hertz (Hz)"
+          },
+          {
+            "value": "kHz",
+            "label": "Kilohertz (kHz)"
+          },
+          {
+            "value": "MHz",
+            "label": "Megahertz (MHz)"
+          },
+          {
+            "value": "rpm",
+            "label": "Revolutions/minute (rpm)"
+          },
+          {
+            "value": "radps",
+            "label": "Radian/second (rad/s)"
+          },
+          {
+            "value": "degps",
+            "label": "Degree/second (deg/s)"
+          }
+        ]
+      },
+      {
+        "id": "toUnit",
+        "label": "To unit",
+        "type": "select",
+        "value": "Hz",
+        "options": [
+          {
+            "value": "Hz",
+            "label": "Hertz (Hz)"
+          },
+          {
+            "value": "kHz",
+            "label": "Kilohertz (kHz)"
+          },
+          {
+            "value": "MHz",
+            "label": "Megahertz (MHz)"
+          },
+          {
+            "value": "rpm",
+            "label": "Revolutions/minute (rpm)"
+          },
+          {
+            "value": "radps",
+            "label": "Radian/second (rad/s)"
+          },
+          {
+            "value": "degps",
+            "label": "Degree/second (deg/s)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Convert frequency",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Converted frequency",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "One revolution is 2 pi radians and one hertz is one cycle per second.",
+    "downloadExt": "txt"
+  },
+  "speed-distance-time-calculator": {
+    "engine": "physics",
+    "operation": "speed-distance-time-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "speed",
+        "options": [
+          {
+            "value": "speed",
+            "label": "Speed"
+          },
+          {
+            "value": "distance",
+            "label": "Distance"
+          },
+          {
+            "value": "time",
+            "label": "Time"
+          }
+        ]
+      },
+      {
+        "id": "distance",
+        "label": "Distance",
+        "type": "number",
+        "value": 100,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "distanceUnit",
+        "label": "Distance unit",
+        "type": "select",
+        "value": "m",
+        "options": [
+          {
+            "value": "m",
+            "label": "m"
+          },
+          {
+            "value": "km",
+            "label": "km"
+          },
+          {
+            "value": "mi",
+            "label": "mi"
+          },
+          {
+            "value": "ft",
+            "label": "ft"
+          }
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Time",
+        "type": "number",
+        "value": 20,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "timeUnit",
+        "label": "Time unit",
+        "type": "select",
+        "value": "s",
+        "options": [
+          {
+            "value": "s",
+            "label": "s"
+          },
+          {
+            "value": "min",
+            "label": "min"
+          },
+          {
+            "value": "h",
+            "label": "h"
+          }
+        ]
+      },
+      {
+        "id": "speed",
+        "label": "Speed",
+        "type": "number",
+        "value": 5,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "speedUnit",
+        "label": "Speed unit",
+        "type": "select",
+        "value": "mps",
+        "options": [
+          {
+            "value": "mps",
+            "label": "m/s"
+          },
+          {
+            "value": "kmph",
+            "label": "km/h"
+          },
+          {
+            "value": "mph",
+            "label": "mph"
+          },
+          {
+            "value": "fps",
+            "label": "ft/s"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate motion",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Motion result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses average speed = distance / time; only fields needed by the selected solve mode are read.",
+    "downloadExt": "txt"
+  },
+  "acceleration-calculator": {
+    "engine": "physics",
+    "operation": "acceleration-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "acceleration",
+        "options": [
+          {
+            "value": "acceleration",
+            "label": "Acceleration"
+          },
+          {
+            "value": "initialVelocity",
+            "label": "Initial velocity"
+          },
+          {
+            "value": "finalVelocity",
+            "label": "Final velocity"
+          },
+          {
+            "value": "time",
+            "label": "Time"
+          }
+        ]
+      },
+      {
+        "id": "initialVelocity",
+        "label": "Initial velocity",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "finalVelocity",
+        "label": "Final velocity",
+        "type": "number",
+        "value": 10,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "velocityUnit",
+        "label": "Velocity unit",
+        "type": "select",
+        "value": "mps",
+        "options": [
+          {
+            "value": "mps",
+            "label": "m/s"
+          },
+          {
+            "value": "kmph",
+            "label": "km/h"
+          },
+          {
+            "value": "mph",
+            "label": "mph"
+          },
+          {
+            "value": "fps",
+            "label": "ft/s"
+          }
+        ]
+      },
+      {
+        "id": "time",
+        "label": "Time (s)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "acceleration",
+        "label": "Acceleration",
+        "type": "number",
+        "value": 5,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "accelerationUnit",
+        "label": "Acceleration unit",
+        "type": "select",
+        "value": "mps2",
+        "options": [
+          {
+            "value": "mps2",
+            "label": "Metre/second squared (m/s2)"
+          },
+          {
+            "value": "cmps2",
+            "label": "Centimetre/second squared (cm/s2)"
+          },
+          {
+            "value": "fps2",
+            "label": "Foot/second squared (ft/s2)"
+          },
+          {
+            "value": "g",
+            "label": "Standard gravity (g)"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Calculate acceleration",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Acceleration result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Assumes constant acceleration; acceleration = (final velocity - initial velocity) / time.",
+    "downloadExt": "txt"
+  },
+  "force-weight-calculator": {
+    "engine": "physics",
+    "operation": "force-weight-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Calculation",
+        "type": "select",
+        "value": "force",
+        "options": [
+          {
+            "value": "force",
+            "label": "Force (F = ma)"
+          },
+          {
+            "value": "weight",
+            "label": "Weight (W = mg)"
+          }
+        ]
+      },
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "force",
+        "options": [
+          {
+            "value": "force",
+            "label": "Force"
+          },
+          {
+            "value": "mass",
+            "label": "Mass"
+          },
+          {
+            "value": "acceleration",
+            "label": "Acceleration"
+          },
+          {
+            "value": "weight",
+            "label": "Weight"
+          },
+          {
+            "value": "gravity",
+            "label": "Gravity"
+          }
+        ],
+        "optionsBy": {
+          "field": "mode",
+          "values": {
+            "force": [
+              {
+                "value": "force",
+                "label": "Force"
+              },
+              {
+                "value": "mass",
+                "label": "Mass"
+              },
+              {
+                "value": "acceleration",
+                "label": "Acceleration"
+              }
+            ],
+            "weight": [
+              {
+                "value": "weight",
+                "label": "Weight"
+              },
+              {
+                "value": "mass",
+                "label": "Mass"
+              },
+              {
+                "value": "gravity",
+                "label": "Gravity"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "mass",
+        "label": "Mass (kg)",
+        "type": "number",
+        "value": 10,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "acceleration",
+        "label": "Acceleration (m/s2)",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "force",
+        "label": "Force (N)",
+        "type": "number",
+        "value": 20,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "weight",
+        "label": "Weight (N)",
+        "type": "number",
+        "value": 98.0665,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate force or weight",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Force result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Force mode uses F = ma; weight mode uses W = mg. Irrelevant values from the other mode are ignored.",
+    "downloadExt": "txt"
+  },
+  "work-power-calculator": {
+    "engine": "physics",
+    "operation": "work-power-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "work",
+        "options": [
+          {
+            "value": "work",
+            "label": "Work"
+          },
+          {
+            "value": "power",
+            "label": "Power"
+          },
+          {
+            "value": "time",
+            "label": "Time"
+          }
+        ]
+      },
+      {
+        "id": "force",
+        "label": "Force (N)",
+        "type": "number",
+        "value": 50,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "distance",
+        "label": "Distance (m)",
+        "type": "number",
+        "value": 3,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "work",
+        "label": "Work (J)",
+        "type": "number",
+        "value": 150,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "power",
+        "label": "Power (W)",
+        "type": "number",
+        "value": 50,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "time",
+        "label": "Time (s)",
+        "type": "number",
+        "value": 3,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate work or power",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Work and power result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses work = force x distance and power = work / time; signs follow the chosen force direction.",
+    "downloadExt": "txt"
+  },
+  "momentum-impulse-calculator": {
+    "engine": "physics",
+    "operation": "momentum-impulse-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Calculate",
+        "type": "select",
+        "value": "momentum",
+        "options": [
+          {
+            "value": "momentum",
+            "label": "Momentum"
+          },
+          {
+            "value": "impulse",
+            "label": "Impulse"
+          }
+        ]
+      },
+      {
+        "id": "impulseMethod",
+        "label": "Impulse method",
+        "type": "select",
+        "value": "force",
+        "options": [
+          {
+            "value": "force",
+            "label": "Force x time"
+          },
+          {
+            "value": "momentumChange",
+            "label": "Mass x velocity change"
+          }
+        ]
+      },
+      {
+        "id": "mass",
+        "label": "Mass (kg)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "velocity",
+        "label": "Velocity (m/s)",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "initialVelocity",
+        "label": "Initial velocity (m/s)",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "finalVelocity",
+        "label": "Final velocity (m/s)",
+        "type": "number",
+        "value": 6,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "force",
+        "label": "Force (N)",
+        "type": "number",
+        "value": 10,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "time",
+        "label": "Time (s)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate momentum or impulse",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Momentum result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Momentum is mass x velocity; impulse equals force x time or the change in momentum.",
+    "downloadExt": "txt"
+  },
+  "kinetic-potential-energy-calculator": {
+    "engine": "physics",
+    "operation": "kinetic-potential-energy-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Energy type",
+        "type": "select",
+        "value": "kinetic",
+        "options": [
+          {
+            "value": "kinetic",
+            "label": "Kinetic energy"
+          },
+          {
+            "value": "gravitational",
+            "label": "Gravitational potential energy"
+          },
+          {
+            "value": "elastic",
+            "label": "Elastic spring energy"
+          }
+        ]
+      },
+      {
+        "id": "mass",
+        "label": "Mass (kg)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "velocity",
+        "label": "Velocity (m/s)",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "height",
+        "label": "Height (m)",
+        "type": "number",
+        "value": 5,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "referenceHeight",
+        "label": "Reference height (m)",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "springConstant",
+        "label": "Spring constant (N/m)",
+        "type": "number",
+        "value": 100,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "displacement",
+        "label": "Spring displacement (m)",
+        "type": "number",
+        "value": 0.2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate energy",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Energy result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Kinetic energy is 0.5mv2, gravitational energy is mg change in height, and spring energy is 0.5kx2.",
+    "downloadExt": "txt"
+  },
+  "free-fall-calculator": {
+    "engine": "physics",
+    "operation": "free-fall-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "time",
+        "options": [
+          {
+            "value": "time",
+            "label": "Fall time"
+          },
+          {
+            "value": "velocity",
+            "label": "Final velocity"
+          },
+          {
+            "value": "distance",
+            "label": "Distance"
+          }
+        ]
+      },
+      {
+        "id": "height",
+        "label": "Height or distance (m)",
+        "type": "number",
+        "value": 20,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "time",
+        "label": "Time (s)",
+        "type": "number",
+        "value": 2.019,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "initialVelocity",
+        "label": "Initial downward velocity (m/s)",
+        "type": "number",
+        "value": 0,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate free fall",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Free-fall result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses positive downward motion and ignores air resistance; a negative initial velocity means upward motion.",
+    "downloadExt": "txt"
+  },
+  "centripetal-force-calculator": {
+    "engine": "physics",
+    "operation": "centripetal-force-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "force",
+        "options": [
+          {
+            "value": "force",
+            "label": "Centripetal force"
+          },
+          {
+            "value": "radius",
+            "label": "Radius"
+          },
+          {
+            "value": "speed",
+            "label": "Speed"
+          },
+          {
+            "value": "mass",
+            "label": "Mass"
+          }
+        ]
+      },
+      {
+        "id": "mass",
+        "label": "Mass (kg)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "speed",
+        "label": "Speed (m/s)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "radius",
+        "label": "Radius (m)",
+        "type": "number",
+        "value": 5,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "force",
+        "label": "Force (N)",
+        "type": "number",
+        "value": 40,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate centripetal force",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Circular-motion result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses F = mv2/r and assumes a circular path with the given speed magnitude.",
+    "downloadExt": "txt"
+  },
+  "pendulum-calculator": {
+    "engine": "physics",
+    "operation": "pendulum-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "period",
+        "options": [
+          {
+            "value": "period",
+            "label": "Period"
+          },
+          {
+            "value": "length",
+            "label": "Length"
+          },
+          {
+            "value": "gravity",
+            "label": "Gravity"
+          }
+        ]
+      },
+      {
+        "id": "length",
+        "label": "Length (m)",
+        "type": "number",
+        "value": 1,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "period",
+        "label": "Period (s)",
+        "type": "number",
+        "value": 2.006,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate pendulum",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Pendulum result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses T = 2 pi sqrt(L/g) for a simple pendulum at small angles with negligible air resistance.",
+    "downloadExt": "txt"
+  },
+  "mechanical-advantage-calculator": {
+    "engine": "physics",
+    "operation": "mechanical-advantage-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Machine",
+        "type": "select",
+        "value": "lever",
+        "options": [
+          {
+            "value": "general",
+            "label": "General load / effort"
+          },
+          {
+            "value": "lever",
+            "label": "Lever"
+          },
+          {
+            "value": "inclinedPlane",
+            "label": "Inclined plane"
+          },
+          {
+            "value": "pulley",
+            "label": "Pulley system"
+          }
+        ]
+      },
+      {
+        "id": "effort",
+        "label": "Effort force (N)",
+        "type": "number",
+        "value": 100,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "load",
+        "label": "Load force (N)",
+        "type": "number",
+        "value": 400,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "effortArm",
+        "label": "Effort arm (m)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "loadArm",
+        "label": "Load arm (m)",
+        "type": "number",
+        "value": 0.5,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "slopeLength",
+        "label": "Slope length (m)",
+        "type": "number",
+        "value": 10,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "height",
+        "label": "Vertical height (m)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "supportingStrands",
+        "label": "Supporting rope strands",
+        "type": "number",
+        "value": 4,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate advantage",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Mechanical advantage",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Results are ideal values and ignore friction, deformation and real rope or machine losses.",
+    "downloadExt": "txt"
+  },
+  "density-calculator": {
+    "engine": "physics",
+    "operation": "density-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "density",
+        "options": [
+          {
+            "value": "density",
+            "label": "Density"
+          },
+          {
+            "value": "mass",
+            "label": "Mass"
+          },
+          {
+            "value": "volume",
+            "label": "Volume"
+          }
+        ]
+      },
+      {
+        "id": "mass",
+        "label": "Mass (kg)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "volume",
+        "label": "Volume (m3)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "density",
+        "label": "Density (kg/m3)",
+        "type": "number",
+        "value": 5,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate density",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Density result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses density = mass / volume; keep mass, volume and density units consistent.",
+    "downloadExt": "txt"
+  },
+  "hydrostatic-pressure-calculator": {
+    "engine": "physics",
+    "operation": "hydrostatic-pressure-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "pressure",
+        "options": [
+          {
+            "value": "pressure",
+            "label": "Gauge pressure"
+          },
+          {
+            "value": "depth",
+            "label": "Depth"
+          },
+          {
+            "value": "density",
+            "label": "Fluid density"
+          },
+          {
+            "value": "gravity",
+            "label": "Gravity"
+          }
+        ]
+      },
+      {
+        "id": "pressure",
+        "label": "Gauge pressure (Pa)",
+        "type": "number",
+        "value": 98066.5,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "depth",
+        "label": "Depth (m)",
+        "type": "number",
+        "value": 10,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "density",
+        "label": "Fluid density (kg/m3)",
+        "type": "number",
+        "value": 1000,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate pressure",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Hydrostatic result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Computes gauge pressure p = rho g h; absolute pressure also includes atmospheric pressure.",
+    "downloadExt": "txt"
+  },
+  "buoyancy-calculator": {
+    "engine": "physics",
+    "operation": "buoyancy-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "force",
+        "options": [
+          {
+            "value": "force",
+            "label": "Buoyant force"
+          },
+          {
+            "value": "volume",
+            "label": "Displaced volume"
+          },
+          {
+            "value": "density",
+            "label": "Fluid density"
+          }
+        ]
+      },
+      {
+        "id": "force",
+        "label": "Buoyant force (N)",
+        "type": "number",
+        "value": 98.0665,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "volume",
+        "label": "Displaced volume (m3)",
+        "type": "number",
+        "value": 0.01,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "density",
+        "label": "Fluid density (kg/m3)",
+        "type": "number",
+        "value": 1000,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "gravity",
+        "label": "Gravity (m/s2)",
+        "type": "number",
+        "value": 9.80665,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate buoyancy",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Buoyancy result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Uses buoyant force = fluid density x gravity x displaced volume for a submerged object.",
+    "downloadExt": "txt"
+  },
+  "ohms-law-calculator": {
+    "engine": "physics",
+    "operation": "ohms-law-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "current",
+        "options": [
+          {
+            "value": "voltage",
+            "label": "Voltage"
+          },
+          {
+            "value": "current",
+            "label": "Current"
+          },
+          {
+            "value": "resistance",
+            "label": "Resistance"
+          },
+          {
+            "value": "power",
+            "label": "Power"
+          }
+        ]
+      },
+      {
+        "id": "voltage",
+        "label": "Voltage (V)",
+        "type": "number",
+        "value": 12,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "current",
+        "label": "Current (A)",
+        "type": "number",
+        "value": 2,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "resistance",
+        "label": "Resistance (ohm)",
+        "type": "number",
+        "value": 6,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "power",
+        "label": "Power (W)",
+        "type": "number",
+        "value": 24,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate electrical value",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Ohm’s law result",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "For a DC resistive circuit: V = IR and P = VI. Resistance must be greater than zero.",
+    "downloadExt": "txt"
+  },
+  "series-parallel-resistance-calculator": {
+    "engine": "physics",
+    "operation": "series-parallel-resistance-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "equivalent",
+        "options": [
+          {
+            "value": "equivalent",
+            "label": "Equivalent resistance"
+          },
+          {
+            "value": "missing",
+            "label": "One missing resistor"
+          }
+        ]
+      },
+      {
+        "id": "mode",
+        "label": "Connection",
+        "type": "select",
+        "value": "parallel",
+        "options": [
+          {
+            "value": "series",
+            "label": "Series"
+          },
+          {
+            "value": "parallel",
+            "label": "Parallel"
+          }
+        ]
+      },
+      {
+        "id": "resistors",
+        "label": "Resistor values (comma separated)",
+        "type": "text",
+        "value": "6, 3",
+        "help": "Enter positive resistance values separated by commas. In missing-resistor mode, enter all known resistors."
+      },
+      {
+        "id": "unit",
+        "label": "Resistance unit",
+        "type": "select",
+        "value": "ohm",
+        "options": [
+          {
+            "value": "ohm",
+            "label": "ohm"
+          },
+          {
+            "value": "kohm",
+            "label": "kilo-ohm"
+          },
+          {
+            "value": "mohm",
+            "label": "mega-ohm"
+          }
+        ]
+      },
+      {
+        "id": "target",
+        "label": "Target equivalent resistance (same unit)",
+        "type": "number",
+        "value": 2,
+        "min": 1e-12,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate resistance",
+    "inputTitle": "Problem inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Equivalent resistance",
+    "placeholder": "Enter the problem values to see a step-by-step result.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Use consistent units and check the assumptions shown with the result.",
+    "outputNote": "Series resistances add; parallel resistances use the reciprocal-sum rule. Up to 100 resistors are supported.",
+    "downloadExt": "txt"
+  }
+}

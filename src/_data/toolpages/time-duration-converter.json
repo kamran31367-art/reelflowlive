@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Time Converter - Seconds Hours Days Years",
+  "description": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years.",
+  "primaryKeyword": "time duration converter",
+  "relatedTerms": [
+    "seconds to hours",
+    "milliseconds conversion",
+    "days to years"
+  ],
+  "ogTitle": "Time & Duration Converter",
+  "ogDescription": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years.",
+  "ldDescription": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years.",
+  "breadcrumb": "Time & Duration Converter",
+  "kicker": "Physics calculator",
+  "h1": "Time & Duration Converter",
+  "lede": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years.",
+  "faq": [
+    {
+      "q": "Is Time & Duration Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "speed-distance-time-calculator",
+      "letter": "S",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "frequency-angular-velocity-converter",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "acceleration-calculator",
+      "letter": "A",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

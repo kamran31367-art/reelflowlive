@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Free Fall Calculator - Time Velocity Distance",
+  "description": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without air resistance.",
+  "primaryKeyword": "free fall calculator",
+  "relatedTerms": [
+    "fall time calculator",
+    "free fall velocity",
+    "gravity distance"
+  ],
+  "ogTitle": "Free Fall Calculator",
+  "ogDescription": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without air resistance.",
+  "ldDescription": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without air resistance.",
+  "breadcrumb": "Free Fall Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Free Fall Calculator",
+  "lede": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without air resistance.",
+  "faq": [
+    {
+      "q": "Is Free Fall Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "acceleration-calculator",
+      "letter": "A",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "acceleration-converter",
+      "letter": "A",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "kinetic-potential-energy-calculator",
+      "letter": "K",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

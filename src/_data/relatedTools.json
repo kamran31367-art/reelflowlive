@@ -9788,5 +9788,1655 @@
       "note": "Standard atomic weights and periodic-table reference.",
       "external": true
     }
+  ],
+  "length-distance-converter": [
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "mass-weight-converter": [
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "area-converter": [
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "volume-capacity-converter": [
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "time-duration-converter": [
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "speed-velocity-converter": [
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "acceleration-converter": [
+    {
+      "name": "Acceleration Converter",
+      "href": "/acceleration-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absol…"
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "temperature-converter": [
+    {
+      "name": "Temperature Converter",
+      "href": "/temperature-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of me…"
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "pressure-converter": [
+    {
+      "name": "Pressure Converter",
+      "href": "/pressure-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "force-converter": [
+    {
+      "name": "Force Converter",
+      "href": "/force-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and l…"
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "energy-work-heat-converter": [
+    {
+      "name": "Energy, Work & Heat Converter",
+      "href": "/energy-work-heat-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories pe…"
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "power-converter": [
+    {
+      "name": "Power Converter",
+      "href": "/power-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Convert density between common metric and imperial units or convert specific gravity using a reference…"
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "density-specific-gravity-converter": [
+    {
+      "name": "Density & Specific Gravity Converter",
+      "href": "/density-specific-gravity-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and…"
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "torque-converter": [
+    {
+      "name": "Torque Converter",
+      "href": "/torque-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second an…"
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "frequency-angular-velocity-converter": [
+    {
+      "name": "Frequency & Angular Velocity Converter",
+      "href": "/frequency-angular-velocity-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Find speed, distance or time from the other two values with metric and imperial unit selections."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "speed-distance-time-calculator": [
+    {
+      "name": "Speed, Distance & Time Calculator",
+      "href": "/speed-distance-time-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a ti…"
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "acceleration-calculator": [
+    {
+      "name": "Acceleration Calculator",
+      "href": "/acceleration-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "force-weight-calculator": [
+    {
+      "name": "Force & Weight Calculator",
+      "href": "/force-weight-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve m…"
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "work-power-calculator": [
+    {
+      "name": "Work & Power Calculator",
+      "href": "/work-power-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Calculate linear momentum or impulse from force and time or from a change in momentum."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "momentum-impulse-calculator": [
+    {
+      "name": "Momentum & Impulse Calculator",
+      "href": "/momentum-impulse-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant ph…"
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "kinetic-potential-energy-calculator": [
+    {
+      "name": "Kinetic & Potential Energy Calculator",
+      "href": "/kinetic-potential-energy-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without…"
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "free-fall-calculator": [
+    {
+      "name": "Free Fall Calculator",
+      "href": "/free-fall-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "centripetal-force-calculator": [
+    {
+      "name": "Centripetal Force Calculator",
+      "href": "/centripetal-force-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "pendulum-calculator": [
+    {
+      "name": "Pendulum Calculator",
+      "href": "/pendulum-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "mechanical-advantage-calculator": [
+    {
+      "name": "Mechanical Advantage Calculator",
+      "href": "/mechanical-advantage-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Calculate density, mass or volume using the density equation with SI units."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "density-calculator": [
+    {
+      "name": "Density Calculator",
+      "href": "/density-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "hydrostatic-pressure-calculator": [
+    {
+      "name": "Hydrostatic Pressure Calculator",
+      "href": "/hydrostatic-pressure-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "buoyancy-calculator": [
+    {
+      "name": "Buoyancy Calculator",
+      "href": "/buoyancy-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "ohms-law-calculator": [
+    {
+      "name": "Ohm’s Law Calculator",
+      "href": "/ohms-law-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
+  ],
+  "series-parallel-resistance-calculator": [
+    {
+      "name": "Series & Parallel Resistance Calculator",
+      "href": "/series-parallel-resistance-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Length & Distance Converter",
+      "href": "/length-distance-converter/",
+      "note": "Convert length and distance between metric and imperial units, from millimetres and inches to miles an…"
+    },
+    {
+      "name": "Mass & Weight Converter",
+      "href": "/mass-weight-converter/",
+      "note": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with option…"
+    },
+    {
+      "name": "Area Converter",
+      "href": "/area-converter/",
+      "note": "Convert area between square metric and imperial units, hectares, acres and square miles with exact con…"
+    },
+    {
+      "name": "Volume & Capacity Converter",
+      "href": "/volume-capacity-converter/",
+      "note": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and i…"
+    },
+    {
+      "name": "Time & Duration Converter",
+      "href": "/time-duration-converter/",
+      "note": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years."
+    },
+    {
+      "name": "Speed & Velocity Converter",
+      "href": "/speed-velocity-converter/",
+      "note": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots a…"
+    },
+    {
+      "name": "NIST SI Units reference",
+      "href": "https://www.nist.gov/pml/owm/si-units",
+      "note": "Official SI unit definitions and conversion guidance.",
+      "external": true
+    },
+    {
+      "name": "BIPM SI Brochure",
+      "href": "https://www.bipm.org/en/publications/si-brochure",
+      "note": "The international reference for the International System of Units.",
+      "external": true
+    },
+    {
+      "name": "OpenStax science textbooks",
+      "href": "https://openstax.org/subjects/science",
+      "note": "Open educational physics and mechanics textbooks.",
+      "external": true
+    }
   ]
 }

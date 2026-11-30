@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Acceleration Calculator - a = change in v / t",
+  "description": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a time interval.",
+  "primaryKeyword": "acceleration calculator",
+  "relatedTerms": [
+    "change in velocity",
+    "kinematics",
+    "final velocity"
+  ],
+  "ogTitle": "Acceleration Calculator",
+  "ogDescription": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a time interval.",
+  "ldDescription": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a time interval.",
+  "breadcrumb": "Acceleration Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Acceleration Calculator",
+  "lede": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a time interval.",
+  "faq": [
+    {
+      "q": "Is Acceleration Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "acceleration-converter",
+      "letter": "A",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "speed-distance-time-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "free-fall-calculator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

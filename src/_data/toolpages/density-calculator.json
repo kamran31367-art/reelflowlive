@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Density Calculator - Density = Mass / Volume",
+  "description": "Calculate density, mass or volume using the density equation with SI units.",
+  "primaryKeyword": "density calculator",
+  "relatedTerms": [
+    "mass volume density",
+    "density equation",
+    "kg/m3 calculator"
+  ],
+  "ogTitle": "Density Calculator",
+  "ogDescription": "Calculate density, mass or volume using the density equation with SI units.",
+  "ldDescription": "Calculate density, mass or volume using the density equation with SI units.",
+  "breadcrumb": "Density Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Density Calculator",
+  "lede": "Calculate density, mass or volume using the density equation with SI units.",
+  "faq": [
+    {
+      "q": "Is Density Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "density-specific-gravity-converter",
+      "letter": "D",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "mass-weight-converter",
+      "letter": "M",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "buoyancy-calculator",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

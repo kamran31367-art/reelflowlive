@@ -123,6 +123,13 @@
       "description": "Calculate molar mass, balance equations, solve concentrations and explore common chemistry problems in your browser."
     },
     {
+      "name": "Physics",
+      "heading": "Physics calculators",
+      "slug": "physics-tools",
+      "icon": "atom",
+      "description": "Convert physical units and solve mechanics, fluids and electricity problems locally in your browser."
+    },
+    {
       "name": "Productivity",
       "slug": "productivity-tools",
       "icon": "chapters",

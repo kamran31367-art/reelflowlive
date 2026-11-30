@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Simple Pendulum Calculator - Period Length Gravity",
+  "description": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation.",
+  "primaryKeyword": "pendulum calculator",
+  "relatedTerms": [
+    "pendulum period",
+    "simple pendulum equation",
+    "pendulum length"
+  ],
+  "ogTitle": "Pendulum Calculator",
+  "ogDescription": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation.",
+  "ldDescription": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation.",
+  "breadcrumb": "Pendulum Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Pendulum Calculator",
+  "lede": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation.",
+  "faq": [
+    {
+      "q": "Is Pendulum Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "frequency-angular-velocity-converter",
+      "letter": "F",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "free-fall-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "kinetic-potential-energy-calculator",
+      "letter": "K",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

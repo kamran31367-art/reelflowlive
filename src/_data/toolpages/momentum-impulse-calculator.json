@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Momentum and Impulse Calculator - p = mv J = Ft",
+  "description": "Calculate linear momentum or impulse from force and time or from a change in momentum.",
+  "primaryKeyword": "momentum and impulse calculator",
+  "relatedTerms": [
+    "momentum velocity change",
+    "impulse formula",
+    "change in momentum"
+  ],
+  "ogTitle": "Momentum & Impulse Calculator",
+  "ogDescription": "Calculate linear momentum or impulse from force and time or from a change in momentum.",
+  "ldDescription": "Calculate linear momentum or impulse from force and time or from a change in momentum.",
+  "breadcrumb": "Momentum & Impulse Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Momentum & Impulse Calculator",
+  "lede": "Calculate linear momentum or impulse from force and time or from a change in momentum.",
+  "faq": [
+    {
+      "q": "Is Momentum & Impulse Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "kinetic-potential-energy-calculator",
+      "letter": "K",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "force-weight-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "acceleration-calculator",
+      "letter": "A",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

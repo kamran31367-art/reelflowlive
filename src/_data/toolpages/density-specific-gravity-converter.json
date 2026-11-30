@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Density Converter - kg/m3 g/cm3 Specific Gravity",
+  "description": "Convert density between common metric and imperial units or convert specific gravity using a reference density.",
+  "primaryKeyword": "density converter",
+  "relatedTerms": [
+    "g/cm3 to kg/m3",
+    "specific gravity",
+    "lb/ft3 conversion"
+  ],
+  "ogTitle": "Density & Specific Gravity Converter",
+  "ogDescription": "Convert density between common metric and imperial units or convert specific gravity using a reference density.",
+  "ldDescription": "Convert density between common metric and imperial units or convert specific gravity using a reference density.",
+  "breadcrumb": "Density & Specific Gravity Converter",
+  "kicker": "Physics calculator",
+  "h1": "Density & Specific Gravity Converter",
+  "lede": "Convert density between common metric and imperial units or convert specific gravity using a reference density.",
+  "faq": [
+    {
+      "q": "Is Density & Specific Gravity Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "density-calculator",
+      "letter": "D",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "mass-weight-converter",
+      "letter": "M",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "buoyancy-calculator",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

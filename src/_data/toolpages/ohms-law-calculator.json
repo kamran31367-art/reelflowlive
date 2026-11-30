@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Ohms Law Calculator - Voltage Current Resistance",
+  "description": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law.",
+  "primaryKeyword": "ohms law calculator",
+  "relatedTerms": [
+    "voltage current resistance",
+    "electrical power",
+    "resistance calculation"
+  ],
+  "ogTitle": "Ohm’s Law Calculator",
+  "ogDescription": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law.",
+  "ldDescription": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law.",
+  "breadcrumb": "Ohm’s Law Calculator",
+  "kicker": "Physics calculator",
+  "h1": "Ohm’s Law Calculator",
+  "lede": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law.",
+  "faq": [
+    {
+      "q": "Is Ohm’s Law Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "power-converter",
+      "letter": "P",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "energy-work-heat-converter",
+      "letter": "E",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

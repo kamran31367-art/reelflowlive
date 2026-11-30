@@ -3740,6 +3740,636 @@
       "icon": "flask",
       "tone": "amber",
       "category": "Chemistry"
+    },
+    {
+      "slug": "length-distance-converter",
+      "url": "/length-distance-converter/",
+      "name": "Length & Distance Converter",
+      "footerName": "Length & Distance Converter",
+      "desc": "Convert length and distance between metric and imperial units, from millimetres and inches to miles and nautical miles.",
+      "tags": [
+        "distance conversion",
+        "metric to imperial",
+        "nautical mile"
+      ],
+      "primaryKeyword": "length converter",
+      "relatedTerms": [
+        "distance conversion",
+        "metric to imperial",
+        "nautical mile"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "mass-weight-converter",
+      "url": "/mass-weight-converter/",
+      "name": "Mass & Weight Converter",
+      "footerName": "Mass & Weight Converter",
+      "desc": "Convert mass or weight units, including kilograms, pounds, slugs, newtons and pound-force, with optional gravity for cross-conversion.",
+      "tags": [
+        "kilograms to pounds",
+        "newton to pound force",
+        "mass conversion"
+      ],
+      "primaryKeyword": "mass and weight converter",
+      "relatedTerms": [
+        "kilograms to pounds",
+        "newton to pound force",
+        "mass conversion"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "area-converter",
+      "url": "/area-converter/",
+      "name": "Area Converter",
+      "footerName": "Area Converter",
+      "desc": "Convert area between square metric and imperial units, hectares, acres and square miles with exact conversion factors.",
+      "tags": [
+        "square feet to square metres",
+        "acre conversion",
+        "hectare converter"
+      ],
+      "primaryKeyword": "area converter",
+      "relatedTerms": [
+        "square feet to square metres",
+        "acre conversion",
+        "hectare converter"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "volume-capacity-converter",
+      "url": "/volume-capacity-converter/",
+      "name": "Volume & Capacity Converter",
+      "footerName": "Volume & Capacity Converter",
+      "desc": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and imperial gallons.",
+      "tags": [
+        "litres to gallons",
+        "cubic feet conversion",
+        "US and imperial units"
+      ],
+      "primaryKeyword": "volume converter",
+      "relatedTerms": [
+        "litres to gallons",
+        "cubic feet conversion",
+        "US and imperial units"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "time-duration-converter",
+      "url": "/time-duration-converter/",
+      "name": "Time & Duration Converter",
+      "footerName": "Time & Duration Converter",
+      "desc": "Convert time durations between nanoseconds, seconds, minutes, hours, days, weeks and Julian years.",
+      "tags": [
+        "seconds to hours",
+        "milliseconds conversion",
+        "days to years"
+      ],
+      "primaryKeyword": "time duration converter",
+      "relatedTerms": [
+        "seconds to hours",
+        "milliseconds conversion",
+        "days to years"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "speed-velocity-converter",
+      "url": "/speed-velocity-converter/",
+      "name": "Speed & Velocity Converter",
+      "footerName": "Speed & Velocity Converter",
+      "desc": "Convert speed between metres per second, kilometres per hour, miles per hour, feet per second, knots and centimetres per second.",
+      "tags": [
+        "mph to km/h",
+        "m/s converter",
+        "knots conversion"
+      ],
+      "primaryKeyword": "speed converter",
+      "relatedTerms": [
+        "mph to km/h",
+        "m/s converter",
+        "knots conversion"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "acceleration-converter",
+      "url": "/acceleration-converter/",
+      "name": "Acceleration Converter",
+      "footerName": "Acceleration Converter",
+      "desc": "Convert acceleration between metres per second squared, centimetres, feet and standard gravity units.",
+      "tags": [
+        "m/s2 converter",
+        "g force conversion",
+        "ft/s2 conversion"
+      ],
+      "primaryKeyword": "acceleration converter",
+      "relatedTerms": [
+        "m/s2 converter",
+        "g force conversion",
+        "ft/s2 conversion"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "temperature-converter",
+      "url": "/temperature-converter/",
+      "name": "Temperature Converter",
+      "footerName": "Temperature Converter",
+      "desc": "Convert temperature between Celsius, Fahrenheit, Kelvin and Rankine while rejecting values below absolute zero.",
+      "tags": [
+        "Celsius to Fahrenheit",
+        "Kelvin conversion",
+        "absolute zero"
+      ],
+      "primaryKeyword": "temperature converter",
+      "relatedTerms": [
+        "Celsius to Fahrenheit",
+        "Kelvin conversion",
+        "absolute zero"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "pressure-converter",
+      "url": "/pressure-converter/",
+      "name": "Pressure Converter",
+      "footerName": "Pressure Converter",
+      "desc": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of mercury.",
+      "tags": [
+        "psi to bar",
+        "atm to Pa",
+        "mmHg conversion"
+      ],
+      "primaryKeyword": "pressure converter",
+      "relatedTerms": [
+        "psi to bar",
+        "atm to Pa",
+        "mmHg conversion"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "force-converter",
+      "url": "/force-converter/",
+      "name": "Force Converter",
+      "footerName": "Force Converter",
+      "desc": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes.",
+      "tags": [
+        "newton to lbf",
+        "kgf conversion",
+        "dyne converter"
+      ],
+      "primaryKeyword": "force converter",
+      "relatedTerms": [
+        "newton to lbf",
+        "kgf conversion",
+        "dyne converter"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "energy-work-heat-converter",
+      "url": "/energy-work-heat-converter/",
+      "name": "Energy, Work & Heat Converter",
+      "footerName": "Energy, Work & Heat Converter",
+      "desc": "Convert energy, work and heat between joules, calories, kilowatt-hours, electronvolts, BTU, ergs and larger metric units.",
+      "tags": [
+        "joules to kWh",
+        "calorie conversion",
+        "eV to joules"
+      ],
+      "primaryKeyword": "energy converter",
+      "relatedTerms": [
+        "joules to kWh",
+        "calorie conversion",
+        "eV to joules"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "power-converter",
+      "url": "/power-converter/",
+      "name": "Power Converter",
+      "footerName": "Power Converter",
+      "desc": "Convert power between watts, kilowatts, megawatts, mechanical horsepower, BTU per hour and calories per second.",
+      "tags": [
+        "kilowatts to horsepower",
+        "watt conversion",
+        "BTU per hour"
+      ],
+      "primaryKeyword": "power converter",
+      "relatedTerms": [
+        "kilowatts to horsepower",
+        "watt conversion",
+        "BTU per hour"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "density-specific-gravity-converter",
+      "url": "/density-specific-gravity-converter/",
+      "name": "Density & Specific Gravity Converter",
+      "footerName": "Density & Specific Gravity Converter",
+      "desc": "Convert density between common metric and imperial units or convert specific gravity using a reference density.",
+      "tags": [
+        "g/cm3 to kg/m3",
+        "specific gravity",
+        "lb/ft3 conversion"
+      ],
+      "primaryKeyword": "density converter",
+      "relatedTerms": [
+        "g/cm3 to kg/m3",
+        "specific gravity",
+        "lb/ft3 conversion"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "torque-converter",
+      "url": "/torque-converter/",
+      "name": "Torque Converter",
+      "footerName": "Torque Converter",
+      "desc": "Convert torque between newton metres, pound-force feet, pound-force inches, kilogram-force metres and metric multiples.",
+      "tags": [
+        "Nm to lbf ft",
+        "torque units",
+        "kgf m conversion"
+      ],
+      "primaryKeyword": "torque converter",
+      "relatedTerms": [
+        "Nm to lbf ft",
+        "torque units",
+        "kgf m conversion"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "frequency-angular-velocity-converter",
+      "url": "/frequency-angular-velocity-converter/",
+      "name": "Frequency & Angular Velocity Converter",
+      "footerName": "Frequency & Angular Velocity Converter",
+      "desc": "Convert frequency and angular velocity between hertz, kilohertz, megahertz, rpm, radians per second and degrees per second.",
+      "tags": [
+        "Hz to rpm",
+        "angular velocity",
+        "rad/s conversion"
+      ],
+      "primaryKeyword": "frequency converter",
+      "relatedTerms": [
+        "Hz to rpm",
+        "angular velocity",
+        "rad/s conversion"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "speed-distance-time-calculator",
+      "url": "/speed-distance-time-calculator/",
+      "name": "Speed, Distance & Time Calculator",
+      "footerName": "Speed, Distance & Time Calculator",
+      "desc": "Find speed, distance or time from the other two values with metric and imperial unit selections.",
+      "tags": [
+        "distance time speed",
+        "average speed",
+        "travel time"
+      ],
+      "primaryKeyword": "speed distance time calculator",
+      "relatedTerms": [
+        "distance time speed",
+        "average speed",
+        "travel time"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "acceleration-calculator",
+      "url": "/acceleration-calculator/",
+      "name": "Acceleration Calculator",
+      "footerName": "Acceleration Calculator",
+      "desc": "Calculate acceleration, initial velocity, final velocity or time from the change in velocity over a time interval.",
+      "tags": [
+        "change in velocity",
+        "kinematics",
+        "final velocity"
+      ],
+      "primaryKeyword": "acceleration calculator",
+      "relatedTerms": [
+        "change in velocity",
+        "kinematics",
+        "final velocity"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "force-weight-calculator",
+      "url": "/force-weight-calculator/",
+      "name": "Force & Weight Calculator",
+      "footerName": "Force & Weight Calculator",
+      "desc": "Calculate force from mass and acceleration or weight from mass and gravity, with alternate solve modes.",
+      "tags": [
+        "force mass acceleration",
+        "weight calculator",
+        "mass acceleration force"
+      ],
+      "primaryKeyword": "force and weight calculator",
+      "relatedTerms": [
+        "force mass acceleration",
+        "weight calculator",
+        "mass acceleration force"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "work-power-calculator",
+      "url": "/work-power-calculator/",
+      "name": "Work & Power Calculator",
+      "footerName": "Work & Power Calculator",
+      "desc": "Calculate mechanical work from force and distance, or power from work and time, with alternate solve modes.",
+      "tags": [
+        "work formula",
+        "power calculation",
+        "force distance work"
+      ],
+      "primaryKeyword": "work and power calculator",
+      "relatedTerms": [
+        "work formula",
+        "power calculation",
+        "force distance work"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "momentum-impulse-calculator",
+      "url": "/momentum-impulse-calculator/",
+      "name": "Momentum & Impulse Calculator",
+      "footerName": "Momentum & Impulse Calculator",
+      "desc": "Calculate linear momentum or impulse from force and time or from a change in momentum.",
+      "tags": [
+        "momentum velocity change",
+        "impulse formula",
+        "change in momentum"
+      ],
+      "primaryKeyword": "momentum and impulse calculator",
+      "relatedTerms": [
+        "momentum velocity change",
+        "impulse formula",
+        "change in momentum"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "kinetic-potential-energy-calculator",
+      "url": "/kinetic-potential-energy-calculator/",
+      "name": "Kinetic & Potential Energy Calculator",
+      "footerName": "Kinetic & Potential Energy Calculator",
+      "desc": "Calculate kinetic energy, gravitational potential energy or elastic spring energy with the relevant physical inputs.",
+      "tags": [
+        "kinetic energy formula",
+        "gravitational potential energy",
+        "spring energy"
+      ],
+      "primaryKeyword": "kinetic and potential energy calculator",
+      "relatedTerms": [
+        "kinetic energy formula",
+        "gravitational potential energy",
+        "spring energy"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "free-fall-calculator",
+      "url": "/free-fall-calculator/",
+      "name": "Free Fall Calculator",
+      "footerName": "Free Fall Calculator",
+      "desc": "Calculate free-fall time, final velocity or distance from height, gravity and initial velocity without air resistance.",
+      "tags": [
+        "fall time calculator",
+        "free fall velocity",
+        "gravity distance"
+      ],
+      "primaryKeyword": "free fall calculator",
+      "relatedTerms": [
+        "fall time calculator",
+        "free fall velocity",
+        "gravity distance"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "centripetal-force-calculator",
+      "url": "/centripetal-force-calculator/",
+      "name": "Centripetal Force Calculator",
+      "footerName": "Centripetal Force Calculator",
+      "desc": "Calculate centripetal force, radius, speed or mass for an object moving in a circular path.",
+      "tags": [
+        "circular motion",
+        "centripetal acceleration",
+        "mv2/r"
+      ],
+      "primaryKeyword": "centripetal force calculator",
+      "relatedTerms": [
+        "circular motion",
+        "centripetal acceleration",
+        "mv2/r"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "pendulum-calculator",
+      "url": "/pendulum-calculator/",
+      "name": "Pendulum Calculator",
+      "footerName": "Pendulum Calculator",
+      "desc": "Calculate the period, length or gravity of a simple pendulum using the small-angle approximation.",
+      "tags": [
+        "pendulum period",
+        "simple pendulum equation",
+        "pendulum length"
+      ],
+      "primaryKeyword": "pendulum calculator",
+      "relatedTerms": [
+        "pendulum period",
+        "simple pendulum equation",
+        "pendulum length"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "mechanical-advantage-calculator",
+      "url": "/mechanical-advantage-calculator/",
+      "name": "Mechanical Advantage Calculator",
+      "footerName": "Mechanical Advantage Calculator",
+      "desc": "Calculate ideal mechanical advantage for a general machine, lever, inclined plane or pulley system.",
+      "tags": [
+        "lever mechanical advantage",
+        "pulley MA",
+        "inclined plane advantage"
+      ],
+      "primaryKeyword": "mechanical advantage calculator",
+      "relatedTerms": [
+        "lever mechanical advantage",
+        "pulley MA",
+        "inclined plane advantage"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "density-calculator",
+      "url": "/density-calculator/",
+      "name": "Density Calculator",
+      "footerName": "Density Calculator",
+      "desc": "Calculate density, mass or volume using the density equation with SI units.",
+      "tags": [
+        "mass volume density",
+        "density equation",
+        "kg/m3 calculator"
+      ],
+      "primaryKeyword": "density calculator",
+      "relatedTerms": [
+        "mass volume density",
+        "density equation",
+        "kg/m3 calculator"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
+    },
+    {
+      "slug": "hydrostatic-pressure-calculator",
+      "url": "/hydrostatic-pressure-calculator/",
+      "name": "Hydrostatic Pressure Calculator",
+      "footerName": "Hydrostatic Pressure Calculator",
+      "desc": "Calculate gauge pressure, depth, fluid density or gravity from the hydrostatic pressure equation.",
+      "tags": [
+        "water pressure by depth",
+        "rho g h",
+        "gauge pressure"
+      ],
+      "primaryKeyword": "hydrostatic pressure calculator",
+      "relatedTerms": [
+        "water pressure by depth",
+        "rho g h",
+        "gauge pressure"
+      ],
+      "icon": "atom",
+      "tone": "amber",
+      "category": "Physics"
+    },
+    {
+      "slug": "buoyancy-calculator",
+      "url": "/buoyancy-calculator/",
+      "name": "Buoyancy Calculator",
+      "footerName": "Buoyancy Calculator",
+      "desc": "Calculate buoyant force, displaced volume or fluid density using Archimedes principle.",
+      "tags": [
+        "Archimedes principle",
+        "buoyant force",
+        "displaced volume"
+      ],
+      "primaryKeyword": "buoyancy calculator",
+      "relatedTerms": [
+        "Archimedes principle",
+        "buoyant force",
+        "displaced volume"
+      ],
+      "icon": "atom",
+      "tone": "rose",
+      "category": "Physics"
+    },
+    {
+      "slug": "ohms-law-calculator",
+      "url": "/ohms-law-calculator/",
+      "name": "Ohm’s Law Calculator",
+      "footerName": "Ohm’s Law Calculator",
+      "desc": "Calculate voltage, current, resistance or power in a DC resistive circuit using Ohm’s law.",
+      "tags": [
+        "voltage current resistance",
+        "electrical power",
+        "resistance calculation"
+      ],
+      "primaryKeyword": "ohms law calculator",
+      "relatedTerms": [
+        "voltage current resistance",
+        "electrical power",
+        "resistance calculation"
+      ],
+      "icon": "atom",
+      "tone": "",
+      "category": "Physics"
+    },
+    {
+      "slug": "series-parallel-resistance-calculator",
+      "url": "/series-parallel-resistance-calculator/",
+      "name": "Series & Parallel Resistance Calculator",
+      "footerName": "Series & Parallel Resistance Calculator",
+      "desc": "Calculate equivalent resistance for resistors in series or parallel, or solve for one missing resistor.",
+      "tags": [
+        "equivalent resistance",
+        "parallel resistor calculator",
+        "series resistance"
+      ],
+      "primaryKeyword": "series and parallel resistance calculator",
+      "relatedTerms": [
+        "equivalent resistance",
+        "parallel resistor calculator",
+        "series resistance"
+      ],
+      "icon": "atom",
+      "tone": "mint",
+      "category": "Physics"
     }
   ]
 }

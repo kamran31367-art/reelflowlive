@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Pressure Converter - Pa bar atm psi mmHg",
+  "description": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of mercury.",
+  "primaryKeyword": "pressure converter",
+  "relatedTerms": [
+    "psi to bar",
+    "atm to Pa",
+    "mmHg conversion"
+  ],
+  "ogTitle": "Pressure Converter",
+  "ogDescription": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of mercury.",
+  "ldDescription": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of mercury.",
+  "breadcrumb": "Pressure Converter",
+  "kicker": "Physics calculator",
+  "h1": "Pressure Converter",
+  "lede": "Convert pressure between pascals, bar, atmospheres, psi, millimetres of mercury, torr and inches of mercury.",
+  "faq": [
+    {
+      "q": "Is Pressure Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "force-converter",
+      "letter": "F",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "hydrostatic-pressure-calculator",
+      "letter": "H",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "buoyancy-calculator",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

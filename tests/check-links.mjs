@@ -486,6 +486,13 @@ check('tool pages disclose third-party advertising in the support note', toolPag
 const postPageFiles = builtPages.filter((p) => p.file.startsWith('blog/') && p.file !== 'blog/index.html');
 check('blog posts disclose third-party advertising in the support line', postPageFiles.every((p) => read(p.file).includes('class="post-support"') && read(p.file).includes('third-party advertising') && read(p.file).includes('asiafilm.org/4/')));
 check('support note waits for a download or copy result', read('assets/js/utils.js').includes("CustomEvent('ct:result')") && read('assets/js/app.js').includes("'ct:result'"));
+const physicsPageFiles = tools.filter((tool) => tool.category === 'Physics').map((tool) => tool.url.replace(/^\//, '') + 'index.html');
+check('physics results expose named live status and output regions', physicsPageFiles.length === 30 && physicsPageFiles.every((file) => {
+  const html = read(file);
+  return /id="physicsStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html) &&
+    /id="physicsResult"[^>]*role="region"[^>]*aria-labelledby="physicsResultTitle"/.test(html) &&
+    /id="physicsText"[^>]*tabindex="0"[^>]*aria-label="Calculation result"/.test(html);
+}));
 
 /* Stale homepage rendering */
 check('homepage has server-rendered cards', (read('index.html').match(/class="tool-card/g) || []).length === tools.length, String(tools.length));

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Volume Converter - Litres Gallons Cubic Units",
+  "description": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and imperial gallons.",
+  "primaryKeyword": "volume converter",
+  "relatedTerms": [
+    "litres to gallons",
+    "cubic feet conversion",
+    "US and imperial units"
+  ],
+  "ogTitle": "Volume & Capacity Converter",
+  "ogDescription": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and imperial gallons.",
+  "ldDescription": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and imperial gallons.",
+  "breadcrumb": "Volume & Capacity Converter",
+  "kicker": "Physics calculator",
+  "h1": "Volume & Capacity Converter",
+  "lede": "Convert volume and capacity between litres, cubic units, US gallons, quarts, pints, fluid ounces and imperial gallons.",
+  "faq": [
+    {
+      "q": "Is Volume & Capacity Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "area-converter",
+      "letter": "A",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "density-calculator",
+      "letter": "D",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "buoyancy-calculator",
+      "letter": "B",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}

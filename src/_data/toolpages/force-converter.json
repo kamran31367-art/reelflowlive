@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Force Converter - Newton lbf kgf dyne",
+  "description": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes.",
+  "primaryKeyword": "force converter",
+  "relatedTerms": [
+    "newton to lbf",
+    "kgf conversion",
+    "dyne converter"
+  ],
+  "ogTitle": "Force Converter",
+  "ogDescription": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes.",
+  "ldDescription": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes.",
+  "breadcrumb": "Force Converter",
+  "kicker": "Physics calculator",
+  "h1": "Force Converter",
+  "lede": "Convert force between newtons, kilonewtons, pound-force, kilogram-force, millinewtons and dynes.",
+  "faq": [
+    {
+      "q": "Is Force Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my values uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or engineering estimates?",
+      "a": "Use it to check calculations, but verify units, assumptions and input data before relying on a result."
+    }
+  ],
+  "related": [
+    {
+      "slug": "mass-weight-converter",
+      "letter": "M",
+      "tone": "",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "force-weight-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related physics tool"
+    },
+    {
+      "slug": "work-power-calculator",
+      "letter": "W",
+      "tone": "amber",
+      "note": "Related physics tool"
+    }
+  ]
+}
