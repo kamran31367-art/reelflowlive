@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Weighted Average Calculator - Values and Weights",
+  "description": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized formula.",
+  "primaryKeyword": "weighted average calculator",
+  "relatedTerms": [
+    "weighted mean",
+    "weighted grade",
+    "weighted average formula"
+  ],
+  "ogTitle": "Weighted Average Calculator",
+  "ogDescription": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized formula.",
+  "ldDescription": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized formula.",
+  "breadcrumb": "Weighted Average Calculator",
+  "kicker": "Math calculator",
+  "h1": "Weighted Average Calculator",
+  "lede": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized formula.",
+  "faq": [
+    {
+      "q": "Is this Weighted Average Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "average-calculator",
+      "letter": "A",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "mean-median-mode-calculator",
+      "letter": "M",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "probability-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

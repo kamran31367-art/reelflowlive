@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Exponent Calculator - Powers and Repeated Multiplication",
+  "description": "Calculate a base raised to a whole or fractional exponent with sign and domain checks.",
+  "primaryKeyword": "exponent calculator",
+  "relatedTerms": [
+    "power calculator",
+    "base exponent",
+    "exponentiation"
+  ],
+  "ogTitle": "Exponent Calculator",
+  "ogDescription": "Calculate a base raised to a whole or fractional exponent with sign and domain checks.",
+  "ldDescription": "Calculate a base raised to a whole or fractional exponent with sign and domain checks.",
+  "breadcrumb": "Exponent Calculator",
+  "kicker": "Math calculator",
+  "h1": "Exponent Calculator",
+  "lede": "Calculate a base raised to a whole or fractional exponent with sign and domain checks.",
+  "faq": [
+    {
+      "q": "Is this Exponent Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "scientific-notation-calculator",
+      "letter": "S",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "square-root-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "factorial-calculator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

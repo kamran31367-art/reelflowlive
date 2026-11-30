@@ -11438,5 +11438,1655 @@
       "note": "Open educational physics and mechanics textbooks.",
       "external": true
     }
+  ],
+  "percentage-calculator": [
+    {
+      "name": "Percentage Calculator",
+      "href": "/percentage-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Percentage Change Calculator",
+      "href": "/percentage-change-calculator/",
+      "note": "Calculate percentage increase or decrease between an original value and a final value, with direction…"
+    },
+    {
+      "name": "Reverse Percentage Calculator",
+      "href": "/reverse-percentage-calculator/",
+      "note": "Find the original value before a known percentage increase or decrease from the final value."
+    },
+    {
+      "name": "Discount Calculator",
+      "href": "/discount-calculator/",
+      "note": "Calculate sale price, discount amount and savings percentage from an original price and discount rate."
+    },
+    {
+      "name": "Tip Calculator",
+      "href": "/tip-calculator/",
+      "note": "Calculate a tip, total bill and amount per person with a selectable tip percentage and bill split."
+    },
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "percentage-change-calculator": [
+    {
+      "name": "Percentage Change Calculator",
+      "href": "/percentage-change-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Reverse Percentage Calculator",
+      "href": "/reverse-percentage-calculator/",
+      "note": "Find the original value before a known percentage increase or decrease from the final value."
+    },
+    {
+      "name": "Discount Calculator",
+      "href": "/discount-calculator/",
+      "note": "Calculate sale price, discount amount and savings percentage from an original price and discount rate."
+    },
+    {
+      "name": "Tip Calculator",
+      "href": "/tip-calculator/",
+      "note": "Calculate a tip, total bill and amount per person with a selectable tip percentage and bill split."
+    },
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "reverse-percentage-calculator": [
+    {
+      "name": "Reverse Percentage Calculator",
+      "href": "/reverse-percentage-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Discount Calculator",
+      "href": "/discount-calculator/",
+      "note": "Calculate sale price, discount amount and savings percentage from an original price and discount rate."
+    },
+    {
+      "name": "Tip Calculator",
+      "href": "/tip-calculator/",
+      "note": "Calculate a tip, total bill and amount per person with a selectable tip percentage and bill split."
+    },
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "discount-calculator": [
+    {
+      "name": "Discount Calculator",
+      "href": "/discount-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Tip Calculator",
+      "href": "/tip-calculator/",
+      "note": "Calculate a tip, total bill and amount per person with a selectable tip percentage and bill split."
+    },
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "tip-calculator": [
+    {
+      "name": "Tip Calculator",
+      "href": "/tip-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "average-calculator": [
+    {
+      "name": "Average Calculator",
+      "href": "/average-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized…"
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "weighted-average-calculator": [
+    {
+      "name": "Weighted Average Calculator",
+      "href": "/weighted-average-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relations…"
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "ratio-calculator": [
+    {
+      "name": "Ratio Calculator",
+      "href": "/ratio-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "proportion-calculator": [
+    {
+      "name": "Proportion Calculator",
+      "href": "/proportion-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "fraction-calculator": [
+    {
+      "name": "Fraction Calculator",
+      "href": "/fraction-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when availa…"
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "fraction-to-decimal-converter": [
+    {
+      "name": "Fraction to Decimal Converter",
+      "href": "/fraction-to-decimal-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "decimal-to-fraction-converter": [
+    {
+      "name": "Decimal to Fraction Converter",
+      "href": "/decimal-to-fraction-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "mixed-number-converter": [
+    {
+      "name": "Mixed Number Converter",
+      "href": "/mixed-number-converter/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "scientific-notation-calculator": [
+    {
+      "name": "Scientific Notation Calculator",
+      "href": "/scientific-notation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Calculate a base raised to a whole or fractional exponent with sign and domain checks."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "exponent-calculator": [
+    {
+      "name": "Exponent Calculator",
+      "href": "/exponent-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Find the principal square root of a nonnegative number with a clear result and domain check."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "square-root-calculator": [
+    {
+      "name": "Square Root Calculator",
+      "href": "/square-root-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "lcm-calculator": [
+    {
+      "name": "LCM Calculator",
+      "href": "/lcm-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "gcd-hcf-calculator": [
+    {
+      "name": "GCD / HCF Calculator",
+      "href": "/gcd-hcf-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Break a whole number into prime factors and show repeated factors with exponent notation."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "prime-factorization-calculator": [
+    {
+      "name": "Prime Factorization Calculator",
+      "href": "/prime-factorization-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "prime-number-checker": [
+    {
+      "name": "Prime Number Checker",
+      "href": "/prime-number-checker/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "factorial-calculator": [
+    {
+      "name": "Factorial Calculator",
+      "href": "/factorial-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term co…"
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "arithmetic-sequence-calculator": [
+    {
+      "name": "Arithmetic Sequence Calculator",
+      "href": "/arithmetic-sequence-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "geometric-sequence-calculator": [
+    {
+      "name": "Geometric Sequence Calculator",
+      "href": "/geometric-sequence-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "mean-median-mode-calculator": [
+    {
+      "name": "Mean Median Mode Calculator",
+      "href": "/mean-median-mode-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Calculate population or sample variance and standard deviation with a numerically stable online algori…"
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "standard-deviation-calculator": [
+    {
+      "name": "Standard Deviation Calculator",
+      "href": "/standard-deviation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and as…"
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "combination-calculator": [
+    {
+      "name": "Combination Calculator",
+      "href": "/combination-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "permutation-calculator": [
+    {
+      "name": "Permutation Calculator",
+      "href": "/permutation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Minecraft Circle Generator",
+      "href": "/minecraft-circle-generator/",
+      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "probability-calculator": [
+    {
+      "name": "Probability Calculator",
+      "href": "/probability-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Minecraft Circle Generator",
+      "href": "/minecraft-circle-generator/",
+      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+    },
+    {
+      "name": "Percentage Calculator",
+      "href": "/percentage-calculator/",
+      "note": "Find a percentage, part or whole from two known values with a clear formula and worked result."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "quadratic-equation-calculator": [
+    {
+      "name": "Quadratic Equation Calculator",
+      "href": "/quadratic-equation-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical…"
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Minecraft Circle Generator",
+      "href": "/minecraft-circle-generator/",
+      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+    },
+    {
+      "name": "Percentage Calculator",
+      "href": "/percentage-calculator/",
+      "note": "Find a percentage, part or whole from two known values with a clear formula and worked result."
+    },
+    {
+      "name": "Percentage Change Calculator",
+      "href": "/percentage-change-calculator/",
+      "note": "Calculate percentage increase or decrease between an original value and a final value, with direction…"
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
+  ],
+  "slope-calculator": [
+    {
+      "name": "Slope Calculator",
+      "href": "/slope-calculator/",
+      "note": "Start here for this guide."
+    },
+    {
+      "name": "Cross Sum Calculator",
+      "href": "/cross-sum-calculator/",
+      "note": "Calculate the digit sum and digital root of any whole number."
+    },
+    {
+      "name": "Vanity Number Calculator",
+      "href": "/vanity-number-calculator/",
+      "note": "Find memorable phone words from a number using the standard keypad mapping."
+    },
+    {
+      "name": "Minecraft Circle Generator",
+      "href": "/minecraft-circle-generator/",
+      "note": "Generate a pixel-perfect Minecraft circle template with block coordinates."
+    },
+    {
+      "name": "Percentage Calculator",
+      "href": "/percentage-calculator/",
+      "note": "Find a percentage, part or whole from two known values with a clear formula and worked result."
+    },
+    {
+      "name": "Percentage Change Calculator",
+      "href": "/percentage-change-calculator/",
+      "note": "Calculate percentage increase or decrease between an original value and a final value, with direction…"
+    },
+    {
+      "name": "Reverse Percentage Calculator",
+      "href": "/reverse-percentage-calculator/",
+      "note": "Find the original value before a known percentage increase or decrease from the final value."
+    },
+    {
+      "name": "Wolfram MathWorld",
+      "href": "https://mathworld.wolfram.com/",
+      "note": "Mathematics definitions, formulas and worked reference topics.",
+      "external": true
+    },
+    {
+      "name": "OpenStax math textbooks",
+      "href": "https://openstax.org/subjects/math",
+      "note": "Open educational textbooks for arithmetic, algebra and statistics.",
+      "external": true
+    },
+    {
+      "name": "NIST Digital Library of Mathematical Functions",
+      "href": "https://dlmf.nist.gov/",
+      "note": "Authoritative reference for mathematical functions, formulas and notation.",
+      "external": true
+    }
   ]
 }

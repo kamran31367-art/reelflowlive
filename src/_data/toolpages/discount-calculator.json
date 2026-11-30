@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Discount Calculator - Sale Price and Savings",
+  "description": "Calculate sale price, discount amount and savings percentage from an original price and discount rate.",
+  "primaryKeyword": "discount calculator",
+  "relatedTerms": [
+    "sale price calculator",
+    "percent off",
+    "discount amount"
+  ],
+  "ogTitle": "Discount Calculator",
+  "ogDescription": "Calculate sale price, discount amount and savings percentage from an original price and discount rate.",
+  "ldDescription": "Calculate sale price, discount amount and savings percentage from an original price and discount rate.",
+  "breadcrumb": "Discount Calculator",
+  "kicker": "Math calculator",
+  "h1": "Discount Calculator",
+  "lede": "Calculate sale price, discount amount and savings percentage from an original price and discount rate.",
+  "faq": [
+    {
+      "q": "Is this Discount Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-change-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "tip-calculator",
+      "letter": "T",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

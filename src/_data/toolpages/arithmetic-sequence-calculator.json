@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Arithmetic Sequence Calculator - Nth Term and Sum",
+  "description": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term count.",
+  "primaryKeyword": "arithmetic sequence calculator",
+  "relatedTerms": [
+    "arithmetic progression",
+    "nth term",
+    "sequence sum"
+  ],
+  "ogTitle": "Arithmetic Sequence Calculator",
+  "ogDescription": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term count.",
+  "ldDescription": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term count.",
+  "breadcrumb": "Arithmetic Sequence Calculator",
+  "kicker": "Math calculator",
+  "h1": "Arithmetic Sequence Calculator",
+  "lede": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term count.",
+  "faq": [
+    {
+      "q": "Is this Arithmetic Sequence Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "geometric-sequence-calculator",
+      "letter": "G",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "average-calculator",
+      "letter": "A",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "standard-deviation-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

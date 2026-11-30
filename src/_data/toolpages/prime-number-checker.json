@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Prime Number Checker - Test Any 64-bit Integer",
+  "description": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test.",
+  "primaryKeyword": "prime number checker",
+  "relatedTerms": [
+    "is prime",
+    "primality test",
+    "composite number"
+  ],
+  "ogTitle": "Prime Number Checker",
+  "ogDescription": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test.",
+  "ldDescription": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test.",
+  "breadcrumb": "Prime Number Checker",
+  "kicker": "Math calculator",
+  "h1": "Prime Number Checker",
+  "lede": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test.",
+  "faq": [
+    {
+      "q": "Is this Prime Number Checker free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "prime-factorization-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "gcd-hcf-calculator",
+      "letter": "G",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "factorial-calculator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

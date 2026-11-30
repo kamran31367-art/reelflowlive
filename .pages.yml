@@ -18464,3 +18464,2583 @@ content:
           - name: note
             label: Note
             type: string
+
+  - name: page-percentage-calculator
+    label: "Tool page: Percentage Calculator"
+    type: file
+    path: src/_data/toolpages/percentage-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-percentage-change-calculator
+    label: "Tool page: Percentage Change Calculator"
+    type: file
+    path: src/_data/toolpages/percentage-change-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-reverse-percentage-calculator
+    label: "Tool page: Reverse Percentage Calculator"
+    type: file
+    path: src/_data/toolpages/reverse-percentage-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-discount-calculator
+    label: "Tool page: Discount Calculator"
+    type: file
+    path: src/_data/toolpages/discount-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-tip-calculator
+    label: "Tool page: Tip Calculator"
+    type: file
+    path: src/_data/toolpages/tip-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-average-calculator
+    label: "Tool page: Average Calculator"
+    type: file
+    path: src/_data/toolpages/average-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-weighted-average-calculator
+    label: "Tool page: Weighted Average Calculator"
+    type: file
+    path: src/_data/toolpages/weighted-average-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-ratio-calculator
+    label: "Tool page: Ratio Calculator"
+    type: file
+    path: src/_data/toolpages/ratio-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-proportion-calculator
+    label: "Tool page: Proportion Calculator"
+    type: file
+    path: src/_data/toolpages/proportion-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-fraction-calculator
+    label: "Tool page: Fraction Calculator"
+    type: file
+    path: src/_data/toolpages/fraction-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-fraction-to-decimal-converter
+    label: "Tool page: Fraction to Decimal Converter"
+    type: file
+    path: src/_data/toolpages/fraction-to-decimal-converter.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-decimal-to-fraction-converter
+    label: "Tool page: Decimal to Fraction Converter"
+    type: file
+    path: src/_data/toolpages/decimal-to-fraction-converter.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-mixed-number-converter
+    label: "Tool page: Mixed Number Converter"
+    type: file
+    path: src/_data/toolpages/mixed-number-converter.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-scientific-notation-calculator
+    label: "Tool page: Scientific Notation Calculator"
+    type: file
+    path: src/_data/toolpages/scientific-notation-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-exponent-calculator
+    label: "Tool page: Exponent Calculator"
+    type: file
+    path: src/_data/toolpages/exponent-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-square-root-calculator
+    label: "Tool page: Square Root Calculator"
+    type: file
+    path: src/_data/toolpages/square-root-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-lcm-calculator
+    label: "Tool page: LCM Calculator"
+    type: file
+    path: src/_data/toolpages/lcm-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-gcd-hcf-calculator
+    label: "Tool page: GCD / HCF Calculator"
+    type: file
+    path: src/_data/toolpages/gcd-hcf-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-prime-factorization-calculator
+    label: "Tool page: Prime Factorization Calculator"
+    type: file
+    path: src/_data/toolpages/prime-factorization-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-prime-number-checker
+    label: "Tool page: Prime Number Checker"
+    type: file
+    path: src/_data/toolpages/prime-number-checker.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-factorial-calculator
+    label: "Tool page: Factorial Calculator"
+    type: file
+    path: src/_data/toolpages/factorial-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-arithmetic-sequence-calculator
+    label: "Tool page: Arithmetic Sequence Calculator"
+    type: file
+    path: src/_data/toolpages/arithmetic-sequence-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-geometric-sequence-calculator
+    label: "Tool page: Geometric Sequence Calculator"
+    type: file
+    path: src/_data/toolpages/geometric-sequence-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-mean-median-mode-calculator
+    label: "Tool page: Mean Median Mode Calculator"
+    type: file
+    path: src/_data/toolpages/mean-median-mode-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-standard-deviation-calculator
+    label: "Tool page: Standard Deviation Calculator"
+    type: file
+    path: src/_data/toolpages/standard-deviation-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-combination-calculator
+    label: "Tool page: Combination Calculator"
+    type: file
+    path: src/_data/toolpages/combination-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-permutation-calculator
+    label: "Tool page: Permutation Calculator"
+    type: file
+    path: src/_data/toolpages/permutation-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-probability-calculator
+    label: "Tool page: Probability Calculator"
+    type: file
+    path: src/_data/toolpages/probability-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-quadratic-equation-calculator
+    label: "Tool page: Quadratic Equation Calculator"
+    type: file
+    path: src/_data/toolpages/quadratic-equation-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string
+
+  - name: page-slope-calculator
+    label: "Tool page: Slope Calculator"
+    type: file
+    path: src/_data/toolpages/slope-calculator.json
+    fields:
+      - name: metaTitle
+        label: SEO title (maximum 60 characters)
+        type: string
+        required: true
+        options:
+          maxlength: 60
+      - name: description
+        label: SEO description (40-160 characters)
+        type: text
+        required: true
+        options:
+          maxlength: 160
+      - name: primaryKeyword
+        label: Primary keyword
+        type: string
+        required: true
+      - name: relatedTerms
+        label: Related terms (2-4)
+        type: string
+        list: true
+        required: true
+      - name: ogTitle
+        label: Social share title
+        type: string
+      - name: ogDescription
+        label: Social share description
+        type: text
+      - name: ldDescription
+        label: Structured data description
+        type: text
+      - name: breadcrumb
+        label: Breadcrumb label
+        type: string
+      - name: kicker
+        label: Kicker
+        type: string
+      - name: h1
+        label: Page heading
+        type: string
+      - name: lede
+        label: Intro paragraph
+        type: text
+      - name: faq
+        label: FAQ items
+        type: object
+        list: true
+        fields:
+          - name: q
+            label: Question
+            type: string
+          - name: a
+            label: Answer
+            type: text
+      - name: related
+        label: Next tools
+        type: object
+        list: true
+        fields:
+          - name: slug
+            label: Tool slug
+            type: string
+          - name: letter
+            label: Letter tile
+            type: string
+          - name: tone
+            label: Tile colour
+            type: select
+            options:
+              values:
+                - name: ""
+                  label: Blue (default)
+                - name: mint
+                  label: Mint
+                - name: amber
+                  label: Amber
+                - name: rose
+                  label: Rose
+          - name: note
+            label: Note
+            type: string

@@ -6,19 +6,22 @@ const tools = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/tools.json')
 const utilities = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/utilityTools.json'), 'utf8'));
 const chemistryConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/chemistryTools.json'), 'utf8'));
 const physicsConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/physicsTools.json'), 'utf8'));
+const mathConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/mathTools.json'), 'utf8'));
 const pdfConfig = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/pdfTools.json'), 'utf8'));
 const pdfSlugs = new Set(Object.keys(pdfConfig));
 const chemistrySlugs = new Set(Object.keys(chemistryConfig));
 const physicsSlugs = new Set(Object.keys(physicsConfig));
+const mathSlugs = new Set(Object.keys(mathConfig));
 const pdfAssets = process.argv.includes('--pdf-assets');
 const chemistryAssets = process.argv.includes('--chemistry-assets');
 const physicsAssets = process.argv.includes('--physics-assets');
+const mathAssets = process.argv.includes('--math-assets');
 const relatedPath = path.join(root, 'src/_data/relatedTools.json');
 const related = JSON.parse(fs.readFileSync(relatedPath, 'utf8'));
 const existingPrimary = new Set(Object.values(related).map((items) => items[0]?.href).filter(Boolean));
 const missing = tools.filter((tool) => !existingPrimary.has(tool.url));
 const forceAssets = process.argv.includes('--force-assets');
-const assetTools = physicsAssets ? tools.filter((tool) => physicsSlugs.has(tool.slug)) : chemistryAssets ? tools.filter((tool) => chemistrySlugs.has(tool.slug)) : pdfAssets ? tools.filter((tool) => pdfSlugs.has(tool.slug)) : forceAssets ? tools.filter((tool) => Array.isArray(related[tool.slug])) : missing;
+const assetTools = mathAssets ? tools.filter((tool) => mathSlugs.has(tool.slug)) : physicsAssets ? tools.filter((tool) => physicsSlugs.has(tool.slug)) : chemistryAssets ? tools.filter((tool) => chemistrySlugs.has(tool.slug)) : pdfAssets ? tools.filter((tool) => pdfSlugs.has(tool.slug)) : forceAssets ? tools.filter((tool) => Array.isArray(related[tool.slug])) : missing;
 
 const palettes = {
   Tailwind: ['#0f172a', '#155e75', '#22d3ee', '#a78bfa'],
@@ -30,6 +33,7 @@ const palettes = {
   Converters: ['#111827', '#065f46', '#34d399', '#fbbf24'],
   Chemistry: ['#052e2b', '#115e59', '#5eead4', '#fbbf24'],
   Physics: ['#111827', '#1e1b4b', '#818cf8', '#22d3ee'],
+  Math: ['#0f172a', '#312e81', '#a5b4fc', '#fbbf24'],
   Misc: ['#0f172a', '#92400e', '#fbbf24', '#fb7185']
 };
 
@@ -78,6 +82,11 @@ const externals = {
     { name: 'NIST SI Units reference', href: 'https://www.nist.gov/pml/owm/si-units', note: 'Official SI unit definitions and conversion guidance.' },
     { name: 'BIPM SI Brochure', href: 'https://www.bipm.org/en/publications/si-brochure', note: 'The international reference for the International System of Units.' },
     { name: 'OpenStax science textbooks', href: 'https://openstax.org/subjects/science', note: 'Open educational physics and mechanics textbooks.' }
+  ],
+  Math: [
+    { name: 'Wolfram MathWorld', href: 'https://mathworld.wolfram.com/', note: 'Mathematics definitions, formulas and worked reference topics.' },
+    { name: 'OpenStax math textbooks', href: 'https://openstax.org/subjects/math', note: 'Open educational textbooks for arithmetic, algebra and statistics.' },
+    { name: 'NIST Digital Library of Mathematical Functions', href: 'https://dlmf.nist.gov/', note: 'Authoritative reference for mathematical functions, formulas and notation.' }
   ],
   Misc: [
     { name: 'RFC 5545 calendar format', href: 'https://www.rfc-editor.org/rfc/rfc5545', note: 'iCalendar data format reference.' },
@@ -188,7 +197,7 @@ const workflowSvg = (tool, config, category) => {
   const input = config?.inputTitle || 'Your input';
   const output = config?.outputTitle || 'Your result';
   const resultKind = pdfConfig[tool.slug]?.resultKind;
-  const nextStep = category === 'Chemistry' || category === 'Physics' ? 'copy or download the report' : resultKind === 'report' ? 'review and copy the report' : resultKind === 'zip' ? 'download the ZIP' : 'review and download the PDF';
+  const nextStep = category === 'Chemistry' || category === 'Physics' || category === 'Math' ? 'copy or download the report' : resultKind === 'report' ? 'review and copy the report' : resultKind === 'zip' ? 'download the ZIP' : 'review and download the PDF';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
   <title id="title">${escapeXml(tool.name)} workflow</title>
   <desc id="desc">Input, browser processing and output workflow for ${escapeXml(tool.name)}.</desc>
@@ -318,7 +327,7 @@ const chooseRelated = (tool, index) => {
 for (const tool of assetTools) {
   const slug = tool.slug;
   const category = tool.category || 'Misc';
-  const config = utilities[slug] || chemistryConfig[slug] || physicsConfig[slug] || pdfConfig[slug];
+  const config = utilities[slug] || chemistryConfig[slug] || physicsConfig[slug] || mathConfig[slug] || pdfConfig[slug];
   const dir = path.join(root, 'src/assets/img/blog', slug);
   fs.mkdirSync(dir, { recursive: true });
   const cleanSvg = (svg) => svg.replace(/[ \t]+$/gm, '');
@@ -326,12 +335,12 @@ for (const tool of assetTools) {
   fs.writeFileSync(path.join(dir, 'workflow.svg'), cleanSvg(workflowSvg(tool, config, category)));
   fs.writeFileSync(path.join(dir, 'example.svg'), cleanSvg(pdfSlugs.has(slug) ? pdfExampleSvg(tool) : exampleSvg(tool, config, category)));
   if (pdfSlugs.has(slug)) related[slug] = choosePdfRelated(tool);
-  else if (!related[slug]) {
+  else if (mathAssets || !related[slug]) {
     const stableIndex = tools.filter((item) => item.category === category).findIndex((item) => item.slug === slug);
     related[slug] = chooseRelated(tool, stableIndex);
   }
 }
 
 fs.writeFileSync(relatedPath, JSON.stringify(related, null, 2) + '\n');
-console.log(`${physicsAssets ? 'Refreshed Physics' : chemistryAssets ? 'Refreshed Chemistry' : pdfAssets ? 'Refreshed PDF' : forceAssets ? 'Refreshed' : 'Prepared'} ${assetTools.length} guide asset sets and related-tool lists.`);
+console.log(`${mathAssets ? 'Refreshed Math' : physicsAssets ? 'Refreshed Physics' : chemistryAssets ? 'Refreshed Chemistry' : pdfAssets ? 'Refreshed PDF' : forceAssets ? 'Refreshed' : 'Prepared'} ${assetTools.length} guide asset sets and related-tool lists.`);
 console.log(`Related post keys: ${Object.keys(related).length}.`);

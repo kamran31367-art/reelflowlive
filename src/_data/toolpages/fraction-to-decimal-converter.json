@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Fraction to Decimal Converter - Exact and Rounded",
+  "description": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when available.",
+  "primaryKeyword": "fraction to decimal converter",
+  "relatedTerms": [
+    "fraction decimal",
+    "convert fraction",
+    "repeating decimal"
+  ],
+  "ogTitle": "Fraction to Decimal Converter",
+  "ogDescription": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when available.",
+  "ldDescription": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when available.",
+  "breadcrumb": "Fraction to Decimal Converter",
+  "kicker": "Math calculator",
+  "h1": "Fraction to Decimal Converter",
+  "lede": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when available.",
+  "faq": [
+    {
+      "q": "Is this Fraction to Decimal Converter free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "decimal-to-fraction-converter",
+      "letter": "D",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "fraction-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "mixed-number-converter",
+      "letter": "M",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

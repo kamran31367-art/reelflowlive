@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Combination Calculator - n Choose r Without Order",
+  "description": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and assumptions.",
+  "primaryKeyword": "combination calculator",
+  "relatedTerms": [
+    "n choose r",
+    "combinations without repetition",
+    "nCr"
+  ],
+  "ogTitle": "Combination Calculator",
+  "ogDescription": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and assumptions.",
+  "ldDescription": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and assumptions.",
+  "breadcrumb": "Combination Calculator",
+  "kicker": "Math calculator",
+  "h1": "Combination Calculator",
+  "lede": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and assumptions.",
+  "faq": [
+    {
+      "q": "Is this Combination Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "permutation-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "factorial-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "probability-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

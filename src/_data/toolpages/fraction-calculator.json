@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Fraction Calculator - Add Subtract Multiply Divide",
+  "description": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents.",
+  "primaryKeyword": "fraction calculator",
+  "relatedTerms": [
+    "adding fractions",
+    "fraction arithmetic",
+    "multiply fractions"
+  ],
+  "ogTitle": "Fraction Calculator",
+  "ogDescription": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents.",
+  "ldDescription": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents.",
+  "breadcrumb": "Fraction Calculator",
+  "kicker": "Math calculator",
+  "h1": "Fraction Calculator",
+  "lede": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents.",
+  "faq": [
+    {
+      "q": "Is this Fraction Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "fraction-to-decimal-converter",
+      "letter": "F",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "decimal-to-fraction-converter",
+      "letter": "D",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "mixed-number-converter",
+      "letter": "M",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

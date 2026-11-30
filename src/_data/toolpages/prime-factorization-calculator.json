@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Prime Factorization Calculator - Prime Factors Online",
+  "description": "Break a whole number into prime factors and show repeated factors with exponent notation.",
+  "primaryKeyword": "prime factorization calculator",
+  "relatedTerms": [
+    "prime factors",
+    "factor tree",
+    "prime factorization"
+  ],
+  "ogTitle": "Prime Factorization Calculator",
+  "ogDescription": "Break a whole number into prime factors and show repeated factors with exponent notation.",
+  "ldDescription": "Break a whole number into prime factors and show repeated factors with exponent notation.",
+  "breadcrumb": "Prime Factorization Calculator",
+  "kicker": "Math calculator",
+  "h1": "Prime Factorization Calculator",
+  "lede": "Break a whole number into prime factors and show repeated factors with exponent notation.",
+  "faq": [
+    {
+      "q": "Is this Prime Factorization Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "prime-number-checker",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "gcd-hcf-calculator",
+      "letter": "G",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "lcm-calculator",
+      "letter": "L",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

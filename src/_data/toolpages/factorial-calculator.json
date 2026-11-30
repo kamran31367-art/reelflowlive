@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Factorial Calculator - Exact n! up to 1000",
+  "description": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000.",
+  "primaryKeyword": "factorial calculator",
+  "relatedTerms": [
+    "n factorial",
+    "factorial formula",
+    "factorial value"
+  ],
+  "ogTitle": "Factorial Calculator",
+  "ogDescription": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000.",
+  "ldDescription": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000.",
+  "breadcrumb": "Factorial Calculator",
+  "kicker": "Math calculator",
+  "h1": "Factorial Calculator",
+  "lede": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000.",
+  "faq": [
+    {
+      "q": "Is this Factorial Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "combination-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "permutation-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "prime-factorization-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

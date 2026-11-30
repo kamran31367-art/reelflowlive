@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Probability Calculator - Odds Percentage and Fraction",
+  "description": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes.",
+  "primaryKeyword": "probability calculator",
+  "relatedTerms": [
+    "probability formula",
+    "odds in favor",
+    "event probability"
+  ],
+  "ogTitle": "Probability Calculator",
+  "ogDescription": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes.",
+  "ldDescription": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes.",
+  "breadcrumb": "Probability Calculator",
+  "kicker": "Math calculator",
+  "h1": "Probability Calculator",
+  "lede": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes.",
+  "faq": [
+    {
+      "q": "Is this Probability Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "combination-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "permutation-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

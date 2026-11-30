@@ -3,11 +3,11 @@
   "brandName": "ReelFlow",
   "brandSub": "Toolkit",
   "tagline": "Free, browser-based tools for creators, students and everyday work. Processing stays on your device. No signup.",
-  "description": "Free browser-based creator, chemistry, physics and everyday utility tools.",
+  "description": "Free browser-based creator, chemistry, physics, math and everyday utility tools.",
   "ogImage": "https://reelflow.live/assets/img/og-cover.png",
   "badges": {
     "home": "Free forever",
-    "tools": "208 free tools"
+    "tools": "238 free tools"
   },
   "headerLinks": [
     {
@@ -65,7 +65,7 @@
   "socials": [],
   "copyrightName": "ReelFlow Toolkit - reelflow.live",
   "bottomNote": "Tool processing runs locally in your browser.",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "consent": {
     "version": 1,
     "text": "We use cookies and similar technologies to keep the site working and, with your permission, to show ads that keep the tools free.",

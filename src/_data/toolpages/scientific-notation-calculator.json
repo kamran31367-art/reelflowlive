@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Scientific Notation Calculator - Standard and Exponential",
+  "description": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.",
+  "primaryKeyword": "scientific notation calculator",
+  "relatedTerms": [
+    "scientific notation converter",
+    "standard notation",
+    "coefficient exponent"
+  ],
+  "ogTitle": "Scientific Notation Calculator",
+  "ogDescription": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.",
+  "ldDescription": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.",
+  "breadcrumb": "Scientific Notation Calculator",
+  "kicker": "Math calculator",
+  "h1": "Scientific Notation Calculator",
+  "lede": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.",
+  "faq": [
+    {
+      "q": "Is this Scientific Notation Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "decimal-to-fraction-converter",
+      "letter": "D",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "exponent-calculator",
+      "letter": "E",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "square-root-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

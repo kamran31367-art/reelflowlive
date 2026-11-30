@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Percentage Change Calculator - Increase or Decrease",
+  "description": "Calculate percentage increase or decrease between an original value and a final value, with direction and difference.",
+  "primaryKeyword": "percentage change calculator",
+  "relatedTerms": [
+    "percent increase",
+    "percent decrease",
+    "change formula"
+  ],
+  "ogTitle": "Percentage Change Calculator",
+  "ogDescription": "Calculate percentage increase or decrease between an original value and a final value, with direction and difference.",
+  "ldDescription": "Calculate percentage increase or decrease between an original value and a final value, with direction and difference.",
+  "breadcrumb": "Percentage Change Calculator",
+  "kicker": "Math calculator",
+  "h1": "Percentage Change Calculator",
+  "lede": "Calculate percentage increase or decrease between an original value and a final value, with direction and difference.",
+  "faq": [
+    {
+      "q": "Is this Percentage Change Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "reverse-percentage-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "discount-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

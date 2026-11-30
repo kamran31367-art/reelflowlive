@@ -493,6 +493,18 @@ check('physics results expose named live status and output regions', physicsPage
     /id="physicsResult"[^>]*role="region"[^>]*aria-labelledby="physicsResultTitle"/.test(html) &&
     /id="physicsText"[^>]*tabindex="0"[^>]*aria-label="Calculation result"/.test(html);
 }));
+const mathConfigs = JSON.parse(fs.readFileSync(path.join(root, 'src/_data/mathTools.json'), 'utf8'));
+const mathPageFiles = Object.keys(mathConfigs).map((slug) => {
+  const tool = tools.find((entry) => entry.slug === slug);
+  return tool ? tool.url.replace(/^\//, '') + 'index.html' : null;
+});
+check('math results expose named live status and output regions', mathPageFiles.length > 0 && mathPageFiles.every((file) => {
+  if (!file) return false;
+  const html = read(file);
+  return /id="mathStatus"[^>]*role="status"[^>]*aria-live="polite"[^>]*aria-atomic="true"/.test(html) &&
+    /id="mathResult"[^>]*role="region"[^>]*aria-labelledby="mathResultTitle"/.test(html) &&
+    /id="mathText"[^>]*tabindex="0"[^>]*aria-label="Calculation result"/.test(html);
+}));
 
 /* Stale homepage rendering */
 check('homepage has server-rendered cards', (read('index.html').match(/class="tool-card/g) || []).length === tools.length, String(tools.length));

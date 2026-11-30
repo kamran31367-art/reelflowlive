@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Average Calculator - Mean of Numbers Online",
+  "description": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details.",
+  "primaryKeyword": "average calculator",
+  "relatedTerms": [
+    "mean calculator",
+    "average of numbers",
+    "arithmetic mean"
+  ],
+  "ogTitle": "Average Calculator",
+  "ogDescription": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details.",
+  "ldDescription": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details.",
+  "breadcrumb": "Average Calculator",
+  "kicker": "Math calculator",
+  "h1": "Average Calculator",
+  "lede": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details.",
+  "faq": [
+    {
+      "q": "Is this Average Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "mean-median-mode-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "letter": "W",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "standard-deviation-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

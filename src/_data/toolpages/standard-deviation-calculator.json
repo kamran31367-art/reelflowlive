@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Standard Deviation Calculator - Population or Sample",
+  "description": "Calculate population or sample variance and standard deviation with a numerically stable online algorithm.",
+  "primaryKeyword": "standard deviation calculator",
+  "relatedTerms": [
+    "sample deviation",
+    "population variance",
+    "statistics spread"
+  ],
+  "ogTitle": "Standard Deviation Calculator",
+  "ogDescription": "Calculate population or sample variance and standard deviation with a numerically stable online algorithm.",
+  "ldDescription": "Calculate population or sample variance and standard deviation with a numerically stable online algorithm.",
+  "breadcrumb": "Standard Deviation Calculator",
+  "kicker": "Math calculator",
+  "h1": "Standard Deviation Calculator",
+  "lede": "Calculate population or sample variance and standard deviation with a numerically stable online algorithm.",
+  "faq": [
+    {
+      "q": "Is this Standard Deviation Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "mean-median-mode-calculator",
+      "letter": "M",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "average-calculator",
+      "letter": "A",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "probability-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

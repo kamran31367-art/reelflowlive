@@ -1,0 +1,51 @@
+{
+  "metaTitle": "LCM Calculator - Least Common Multiple of Numbers",
+  "description": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic.",
+  "primaryKeyword": "lcm calculator",
+  "relatedTerms": [
+    "least common multiple",
+    "LCM of numbers",
+    "lowest common multiple"
+  ],
+  "ogTitle": "LCM Calculator",
+  "ogDescription": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic.",
+  "ldDescription": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic.",
+  "breadcrumb": "LCM Calculator",
+  "kicker": "Math calculator",
+  "h1": "LCM Calculator",
+  "lede": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic.",
+  "faq": [
+    {
+      "q": "Is this LCM Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "gcd-hcf-calculator",
+      "letter": "G",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "ratio-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "fraction-calculator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

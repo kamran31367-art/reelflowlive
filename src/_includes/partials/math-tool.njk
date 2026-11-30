@@ -1,0 +1,71 @@
+{% set c = toolpages[contentKey] %}
+{% set u = mathTools[contentKey] %}
+{% set t = toolList | toolBySlug(contentKey) %}
+{% from "partials/icons.njk" import icon %}
+<div class="breadcrumb"><a href="/">Toolkit</a><span aria-hidden="true">/</span><span>{{ c.breadcrumb }}</span></div>
+
+<section class="tool-hero">
+  <div class="hero-row">
+    <span class="icon-tile icon-hero {{ t.tone }}" aria-hidden="true">{{ icon(t.icon) }}</span>
+    <div class="hero-copy">
+      <span class="kicker">{{ c.kicker }}</span>
+      <h1>{{ c.h1 }}</h1>
+      <p>{{ c.lede }}</p>
+    </div>
+  </div>
+</section>
+
+<p class="post-topics"><b>Topics:</b> {{ c.primaryKeyword }}{% if c.relatedTerms and c.relatedTerms.length %} · {{ c.relatedTerms | join(" · ") }}{% endif %}</p>
+
+<section class="workspace utility-workspace" id="mathTool" data-engine="{{ u.engine }}">
+  <div class="pane">
+    <div class="pane-head"><h2>{{ u.inputTitle or "Input" }}</h2><span class="hint">{{ u.inputHint or "Runs in your browser" }}</span></div>
+    {% for field in u.fields %}
+    <div class="field">
+      {% if field.type == "select" %}
+      <label for="{{ field.id }}">{{ field.label }}</label>
+      <select class="select" id="{{ field.id }}"{% if field.help %} aria-describedby="{{ field.id }}Help"{% endif %}>
+        {% for option in field.options %}<option value="{{ option.value }}"{% if option.value == field.value %} selected{% endif %}>{{ option.label }}</option>{% endfor %}
+      </select>
+      {% else %}
+      <label for="{{ field.id }}">{{ field.label }}</label>
+      <input class="input" id="{{ field.id }}" type="{{ field.type or "text" }}" value="{{ field.value if field.value is defined else "" }}"{% if field.placeholder %} placeholder="{{ field.placeholder }}"{% endif %}{% if field.maxlength != null %} maxlength="{{ field.maxlength }}"{% endif %}{% if field.min != null %} min="{{ field.min }}"{% endif %}{% if field.max != null %} max="{{ field.max }}"{% endif %}{% if field.step != null %} step="{{ field.step }}"{% endif %}{% if field.help %} aria-describedby="{{ field.id }}Help"{% endif %}>
+      {% endif %}
+      {% if field.help %}<p class="field-hint" id="{{ field.id }}Help">{{ field.help }}</p>{% endif %}
+    </div>
+    {% endfor %}
+    <div class="split-actions" style="margin-top:14px">
+      <button class="btn btn-primary" id="mathRun" type="button">{{ u.actionLabel or "Calculate" }}</button>
+      <button class="btn btn-ghost" id="mathReset" type="button">Reset</button>
+    </div>
+    {% if u.note %}<div class="note"><span class="pin">i</span><span>{{ u.note }}</span></div>{% endif %}
+  </div>
+
+  <div class="pane">
+    <div class="pane-head"><h2 id="mathResultTitle">{{ u.outputTitle or "Result" }}</h2><span class="hint" id="mathStatus" role="status" aria-live="polite" aria-atomic="true">Ready</span></div>
+    <div class="utility-result" id="mathResult" role="region" aria-labelledby="mathResultTitle">
+      <pre class="utility-text" id="mathText" tabindex="0" aria-label="Calculation result">{{ u.placeholder or "Your result will appear here." }}</pre>
+      <span class="canvas-empty" id="mathEmpty">{{ u.emptyText or "Adjust the inputs to calculate a result." }}</span>
+    </div>
+    <div class="split-actions" style="margin-top:14px">
+      <button class="btn btn-primary" id="mathDownload" type="button" disabled>Download</button>
+      <button class="btn btn-ghost" id="mathCopy" type="button" disabled>Copy</button>
+    </div>
+    {% if u.outputNote %}<div class="note"><span class="pin">i</span><span>{{ u.outputNote }}</span></div>{% endif %}
+  </div>
+</section>
+
+<script type="application/json" id="mathConfig">{{ u | dump | safe }}</script>
+
+{% include "partials/support.njk" %}
+
+<section class="below">
+  <aside class="aside">
+    <h2>Next tools</h2>
+    <div class="related">
+      {% for r in c.related %}{% set rt = toolList | toolBySlug(r.slug) %}
+      <a href="{{ rt.url }}"><span class="icon-tile {{ r.tone }}" aria-hidden="true">{{ icon(rt.icon) }}</span><span><b>{{ rt.relatedName or rt.footerName or rt.name }}</b><small>{{ r.note }}</small></span></a>
+      {% endfor %}
+    </div>
+  </aside>
+</section>

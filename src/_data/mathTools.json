@@ -1,0 +1,1150 @@
+{
+  "percentage-calculator": {
+    "engine": "math",
+    "operation": "percentage-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "part",
+        "options": [
+          {
+            "value": "part",
+            "label": "Part"
+          },
+          {
+            "value": "percentage",
+            "label": "Percentage"
+          },
+          {
+            "value": "whole",
+            "label": "Whole"
+          }
+        ]
+      },
+      {
+        "id": "percentage",
+        "label": "Percentage (%)",
+        "type": "number",
+        "value": 20,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "part",
+        "label": "Part",
+        "type": "number",
+        "value": 25,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "whole",
+        "label": "Whole",
+        "type": "number",
+        "value": 125,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate percentage",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Percentage result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Part = percentage x whole / 100; percentage = part x 100 / whole; whole = part x 100 / percentage.",
+    "downloadExt": "txt"
+  },
+  "percentage-change-calculator": {
+    "engine": "math",
+    "operation": "percentage-change-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "original",
+        "label": "Original value",
+        "type": "number",
+        "value": 80,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "final",
+        "label": "Final value",
+        "type": "number",
+        "value": 100,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate change",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Percentage change",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Percentage change = (final - original) / original x 100; the original value cannot be zero.",
+    "downloadExt": "txt"
+  },
+  "reverse-percentage-calculator": {
+    "engine": "math",
+    "operation": "reverse-percentage-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "finalValue",
+        "label": "Final value",
+        "type": "number",
+        "value": 120,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "percentage",
+        "label": "Change (%)",
+        "type": "number",
+        "value": 20,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "direction",
+        "label": "Direction of change",
+        "type": "select",
+        "value": "increase",
+        "options": [
+          {
+            "value": "increase",
+            "label": "Increase"
+          },
+          {
+            "value": "decrease",
+            "label": "Decrease"
+          }
+        ]
+      }
+    ],
+    "actionLabel": "Find original value",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Reverse percentage result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Original = final / (1 +/- percentage / 100); an increase adds the rate and a decrease subtracts it.",
+    "downloadExt": "txt"
+  },
+  "discount-calculator": {
+    "engine": "math",
+    "operation": "discount-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "originalPrice",
+        "label": "Original price",
+        "type": "number",
+        "value": 100,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "discountPercent",
+        "label": "Discount (%)",
+        "type": "number",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate discount",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Discount result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Savings = original price x discount / 100; sale price = original price - savings.",
+    "downloadExt": "txt"
+  },
+  "tip-calculator": {
+    "engine": "math",
+    "operation": "tip-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "bill",
+        "label": "Bill amount",
+        "type": "number",
+        "value": 80,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "tipPercent",
+        "label": "Tip (%)",
+        "type": "number",
+        "value": 18,
+        "min": 0,
+        "max": 100,
+        "step": "any"
+      },
+      {
+        "id": "people",
+        "label": "Number of people",
+        "type": "number",
+        "value": 2,
+        "min": 1,
+        "max": 1000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate tip",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Tip and bill result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Tip = bill x tip rate; total = bill + tip; each person pays total / people.",
+    "downloadExt": "txt"
+  },
+  "average-calculator": {
+    "engine": "math",
+    "operation": "average-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "numbers",
+        "label": "Numbers (comma separated)",
+        "type": "text",
+        "value": "4, 8, 15, 16, 23, 42",
+        "help": "Separate numbers with commas, spaces or semicolons. Up to 1000 values are supported."
+      }
+    ],
+    "actionLabel": "Calculate average",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Average result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Average = sum of all values / number of values.",
+    "downloadExt": "txt"
+  },
+  "weighted-average-calculator": {
+    "engine": "math",
+    "operation": "weighted-average-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "values",
+        "label": "Values (comma separated)",
+        "type": "text",
+        "value": "80, 90, 100"
+      },
+      {
+        "id": "weights",
+        "label": "Weights (comma separated)",
+        "type": "text",
+        "value": "20, 30, 50",
+        "help": "Use the same number of weights as values. Weights may be zero but their sum must be positive."
+      }
+    ],
+    "actionLabel": "Calculate weighted average",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Weighted average result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Weighted average = sum(value x weight) / sum(weights); the two lists must have equal length.",
+    "downloadExt": "txt"
+  },
+  "ratio-calculator": {
+    "engine": "math",
+    "operation": "ratio-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "first",
+        "label": "First value",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "second",
+        "label": "Second value",
+        "type": "number",
+        "value": 7,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate ratio",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Ratio result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Ratios compare quantities; dividing both terms by their GCD gives the simplest whole-number ratio.",
+    "downloadExt": "txt"
+  },
+  "proportion-calculator": {
+    "engine": "math",
+    "operation": "proportion-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "solveFor",
+        "label": "Solve for",
+        "type": "select",
+        "value": "fourth",
+        "options": [
+          {
+            "value": "first",
+            "label": "First term"
+          },
+          {
+            "value": "second",
+            "label": "Second term"
+          },
+          {
+            "value": "third",
+            "label": "Third term"
+          },
+          {
+            "value": "fourth",
+            "label": "Fourth term"
+          }
+        ]
+      },
+      {
+        "id": "first",
+        "label": "First term",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "second",
+        "label": "Second term",
+        "type": "number",
+        "value": 4,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "third",
+        "label": "Third term",
+        "type": "number",
+        "value": 9,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "fourth",
+        "label": "Fourth term",
+        "type": "number",
+        "value": 12,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Solve proportion",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Proportion result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "In a / b = c / d, the cross products are equal: a x d = b x c.",
+    "downloadExt": "txt"
+  },
+  "fraction-calculator": {
+    "engine": "math",
+    "operation": "fraction-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "operation",
+        "label": "Operation",
+        "type": "select",
+        "value": "add",
+        "options": [
+          {
+            "value": "add",
+            "label": "Add"
+          },
+          {
+            "value": "subtract",
+            "label": "Subtract"
+          },
+          {
+            "value": "multiply",
+            "label": "Multiply"
+          },
+          {
+            "value": "divide",
+            "label": "Divide"
+          }
+        ]
+      },
+      {
+        "id": "numeratorA",
+        "label": "First numerator",
+        "type": "text",
+        "value": "1"
+      },
+      {
+        "id": "denominatorA",
+        "label": "First denominator",
+        "type": "number",
+        "value": 2,
+        "min": 1,
+        "max": 1000000000000000,
+        "step": 1
+      },
+      {
+        "id": "numeratorB",
+        "label": "Second numerator",
+        "type": "text",
+        "value": "1"
+      },
+      {
+        "id": "denominatorB",
+        "label": "Second denominator",
+        "type": "number",
+        "value": 3,
+        "min": 1,
+        "max": 1000000000000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate fraction",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Fraction result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Exact integer arithmetic reduces the final fraction; division by a zero denominator is rejected.",
+    "downloadExt": "txt"
+  },
+  "fraction-to-decimal-converter": {
+    "engine": "math",
+    "operation": "fraction-to-decimal-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "numerator",
+        "label": "Numerator",
+        "type": "text",
+        "value": "3"
+      },
+      {
+        "id": "denominator",
+        "label": "Denominator",
+        "type": "number",
+        "value": 8,
+        "min": 1,
+        "max": 1000000000000000,
+        "step": 1
+      },
+      {
+        "id": "decimalPlaces",
+        "label": "Decimal places",
+        "type": "number",
+        "value": 6,
+        "min": 0,
+        "max": 12,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Convert to decimal",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Fraction to decimal result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Decimal places control rounding from 0 to 12; halves are rounded away from zero.",
+    "downloadExt": "txt"
+  },
+  "decimal-to-fraction-converter": {
+    "engine": "math",
+    "operation": "decimal-to-fraction-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "decimal",
+        "label": "Decimal value",
+        "type": "text",
+        "value": "0.125",
+        "placeholder": "For example 0.125 or 1.25e-3",
+        "help": "The entered decimal is converted exactly, including scientific notation."
+      }
+    ],
+    "actionLabel": "Convert to fraction",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Decimal to fraction result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "The exact entered decimal becomes a numerator over a power of ten, then reduces by the GCD.",
+    "downloadExt": "txt"
+  },
+  "mixed-number-converter": {
+    "engine": "math",
+    "operation": "mixed-number-converter",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Conversion",
+        "type": "select",
+        "value": "toImproper",
+        "options": [
+          {
+            "value": "toImproper",
+            "label": "Mixed to improper fraction"
+          },
+          {
+            "value": "toMixed",
+            "label": "Improper fraction to mixed number"
+          }
+        ]
+      },
+      {
+        "id": "whole",
+        "label": "Whole number",
+        "type": "text",
+        "value": "2"
+      },
+      {
+        "id": "numerator",
+        "label": "Numerator",
+        "type": "text",
+        "value": "1"
+      },
+      {
+        "id": "denominator",
+        "label": "Denominator",
+        "type": "number",
+        "value": 3,
+        "min": 1,
+        "max": 1000000000000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Convert mixed number",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Mixed number result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Mixed to improper uses whole x denominator + numerator; the whole-number sign applies to the entire value.",
+    "downloadExt": "txt"
+  },
+  "scientific-notation-calculator": {
+    "engine": "math",
+    "operation": "scientific-notation-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Conversion",
+        "type": "select",
+        "value": "toScientific",
+        "options": [
+          {
+            "value": "toScientific",
+            "label": "Decimal to scientific notation"
+          },
+          {
+            "value": "toStandard",
+            "label": "Scientific to standard decimal"
+          }
+        ]
+      },
+      {
+        "id": "decimal",
+        "label": "Decimal value",
+        "type": "text",
+        "value": "0.00125"
+      },
+      {
+        "id": "coefficient",
+        "label": "Coefficient",
+        "type": "text",
+        "value": "1.25"
+      },
+      {
+        "id": "exponent",
+        "label": "Power of ten",
+        "type": "number",
+        "value": -3,
+        "min": -1000,
+        "max": 1000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Convert notation",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Scientific notation result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Scientific notation uses coefficient x 10^exponent; exact decimal input avoids binary rounding.",
+    "downloadExt": "txt"
+  },
+  "exponent-calculator": {
+    "engine": "math",
+    "operation": "exponent-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "base",
+        "label": "Base",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "exponent",
+        "label": "Exponent",
+        "type": "number",
+        "value": 10,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate power",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Exponent result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "A negative base requires a whole-number exponent; zero cannot have a negative exponent.",
+    "downloadExt": "txt"
+  },
+  "square-root-calculator": {
+    "engine": "math",
+    "operation": "square-root-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "number",
+        "label": "Number",
+        "type": "number",
+        "value": 144,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate square root",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Square root result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Returns the nonnegative principal root; negative real inputs are outside this calculator’s scope.",
+    "downloadExt": "txt"
+  },
+  "lcm-calculator": {
+    "engine": "math",
+    "operation": "lcm-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "numbers",
+        "label": "Whole numbers (comma separated)",
+        "type": "text",
+        "value": "12, 18, 30",
+        "help": "Enter up to 100 nonnegative whole numbers."
+      }
+    ],
+    "actionLabel": "Calculate LCM",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "LCM result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "LCM(a, b) = a x b / GCD(a, b); if any input is zero, the LCM is zero.",
+    "downloadExt": "txt"
+  },
+  "gcd-hcf-calculator": {
+    "engine": "math",
+    "operation": "gcd-hcf-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "numbers",
+        "label": "Whole numbers (comma separated)",
+        "type": "text",
+        "value": "54, 24, 90",
+        "help": "Enter up to 100 whole numbers; signs are ignored."
+      }
+    ],
+    "actionLabel": "Calculate GCD / HCF",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "GCD / HCF result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "GCD is the greatest positive whole number that divides every input; all-zero input is rejected.",
+    "downloadExt": "txt"
+  },
+  "prime-factorization-calculator": {
+    "engine": "math",
+    "operation": "prime-factorization-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "number",
+        "label": "Whole number",
+        "type": "number",
+        "value": 360,
+        "min": 2,
+        "max": 1000000000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Find prime factors",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Prime factorization result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Supports whole numbers from 2 through 1,000,000,000,000 using trial division by primes and odd candidates.",
+    "downloadExt": "txt"
+  },
+  "prime-number-checker": {
+    "engine": "math",
+    "operation": "prime-number-checker",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "number",
+        "label": "Whole number",
+        "type": "text",
+        "value": "18446744073709551557",
+        "maxlength": 20,
+        "help": "Enter a whole number from 2 through 18,446,744,073,709,551,615."
+      }
+    ],
+    "actionLabel": "Check prime number",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Prime number result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Uses deterministic Miller-Rabin bases valid for every unsigned 64-bit integer.",
+    "downloadExt": "txt"
+  },
+  "factorial-calculator": {
+    "engine": "math",
+    "operation": "factorial-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "number",
+        "label": "Whole number (n)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate factorial",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Factorial result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Exact BigInt arithmetic is used; 0! = 1 and the largest supported input is 1000.",
+    "downloadExt": "txt"
+  },
+  "arithmetic-sequence-calculator": {
+    "engine": "math",
+    "operation": "arithmetic-sequence-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "firstTerm",
+        "label": "First term",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "commonDifference",
+        "label": "Common difference",
+        "type": "number",
+        "value": 4,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "terms",
+        "label": "Number of terms",
+        "type": "number",
+        "value": 10,
+        "min": 1,
+        "max": 1000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate sequence",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Arithmetic sequence result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Nth term = first + (n - 1) x difference; sum = n x (first + nth) / 2.",
+    "downloadExt": "txt"
+  },
+  "geometric-sequence-calculator": {
+    "engine": "math",
+    "operation": "geometric-sequence-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "firstTerm",
+        "label": "First term",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "ratio",
+        "label": "Common ratio",
+        "type": "number",
+        "value": 3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "terms",
+        "label": "Number of terms",
+        "type": "number",
+        "value": 5,
+        "min": 1,
+        "max": 1000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate sequence",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Geometric sequence result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Nth term = first x ratio^(n - 1); ratio = 1 uses the separate sum rule n x first.",
+    "downloadExt": "txt"
+  },
+  "mean-median-mode-calculator": {
+    "engine": "math",
+    "operation": "mean-median-mode-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "numbers",
+        "label": "Numbers (comma separated)",
+        "type": "text",
+        "value": "2, 4, 4, 4, 5, 5, 7, 9"
+      }
+    ],
+    "actionLabel": "Calculate statistics",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Mean, median and mode",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Mode is reported as none when every value is unique; multiple tied modes are all listed.",
+    "downloadExt": "txt"
+  },
+  "standard-deviation-calculator": {
+    "engine": "math",
+    "operation": "standard-deviation-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "mode",
+        "label": "Data represents",
+        "type": "select",
+        "value": "population",
+        "options": [
+          {
+            "value": "population",
+            "label": "Population"
+          },
+          {
+            "value": "sample",
+            "label": "Sample"
+          }
+        ]
+      },
+      {
+        "id": "numbers",
+        "label": "Numbers (comma separated)",
+        "type": "text",
+        "value": "2, 4, 4, 4, 5, 5, 7, 9"
+      }
+    ],
+    "actionLabel": "Calculate deviation",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Standard deviation result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Population variance divides by n; sample variance divides by n - 1 and needs at least two values.",
+    "downloadExt": "txt"
+  },
+  "combination-calculator": {
+    "engine": "math",
+    "operation": "combination-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "n",
+        "label": "Total items (n)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      },
+      {
+        "id": "r",
+        "label": "Chosen items (r)",
+        "type": "number",
+        "value": 3,
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate combinations",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Combination result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "nCr = n! / (r! x (n - r)!); exact BigInt arithmetic is used and r cannot exceed n.",
+    "downloadExt": "txt"
+  },
+  "permutation-calculator": {
+    "engine": "math",
+    "operation": "permutation-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "n",
+        "label": "Total items (n)",
+        "type": "number",
+        "value": 10,
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      },
+      {
+        "id": "r",
+        "label": "Arranged items (r)",
+        "type": "number",
+        "value": 3,
+        "min": 0,
+        "max": 1000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate permutations",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Permutation result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "nPr = n! / (n - r)!; exact BigInt arithmetic is used and r cannot exceed n.",
+    "downloadExt": "txt"
+  },
+  "probability-calculator": {
+    "engine": "math",
+    "operation": "probability-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "favorable",
+        "label": "Favorable outcomes",
+        "type": "number",
+        "value": 3,
+        "min": 0,
+        "max": 1000000000000000,
+        "step": 1
+      },
+      {
+        "id": "total",
+        "label": "Total outcomes",
+        "type": "number",
+        "value": 10,
+        "min": 1,
+        "max": 1000000000000000,
+        "step": 1
+      }
+    ],
+    "actionLabel": "Calculate probability",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Probability result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Probability = favorable / total; outcomes must be equally likely and favorable cannot exceed total.",
+    "downloadExt": "txt"
+  },
+  "quadratic-equation-calculator": {
+    "engine": "math",
+    "operation": "quadratic-equation-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "a",
+        "label": "Coefficient a",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "b",
+        "label": "Coefficient b",
+        "type": "number",
+        "value": -3,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "c",
+        "label": "Coefficient c",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Solve quadratic equation",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Quadratic equation result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Uses the quadratic formula and a scaled discriminant for stability; coefficient a cannot be zero.",
+    "downloadExt": "txt"
+  },
+  "slope-calculator": {
+    "engine": "math",
+    "operation": "slope-calculator",
+    "autoRun": false,
+    "fields": [
+      {
+        "id": "x1",
+        "label": "First point x",
+        "type": "number",
+        "value": 1,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y1",
+        "label": "First point y",
+        "type": "number",
+        "value": 2,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "x2",
+        "label": "Second point x",
+        "type": "number",
+        "value": 4,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      },
+      {
+        "id": "y2",
+        "label": "Second point y",
+        "type": "number",
+        "value": 8,
+        "min": -1000000000000000,
+        "max": 1000000000000000,
+        "step": "any"
+      }
+    ],
+    "actionLabel": "Calculate slope",
+    "inputTitle": "Math inputs",
+    "inputHint": "Runs locally in your browser",
+    "outputTitle": "Slope result",
+    "placeholder": "Enter the values to see the formula, result and assumptions.",
+    "emptyText": "Adjust the inputs to calculate a result.",
+    "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
+    "outputNote": "Slope = change in y / change in x; identical points are rejected and vertical lines have undefined slope.",
+    "downloadExt": "txt"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Ratio Calculator - Simplify and Scale Ratios",
+  "description": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relationship.",
+  "primaryKeyword": "ratio calculator",
+  "relatedTerms": [
+    "simplify ratio",
+    "equivalent ratio",
+    "ratio formula"
+  ],
+  "ogTitle": "Ratio Calculator",
+  "ogDescription": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relationship.",
+  "ldDescription": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relationship.",
+  "breadcrumb": "Ratio Calculator",
+  "kicker": "Math calculator",
+  "h1": "Ratio Calculator",
+  "lede": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relationship.",
+  "faq": [
+    {
+      "q": "Is this Ratio Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "proportion-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "gcd-hcf-calculator",
+      "letter": "G",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

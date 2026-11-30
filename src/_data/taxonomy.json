@@ -111,9 +111,10 @@
     },
     {
       "name": "Math",
+      "heading": "Math calculators",
       "slug": "math-tools",
       "icon": "counter",
-      "description": "Calculate digit sums, find vanity phone words and generate Minecraft circle templates."
+      "description": "Calculate percentages, fractions, sequences, statistics, probability and number theory with exact browser-based Math tools."
     },
     {
       "name": "Chemistry",

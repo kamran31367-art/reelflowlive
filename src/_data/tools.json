@@ -4370,6 +4370,636 @@
       "icon": "atom",
       "tone": "mint",
       "category": "Physics"
+    },
+    {
+      "slug": "percentage-calculator",
+      "url": "/percentage-calculator/",
+      "name": "Percentage Calculator",
+      "footerName": "Percentage Calculator",
+      "desc": "Find a percentage, part or whole from two known values with a clear formula and worked result.",
+      "tags": [
+        "find percentage",
+        "part percent whole",
+        "percentage formula"
+      ],
+      "primaryKeyword": "percentage calculator",
+      "relatedTerms": [
+        "find percentage",
+        "part percent whole",
+        "percentage formula"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "percentage-change-calculator",
+      "url": "/percentage-change-calculator/",
+      "name": "Percentage Change Calculator",
+      "footerName": "Percentage Change Calculator",
+      "desc": "Calculate percentage increase or decrease between an original value and a final value, with direction and difference.",
+      "tags": [
+        "percent increase",
+        "percent decrease",
+        "change formula"
+      ],
+      "primaryKeyword": "percentage change calculator",
+      "relatedTerms": [
+        "percent increase",
+        "percent decrease",
+        "change formula"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "reverse-percentage-calculator",
+      "url": "/reverse-percentage-calculator/",
+      "name": "Reverse Percentage Calculator",
+      "footerName": "Reverse Percentage Calculator",
+      "desc": "Find the original value before a known percentage increase or decrease from the final value.",
+      "tags": [
+        "original value before percentage",
+        "reverse percent",
+        "before after percentage"
+      ],
+      "primaryKeyword": "reverse percentage calculator",
+      "relatedTerms": [
+        "original value before percentage",
+        "reverse percent",
+        "before after percentage"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "discount-calculator",
+      "url": "/discount-calculator/",
+      "name": "Discount Calculator",
+      "footerName": "Discount Calculator",
+      "desc": "Calculate sale price, discount amount and savings percentage from an original price and discount rate.",
+      "tags": [
+        "sale price calculator",
+        "percent off",
+        "discount amount"
+      ],
+      "primaryKeyword": "discount calculator",
+      "relatedTerms": [
+        "sale price calculator",
+        "percent off",
+        "discount amount"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "tip-calculator",
+      "url": "/tip-calculator/",
+      "name": "Tip Calculator",
+      "footerName": "Tip Calculator",
+      "desc": "Calculate a tip, total bill and amount per person with a selectable tip percentage and bill split.",
+      "tags": [
+        "gratuity calculator",
+        "split bill",
+        "tip per person"
+      ],
+      "primaryKeyword": "tip calculator",
+      "relatedTerms": [
+        "gratuity calculator",
+        "split bill",
+        "tip per person"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "average-calculator",
+      "url": "/average-calculator/",
+      "name": "Average Calculator",
+      "footerName": "Average Calculator",
+      "desc": "Calculate the arithmetic mean of a comma-separated list of numbers with count, sum and formula details.",
+      "tags": [
+        "mean calculator",
+        "average of numbers",
+        "arithmetic mean"
+      ],
+      "primaryKeyword": "average calculator",
+      "relatedTerms": [
+        "mean calculator",
+        "average of numbers",
+        "arithmetic mean"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "url": "/weighted-average-calculator/",
+      "name": "Weighted Average Calculator",
+      "footerName": "Weighted Average Calculator",
+      "desc": "Calculate a weighted mean from matching lists of values and weights, with total weight and normalized formula.",
+      "tags": [
+        "weighted mean",
+        "weighted grade",
+        "weighted average formula"
+      ],
+      "primaryKeyword": "weighted average calculator",
+      "relatedTerms": [
+        "weighted mean",
+        "weighted grade",
+        "weighted average formula"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "ratio-calculator",
+      "url": "/ratio-calculator/",
+      "name": "Ratio Calculator",
+      "footerName": "Ratio Calculator",
+      "desc": "Simplify a ratio, find an equivalent ratio and calculate a missing value from a proportional relationship.",
+      "tags": [
+        "simplify ratio",
+        "equivalent ratio",
+        "ratio formula"
+      ],
+      "primaryKeyword": "ratio calculator",
+      "relatedTerms": [
+        "simplify ratio",
+        "equivalent ratio",
+        "ratio formula"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "proportion-calculator",
+      "url": "/proportion-calculator/",
+      "name": "Proportion Calculator",
+      "footerName": "Proportion Calculator",
+      "desc": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result.",
+      "tags": [
+        "solve proportion",
+        "cross multiplication",
+        "missing ratio"
+      ],
+      "primaryKeyword": "proportion calculator",
+      "relatedTerms": [
+        "solve proportion",
+        "cross multiplication",
+        "missing ratio"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "fraction-calculator",
+      "url": "/fraction-calculator/",
+      "name": "Fraction Calculator",
+      "footerName": "Fraction Calculator",
+      "desc": "Add, subtract, multiply or divide two fractions with exact reduced results and decimal equivalents.",
+      "tags": [
+        "adding fractions",
+        "fraction arithmetic",
+        "multiply fractions"
+      ],
+      "primaryKeyword": "fraction calculator",
+      "relatedTerms": [
+        "adding fractions",
+        "fraction arithmetic",
+        "multiply fractions"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "fraction-to-decimal-converter",
+      "url": "/fraction-to-decimal-converter/",
+      "name": "Fraction to Decimal Converter",
+      "footerName": "Fraction to Decimal Converter",
+      "desc": "Convert a fraction to a decimal with selectable precision and an exact terminating decimal when available.",
+      "tags": [
+        "fraction decimal",
+        "convert fraction",
+        "repeating decimal"
+      ],
+      "primaryKeyword": "fraction to decimal converter",
+      "relatedTerms": [
+        "fraction decimal",
+        "convert fraction",
+        "repeating decimal"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "decimal-to-fraction-converter",
+      "url": "/decimal-to-fraction-converter/",
+      "name": "Decimal to Fraction Converter",
+      "footerName": "Decimal to Fraction Converter",
+      "desc": "Convert an exact decimal or scientific-notation value to a reduced fraction and mixed number.",
+      "tags": [
+        "convert decimal",
+        "decimal fraction",
+        "simplest fraction"
+      ],
+      "primaryKeyword": "decimal to fraction converter",
+      "relatedTerms": [
+        "convert decimal",
+        "decimal fraction",
+        "simplest fraction"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "mixed-number-converter",
+      "url": "/mixed-number-converter/",
+      "name": "Mixed Number Converter",
+      "footerName": "Mixed Number Converter",
+      "desc": "Convert between mixed numbers and improper fractions and show the reduced fraction and decimal.",
+      "tags": [
+        "improper fraction",
+        "mixed to improper",
+        "mixed number to decimal"
+      ],
+      "primaryKeyword": "mixed number converter",
+      "relatedTerms": [
+        "improper fraction",
+        "mixed to improper",
+        "mixed number to decimal"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "scientific-notation-calculator",
+      "url": "/scientific-notation-calculator/",
+      "name": "Scientific Notation Calculator",
+      "footerName": "Scientific Notation Calculator",
+      "desc": "Convert between standard decimal and scientific notation, or expand a coefficient and exponent exactly.",
+      "tags": [
+        "scientific notation converter",
+        "standard notation",
+        "coefficient exponent"
+      ],
+      "primaryKeyword": "scientific notation calculator",
+      "relatedTerms": [
+        "scientific notation converter",
+        "standard notation",
+        "coefficient exponent"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "exponent-calculator",
+      "url": "/exponent-calculator/",
+      "name": "Exponent Calculator",
+      "footerName": "Exponent Calculator",
+      "desc": "Calculate a base raised to a whole or fractional exponent with sign and domain checks.",
+      "tags": [
+        "power calculator",
+        "base exponent",
+        "exponentiation"
+      ],
+      "primaryKeyword": "exponent calculator",
+      "relatedTerms": [
+        "power calculator",
+        "base exponent",
+        "exponentiation"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "square-root-calculator",
+      "url": "/square-root-calculator/",
+      "name": "Square Root Calculator",
+      "footerName": "Square Root Calculator",
+      "desc": "Find the principal square root of a nonnegative number with a clear result and domain check.",
+      "tags": [
+        "sqrt calculator",
+        "root of number",
+        "principal square root"
+      ],
+      "primaryKeyword": "square root calculator",
+      "relatedTerms": [
+        "sqrt calculator",
+        "root of number",
+        "principal square root"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "lcm-calculator",
+      "url": "/lcm-calculator/",
+      "name": "LCM Calculator",
+      "footerName": "LCM Calculator",
+      "desc": "Find the least common multiple of a list of nonnegative whole numbers using exact integer arithmetic.",
+      "tags": [
+        "least common multiple",
+        "LCM of numbers",
+        "lowest common multiple"
+      ],
+      "primaryKeyword": "lcm calculator",
+      "relatedTerms": [
+        "least common multiple",
+        "LCM of numbers",
+        "lowest common multiple"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "gcd-hcf-calculator",
+      "url": "/gcd-hcf-calculator/",
+      "name": "GCD / HCF Calculator",
+      "footerName": "GCD / HCF Calculator",
+      "desc": "Find the greatest common divisor or highest common factor of a list of whole numbers exactly.",
+      "tags": [
+        "greatest common divisor",
+        "highest common factor",
+        "GCD of numbers"
+      ],
+      "primaryKeyword": "GCD HCF calculator",
+      "relatedTerms": [
+        "greatest common divisor",
+        "highest common factor",
+        "GCD of numbers"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "prime-factorization-calculator",
+      "url": "/prime-factorization-calculator/",
+      "name": "Prime Factorization Calculator",
+      "footerName": "Prime Factorization Calculator",
+      "desc": "Break a whole number into prime factors and show repeated factors with exponent notation.",
+      "tags": [
+        "prime factors",
+        "factor tree",
+        "prime factorization"
+      ],
+      "primaryKeyword": "prime factorization calculator",
+      "relatedTerms": [
+        "prime factors",
+        "factor tree",
+        "prime factorization"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "prime-number-checker",
+      "url": "/prime-number-checker/",
+      "name": "Prime Number Checker",
+      "footerName": "Prime Number Checker",
+      "desc": "Check whether a whole number is prime or composite using a deterministic 64-bit primality test.",
+      "tags": [
+        "is prime",
+        "primality test",
+        "composite number"
+      ],
+      "primaryKeyword": "prime number checker",
+      "relatedTerms": [
+        "is prime",
+        "primality test",
+        "composite number"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "factorial-calculator",
+      "url": "/factorial-calculator/",
+      "name": "Factorial Calculator",
+      "footerName": "Factorial Calculator",
+      "desc": "Calculate an exact factorial, digit count and scientific approximation for whole numbers from 0 to 1000.",
+      "tags": [
+        "n factorial",
+        "factorial formula",
+        "factorial value"
+      ],
+      "primaryKeyword": "factorial calculator",
+      "relatedTerms": [
+        "n factorial",
+        "factorial formula",
+        "factorial value"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "arithmetic-sequence-calculator",
+      "url": "/arithmetic-sequence-calculator/",
+      "name": "Arithmetic Sequence Calculator",
+      "footerName": "Arithmetic Sequence Calculator",
+      "desc": "Find the nth term and sum of an arithmetic sequence from its first term, common difference and term count.",
+      "tags": [
+        "arithmetic progression",
+        "nth term",
+        "sequence sum"
+      ],
+      "primaryKeyword": "arithmetic sequence calculator",
+      "relatedTerms": [
+        "arithmetic progression",
+        "nth term",
+        "sequence sum"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "geometric-sequence-calculator",
+      "url": "/geometric-sequence-calculator/",
+      "name": "Geometric Sequence Calculator",
+      "footerName": "Geometric Sequence Calculator",
+      "desc": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio.",
+      "tags": [
+        "geometric progression",
+        "common ratio",
+        "geometric sum"
+      ],
+      "primaryKeyword": "geometric sequence calculator",
+      "relatedTerms": [
+        "geometric progression",
+        "common ratio",
+        "geometric sum"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "mean-median-mode-calculator",
+      "url": "/mean-median-mode-calculator/",
+      "name": "Mean Median Mode Calculator",
+      "footerName": "Mean Median Mode Calculator",
+      "desc": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases.",
+      "tags": [
+        "central tendency",
+        "find median",
+        "mode of numbers"
+      ],
+      "primaryKeyword": "mean median mode calculator",
+      "relatedTerms": [
+        "central tendency",
+        "find median",
+        "mode of numbers"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "standard-deviation-calculator",
+      "url": "/standard-deviation-calculator/",
+      "name": "Standard Deviation Calculator",
+      "footerName": "Standard Deviation Calculator",
+      "desc": "Calculate population or sample variance and standard deviation with a numerically stable online algorithm.",
+      "tags": [
+        "sample deviation",
+        "population variance",
+        "statistics spread"
+      ],
+      "primaryKeyword": "standard deviation calculator",
+      "relatedTerms": [
+        "sample deviation",
+        "population variance",
+        "statistics spread"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "combination-calculator",
+      "url": "/combination-calculator/",
+      "name": "Combination Calculator",
+      "footerName": "Combination Calculator",
+      "desc": "Calculate exact combinations for n choose r when order does not matter, with factorial notation and assumptions.",
+      "tags": [
+        "n choose r",
+        "combinations without repetition",
+        "nCr"
+      ],
+      "primaryKeyword": "combination calculator",
+      "relatedTerms": [
+        "n choose r",
+        "combinations without repetition",
+        "nCr"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
+    },
+    {
+      "slug": "permutation-calculator",
+      "url": "/permutation-calculator/",
+      "name": "Permutation Calculator",
+      "footerName": "Permutation Calculator",
+      "desc": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded.",
+      "tags": [
+        "nPr",
+        "ordered arrangements",
+        "permutation formula"
+      ],
+      "primaryKeyword": "permutation calculator",
+      "relatedTerms": [
+        "nPr",
+        "ordered arrangements",
+        "permutation formula"
+      ],
+      "icon": "counter",
+      "tone": "amber",
+      "category": "Math"
+    },
+    {
+      "slug": "probability-calculator",
+      "url": "/probability-calculator/",
+      "name": "Probability Calculator",
+      "footerName": "Probability Calculator",
+      "desc": "Calculate probability, percentage and odds in favor from favorable and total equally likely outcomes.",
+      "tags": [
+        "probability formula",
+        "odds in favor",
+        "event probability"
+      ],
+      "primaryKeyword": "probability calculator",
+      "relatedTerms": [
+        "probability formula",
+        "odds in favor",
+        "event probability"
+      ],
+      "icon": "counter",
+      "tone": "rose",
+      "category": "Math"
+    },
+    {
+      "slug": "quadratic-equation-calculator",
+      "url": "/quadratic-equation-calculator/",
+      "name": "Quadratic Equation Calculator",
+      "footerName": "Quadratic Equation Calculator",
+      "desc": "Solve a quadratic equation for real, repeated or complex roots and show the discriminant and vertex.",
+      "tags": [
+        "quadratic formula",
+        "find roots",
+        "discriminant"
+      ],
+      "primaryKeyword": "quadratic equation calculator",
+      "relatedTerms": [
+        "quadratic formula",
+        "find roots",
+        "discriminant"
+      ],
+      "icon": "counter",
+      "tone": "",
+      "category": "Math"
+    },
+    {
+      "slug": "slope-calculator",
+      "url": "/slope-calculator/",
+      "name": "Slope Calculator",
+      "footerName": "Slope Calculator",
+      "desc": "Find slope, line equation, angle, distance and midpoint from two coordinate points, including vertical lines.",
+      "tags": [
+        "slope between two points",
+        "line equation",
+        "find gradient"
+      ],
+      "primaryKeyword": "slope calculator",
+      "relatedTerms": [
+        "slope between two points",
+        "line equation",
+        "find gradient"
+      ],
+      "icon": "counter",
+      "tone": "mint",
+      "category": "Math"
     }
   ]
 }

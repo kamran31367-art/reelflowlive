@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Percentage Calculator - Find Part Percent or Whole",
+  "description": "Find a percentage, part or whole from two known values with a clear formula and worked result.",
+  "primaryKeyword": "percentage calculator",
+  "relatedTerms": [
+    "find percentage",
+    "part percent whole",
+    "percentage formula"
+  ],
+  "ogTitle": "Percentage Calculator",
+  "ogDescription": "Find a percentage, part or whole from two known values with a clear formula and worked result.",
+  "ldDescription": "Find a percentage, part or whole from two known values with a clear formula and worked result.",
+  "breadcrumb": "Percentage Calculator",
+  "kicker": "Math calculator",
+  "h1": "Percentage Calculator",
+  "lede": "Find a percentage, part or whole from two known values with a clear formula and worked result.",
+  "faq": [
+    {
+      "q": "Is this Percentage Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "percentage-change-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "reverse-percentage-calculator",
+      "letter": "R",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "discount-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Geometric Sequence Calculator - Nth Term and Sum",
+  "description": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio.",
+  "primaryKeyword": "geometric sequence calculator",
+  "relatedTerms": [
+    "geometric progression",
+    "common ratio",
+    "geometric sum"
+  ],
+  "ogTitle": "Geometric Sequence Calculator",
+  "ogDescription": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio.",
+  "ldDescription": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio.",
+  "breadcrumb": "Geometric Sequence Calculator",
+  "kicker": "Math calculator",
+  "h1": "Geometric Sequence Calculator",
+  "lede": "Calculate the nth term and finite sum of a geometric sequence with a constant common ratio.",
+  "faq": [
+    {
+      "q": "Is this Geometric Sequence Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "arithmetic-sequence-calculator",
+      "letter": "A",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "exponent-calculator",
+      "letter": "E",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "standard-deviation-calculator",
+      "letter": "S",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

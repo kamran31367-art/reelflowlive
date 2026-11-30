@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Square Root Calculator - Principal Root of a Number",
+  "description": "Find the principal square root of a nonnegative number with a clear result and domain check.",
+  "primaryKeyword": "square root calculator",
+  "relatedTerms": [
+    "sqrt calculator",
+    "root of number",
+    "principal square root"
+  ],
+  "ogTitle": "Square Root Calculator",
+  "ogDescription": "Find the principal square root of a nonnegative number with a clear result and domain check.",
+  "ldDescription": "Find the principal square root of a nonnegative number with a clear result and domain check.",
+  "breadcrumb": "Square Root Calculator",
+  "kicker": "Math calculator",
+  "h1": "Square Root Calculator",
+  "lede": "Find the principal square root of a nonnegative number with a clear result and domain check.",
+  "faq": [
+    {
+      "q": "Is this Square Root Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "exponent-calculator",
+      "letter": "E",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "scientific-notation-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "quadratic-equation-calculator",
+      "letter": "Q",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

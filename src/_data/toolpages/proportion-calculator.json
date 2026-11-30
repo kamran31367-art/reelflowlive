@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Proportion Calculator - Solve Missing Value",
+  "description": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result.",
+  "primaryKeyword": "proportion calculator",
+  "relatedTerms": [
+    "solve proportion",
+    "cross multiplication",
+    "missing ratio"
+  ],
+  "ogTitle": "Proportion Calculator",
+  "ogDescription": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result.",
+  "ldDescription": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result.",
+  "breadcrumb": "Proportion Calculator",
+  "kicker": "Math calculator",
+  "h1": "Proportion Calculator",
+  "lede": "Solve any missing term in a proportion using cross multiplication, with an exact decimal result.",
+  "faq": [
+    {
+      "q": "Is this Proportion Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "ratio-calculator",
+      "letter": "R",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "fraction-calculator",
+      "letter": "F",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Reverse Percentage Calculator - Find Original Value",
+  "description": "Find the original value before a known percentage increase or decrease from the final value.",
+  "primaryKeyword": "reverse percentage calculator",
+  "relatedTerms": [
+    "original value before percentage",
+    "reverse percent",
+    "before after percentage"
+  ],
+  "ogTitle": "Reverse Percentage Calculator",
+  "ogDescription": "Find the original value before a known percentage increase or decrease from the final value.",
+  "ldDescription": "Find the original value before a known percentage increase or decrease from the final value.",
+  "breadcrumb": "Reverse Percentage Calculator",
+  "kicker": "Math calculator",
+  "h1": "Reverse Percentage Calculator",
+  "lede": "Find the original value before a known percentage increase or decrease from the final value.",
+  "faq": [
+    {
+      "q": "Is this Reverse Percentage Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "percentage-calculator",
+      "letter": "P",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "percentage-change-calculator",
+      "letter": "P",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "discount-calculator",
+      "letter": "D",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

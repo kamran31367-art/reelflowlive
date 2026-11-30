@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Permutation Calculator - nPr When Order Matters",
+  "description": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded.",
+  "primaryKeyword": "permutation calculator",
+  "relatedTerms": [
+    "nPr",
+    "ordered arrangements",
+    "permutation formula"
+  ],
+  "ogTitle": "Permutation Calculator",
+  "ogDescription": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded.",
+  "ldDescription": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded.",
+  "breadcrumb": "Permutation Calculator",
+  "kicker": "Math calculator",
+  "h1": "Permutation Calculator",
+  "lede": "Calculate exact permutations for arranging r items from n when order matters and repetition is excluded.",
+  "faq": [
+    {
+      "q": "Is this Permutation Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "combination-calculator",
+      "letter": "C",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "factorial-calculator",
+      "letter": "F",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "probability-calculator",
+      "letter": "P",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}

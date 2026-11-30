@@ -1,0 +1,51 @@
+{
+  "metaTitle": "Mean Median Mode Calculator - All Three Averages",
+  "description": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases.",
+  "primaryKeyword": "mean median mode calculator",
+  "relatedTerms": [
+    "central tendency",
+    "find median",
+    "mode of numbers"
+  ],
+  "ogTitle": "Mean Median Mode Calculator",
+  "ogDescription": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases.",
+  "ldDescription": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases.",
+  "breadcrumb": "Mean Median Mode Calculator",
+  "kicker": "Math calculator",
+  "h1": "Mean Median Mode Calculator",
+  "lede": "Calculate mean, median and mode together from a list of numbers, including multimode and no-mode cases.",
+  "faq": [
+    {
+      "q": "Is this Mean Median Mode Calculator free?",
+      "a": "Yes. It runs entirely in your browser with no account or upload."
+    },
+    {
+      "q": "Are my numbers uploaded?",
+      "a": "No. The calculation happens locally on your device using JavaScript."
+    },
+    {
+      "q": "Can I use the result for homework or checking work?",
+      "a": "Yes. Use it to check calculations, then verify the formula, assumptions and entered values."
+    }
+  ],
+  "related": [
+    {
+      "slug": "average-calculator",
+      "letter": "A",
+      "tone": "",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "standard-deviation-calculator",
+      "letter": "S",
+      "tone": "mint",
+      "note": "Related math tool"
+    },
+    {
+      "slug": "weighted-average-calculator",
+      "letter": "W",
+      "tone": "amber",
+      "note": "Related math tool"
+    }
+  ]
+}
