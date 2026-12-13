@@ -15,12 +15,22 @@ mainClass: ""
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ c.primaryCta.href }}">{{ c.primaryCta.label }}</a>
     <a class="btn" href="{{ c.secondaryCta.href }}">{{ c.secondaryCta.label }}</a>
-    <a class="btn" href="/reelflow-live/">Download ReelFlow Live (Windows)</a>
+    <a class="btn" style="background:#16a34a;border-color:#16a34a;color:#fff" href="/reelflow-live/">Download ReelFlow Live (Windows)</a>
   </div>
   <div class="trust">
     {% for item in c.trust %}
     <span><i class="dot"></i>{{ item }}</span>
     {% endfor %}
+  </div>
+</section>
+
+<section class="section wrap" id="products">
+  <div class="section-head">
+    <h2>Products</h2>
+    <p>Desktop apps from ReelFlow.</p>
+  </div>
+  <div class="hero-actions">
+    <a class="btn" style="background:#16a34a;border-color:#16a34a;color:#fff" href="/reelflow-live/">ReelFlow Live for Windows</a>
   </div>
 </section>
 
