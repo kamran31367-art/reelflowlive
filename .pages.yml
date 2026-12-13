@@ -62,6 +62,19 @@ content:
             label: Link
             type: string
             required: true
+      - name: products
+        label: Products menu
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Label
+            type: string
+            required: true
+          - name: href
+            label: Link
+            type: string
+            required: true
       - name: footerLinks
         label: Footer site links
         type: object

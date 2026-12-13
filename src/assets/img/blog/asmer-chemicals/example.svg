@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Asmer Chemicals report example with opening stock, receipts, issues and closing stock">
+  <rect width="1200" height="675" fill="#f4f8f7"/>
+  <circle cx="1080" cy="110" r="140" fill="#dcf1ea"/>
+  <circle cx="110" cy="600" r="110" fill="#e8f3ef"/>
+
+  <rect x="120" y="90" width="700" height="500" rx="20" fill="#ffffff" stroke="#d3e5df" stroke-width="2"/>
+  <rect x="120" y="90" width="700" height="76" rx="20" fill="#0f6b57"/>
+  <rect x="152" y="116" width="180" height="14" rx="7" fill="#c7ece1"/>
+  <rect x="152" y="138" width="110" height="8" rx="4" fill="#8fd0c0"/>
+
+  <g font-family="Arial, sans-serif" font-size="20" fill="#5f7f76">
+    <text x="152" y="214">Item</text>
+    <text x="470" y="214">Opening</text>
+    <text x="610" y="214">In</text>
+    <text x="690" y="214">Out</text>
+    <text x="760" y="214">Closing</text>
+  </g>
+  <rect x="152" y="230" width="636" height="2" fill="#dcebe6"/>
+
+  <g font-family="Arial, sans-serif" font-size="19" fill="#123b33">
+    <text x="152" y="278">Caustic soda</text>
+    <text x="470" y="278">120 kg</text>
+    <text x="610" y="278">40</text>
+    <text x="690" y="278">25</text>
+    <text x="760" y="278">135</text>
+
+    <text x="152" y="338">Citric acid</text>
+    <text x="470" y="338">80 kg</text>
+    <text x="610" y="338">0</text>
+    <text x="690" y="338">12</text>
+    <text x="760" y="338">68</text>
+
+    <text x="152" y="398">Sodium chloride</text>
+    <text x="470" y="398">240 kg</text>
+    <text x="610" y="398">100</text>
+    <text x="690" y="398">60</text>
+    <text x="760" y="398">280</text>
+
+    <text x="152" y="458">Ethanol 96%</text>
+    <text x="470" y="458">45 L</text>
+    <text x="610" y="458">20</text>
+    <text x="690" y="458">18</text>
+    <text x="760" y="458">47</text>
+  </g>
+
+  <g fill="#2f8f76">
+    <rect x="152" y="300" width="636" height="1" opacity="0.25"/>
+    <rect x="152" y="360" width="636" height="1" opacity="0.25"/>
+    <rect x="152" y="420" width="636" height="1" opacity="0.25"/>
+  </g>
+
+  <rect x="850" y="150" width="230" height="380" rx="20" fill="#0f5a4a"/>
+  <rect x="880" y="186" width="120" height="12" rx="6" fill="#bfe9de"/>
+  <rect x="880" y="208" width="80" height="8" rx="4" fill="#7fc9b7"/>
+  <g fill="#8fe0cc">
+    <rect x="880" y="330" width="26" height="130" rx="5"/>
+    <rect x="918" y="300" width="26" height="160" rx="5"/>
+    <rect x="956" y="352" width="26" height="108" rx="5"/>
+    <rect x="994" y="276" width="26" height="184" rx="5"/>
+  </g>
+  <circle cx="907" cy="258" r="10" fill="#f6c9c1"/>
+  <rect x="928" y="250" width="86" height="9" rx="4" fill="#d9f4ec"/>
+  <rect x="928" y="268" width="60" height="7" rx="3" fill="#8fd0c0"/>
+  <rect x="880" y="486" width="160" height="10" rx="5" fill="#2f8f76"/>
+</svg>

@@ -136,6 +136,7 @@ const pages = [
   })),
   ...tools.map((tool) => ({ file: tool.url.replace(/^\//, '') + 'index.html', url: tool.url, tool })),
   { file: 'blog/index.html', url: '/blog/' },
+  { file: 'asmer-chemicals/index.html', url: '/asmer-chemicals/' },
   ...publishedPosts.map((post) => ({
     file: post.output,
     url: post.url,
@@ -314,7 +315,9 @@ for (const tool of tools) {
   check('tool "' + tool.slug + '": dedicated guide is published', primaryGuides.length === 1 && publishedBySlug.has(primaryGuides[0]), primaryGuides.join(', '));
 }
 
-const guides = publishedPosts.map((post) => ({
+// Product posts are not tool guides. They skip the tool-specific checks
+// (related tool list, tool CTA, generated tool artwork).
+const guides = publishedPosts.filter((post) => post.data.postType !== 'product').map((post) => ({
   ...post,
   post: post.output,
   tool: (relatedData[post.slug] || [])[0]?.href || ''

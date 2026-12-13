@@ -147,6 +147,32 @@ module.exports = function (eleventyConfig) {
     };
   });
 
+  eleventyConfig.addFilter("productLd", function (site, url) {
+    const canonical = site.url + url;
+    return {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Asmer Chemicals",
+          "url": canonical,
+          "description": "Free Android app for chemical stock, QR labels, stock take and daily reports.",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Android",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+          "downloadUrl": "https://github.com/kamran31367-art/asmer-chemicals-releases/releases/latest"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "ReelFlow Toolkit", "item": site.url + "/" },
+            { "@type": "ListItem", "position": 2, "name": "Asmer Chemicals", "item": canonical }
+          ]
+        }
+      ]
+    };
+  });
+
   const toDate = (value) => {
     if (!value) return null;
     const date = value instanceof Date ? value : new Date(value);

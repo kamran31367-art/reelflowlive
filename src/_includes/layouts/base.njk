@@ -44,6 +44,8 @@
 <script type="application/ld+json">{{ c | toolLd(t, site, page.url) | jsonld | safe }}</script>
 {% elif ldType == "category" %}
 <script type="application/ld+json">{{ category | categoryLd(site, page.url) | jsonld | safe }}</script>
+{% elif ldType == "product" %}
+<script type="application/ld+json">{{ site | productLd(page.url) | jsonld | safe }}</script>
 {% elif ldType == "blog" %}
 <script type="application/ld+json">{{ collections.posts | blogLd(site) | jsonld | safe }}</script>
 {% elif ldType == "post" %}

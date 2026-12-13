@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Asmer Chemicals workflow from item list to QR label and daily stock report">
+  <rect width="1200" height="675" fill="#f4f8f7"/>
+  <circle cx="1120" cy="80" r="150" fill="#d8f0e9"/>
+  <circle cx="80" cy="620" r="120" fill="#e8f3ef"/>
+
+  <rect x="60" y="120" width="300" height="430" rx="24" fill="#ffffff" stroke="#d3e5df" stroke-width="2"/>
+  <rect x="92" y="152" width="236" height="300" rx="18" fill="#e8f4f0"/>
+  <rect x="120" y="182" width="180" height="36" rx="8" fill="#0f6b57"/>
+  <rect x="132" y="194" width="80" height="12" rx="6" fill="#bfe9de"/>
+  <g>
+    <rect x="120" y="238" width="180" height="46" rx="8" fill="#ffffff"/>
+    <rect x="132" y="250" width="80" height="9" rx="4" fill="#0f5a4a"/>
+    <rect x="132" y="266" width="52" height="6" rx="3" fill="#9abbb1"/>
+    <rect x="262" y="250" width="26" height="18" rx="5" fill="#c8f0e4"/>
+    <rect x="120" y="294" width="180" height="46" rx="8" fill="#ffffff"/>
+    <rect x="132" y="306" width="96" height="9" rx="4" fill="#0f5a4a"/>
+    <rect x="132" y="322" width="44" height="6" rx="3" fill="#9abbb1"/>
+    <rect x="262" y="306" width="26" height="18" rx="5" fill="#f7e1b6"/>
+    <rect x="120" y="350" width="180" height="46" rx="8" fill="#ffffff"/>
+    <rect x="132" y="362" width="70" height="9" rx="4" fill="#0f5a4a"/>
+    <rect x="132" y="378" width="60" height="6" rx="3" fill="#9abbb1"/>
+    <rect x="262" y="362" width="26" height="18" rx="5" fill="#f6c9c1"/>
+  </g>
+  <text x="210" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f5a4a">Item list</text>
+
+  <path d="M380 335 H 450" stroke="#2f8f76" stroke-width="6" stroke-linecap="round"/>
+  <path d="M438 318 L 458 335 L 438 352" fill="none" stroke="#2f8f76" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="470" y="120" width="260" height="430" rx="24" fill="#ffffff" stroke="#d3e5df" stroke-width="2"/>
+  <rect x="518" y="176" width="164" height="164" rx="16" fill="#0f5a4a"/>
+  <g fill="#ffffff">
+    <rect x="544" y="202" width="30" height="30"/>
+    <rect x="590" y="202" width="30" height="30"/>
+    <rect x="636" y="202" width="20" height="20"/>
+    <rect x="544" y="248" width="20" height="20"/>
+    <rect x="580" y="248" width="30" height="30"/>
+    <rect x="626" y="238" width="30" height="30"/>
+    <rect x="544" y="288" width="30" height="26"/>
+    <rect x="590" y="292" width="26" height="22"/>
+    <rect x="632" y="286" width="24" height="28"/>
+  </g>
+  <text x="600" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f5a4a">QR label</text>
+  <rect x="518" y="424" width="164" height="46" rx="8" fill="#e8f4f0"/>
+  <rect x="536" y="440" width="88" height="9" rx="4" fill="#0f5a4a"/>
+  <rect x="536" y="456" width="56" height="6" rx="3" fill="#9abbb1"/>
+
+  <path d="M750 335 H 820" stroke="#2f8f76" stroke-width="6" stroke-linecap="round"/>
+  <path d="M808 318 L 828 335 L 808 352" fill="none" stroke="#2f8f76" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="840" y="120" width="300" height="430" rx="24" fill="#ffffff" stroke="#d3e5df" stroke-width="2"/>
+  <rect x="872" y="156" width="236" height="250" rx="16" fill="#e8f4f0"/>
+  <rect x="896" y="182" width="120" height="10" rx="5" fill="#0f5a4a"/>
+  <rect x="896" y="202" width="70" height="8" rx="4" fill="#9abbb1"/>
+  <g fill="#2f8f76">
+    <rect x="896" y="318" width="28" height="62" rx="5"/>
+    <rect x="936" y="296" width="28" height="84" rx="5"/>
+    <rect x="976" y="270" width="28" height="110" rx="5"/>
+    <rect x="1016" y="306" width="28" height="74" rx="5"/>
+    <rect x="1056" y="244" width="28" height="136" rx="5"/>
+  </g>
+  <rect x="896" y="240" width="90" height="8" rx="4" fill="#0f5a4a"/>
+  <text x="990" y="448" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#0f5a4a">Daily report</text>
+  <rect x="872" y="472" width="236" height="10" rx="5" fill="#d8e9e3"/>
+  <rect x="872" y="494" width="160" height="10" rx="5" fill="#d8e9e3"/>
+</svg>
