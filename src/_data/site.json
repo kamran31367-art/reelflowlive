@@ -72,5 +72,11 @@
     "accept": "Accept",
     "decline": "Decline",
     "privacyUrl": "/privacy/"
-  }
+  },
+  "products": [
+    {
+      "label": "ReelFlow Live (Windows)",
+      "href": "/reelflow-live/"
+    }
+  ]
 }

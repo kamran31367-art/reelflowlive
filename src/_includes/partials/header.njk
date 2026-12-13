@@ -5,6 +5,14 @@
       <span class="brand-name">{{ site.brandName }} <span class="brand-sub">{{ site.brandSub }}</span></span>
     </a>
     <nav class="site-nav" id="nav" aria-label="Main">
+      <details class="nav-dropdown">
+        <summary>Products</summary>
+        <div class="nav-dropdown-menu">
+          {% for product in site.products %}
+          <a href="{{ product.href }}">{{ product.label }}</a>
+          {% endfor %}
+        </div>
+      </details>
       {% for link in site.headerLinks %}
       <a href="{{ link.href }}">{{ link.label }}</a>
       {% endfor %}
