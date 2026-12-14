@@ -154,19 +154,19 @@ module.exports = function (eleventyConfig) {
       "@graph": [
         {
           "@type": "SoftwareApplication",
-          "name": "Asmer Chemicals",
+          "name": "ReelFlow Inventory",
           "url": canonical,
           "description": "Free Android app for chemical stock, QR labels, stock take and daily reports.",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Android",
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-          "downloadUrl": "https://github.com/kamran31367-art/asmer-chemicals-releases/releases/latest"
+          "downloadUrl": "https://github.com/kamran31367-art/asmer-chemicals-releases/releases/download/v1.0.1/ReelFlow_Inventory_v1.0.1.apk"
         },
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "ReelFlow Toolkit", "item": site.url + "/" },
-            { "@type": "ListItem", "position": 2, "name": "Asmer Chemicals", "item": canonical }
+            { "@type": "ListItem", "position": 2, "name": "ReelFlow Inventory", "item": canonical }
           ]
         }
       ]
