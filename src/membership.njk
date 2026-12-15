@@ -1,0 +1,302 @@
+---
+layout: layouts/base.njk
+title: ReelFlow Live Membership
+metaTitle: ReelFlow Live Membership - Free Access
+metaDescription: Sign up, verify your email and apply for free ReelFlow Live membership. Approved members download the installer and downloader here.
+permalink: /membership/
+mainClass: wrap
+noindex: false
+---
+
+<div class="breadcrumb"><a href="/">Toolkit</a><span aria-hidden="true">/</span><a href="/reelflow-live/">ReelFlow Live</a><span aria-hidden="true">/</span><span>Membership</span></div>
+
+<section class="tool-hero">
+  <span class="kicker">Members only</span>
+  <h1>ReelFlow Live Membership</h1>
+  <p>ReelFlow Live is free for approved members. Create an account, verify your email and send a membership request. The admin approves it, then you can download the installer and the helper downloader here.</p>
+</section>
+
+<section class="member-panel" id="memberApp">
+  <div id="memberView"><p class="muted">Loading...</p></div>
+</section>
+
+<p class="muted" style="margin-top:18px"><a href="/reelflow-live-guide/">Read the full ReelFlow Live guide &rarr;</a></p>
+
+<script>
+(function () {
+  var API = 'https://app.reelflow.live';
+  var TOKEN_KEY = 'rfl_member_jwt';
+  var root = document.getElementById('memberView');
+  var state = { token: localStorage.getItem(TOKEN_KEY) || '', me: null, mode: 'login', busy: false, notice: '', error: '' };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function request(path, opts) {
+    opts = opts || {};
+    var headers = { 'Content-Type': 'application/json' };
+    if (state.token) headers['Authorization'] = 'Bearer ' + state.token;
+    return fetch(API + path, {
+      method: opts.method || 'GET',
+      headers: headers,
+      body: opts.body ? JSON.stringify(opts.body) : undefined
+    }).then(function (res) {
+      return res.json().catch(function () { return {}; }).then(function (data) {
+        if (!res.ok) {
+          var err = new Error(data.error || 'Request failed. Try again.');
+          err.status = res.status;
+          err.code = data.code;
+          throw err;
+        }
+        return data;
+      });
+    });
+  }
+
+  function setNotice(msg) { state.notice = msg || ''; state.error = ''; }
+  function setError(msg) { state.error = msg || ''; state.notice = ''; }
+
+  function render() {
+    var html = '';
+    if (state.notice) html += '<div class="member-msg ok">' + esc(state.notice) + '</div>';
+    if (state.error) html += '<div class="member-msg err">' + esc(state.error) + '</div>';
+
+    if (!state.token || !state.me) {
+      html += renderAuth();
+    } else {
+      html += renderLoggedIn();
+    }
+    root.innerHTML = html;
+  }
+
+  function renderAuth() {
+    var out = '';
+    var isSignup = state.mode === 'signup';
+    out += '<div class="member-head"><h2>' + (isSignup ? 'Create your account' : 'Log in to your account') + '</h2>'
+      + '<p class="muted">Use the same ReelFlow account on the app, the site and the downloader.</p></div>';
+    if (!isSignup) {
+      out += '<form id="loginForm" class="member-form">'
+        + '<div class="field"><label for="mEmail">Email</label><input class="input" id="mEmail" type="email" required autocomplete="email"></div>'
+        + '<div class="field"><label for="mPass">Password</label><input class="input" id="mPass" type="password" required autocomplete="current-password"></div>'
+        + '<div class="member-actions"><button class="btn btn-primary" type="submit">Log in</button>'
+        + '<button class="btn btn-ghost" type="button" onclick="window.__memberMode(\'signup\')">New here? Sign up</button></div>'
+        + '</form>';
+    } else {
+      out += '<form id="signupForm" class="member-form">'
+        + '<div class="field"><label for="mName">Name</label><input class="input" id="mName" type="text" required maxlength="100" autocomplete="name"></div>'
+        + '<div class="field"><label for="mEmail">Email</label><input class="input" id="mEmail" type="email" required autocomplete="email"></div>'
+        + '<div class="field"><label for="mPass">Password (at least 6 characters)</label><input class="input" id="mPass" type="password" required minlength="6" autocomplete="new-password"></div>'
+        + '<div class="member-actions"><button class="btn btn-primary" type="submit">Sign up</button>'
+        + '<button class="btn btn-ghost" type="button" onclick="window.__memberMode(\'login\')">Already have an account? Log in</button></div>'
+        + '</form>';
+    }
+    return out;
+  }
+
+  function renderLoggedIn() {
+    var me = state.me;
+    var out = '';
+    out += '<div class="member-head"><h2>Hi ' + esc(me.name || me.email) + '</h2>'
+      + '<p class="muted">' + esc(me.email) + '</p>'
+      + '<p class="member-status">Account: <strong>' + esc(me.membershipStatus || 'none') + '</strong>'
+      + ' &middot; Email: <strong>' + (me.emailVerified ? 'verified' : 'not verified') + '</strong></p></div>';
+
+    if (me.isAdmin) {
+      out += renderApproved('Your admin account is an automatic member.');
+    } else if (!me.emailVerified) {
+      out += '<div class="member-box"><p>Check your inbox and click the verification link we sent to <strong>' + esc(me.email) + '</strong>.</p>'
+        + '<p class="muted">The link expires in 24 hours. If you did not get it, check spam or resend it.</p>'
+        + '<p><button class="btn" type="button" id="resendBtn">Resend verification email</button></p></div>';
+    } else {
+      var st = (me.membershipStatus || 'none').toLowerCase();
+      if (st === 'approved') {
+        out += renderApproved('');
+      } else if (st === 'pending') {
+        out += '<div class="member-box"><p>Your membership request is under review.</p>'
+          + '<p class="muted">You will get access after the admin approves it. Come back to this page then.</p></div>';
+      } else if (st === 'revoked') {
+        out += '<div class="member-box err"><p>Your membership was revoked by the admin.</p>'
+          + '<p class="muted">Contact the admin if you think this is a mistake.</p></div>';
+      } else {
+        if (st === 'rejected') {
+          out += '<div class="member-msg err">Your last request was rejected. You can apply again below.</div>';
+        }
+        out += renderApply();
+      }
+    }
+
+    out += '<p style="margin-top:18px"><button class="btn btn-ghost btn-sm" type="button" id="logoutBtn">Log out</button></p>';
+    return out;
+  }
+
+  function renderApply() {
+    var me = state.me;
+    return '<div class="member-box"><h3>Apply for free membership</h3>'
+      + '<p class="muted">Tell the admin a little about you. Membership is free and stays active until the admin revokes it.</p>'
+      + '<form id="applyForm" class="member-form">'
+      + '<div class="field"><label for="aName">Name</label><input class="input" id="aName" type="text" required maxlength="100" value="' + esc(me.name || '') + '"></div>'
+      + '<div class="field"><label for="aWhatsapp">WhatsApp (optional)</label><input class="input" id="aWhatsapp" type="text" maxlength="40" placeholder="+92..."></div>'
+      + '<div class="field"><label for="aChannel">Channel link (optional)</label><input class="input" id="aChannel" type="text" maxlength="300" placeholder="https://youtube.com/@yourchannel"></div>'
+      + '<div class="field"><label for="aNote">Note for the admin (optional)</label><textarea class="input" id="aNote" rows="3" maxlength="1000"></textarea></div>'
+      + '<div class="member-actions"><button class="btn btn-primary" type="submit">Send membership request</button></div>'
+      + '</form></div>';
+  }
+
+  function renderApproved(extra) {
+    return '<div class="member-box"><h3>Download ReelFlow Live</h3>'
+      + (extra ? '<p class="muted">' + esc(extra) + '</p>' : '')
+      + '<p class="muted">Use the small helper downloader below. It installs the app and downloads all required tools. The downloader asks for your login on first run and keeps working on slow internet.</p>'
+      + '<div class="member-downloads">'
+      + '<button class="btn btn-primary" type="button" id="dlDownloaderBtn">Download ReelFlow Live Helper</button>'
+      + '<button class="btn" type="button" id="dlInstallerBtn">Download App Installer</button>'
+      + '</div>'
+      + '<p class="muted" style="margin-top:12px">Links expire in about 5 minutes. If a download stops on a slow connection, use the helper downloader again; it resumes from where it stopped.</p>'
+      + '</div>';
+  }
+
+  function openSigned(path) {
+    setError(''); state.notice = ''; render();
+    request(path).then(function (data) {
+      if (!data.url) throw new Error('Download link not available.');
+      window.location.href = data.url;
+      setNotice('Download started. If nothing happens, check your browser downloads.');
+      render();
+    }).catch(function (err) {
+      if (err.status === 401) return logout();
+      setError(err.message || 'Download failed.');
+      render();
+    });
+  }
+
+  function logout() {
+    state.token = '';
+    state.me = null;
+    localStorage.removeItem(TOKEN_KEY);
+    setNotice('You are logged out.');
+    render();
+  }
+
+  function loadMe(silent) {
+    if (!state.token) { render(); return; }
+    request('/api/membership/me').then(function (me) {
+      state.me = me;
+      render();
+    }).catch(function (err) {
+      if (err.status === 401) {
+        state.token = '';
+        state.me = null;
+        localStorage.removeItem(TOKEN_KEY);
+        if (!silent) setError('Your session expired. Log in again.');
+      } else if (!silent) {
+        setError('Could not reach the membership server. Check your internet and try again.');
+      }
+      render();
+    });
+  }
+
+  function bind() {
+    var loginForm = document.getElementById('loginForm');
+    if (loginForm) loginForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var email = document.getElementById('mEmail').value.trim();
+      var password = document.getElementById('mPass').value;
+      setError(''); render();
+      request('/auth/login', { method: 'POST', body: { email: email, password: password } }).then(function (data) {
+        state.token = data.token;
+        localStorage.setItem(TOKEN_KEY, data.token);
+        return request('/api/membership/me').then(function (me) {
+          state.me = me; state.notice = 'Logged in.'; render();
+        });
+      }).catch(function (err) {
+        setError(err.message || 'Login failed.');
+        render();
+      });
+    });
+
+    var signupForm = document.getElementById('signupForm');
+    if (signupForm) signupForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var name = document.getElementById('mName').value.trim();
+      var email = document.getElementById('mEmail').value.trim();
+      var password = document.getElementById('mPass').value;
+      setError(''); render();
+      request('/auth/register', { method: 'POST', body: { name: name, email: email, password: password } }).then(function () {
+        state.mode = 'login';
+        setNotice('Account created. Check your email for the verification link, then log in.');
+        render();
+      }).catch(function (err) {
+        setError(err.message || 'Sign up failed.');
+        render();
+      });
+    });
+
+    var resendBtn = document.getElementById('resendBtn');
+    if (resendBtn) resendBtn.addEventListener('click', function () {
+      setError(''); render();
+      request('/auth/resend-verification', { method: 'POST', body: { email: state.me.email } }).then(function () {
+        setNotice('Verification email sent. Check your inbox and spam.');
+        render();
+      }).catch(function (err) {
+        setError(err.message || 'Could not resend the email.');
+        render();
+      });
+    });
+
+    var applyForm = document.getElementById('applyForm');
+    if (applyForm) applyForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var body = {
+        name: document.getElementById('aName').value.trim(),
+        whatsapp: document.getElementById('aWhatsapp').value.trim(),
+        channelUrl: document.getElementById('aChannel').value.trim(),
+        note: document.getElementById('aNote').value.trim()
+      };
+      setError(''); render();
+      request('/api/membership/apply', { method: 'POST', body: body }).then(function () {
+        return loadMe(true).then(function () { setNotice('Request sent. Wait for admin approval.'); render(); });
+      }).catch(function (err) {
+        if (err.status === 401) return logout();
+        setError(err.message || 'Could not send the request.');
+        render();
+      });
+    });
+
+    var dlDownloaderBtn = document.getElementById('dlDownloaderBtn');
+    if (dlDownloaderBtn) dlDownloaderBtn.addEventListener('click', function () { openSigned('/api/app/download/downloader'); });
+    var dlInstallerBtn = document.getElementById('dlInstallerBtn');
+    if (dlInstallerBtn) dlInstallerBtn.addEventListener('click', function () { openSigned('/api/app/download/installer'); });
+    var logoutBtn = document.getElementById('logoutBtn');
+    if (logoutBtn) logoutBtn.addEventListener('click', logout);
+  }
+
+  window.__memberMode = function (mode) {
+    state.mode = mode; setError(''); render();
+  };
+
+  var observer = new MutationObserver(function () { bind(); });
+  observer.observe(root, { childList: true });
+  bind();
+
+  var params = new URLSearchParams(window.location.search);
+  var verifyToken = params.get('verify');
+  if (verifyToken) {
+    params.delete('verify');
+    var clean = window.location.pathname + (params.toString() ? '?' + params.toString() : '');
+    window.history.replaceState({}, '', clean);
+    request('/auth/verify-email', { method: 'POST', body: { token: verifyToken } }).then(function () {
+      state.mode = 'login';
+      setNotice('Email verified. Log in and apply for membership.');
+      render();
+    }).catch(function (err) {
+      state.mode = 'login';
+      setError(err.message || 'Verification link is invalid or expired.');
+      render();
+    });
+  } else {
+    loadMe(false);
+  }
+})();
+</script>

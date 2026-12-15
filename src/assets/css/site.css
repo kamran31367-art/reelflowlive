@@ -569,6 +569,21 @@ output.output-box, textarea.output-box { width: 100%; min-height: 150px; resize:
 body.has-consent { padding-bottom: 84px; }
 
 /* Legal pages */
+.member-panel { max-width: 760px; padding-bottom: 24px; }
+.member-head { margin-bottom: 14px; }
+.member-head h2 { font-size: 22px; margin-bottom: 6px; }
+.member-status { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.member-box { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; margin-top: 14px; }
+.member-box.err { border-color: #f3b4c0; background: #fff7f8; }
+.member-box h3 { font-size: 18px; margin-bottom: 8px; }
+.member-box p { margin-bottom: 10px; }
+.member-msg { border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; font-size: 14px; }
+.member-msg.ok { background: #eaf8f0; border: 1px solid #bfe6d0; color: #166534; }
+.member-msg.err { background: #fff7f8; border: 1px solid #f3b4c0; color: #9f1239; }
+.member-form { margin-top: 8px; }
+.member-form textarea.input { resize: vertical; min-height: 84px; }
+.member-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+.member-downloads { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
 .legal { max-width: 760px; padding-bottom: 24px; }
 .legal h2 { font-size: 18px; margin: 22px 0 8px; }
 .legal p { color: var(--muted); margin-bottom: 12px; }
