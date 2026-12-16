@@ -8,15 +8,6 @@ sitemap: true
 mainClass: ""
 ---
 {% set c = home %}
-<section class="account-bar wrap" aria-label="Account access">
-  <div class="account-bar-inner">
-    <span class="account-bar-text">ReelFlow Live member access: sign in or create a free account.</span>
-    <div class="account-bar-actions" id="accountBarActions">
-      <a class="btn btn-sm btn-ghost" href="/membership/">Sign in</a>
-      <a class="btn btn-sm btn-primary" href="/membership/?mode=signup">Create account</a>
-    </div>
-  </div>
-</section>
 {% from "partials/icons.njk" import icon %}
 <section class="hero wrap">
   <h1>{{ c.heroTitle }} <em>{{ c.heroEm }}</em></h1>
@@ -25,6 +16,10 @@ mainClass: ""
     <a class="btn btn-primary" href="{{ c.primaryCta.href }}">{{ c.primaryCta.label }}</a>
     <a class="btn" href="{{ c.secondaryCta.href }}">{{ c.secondaryCta.label }}</a>
     <a class="btn" style="background:#16a34a;border-color:#16a34a;color:#fff" href="/reelflow-live/">Download ReelFlow Live (Windows)</a>
+    <span id="heroAuth">
+      <a class="btn btn-ghost" href="/membership/">Sign in</a>
+      <a class="btn btn-primary" href="/membership/?mode=signup">Create account</a>
+    </span>
   </div>
   <div class="trust">
     {% for item in c.trust %}
@@ -91,11 +86,11 @@ mainClass: ""
 <script>
 (function () {
   var TOKEN_KEY = 'rfl_member_jwt';
-  var bar = document.getElementById('accountBarActions');
-  if (!bar) return;
+  var box = document.getElementById('heroAuth');
+  if (!box) return;
   try {
     if (localStorage.getItem(TOKEN_KEY)) {
-      bar.innerHTML = '<a class="btn btn-sm btn-primary" href="/membership/">My account</a>';
+      box.innerHTML = '<a class="btn btn-primary" href="/membership/">My account</a>';
     }
   } catch (e) { /* storage blocked */ }
 })();
