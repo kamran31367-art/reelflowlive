@@ -881,3 +881,19 @@ body.has-consent { padding-bottom: 84px; }
   .pdf-actions .btn { flex: 1 1 auto; }
 }
 
+/* Keep third-party ad banners in page flow (no sticky overlay) */
+iframe[src*="nap5k"], iframe[src*="monetag"],
+div[id*="monetag"], div[class*="monetag"],
+div[style*="position: fixed"][class*="ad"],
+div[style*="position:fixed"][class*="ad"] {
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 1 !important;
+  margin: 16px auto !important;
+  display: block;
+  max-width: 100%;
+}
+
