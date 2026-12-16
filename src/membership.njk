@@ -180,8 +180,8 @@ noindex: false
   }
 
   function loadMe(silent) {
-    if (!state.token) { render(); return; }
-    request('/api/membership/me').then(function (me) {
+    if (!state.token) { render(); return Promise.resolve(); }
+    return request('/api/membership/me').then(function (me) {
       state.me = me;
       render();
     }).catch(function (err) {
