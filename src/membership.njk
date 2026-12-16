@@ -281,6 +281,7 @@ noindex: false
   bind();
 
   var params = new URLSearchParams(window.location.search);
+  if (params.get('mode') === 'signup') state.mode = 'signup';
   var verifyToken = params.get('verify');
   if (verifyToken) {
     params.delete('verify');

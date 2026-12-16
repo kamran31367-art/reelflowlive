@@ -897,3 +897,9 @@ div[style*="position:fixed"][class*="ad"] {
   max-width: 100%;
 }
 
+
+/* Account bar (landing page) */
+.account-bar { margin: 0 auto 0; padding: 12px 0; border-bottom: 1px solid rgba(15,23,42,.08); background: #f8fafc; }
+.account-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.account-bar-text { font-size: 14px; color: #475569; }
+.account-bar-actions { display: flex; gap: 8px; align-items: center; }
