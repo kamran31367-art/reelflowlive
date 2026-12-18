@@ -93,6 +93,12 @@ noindex: false
         + '<button class="btn btn-ghost" type="button" onclick="window.__memberMode(\'login\')">Already have an account? Log in</button></div>'
         + '</form>';
     }
+    out += '<div class="member-box" style="margin-top:14px">'
+      + '<p class="muted" style="margin-bottom:8px">Need a new verification link? Enter your email and we will send it again.</p>'
+      + '<form id="resendForm" class="member-form">'
+      + '<div class="field"><label for="rEmail">Email</label><input class="input" id="rEmail" type="email" required autocomplete="email"></div>'
+      + '<div class="member-actions"><button class="btn btn-ghost btn-sm" type="submit">Resend verification email</button></div>'
+      + '</form></div>';
     return out;
   }
 
@@ -268,6 +274,20 @@ noindex: false
     if (dlDownloaderBtn) dlDownloaderBtn.addEventListener('click', function () { openSigned('/api/app/download/downloader'); });
     var dlInstallerBtn = document.getElementById('dlInstallerBtn');
     if (dlInstallerBtn) dlInstallerBtn.addEventListener('click', function () { openSigned('/api/app/download/installer'); });
+    var resendForm = document.getElementById('resendForm');
+    if (resendForm) resendForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var email = document.getElementById('rEmail').value.trim();
+      setError(''); render();
+      request('/auth/resend-verification', { method: 'POST', body: { email: email } }).then(function () {
+        setNotice('Verification email sent. Check your inbox and spam.');
+        render();
+      }).catch(function (err) {
+        setError(err.message || 'Could not resend the email.');
+        render();
+      });
+    });
+
     var logoutBtn = document.getElementById('logoutBtn');
     if (logoutBtn) logoutBtn.addEventListener('click', logout);
   }
