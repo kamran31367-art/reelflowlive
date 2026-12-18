@@ -88,6 +88,7 @@ The bottom strip appears only when something is running. It lists live operation
 ![My Downloader card on the ReelFlow Live dashboard](/assets/img/blog/reelflow-live-app-overview/my-downloader.png)
 
 **What it does.** My Downloader tracks channels and grabs videos from YouTube, TikTok, Instagram and Google Drive. It keeps a full download history and feeds those files into the shared pipeline, so a video you download can move straight into editing or sorting.
+**YouTube downloads note.** YouTube downloads need a JavaScript runtime (Deno or Node.js) to solve YouTube challenges. ReelFlow Live downloads Deno automatically during install. If downloads show "Only images are available", install Deno or Node.js and retry.
 
 **Benefit to you.** You avoid third-party download sites and browser extensions. Everything you pull in is already inside ReelFlow Live, organised and ready for the next step, with a record of what you took and when.
 
