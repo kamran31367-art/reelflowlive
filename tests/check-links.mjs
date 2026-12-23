@@ -145,6 +145,12 @@ const pages = [
   })),
   { file: 'privacy/index.html', url: '/privacy/', noindex: true },
   { file: 'misc-tools/index.html', url: '/misc-tools/', noindex: true, sitemap: false },
+  { file: 'auth/login/index.html', url: '/auth/login/', noindex: true, sitemap: false },
+  { file: 'auth/register/index.html', url: '/auth/register/', noindex: true, sitemap: false },
+  { file: 'auth/resend-verification/index.html', url: '/auth/resend-verification/', noindex: true, sitemap: false },
+  { file: 'auth/verify-email/index.html', url: '/auth/verify-email/', noindex: true, sitemap: false },
+  { file: 'api/app/download/downloader/index.html', url: '/api/app/download/downloader/', noindex: true, sitemap: false },
+  { file: 'blog/youtube-thumbnail-size/index.html', url: '/blog/youtube-thumbnail-size/', noindex: true, sitemap: false },
   { file: '404.html', url: '/404.html', noindex: true }
 ];
 
@@ -155,6 +161,8 @@ const builtPostFiles = fs.existsSync(path.join(out, 'blog'))
   ? fs.readdirSync(path.join(out, 'blog'), { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(out, 'blog', entry.name, 'index.html')))
     .map((entry) => 'blog/' + entry.name + '/index.html')
+    // Legacy URL redirect page, not an article.
+    .filter((file) => file !== 'blog/youtube-thumbnail-size/index.html')
     .sort()
   : [];
 const expectedPostFiles = publishedPosts.map((post) => post.output).sort();
@@ -276,6 +284,18 @@ check('sitemap URLs resolve', sitemapMissing.length === 0, sitemapMissing.join('
 /* Robots */
 check('robots.txt links the sitemap', /Sitemap: https:\/\/reelflow\.live\/sitemap\.xml/.test(read('robots.txt')));
 check('legacy misc category redirects without indexing', read('misc-tools/index.html').includes('<meta name="robots" content="noindex">') && read('misc-tools/index.html').includes('<meta http-equiv="refresh" content="0; url=/">'));
+const legacyRedirects = [
+  ['auth/login/index.html', '/membership/'],
+  ['auth/register/index.html', '/membership/'],
+  ['auth/resend-verification/index.html', '/membership/'],
+  ['auth/verify-email/index.html', '/membership/'],
+  ['api/app/download/downloader/index.html', '/membership/'],
+  ['blog/youtube-thumbnail-size/index.html', '/blog/download-youtube-thumbnail/']
+];
+check('legacy auth, downloader and blog URLs redirect without indexing', legacyRedirects.every(([file, target]) => {
+  const html = read(file);
+  return html.includes('<meta name="robots" content="noindex">') && html.includes('<meta http-equiv="refresh" content="0; url=' + target + '">');
+}), legacyRedirects.filter(([file, target]) => !read(file).includes('<meta http-equiv="refresh" content="0; url=' + target + '">')).map(([file]) => file).join(', '));
 
 /* Blog */
 const feed = read('blog/feed.xml');
@@ -486,7 +506,7 @@ check('footer links the privacy page', builtPages.every((p) => /<div class="foot
 check('footer labels the Adsterra smart link as an ad partner', builtPages.every((p) => read(p.file).includes('Visit our ad partner (ad)') && read(p.file).includes('asiafilm.org/4/') && /rel="sponsored noopener noreferrer"/.test(read(p.file))));
 const toolPageFiles = (toolsData.tools || []).map((tool) => tool.url.replace(/^\//, '') + 'index.html');
 check('tool pages disclose third-party advertising in the support note', toolPageFiles.every((f) => read(f).includes('id="supportNote"') && read(f).includes('third-party advertising') && read(f).includes('asiafilm.org/4/')));
-const postPageFiles = builtPages.filter((p) => p.file.startsWith('blog/') && p.file !== 'blog/index.html');
+const postPageFiles = builtPages.filter((p) => p.post);
 check('blog posts disclose third-party advertising in the support line', postPageFiles.every((p) => read(p.file).includes('class="post-support"') && read(p.file).includes('third-party advertising') && read(p.file).includes('asiafilm.org/4/')));
 check('support note waits for a download or copy result', read('assets/js/utils.js').includes("CustomEvent('ct:result')") && read('assets/js/app.js').includes("'ct:result'"));
 const physicsPageFiles = tools.filter((tool) => tool.category === 'Physics').map((tool) => tool.url.replace(/^\//, '') + 'index.html');
