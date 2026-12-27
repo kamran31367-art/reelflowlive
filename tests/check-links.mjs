@@ -137,6 +137,7 @@ const pages = [
   ...tools.map((tool) => ({ file: tool.url.replace(/^\//, '') + 'index.html', url: tool.url, tool })),
   { file: 'blog/index.html', url: '/blog/' },
   { file: 'asmer-chemicals/index.html', url: '/asmer-chemicals/' },
+  { file: 'reelflow-video-convertor/index.html', url: '/reelflow-video-convertor/' },
   ...publishedPosts.map((post) => ({
     file: post.output,
     url: post.url,

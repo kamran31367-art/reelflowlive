@@ -6,7 +6,7 @@ primaryKeyword: "video converter"
 relatedTerms:
   - "convert video"
   - "trim video"
-  - "video to mp4"
+  - "crop video"
 description: "A practical look at ReelFlow Video Convertor, a free Windows app that converts, trims, crops and joins video and audio files on your PC."
 date: 2026-12-27
 draft: false
