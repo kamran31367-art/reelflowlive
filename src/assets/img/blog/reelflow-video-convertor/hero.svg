@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="ReelFlow Video Convertor converting a video file on a laptop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1115"/>
+      <stop offset="1" stop-color="#1a2233"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f232a"/>
+      <stop offset="1" stop-color="#14161a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="190" fill="#3b82f6" opacity="0.18"/>
+  <circle cx="120" cy="560" r="170" fill="#2563eb" opacity="0.14"/>
+
+  <rect x="120" y="80" width="960" height="470" rx="18" fill="url(#screen)" stroke="#262a31" stroke-width="2"/>
+  <rect x="120" y="80" width="960" height="44" rx="18" fill="#14161a"/>
+  <circle cx="148" cy="102" r="6" fill="#ef4444"/>
+  <circle cx="170" cy="102" r="6" fill="#f59e0b"/>
+  <circle cx="192" cy="102" r="6" fill="#22c55e"/>
+  <text x="220" y="108" font-family="system-ui, sans-serif" font-size="14" fill="#9aa3af">ReelFlow Video Convertor</text>
+
+  <rect x="150" y="150" width="620" height="36" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="168" y="173" font-family="system-ui, sans-serif" font-size="13" fill="#d6dae0">clip-01.mp4</text>
+  <text x="690" y="173" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af" text-anchor="end">0:12 · 3.8 MB · 1280×720</text>
+
+  <rect x="150" y="196" width="620" height="36" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="168" y="219" font-family="system-ui, sans-serif" font-size="13" fill="#d6dae0">clip-02.mkv</text>
+  <text x="690" y="219" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af" text-anchor="end">1:04 · 18.2 MB · 1920×1080</text>
+
+  <rect x="150" y="242" width="620" height="36" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="168" y="265" font-family="system-ui, sans-serif" font-size="13" fill="#d6dae0">clip-03.mov</text>
+  <text x="690" y="265" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af" text-anchor="end">0:48 · 12.0 MB · 1080×1920</text>
+
+  <rect x="800" y="150" width="250" height="360" rx="10" fill="#14161a" stroke="#262a31"/>
+  <text x="820" y="178" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#d6dae0">Output</text>
+  <rect x="820" y="195" width="210" height="30" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="830" y="215" font-family="system-ui, sans-serif" font-size="12" fill="#d6dae0">MP4 · H.264</text>
+  <rect x="820" y="235" width="210" height="30" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="830" y="255" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af">CRF 23 · 30 fps</text>
+  <rect x="820" y="275" width="210" height="30" rx="6" fill="#1f232a" stroke="#262a31"/>
+  <text x="830" y="295" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af">Audio: AAC 128k</text>
+  <rect x="820" y="440" width="210" height="40" rx="8" fill="#3b82f6"/>
+  <text x="925" y="466" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#ffffff" text-anchor="middle">Convert Now</text>
+
+  <rect x="150" y="440" width="620" height="10" rx="5" fill="#262a31"/>
+  <rect x="150" y="440" width="410" height="10" rx="5" fill="#3b82f6"/>
+  <text x="150" y="472" font-family="system-ui, sans-serif" font-size="12" fill="#9aa3af">Converting 2 of 3 clips… 66%</text>
+</svg>
+EOF
