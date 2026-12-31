@@ -151,6 +151,9 @@ const pages = [
   { file: 'auth/resend-verification/index.html', url: '/auth/resend-verification/', noindex: true, sitemap: false },
   { file: 'auth/verify-email/index.html', url: '/auth/verify-email/', noindex: true, sitemap: false },
   { file: 'api/app/download/downloader/index.html', url: '/api/app/download/downloader/', noindex: true, sitemap: false },
+  { file: 'api/app/download/installer/index.html', url: '/api/app/download/installer/', noindex: true, sitemap: false },
+  { file: 'api/membership/apply/index.html', url: '/api/membership/apply/', noindex: true, sitemap: false },
+  { file: 'api/membership/me/index.html', url: '/api/membership/me/', noindex: true, sitemap: false },
   { file: 'blog/youtube-thumbnail-size/index.html', url: '/blog/youtube-thumbnail-size/', noindex: true, sitemap: false },
   { file: '404.html', url: '/404.html', noindex: true }
 ];
@@ -291,6 +294,9 @@ const legacyRedirects = [
   ['auth/resend-verification/index.html', '/membership/'],
   ['auth/verify-email/index.html', '/membership/'],
   ['api/app/download/downloader/index.html', '/membership/'],
+  ['api/app/download/installer/index.html', '/membership/'],
+  ['api/membership/apply/index.html', '/membership/'],
+  ['api/membership/me/index.html', '/membership/'],
   ['blog/youtube-thumbnail-size/index.html', '/blog/download-youtube-thumbnail/']
 ];
 check('legacy auth, downloader and blog URLs redirect without indexing', legacyRedirects.every(([file, target]) => {
