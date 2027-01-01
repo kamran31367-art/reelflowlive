@@ -167,6 +167,26 @@ async function freshPage() {
   await page.close();
 }
 
+// 7. Usage tracking surfaces most-used on home
+{
+  const { page, errors } = await freshPage();
+  await page.goto(`${BASE}/percentage-calculator/`, { waitUntil: 'networkidle', timeout: 30000 });
+  await page.waitForTimeout(600);
+  await page.evaluate(() => localStorage.removeItem('rfl_usage'));
+  await page.click('#mathRun');
+  await page.waitForTimeout(150);
+  await page.click('#mathRun');
+  await page.waitForTimeout(150);
+  await page.goto(`${BASE}/`, { waitUntil: 'networkidle', timeout: 30000 });
+  await page.waitForTimeout(800);
+  const has = await page.evaluate(() => !!document.querySelector('[data-usage-section="most"]'));
+  if (has) ok('most-used section on home');
+  else bad('most-used section on home', 'missing');
+  if (errors.length === 0) ok('no console errors (usage)');
+  else bad('no console errors (usage)', errors.join('; '));
+  await page.close();
+}
+
 await browser.close();
 server.close();
 
