@@ -80,6 +80,7 @@
       stage.style.aspectRatio = '16 / 9';
       if (phoneColumn) phoneColumn.style.display = '';
       cropToggle.disabled = false;
+      cropToggle.checked = true;
       if (formatHint) formatHint.textContent = 'Horizontal 16:9 thumbnail with phone crop preview.';
     }
     applyOverlays();
@@ -89,9 +90,17 @@
 
   function applyOverlays() {
     const loaded = !!source;
+    if (safeBox) {
+      if (isVertical()) {
+        safeBox.style.inset = '5% 5% 18% 5%';
+      } else {
+        safeBox.style.inset = '5%';
+      }
+    }
     safeBox.hidden = !(loaded && safeToggle.checked);
     safeLabel.hidden = !(loaded && safeToggle.checked);
     gradientBand.hidden = !(loaded && gradientToggle.checked);
+    if (gradientBand) gradientBand.style.height = isVertical() ? '25%' : '30%';
     badge.hidden = !(loaded && badgeToggle.checked);
     phoneCrop.hidden = !(loaded && cropToggle.checked);
   }
@@ -263,7 +272,7 @@
     safeToggle.checked = true;
     gradientToggle.checked = true;
     badgeToggle.checked = true;
-    cropToggle.checked = true;
+    cropToggle.checked = !isVertical();
     applyOverlays();
     drawExport();
   });
