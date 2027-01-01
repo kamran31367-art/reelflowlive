@@ -927,3 +927,13 @@ div[style*="position:fixed"][class*="ad"] {
   .tool-card { transform: none !important; }
   img { max-width: 100% !important; height: auto !important; }
 }
+
+/* Embeddable widget mode */
+body.embed-mode header, body.embed-mode footer, body.embed-mode nav,
+body.embed-mode .site-header, body.embed-mode .site-footer,
+body.embed-mode .hero, body.embed-mode .category-grid, body.embed-mode .tool-filter,
+body.embed-mode .feature-strip, body.embed-mode .faq, body.embed-mode #why, body.embed-mode #faq,
+body.embed-mode .global-search-trigger, body.embed-mode #globalSearch,
+body.embed-mode [data-recent-section], body.embed-mode #offlineBanner,
+body.embed-mode #installBanner { display: none !important; }
+body.embed-mode .wrap { max-width: 100% !important; padding: 12px !important; }
