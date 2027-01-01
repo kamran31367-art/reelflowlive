@@ -1,0 +1,82 @@
+---
+layout: layouts/base.njk
+contentKey: caption-line-break-preserver
+ldType: tool
+contentType: tool
+permalink: /caption-line-break-preserver/
+sitemap: true
+mainClass: wrap
+pageScript: tools/caption-line-break-preserver.js
+---
+{% set c = toolpages[contentKey] %}
+{% set t = toolList | toolBySlug(contentKey) %}
+{% from "partials/icons.njk" import icon %}
+<div class="breadcrumb"><a href="/">Toolkit</a><span aria-hidden="true">/</span><span>{{ c.breadcrumb }}</span></div>
+
+<section class="tool-hero">
+  <div class="hero-row">
+    <span class="icon-tile icon-hero {{ t.tone }}" aria-hidden="true">{{ icon(t.icon) }}</span>
+    <div class="hero-copy">
+      <span class="kicker">{{ c.kicker }}</span>
+      <h1>{{ c.h1 }}</h1>
+      <p>{{ c.lede }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="workspace">
+  <div class="pane">
+    <div class="pane-head"><h2>Caption</h2><span class="hint">paste your draft</span></div>
+
+    <div class="field">
+      <label for="captionInput">Caption with line breaks</label>
+      <textarea class="textarea" id="captionInput" style="min-height:170px" spellcheck="true" placeholder="Write your caption with blank lines between paragraphs…"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="charSelect">Invisible character</label>
+      <select class="input" id="charSelect">
+        <option value="zero-width">Zero-width space (U+200B)</option>
+        <option value="zero-width-nonjoiner">Zero-width non-joiner (U+200C)</option>
+        <option value="word-joiner">Word joiner (U+2060)</option>
+        <option value="hair-space">Hair space (U+200A)</option>
+        <option value="thin-space">Thin space (U+2009)</option>
+        <option value="middle-dot">Middle dot (·)</option>
+        <option value="dot">Period (.)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="check-row" for="trimTrailing"><input id="trimTrailing" type="checkbox" checked><span>Trim trailing spaces on each line</span></label>
+    </div>
+
+    <div class="split-actions" style="margin-bottom:16px">
+      <button class="btn btn-primary" id="preserveBtn" type="button">Preserve breaks</button>
+      <button class="btn btn-ghost" id="clearBtn" type="button">Clear</button>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost" id="copyBtn" type="button" disabled>Copy</button>
+    </div>
+
+    <div class="pane-head"><h2>Preserved caption</h2><span class="hint" id="statusText" aria-live="polite">0 blank lines preserved</span></div>
+    <textarea class="textarea" id="outputText" style="min-height:170px" readonly placeholder="Your preserved caption appears here."></textarea>
+  </div>
+
+  <div class="pane">
+    <div class="pane-head"><h2>Why</h2><span class="hint">keep your spacing</span></div>
+    <div class="note"><span class="pin">i</span><span>Instagram, Facebook and LinkedIn often collapse blank lines in a caption. An invisible character on the empty line keeps the spacing when you paste.</span></div>
+    <div class="note"><span class="pin">i</span><span>Everything runs in your browser. Your caption is never uploaded.</span></div>
+  </div>
+</section>
+
+{% include "partials/support.njk" %}
+
+<section class="below">
+  <aside class="aside">
+    <h2>Next tools</h2>
+    <div class="related">
+      {% for r in c.related %}{% set rt = toolList | toolBySlug(r.slug) %}
+      <a href="{{ rt.url }}"><span class="icon-tile {{ r.tone }}" aria-hidden="true">{{ icon(rt.icon) }}</span><span><b>{{ rt.relatedName or rt.footerName or rt.name }}</b><small>{{ r.note }}</small></span></a>
+      {% endfor %}
+    </div>
+  </aside>
+</section>

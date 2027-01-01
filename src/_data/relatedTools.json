@@ -14353,5 +14353,60 @@
       "note": "Hashtag suggestions and banned-tag checks.",
       "external": true
     }
+  ],
+  "caption-line-breaks-in-social-posts": [
+    {
+      "name": "Caption Line Break Preserver",
+      "href": "/caption-line-break-preserver/",
+      "note": "Keep blank lines in social captions."
+    },
+    {
+      "name": "Character Counter",
+      "href": "/character-counter/",
+      "note": "Check caption length before you post."
+    },
+    {
+      "name": "Title Preview",
+      "href": "/title-preview/",
+      "note": "See how a title truncates in search and feeds."
+    },
+    {
+      "name": "Text Tools",
+      "href": "/text-tools/",
+      "note": "Clean and shape text before you post."
+    },
+    {
+      "name": "Invisible Character Generator",
+      "href": "/invisible-character-generator/",
+      "note": "Add invisible characters anywhere in text."
+    },
+    {
+      "name": "Hashtag Generator",
+      "href": "/hashtag-generator/",
+      "note": "Build a set of hashtags for your post."
+    },
+    {
+      "name": "Meme Generator",
+      "href": "/meme-generator/",
+      "note": "Make a meme to go with your post."
+    },
+    {
+      "name": "WordCounter",
+      "href": "https://wordcounter.net/",
+      "note": "Deeper word and character statistics.",
+      "external": true
+    },
+    {
+      "name": "Hashtagify",
+      "href": "https://hashtagify.me/",
+      "note": "Hashtag research and popularity.",
+      "external": true
+    },
+    {
+      "name": "Display Purposes",
+      "href": "https://displaypurposes.com/",
+      "note": "Hashtag suggestions and banned-tag checks.",
+      "external": true
+    }
   ]
 }

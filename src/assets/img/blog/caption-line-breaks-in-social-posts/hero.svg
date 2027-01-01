@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <text x="60" y="120" fill="#f8fafc" font-size="44" font-family="sans-serif">Caption Line Break Preserver</text>
+  <text x="60" y="190" fill="#94a3b8" font-size="22" font-family="sans-serif">Keep blank lines in social captions</text>
+  <g fill="#38bdf8" font-size="26" font-family="monospace">
+    <text x="60" y="300">Line one of the caption.</text>
+    <text x="60" y="340" fill="#64748b">[invisible char]</text>
+    <text x="60" y="380">Line two of the caption.</text>
+  </g>
+</svg>

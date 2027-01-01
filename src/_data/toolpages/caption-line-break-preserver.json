@@ -1,0 +1,72 @@
+{
+  "metaTitle": "Caption Line Break Preserver - ReelFlow Toolkit",
+  "description": "Keep blank lines in social media captions by adding an invisible character to empty lines, ready to copy and paste.",
+  "primaryKeyword": "Caption Line Break Preserver",
+  "relatedTerms": [
+    "preserve caption line breaks",
+    "Instagram caption spacing",
+    "invisible character"
+  ],
+  "ogTitle": "Caption Line Break Preserver - ReelFlow Toolkit",
+  "ogDescription": "Keep blank lines in social media captions by adding an invisible character to empty lines, ready to copy and paste.",
+  "ldDescription": "Keep blank lines in social media captions by adding an invisible character to empty lines, ready to copy and paste.",
+  "breadcrumb": "Caption Line Break Preserver",
+  "kicker": "Social tool",
+  "h1": "Caption Line Break Preserver",
+  "lede": "Keep the blank lines in your social media caption by placing an invisible character on every empty line, ready to copy and paste.",
+  "faq": [
+    {
+      "q": "Why do blank lines disappear in captions?",
+      "a": "Platforms such as Instagram, Facebook and LinkedIn often collapse empty lines when you paste a caption. An invisible character on the empty line keeps the spacing."
+    },
+    {
+      "q": "Which invisible character should I use?",
+      "a": "Zero-width space is the usual choice. If a platform still strips it, try the word joiner or a visible middle dot."
+    },
+    {
+      "q": "Does this tool upload my caption?",
+      "a": "No. Everything runs in your browser. Your caption never leaves your device."
+    },
+    {
+      "q": "Can I copy the result at once?",
+      "a": "Yes. Use the Copy button to copy the preserved caption to your clipboard."
+    }
+  ],
+  "related": [
+    {
+      "slug": "character-counter",
+      "tone": "rose",
+      "note": "Check caption length before you post."
+    },
+    {
+      "slug": "title-preview",
+      "tone": "mint",
+      "note": "See how a title truncates in search and feeds."
+    },
+    {
+      "slug": "text-tools",
+      "tone": "mint",
+      "note": "Clean and shape text before you post."
+    },
+    {
+      "slug": "invisible-character-generator",
+      "tone": "",
+      "note": "Add invisible characters anywhere in text."
+    },
+    {
+      "slug": "hashtag-generator",
+      "tone": "mint",
+      "note": "Build a set of hashtags for your post."
+    },
+    {
+      "slug": "meme-generator",
+      "tone": "amber",
+      "note": "Make a meme to go with your post."
+    },
+    {
+      "slug": "utm-link-builder",
+      "tone": "amber",
+      "note": "Build readable campaign links."
+    }
+  ]
+}

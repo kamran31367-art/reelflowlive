@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#0f172a"/>
+  <text x="40" y="60" fill="#f8fafc" font-size="24" font-family="sans-serif">Before and after</text>
+  <g font-size="16" font-family="monospace">
+    <text x="40" y="120" fill="#f87171">Before: blank line collapses</text>
+    <text x="40" y="160" fill="#94a3b8">Hello world</text>
+    <text x="40" y="180" fill="#94a3b8">Hello world</text>
+    <text x="40" y="240" fill="#4ade80">After: invisible char keeps the gap</text>
+    <text x="40" y="280" fill="#94a3b8">Hello world</text>
+    <text x="40" y="300" fill="#64748b">[zero-width space]</text>
+    <text x="40" y="320" fill="#94a3b8">Hello world</text>
+  </g>
+</svg>

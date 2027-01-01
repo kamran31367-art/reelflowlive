@@ -5483,6 +5483,27 @@
         "Instagram tags",
         "copy and paste"
       ]
+    },
+    {
+      "slug": "caption-line-break-preserver",
+      "url": "/caption-line-break-preserver/",
+      "name": "Caption Line Break Preserver",
+      "footerName": "Caption Line Break Preserver",
+      "desc": "Keep blank lines in social media captions by adding an invisible character to empty lines.",
+      "tags": [
+        "preserve caption line breaks",
+        "Instagram caption spacing",
+        "invisible character"
+      ],
+      "icon": "text",
+      "tone": "mint",
+      "category": "Text",
+      "primaryKeyword": "Caption Line Break Preserver",
+      "relatedTerms": [
+        "preserve caption line breaks",
+        "Instagram caption spacing",
+        "invisible character"
+      ]
     }
   ]
 }
