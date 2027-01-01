@@ -19,7 +19,7 @@
       if (window.CT && window.CT.copy) {
         Promise.resolve(window.CT.copy(code)).then(function (ok) {
           if (window.CT.toast) window.CT.toast(ok === false ? 'Copy was blocked by the browser.' : 'Embed code copied.', ok === false ? 'error' : '');
-        });
+        }).catch(function () { window.prompt('Copy this embed code:', code); });
       } else if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(code).then(function () { if (window.CT && window.CT.toast) window.CT.toast('Embed code copied.'); });
       } else {
