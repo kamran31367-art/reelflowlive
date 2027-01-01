@@ -16,7 +16,8 @@
     "check:math-ops": "node tests/check-math-ops.mjs",
     "check:physics-ops": "node tests/check-physics-ops.mjs",
     "check:chemistry-ops": "node tests/check-chemistry-ops.mjs",
-    "check:utility-ops": "node tests/check-utility-ops.mjs"
+    "check:utility-ops": "node tests/check-utility-ops.mjs",
+    "check:utility-ops-browser": "node tests/check-utility-ops-browser.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
