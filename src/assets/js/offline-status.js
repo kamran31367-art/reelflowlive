@@ -18,6 +18,6 @@
     window.addEventListener('offline', function () { offline = true; update(); });
     update();
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
+  else setTimeout(init, 0);
 })();
