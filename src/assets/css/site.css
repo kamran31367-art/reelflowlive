@@ -908,3 +908,17 @@ div[style*="position:fixed"][class*="ad"] {
 .search-trigger{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;color:#0f172a;cursor:pointer;margin-right:8px;}
 .search-trigger svg{width:18px;height:18px;}
 .search-trigger:hover{background:#f1f5f9;}
+
+/* Print-friendly result export */
+@media print {
+  header, footer, nav, .site-header, .site-footer, .consent, #consent,
+  .hero, .category-grid, .tool-filter, .feature-strip, .faq, #why, #faq,
+  .global-search-trigger, #globalSearch, .split-actions, .btn, button,
+  #toolFav, .card-fav, [data-recent-section] { display: none !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 12pt; }
+  .wrap, .workspace, .utility-result, .pdf-result { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; box-shadow: none !important; border: none !important; }
+  .utility-text, pre, .utility-result { white-space: pre-wrap !important; word-break: break-word; }
+  a { color: #000 !important; text-decoration: none !important; }
+  h1, h2, h3 { color: #000 !important; page-break-after: avoid; }
+  .utility-result, .pdf-result { page-break-inside: avoid; }
+}
