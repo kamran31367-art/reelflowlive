@@ -317,5 +317,47 @@
     loremCopy.addEventListener('click', function () { copyText(out.value, 'Lorem ipsum copied'); });
   }
 
+  /* ---------- handoff: prefill from URL + send to next tool ---------- */
+
+  const actionsRow = outputCopy && outputCopy.parentElement;
+  if (actionsRow) {
+    const hb = document.createElement('button');
+    hb.type = 'button';
+    hb.className = 'btn btn-ghost';
+    hb.textContent = 'Send to Character Counter';
+    hb.addEventListener('click', function () {
+      if (!out || !out.value.trim()) {
+        if (CT.toast) CT.toast('Run a text tool first.', 'error');
+        return;
+      }
+      location.href = CT.handoffUrl('character-counter', out.value);
+    });
+    actionsRow.appendChild(hb);
+  }
+
+  try {
+    const params = new URLSearchParams(location.search);
+    const panel = params.get('panel');
+    if (panel && ['case', 'lines', 'dupes', 'slug', 'lorem'].indexOf(panel) !== -1) {
+      showPanel(panel);
+    }
+    const incoming = params.get('text');
+    if (incoming) {
+      if (activePanel === 'lines' && linesInput) {
+        linesInput.value = incoming;
+        if (linesCopy) linesCopy.disabled = true;
+      } else if (activePanel === 'dupes' && dupesInput) {
+        dupesInput.value = incoming;
+        if (dupesCopy) dupesCopy.disabled = true;
+      } else if (activePanel === 'slug' && slugInput) {
+        slugInput.value = incoming;
+        updateSlug();
+      } else if (caseInput) {
+        caseInput.value = incoming;
+        updateCaseCount();
+      }
+    }
+  } catch (e) { /* ignore */ }
+
   showPanel(activePanel);
 })();
