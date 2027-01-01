@@ -1,6 +1,5 @@
 (function () {
   'use strict';
-  var root = typeof window !== 'undefined' ? window : globalThis;
   var RECENT_KEY = 'rfl_recent';
   var FAV_KEY = 'rfl_favorites';
   var MAX_RECENT = 8;
@@ -14,6 +13,7 @@
   }
 
   function slugFromUrl(url) { return url.replace(/\/+$/, '').split('/').pop() || url; }
+  function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
 
   // Record a recently viewed tool (called on tool pages).
   function recordRecent() {
@@ -61,20 +61,13 @@
     btn.addEventListener('click', function () {
       toggleFav(url, name);
       render();
-      if (root.CT && root.CT.toast) root.CT.toast(isFav(url) ? 'Added to favorites.' : 'Removed from favorites.');
+      if (window.CT && window.CT.toast) window.CT.toast(isFav(url) ? 'Added to favorites.' : 'Removed from favorites.');
     });
     actions.appendChild(btn);
   }
 
-  function makeLink(item) {
-    var a = document.createElement('a');
-    a.className = 'tool-card';
-    a.href = item.url;
-    a.innerHTML = '<h3>' + (item.name || item.slug) + '</h3>';
-    return a;
-  }
 
-  function renderSection(container, title, items, removable) {
+  function renderSection(title, items, removable) {
     if (!items || !items.length) return null;
     var sec = document.createElement('section');
     sec.className = 'section wrap';
@@ -93,7 +86,7 @@
       a.href = item.url;
       a.style.textDecoration = 'none';
       a.style.color = 'inherit';
-      a.innerHTML = '<h3>' + (item.name || item.slug) + '</h3>';
+      a.innerHTML = '<h3>' + esc(item.name || item.slug) + '</h3>';
       card.appendChild(a);
       if (removable) {
         var rm = document.createElement('button');
@@ -128,53 +121,16 @@
     document.querySelectorAll('[data-recent-section]').forEach(function (n) { n.remove(); });
     var favs = readList(FAV_KEY);
     var recents = readList(RECENT_KEY);
-    var favSec = renderSection(null, 'Favorites', favs, true);
-    var recSec = renderSection(null, 'Recently used', recents, false);
+    var favSec = renderSection('Favorites', favs, true);
+    var recSec = renderSection('Recently used', recents, false);
     if (favSec) { favSec.setAttribute('data-recent-section', 'fav'); toolsSection.parentNode.insertBefore(favSec, toolsSection); }
     if (recSec) { recSec.setAttribute('data-recent-section', 'recent'); toolsSection.parentNode.insertBefore(recSec, toolsSection); }
-  }
-
-  // Add favorite star to home page tool cards.
-  function injectCardFavs() {
-    var grid = document.getElementById('toolGrid');
-    if (!grid) return;
-    var cards = grid.querySelectorAll('.tool-card');
-    cards.forEach(function (card) {
-      if (card.querySelector('.card-fav')) return;
-      var link = card.getAttribute('href');
-      var nameEl = card.querySelector('h3');
-      var name = nameEl ? nameEl.textContent.trim() : '';
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'card-fav';
-      btn.style.position = 'absolute';
-      btn.style.top = '8px';
-      btn.style.right = '8px';
-      btn.style.background = 'transparent';
-      btn.style.border = 'none';
-      btn.style.cursor = 'pointer';
-      btn.style.fontSize = '18px';
-      btn.style.lineHeight = '1';
-      btn.style.padding = '4px';
-      function render() { btn.textContent = isFav(link) ? '★' : '☆'; btn.setAttribute('aria-label', isFav(link) ? 'Remove from favorites' : 'Add to favorites'); }
-      render();
-      btn.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        toggleFav(link, name);
-        render();
-        renderHome();
-      });
-      card.style.position = 'relative';
-      card.appendChild(btn);
-    });
   }
 
   function init() {
     recordRecent();
     injectFavTool();
     renderHome();
-    injectCardFavs();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
