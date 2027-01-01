@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#f1f5f9"/>
+  <text x="40" y="60" fill="#0f172a" font-size="24" font-family="sans-serif">Workflow</text>
+  <rect x="40" y="100" width="220" height="60" rx="8" fill="#38bdf8"/>
+  <text x="60" y="138" fill="#fff" font-size="16" font-family="sans-serif">Enter keyword</text>
+  <rect x="290" y="100" width="220" height="60" rx="8" fill="#38bdf8"/>
+  <text x="310" y="138" fill="#fff" font-size="16" font-family="sans-serif">Pick niche</text>
+  <rect x="540" y="100" width="220" height="60" rx="8" fill="#38bdf8"/>
+  <text x="560" y="138" fill="#fff" font-size="16" font-family="sans-serif">Generate + copy</text>
+</svg>

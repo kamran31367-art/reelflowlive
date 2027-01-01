@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#fef3c7"/>
+  <text x="40" y="60" fill="#0f172a" font-size="24" font-family="sans-serif">Example output</text>
+  <text x="40" y="120" fill="#78350f" font-size="18" font-family="sans-serif">#coffee #coffeelife #instacoffee #coffeegram #coffeelover</text>
+  <text x="40" y="160" fill="#78350f" font-size="18" font-family="sans-serif">#coffeeaddict #coffeetime #coffeeshop #barista #latteart</text>
+</svg>

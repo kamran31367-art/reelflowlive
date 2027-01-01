@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <text x="60" y="120" fill="#f8fafc" font-size="48" font-family="sans-serif">#Hashtag Generator</text>
+  <text x="60" y="200" fill="#94a3b8" font-size="24" font-family="sans-serif">Turn a keyword into Instagram hashtags</text>
+  <g fill="#38bdf8" font-size="32" font-family="sans-serif">
+    <text x="60" y="320">#coffee</text>
+    <text x="60" y="370">#coffeelife</text>
+    <text x="60" y="420">#instacoffee</text>
+    <text x="60" y="470">#coffeegram</text>
+  </g>
+</svg>

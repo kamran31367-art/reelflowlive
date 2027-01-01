@@ -1,0 +1,86 @@
+---
+layout: layouts/base.njk
+contentKey: hashtag-generator
+ldType: tool
+contentType: tool
+permalink: /hashtag-generator/
+sitemap: true
+mainClass: wrap
+pageScript: tools/hashtag.js
+---
+{% set c = toolpages[contentKey] %}
+{% set t = toolList | toolBySlug(contentKey) %}
+{% from "partials/icons.njk" import icon %}
+<div class="breadcrumb"><a href="/">Toolkit</a><span aria-hidden="true">/</span><span>{{ c.breadcrumb }}</span></div>
+
+<section class="tool-hero">
+  <div class="hero-row">
+    <span class="icon-tile icon-hero {{ t.tone }}" aria-hidden="true">{{ icon(t.icon) }}</span>
+    <div class="hero-copy">
+      <span class="kicker">{{ c.kicker }}</span>
+      <h1>{{ c.h1 }}</h1>
+      <p>{{ c.lede }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="workspace">
+  <div class="pane">
+    <div class="pane-head"><h2>Keyword</h2><span class="hint">topic or niche</span></div>
+
+    <div class="field">
+      <label for="keywordInput">Keyword or topic</label>
+      <input class="input" id="keywordInput" type="text" placeholder="e.g. coffee, fitness, travel" autocomplete="off">
+    </div>
+
+    <div class="field">
+      <label for="nicheSelect">Niche</label>
+      <select class="input" id="nicheSelect">
+        <option value="general">General</option>
+        <option value="fashion">Fashion</option>
+        <option value="travel">Travel</option>
+        <option value="food">Food</option>
+        <option value="fitness">Fitness</option>
+        <option value="tech">Tech</option>
+        <option value="beauty">Beauty</option>
+        <option value="photography">Photography</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="countRange">Number of hashtags: <span id="countLabel">20</span></label>
+      <input type="range" id="countRange" min="5" max="30" value="20" style="width:100%">
+    </div>
+
+    <div class="split-actions" style="margin-bottom:16px">
+      <button class="btn btn-primary" id="generateBtn" type="button">Generate</button>
+      <button class="btn btn-ghost" id="clearBtn" type="button">Clear</button>
+      <span class="spacer"></span>
+      <button class="btn btn-ghost" id="copyAllBtn" type="button" disabled>Copy all</button>
+    </div>
+
+    <div class="pane-head"><h2>Hashtags</h2><span class="hint" id="tagCount" aria-live="polite">0 tags</span></div>
+    <div class="tag-cloud" id="tagCloud"></div>
+    <div class="empty-muted" id="tagEmpty" style="padding:14px">Generated hashtags appear here.</div>
+    <textarea class="textarea" id="outputText" style="min-height:120px;margin-top:12px" readonly placeholder="#hashtag #tags"></textarea>
+  </div>
+
+  <div class="pane">
+    <div class="pane-head"><h2>Tips</h2><span class="hint">best practice</span></div>
+    <div class="note"><span class="pin">i</span><span>Use 10 to 20 relevant hashtags. Mix broad and niche tags. Avoid banned or spammy tags. Then copy and paste the set.</span></div>
+    <div class="note"><span class="pin">i</span><span>Everything runs in your browser. Your keyword is never uploaded.</span></div>
+  </div>
+</section>
+
+{% include "partials/support.njk" %}
+
+<section class="below">
+  <aside class="aside">
+    <h2>Next tools</h2>
+    <div class="related">
+      {% for r in c.related %}{% set rt = toolList | toolBySlug(r.slug) %}
+      <a href="{{ rt.url }}"><span class="icon-tile {{ r.tone }}" aria-hidden="true">{{ icon(rt.icon) }}</span><span><b>{{ rt.relatedName or rt.footerName or rt.name }}</b><small>{{ r.note }}</small></span></a>
+      {% endfor %}
+    </div>
+  </aside>
+</section>

@@ -1,0 +1,52 @@
+{
+  "metaTitle": "Hashtag Generator - ReelFlow Toolkit",
+  "description": "Generate relevant Instagram hashtags from a keyword or topic, ready to copy and paste.",
+  "primaryKeyword": "Hashtag Generator",
+  "relatedTerms": [
+    "keyword hashtags",
+    "Instagram tags",
+    "copy and paste"
+  ],
+  "ogTitle": "Hashtag Generator - ReelFlow Toolkit",
+  "ogDescription": "Generate relevant Instagram hashtags from a keyword or topic, ready to copy and paste.",
+  "ldDescription": "Generate relevant Instagram hashtags from a keyword or topic, ready to copy and paste.",
+  "breadcrumb": "Hashtag Generator",
+  "kicker": "Social tool",
+  "h1": "Hashtag Generator",
+  "lede": "Turn a keyword or topic into a ready-to-copy set of Instagram hashtags, with niche and count controls.",
+  "faq": [
+    {
+      "q": "How many hashtags should I use on Instagram?",
+      "a": "Instagram allows up to 30 hashtags per post. A focused set of 10 to 20 relevant tags usually performs better than the maximum."
+    },
+    {
+      "q": "Are the hashtags unique?",
+      "a": "Yes. The generator removes duplicates and keeps each tag only once in the output."
+    },
+    {
+      "q": "Does this tool send my keyword anywhere?",
+      "a": "No. Everything runs in your browser. Your keyword and the generated tags never leave your device."
+    },
+    {
+      "q": "Can I copy all hashtags at once?",
+      "a": "Yes. Use the Copy all button to copy the full set to your clipboard."
+    }
+  ],
+  "related": [
+    {
+      "slug": "character-counter",
+      "tone": "mint",
+      "note": "Check caption length before you post."
+    },
+    {
+      "slug": "title-preview",
+      "tone": "rose",
+      "note": "See how a title truncates in search and feeds."
+    },
+    {
+      "slug": "meme-generator",
+      "tone": "amber",
+      "note": "Make a meme to go with your post."
+    }
+  ]
+}

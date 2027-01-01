@@ -5462,6 +5462,27 @@
       "icon": "counter",
       "tone": "rose",
       "category": "Math"
+    },
+    {
+      "slug": "hashtag-generator",
+      "url": "/hashtag-generator/",
+      "name": "Hashtag Generator",
+      "footerName": "Hashtag Generator",
+      "desc": "Generate relevant Instagram hashtags from a keyword or topic, ready to copy.",
+      "tags": [
+        "keyword hashtags",
+        "Instagram tags",
+        "copy and paste"
+      ],
+      "icon": "text",
+      "tone": "mint",
+      "category": "Social",
+      "primaryKeyword": "Hashtag Generator",
+      "relatedTerms": [
+        "keyword hashtags",
+        "Instagram tags",
+        "copy and paste"
+      ]
     }
   ]
 }
