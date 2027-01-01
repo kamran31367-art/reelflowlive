@@ -44,6 +44,15 @@ pageScript: tools/safezone.js
     </div>
     <p class="field-hint" id="sizeHint" hidden></p>
 
+    <div class="field">
+      <label for="formatSelect">Format</label>
+      <select class="input" id="formatSelect">
+        <option value="horizontal">Horizontal — YouTube 16:9</option>
+        <option value="vertical">Vertical — Reels, Shorts &amp; TikTok 9:16</option>
+      </select>
+      <p class="field-hint" id="formatHint">Horizontal 16:9 thumbnail with phone crop preview.</p>
+    </div>
+
     <div class="field" style="margin-top:14px">
       <span class="field-label">Guides</span>
       <div class="preview-box">
@@ -78,7 +87,7 @@ pageScript: tools/safezone.js
         <p class="field-hint">16:9 — what viewers see in the player and on desktop cards.</p>
       </div>
 
-      <div style="min-width:0">
+      <div style="min-width:0" id="phoneColumn">
         <div class="phone-stage" id="stagePhone" style="position:relative;aspect-ratio:9/16;max-width:190px;margin:0 auto;border-radius:14px;overflow:hidden;background:#0b1220;display:grid;place-items:center">
           <span class="canvas-empty" id="phoneEmpty">9:16 phone</span>
           <img id="phoneImg" alt="Thumbnail in a vertical phone preview" hidden style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">

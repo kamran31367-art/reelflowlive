@@ -14,6 +14,9 @@
   const gradientToggle = document.getElementById('gradientToggle');
   const badgeToggle = document.getElementById('badgeToggle');
   const cropToggle = document.getElementById('cropToggle');
+  const formatSelect = document.getElementById('formatSelect');
+  const formatHint = document.getElementById('formatHint');
+  const phoneColumn = document.getElementById('phoneColumn');
   const stage = document.getElementById('stage');
   const stageEmpty = document.getElementById('stageEmpty');
   const stageImg = document.getElementById('stageImg');
@@ -30,8 +33,12 @@
   const downloadBtn = document.getElementById('downloadBtn');
   const resetBtn = document.getElementById('resetBtn');
 
-  const TARGET_W = 1280;
-  const TARGET_H = 720;
+  let targetW = 1280;
+  let targetH = 720;
+
+  function isVertical() {
+    return formatSelect && formatSelect.value === 'vertical';
+  }
 
   let source = null; /* { el, width, height, name } */
   let objectUrl = null;
@@ -56,6 +63,28 @@
       img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('Could not decode image')); };
       img.src = url;
     });
+  }
+
+  function applyFormat() {
+    if (isVertical()) {
+      targetW = 1080;
+      targetH = 1920;
+      stage.style.aspectRatio = '9 / 16';
+      if (phoneColumn) phoneColumn.style.display = 'none';
+      cropToggle.checked = false;
+      cropToggle.disabled = true;
+      if (formatHint) formatHint.textContent = 'Vertical 9:16 for Reels, Shorts and TikTok. Keep text out of the right-side buttons and bottom caption.';
+    } else {
+      targetW = 1280;
+      targetH = 720;
+      stage.style.aspectRatio = '16 / 9';
+      if (phoneColumn) phoneColumn.style.display = '';
+      cropToggle.disabled = false;
+      if (formatHint) formatHint.textContent = 'Horizontal 16:9 thumbnail with phone crop preview.';
+    }
+    applyOverlays();
+    checkAspect();
+    drawExport();
   }
 
   function applyOverlays() {
@@ -87,17 +116,18 @@
 
     if (safeToggle.checked) {
       const insetX = w * 0.05;
-      const insetY = h * 0.05;
+      const topInset = h * 0.05;
+      const bottomInset = isVertical() ? h * 0.18 : h * 0.05;
       ctx.save();
       ctx.strokeStyle = '#fbbf24';
       ctx.lineWidth = line;
       ctx.setLineDash([line * 4, line * 3]);
-      ctx.strokeRect(insetX, insetY, w - insetX * 2, h - insetY * 2);
+      ctx.strokeRect(insetX, topInset, w - insetX * 2, h - topInset - bottomInset);
       ctx.restore();
     }
 
     if (gradientToggle.checked) {
-      const bandH = h * 0.3;
+      const bandH = isVertical() ? h * 0.25 : h * 0.3;
       const grad = ctx.createLinearGradient(0, h - bandH, 0, h);
       grad.addColorStop(0, 'rgba(0,0,0,0)');
       grad.addColorStop(1, 'rgba(0,0,0,0.82)');
@@ -147,14 +177,14 @@
       return;
     }
     const ratio = source.width / source.height;
-    const target = TARGET_W / TARGET_H;
+    const target = targetW / targetH;
     sizeHint.hidden = false;
     if (Math.abs(ratio - target) < 0.01) {
       sizeHint.className = 'field-hint';
-      sizeHint.textContent = '16:9 - the same shape YouTube uses for thumbnails.';
+      sizeHint.textContent = isVertical() ? '9:16 - the shape Reels, Shorts and TikTok use.' : '16:9 - the same shape YouTube uses for thumbnails.';
     } else {
       sizeHint.className = 'field-hint err';
-      sizeHint.textContent = 'Not 16:9 (' + source.width + ' × ' + source.height + '). YouTube crops it, so check the checked guides before you publish.';
+      sizeHint.textContent = (isVertical() ? 'Not 9:16 (' : 'Not 16:9 (') + source.width + ' × ' + source.height + '). The platform crops it, so check the guides before you publish.';
     }
   }
 
@@ -202,6 +232,7 @@
       drawExport();
     });
   });
+  if (formatSelect) formatSelect.addEventListener('change', applyFormat);
 
   downloadBtn.addEventListener('click', function () {
     if (!source) return;
@@ -265,6 +296,5 @@
     loadFile(file);
   });
 
-  applyOverlays();
-  drawExport();
+  applyFormat();
 })();
