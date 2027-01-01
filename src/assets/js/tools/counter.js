@@ -138,6 +138,45 @@
     titleEl.focus();
   });
 
+  /* Prefill from a chained handoff. */
+  try {
+    const p = new URLSearchParams(location.search);
+    if (p.get('title')) titleEl.value = p.get('title');
+    const c = p.get('caption') || p.get('text');
+    if (c) captionEl.value = c;
+  } catch (e) { /* ignore */ }
+
+  /* Handoff buttons to the next tools in the chain. */
+  const actionsRow = clearBtn && clearBtn.parentElement;
+  if (actionsRow) {
+    function makeBtn(label, onClick) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn btn-ghost btn-sm';
+      b.textContent = label;
+      b.addEventListener('click', onClick);
+      return b;
+    }
+    actionsRow.appendChild(makeBtn('Send to Title Preview', function () {
+      if (!titleEl.value.trim() && !captionEl.value.trim()) {
+        if (CT.toast) CT.toast('Nothing to send yet.', 'error');
+        return;
+      }
+      location.href = CT.handoffUrlParams('title-preview', {
+        title: titleEl.value,
+        caption: captionEl.value
+      });
+    }));
+    actionsRow.appendChild(makeBtn('Send to Hashtags', function () {
+      const text = captionEl.value.trim() || titleEl.value.trim();
+      if (!text) {
+        if (CT.toast) CT.toast('Nothing to send yet.', 'error');
+        return;
+      }
+      location.href = CT.handoffUrl('hashtag-generator', text);
+    }));
+  }
+
   buildMeters();
   update();
 })();

@@ -47,4 +47,51 @@
   CT.injectButton = injectButton;
   CT.injectToolButton = injectButton;
   CT.createButton = injectButton;
+
+  function getHandoffText() {
+    try {
+      return new URLSearchParams(location.search).get('text') || '';
+    } catch (e) {
+      return '';
+    }
+  }
+  CT.getHandoffText = getHandoffText;
+  CT.readHandoff = getHandoffText;
+
+  function handoffUrl(slug, text) {
+    return '/' + slug + '/?text=' + encodeURIComponent(text || '');
+  }
+  CT.handoffUrl = handoffUrl;
+
+  function handoffUrlParams(slug, params) {
+    var qs = new URLSearchParams(params || {}).toString();
+    return '/' + slug + '/' + (qs ? '?' + qs : '');
+  }
+  CT.handoffUrlParams = handoffUrlParams;
+
+  function makeHandoffButton(slug, name, getText) {
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'btn btn-ghost btn-sm';
+    btn.textContent = 'Send to ' + name;
+    btn.addEventListener('click', function () {
+      var text = (typeof getText === 'function') ? getText() : '';
+      if (!text) {
+        if (CT.toast) CT.toast('Nothing to send yet.', 'error');
+        return;
+      }
+      location.href = handoffUrl(slug, text);
+    });
+    return btn;
+  }
+  CT.makeHandoffButton = makeHandoffButton;
+  CT.createHandoffButton = makeHandoffButton;
+
+  function addHandoff(container, slug, name, getText) {
+    if (!container) return null;
+    var btn = makeHandoffButton(slug, name, getText);
+    container.appendChild(btn);
+    return btn;
+  }
+  CT.addHandoff = addHandoff;
 })();

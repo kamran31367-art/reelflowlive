@@ -178,6 +178,36 @@
     igUser.textContent = channelName();
   });
 
+  /* Prefill from a chained handoff. */
+  try {
+    const p = new URLSearchParams(location.search);
+    if (p.get('title')) titleInput.value = p.get('title');
+    if (p.get('caption') || p.get('text')) captionInput.value = p.get('caption') || p.get('text');
+  } catch (e) { /* ignore */ }
+
+  /* Handoff buttons. */
+  const handoffRow = document.getElementById('handoffRow');
+  if (handoffRow) {
+    function makeBtn(label, onClick) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn btn-ghost btn-sm';
+      b.textContent = label;
+      b.addEventListener('click', onClick);
+      return b;
+    }
+    handoffRow.appendChild(makeBtn('Send to Hashtags', function () {
+      const text = titleInput.value.trim() || captionInput.value.trim();
+      if (!text) { if (CT.toast) CT.toast('Nothing to send yet.', 'error'); return; }
+      location.href = CT.handoffUrl('hashtag-generator', text);
+    }));
+    handoffRow.appendChild(makeBtn('Send to Caption Preserver', function () {
+      const text = captionInput.value.trim() || titleInput.value.trim();
+      if (!text) { if (CT.toast) CT.toast('Nothing to send yet.', 'error'); return; }
+      location.href = CT.handoffUrl('caption-line-break-preserver', text);
+    }));
+  }
+
   renderThumb();
   render();
 })();

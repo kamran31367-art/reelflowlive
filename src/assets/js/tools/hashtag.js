@@ -119,6 +119,31 @@
     }
     var input = document.getElementById('keywordInput');
     if (input) input.addEventListener('keydown', function (e) { if (e.key === 'Enter') generate(); });
+
+    /* Prefill from a chained handoff. */
+    try {
+      var p = new URLSearchParams(location.search);
+      var kw = p.get('keyword') || p.get('text');
+      if (kw && input) {
+        input.value = kw;
+        generate();
+      }
+    } catch (e) { /* ignore */ }
+
+    /* Handoff button. */
+    var actionsRow = genBtn && genBtn.parentElement;
+    if (actionsRow) {
+      var hb = document.createElement('button');
+      hb.type = 'button';
+      hb.className = 'btn btn-ghost btn-sm';
+      hb.textContent = 'Send to Character Counter';
+      hb.addEventListener('click', function () {
+        var text = document.getElementById('outputText').value;
+        if (!text) { if (CT.toast) CT.toast('Generate hashtags first.', 'error'); return; }
+        location.href = CT.handoffUrl('character-counter', text);
+      });
+      actionsRow.appendChild(hb);
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });

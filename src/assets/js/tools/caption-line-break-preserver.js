@@ -59,6 +59,26 @@
       if (status) status.textContent = '0 blank lines preserved';
       if (copyBtn) copyBtn.disabled = true;
     });
+    /* Prefill from a chained handoff. */
+    try {
+      var ph = new URLSearchParams(location.search).get('text');
+      if (ph && input) { input.value = ph; run(); }
+    } catch (e) { /* ignore */ }
+
+    var actionsRow = preserveBtn && preserveBtn.parentElement;
+    if (actionsRow) {
+      var hb = document.createElement('button');
+      hb.type = 'button';
+      hb.className = 'btn btn-ghost btn-sm';
+      hb.textContent = 'Send to Hashtags';
+      hb.addEventListener('click', function () {
+        var text = output ? output.value : '';
+        if (!text.trim()) { if (CT.toast) CT.toast('Preserve a caption first.', 'error'); return; }
+        location.href = CT.handoffUrl('hashtag-generator', text);
+      });
+      actionsRow.appendChild(hb);
+    }
+
     if (copyBtn) copyBtn.addEventListener('click', function () {
       var text = output ? output.value : '';
       if (!text) return;
