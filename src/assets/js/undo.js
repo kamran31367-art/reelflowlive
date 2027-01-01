@@ -32,6 +32,7 @@
     var slug = location.pathname;
     var key = STACK_KEY_PREFIX + slug;
     var stack = [];
+    var skipSave = false;
     try { stack = JSON.parse(sessionStorage.getItem(key) || '[]') || []; } catch (e) { stack = []; }
 
     // Undo button
@@ -41,11 +42,12 @@
     btn.type = 'button';
     btn.className = 'btn btn-ghost';
     btn.textContent = 'Undo';
-    function updateState() { btn.disabled = stack.length === 0; btn.style.opacity = stack.length === 0 ? '0.5' : '1'; }
+    function updateState() { btn.disabled = stack.length <= 1; btn.style.opacity = stack.length <= 1 ? '0.5' : '1'; }
     updateState();
 
     // Save snapshot before each run (capture phase)
     runBtn.addEventListener('click', function () {
+      if (skipSave) { skipSave = false; return; }
       var snap = collectValues(ws);
       stack.push(snap);
       if (stack.length > MAX) stack.shift();
@@ -62,7 +64,8 @@
       applyValues(ws, prev);
       try { sessionStorage.setItem(key, JSON.stringify(stack)); } catch (e) { /* ignore */ }
       updateState();
-      // recompute
+      // recompute (skip saving a snapshot for this run)
+      skipSave = true;
       setTimeout(function () { runBtn.click(); }, 30);
     });
 
