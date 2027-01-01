@@ -14,16 +14,6 @@
     return null;
   }
 
-  function collectValues(config) {
-    var values = {};
-    (config.fields || []).forEach(function (field) {
-      var element = document.getElementById(field.id);
-      if (!element) return;
-      if (field.type === 'checkbox') values[field.id] = element.checked ? '1' : '0';
-      else values[field.id] = element.value;
-    });
-    return values;
-  }
 
   function applyParams(config) {
     var params = new URLSearchParams(location.search);
@@ -43,6 +33,7 @@
   function buildShareUrl(config) {
     var params = new URLSearchParams();
     (config.fields || []).forEach(function (field) {
+      if (field.type === 'file') return;
       var element = document.getElementById(field.id);
       if (!element) return;
       var v = (field.type === 'checkbox') ? (element.checked ? '1' : '0') : element.value;
@@ -69,13 +60,18 @@
     btn.textContent = 'Share';
     btn.addEventListener('click', function () {
       var url = buildShareUrl(config);
+      var copied = false;
       if (root.CT && root.CT.copy) {
         Promise.resolve(root.CT.copy(url)).then(function (ok) {
-          if (root.CT.toast) root.CT.toast(ok === false ? 'Copy was blocked by the browser.' : 'Share link copied.', ok === false ? 'error' : '');
-        });
-      } else if (navigator.clipboard) {
-        navigator.clipboard.writeText(url).then(function () { if (root.CT && root.CT.toast) root.CT.toast('Share link copied.'); });
+          if (ok === false) { window.prompt('Copy this link:', url); }
+          else if (root.CT.toast) root.CT.toast('Share link copied.');
+        }).catch(function () { window.prompt('Copy this link:', url); });
+        copied = true;
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () { if (root.CT && root.CT.toast) root.CT.toast('Share link copied.'); }, function () { window.prompt('Copy this link:', url); });
+        copied = true;
       }
+      if (!copied) window.prompt('Copy this link:', url);
       // Also update the address bar without reloading.
       try { history.replaceState(null, '', url); } catch (e) { /* ignore */ }
     });
@@ -95,6 +91,18 @@
     if (changed) {
       var runButton = document.getElementById(runId);
       if (runButton) setTimeout(function () { runButton.click(); }, 50);
+    }
+    // Keep the address bar in sync with inputs on every Run.
+    var runButton2 = document.getElementById(runId);
+    if (runButton2) {
+      runButton2.addEventListener('click', function () {
+        setTimeout(function () {
+          try {
+            var u = buildShareUrl(config);
+            history.replaceState(null, '', u);
+          } catch (e) { /* ignore */ }
+        }, 50);
+      });
     }
   }
 
