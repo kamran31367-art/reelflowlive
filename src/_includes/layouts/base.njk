@@ -76,11 +76,12 @@
 <script src="/assets/js/utils.js"></script>
 <script src="/assets/js/app.js"></script>
 <script src="/assets/js/share.js"></script>
+<script src="/assets/js/recent.js"></script>
 {% if pageScript %}<script src="/assets/js/{{ pageScript }}"></script>{% endif %}
 <script>window.CT_ADS = {{ ads | dump | safe }};</script>
 <script src="/assets/js/ads.js"></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
-<div id="globalSearch" hidden role="dialog" aria-modal="true" aria-label="Search tools" style="position:fixed;inset:0;z-index:100;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh">
+<div id="globalSearch" hidden role="dialog" aria-modal="true" aria-label="Search tools" style="position:fixed;inset:0;z-index:100;background:rgba(15,23,42,.45);display:none;align-items:flex-start;justify-content:center;padding-top:8vh">
   <div style="background:#fff;border-radius:14px;width:min(560px,92vw);max-height:72vh;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(15,23,42,.25);overflow:hidden" role="document">
     <input id="globalSearchInput" type="search" placeholder="Search 260 tools by name, description or tag..." aria-label="Search tools" aria-controls="globalSearchResults" style="padding:14px 16px;border:none;border-bottom:1px solid #e2e8f0;font-size:16px;outline:none">
     <div id="globalSearchResults" role="listbox" aria-label="Search results" style="overflow:auto;flex:1"></div>
@@ -124,12 +125,14 @@
   function open() {
     lastFocus = document.activeElement;
     overlay.hidden = false;
+    overlay.style.display = 'flex';
     input.value = '';
     results.innerHTML = '<div style="padding:16px;color:#64748b">Loading tools...</div>';
     loadTools().then(function () { render(input.value); input.focus(); }).catch(function () { results.innerHTML = '<div style="padding:16px;color:#c00">Failed to load tools.</div>'; });
   }
   function close() {
     overlay.hidden = true;
+    overlay.style.display = 'none';
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
   window.openGlobalSearch = open;
