@@ -57,6 +57,19 @@
 
 <script type="application/json" id="physicsConfig">{{ u | dump | safe }}</script>
 
+{% if u.outputNote or (c.faq and c.faq.length) %}
+<section class="section wrap" style="padding-top:0">
+  {% if u.outputNote %}<div class="note"><span class="pin">f</span><span><b>Formula:</b> {{ u.outputNote }}</span></div>{% endif %}
+  {% if u.example %}<div class="note" style="margin-top:8px"><span class="pin">i</span><span>{% set exLines = u.example | lines %}{% if exLines | length > 1 %}<b>Worked example (step by step):</b><p style="margin:6px 0 4px">{{ exLines | first }}</p><ol style="margin:0 0 0 20px;padding:0">{% for line in exLines %}{% if loop.index0 > 0 and (line | trim) %}<li>{{ line }}</li>{% endif %}{% endfor %}</ol>{% else %}<b>Worked example:</b> {{ u.example }}{% endif %}</span></div>{% endif %}
+  {% if c.faq and c.faq.length %}
+  <div class="post-faq" style="margin-top:14px">
+    <h2>Frequently asked questions</h2>
+    {% for item in c.faq %}<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>{% endfor %}
+  </div>
+  {% endif %}
+</section>
+{% endif %}
+
 {% include "partials/support.njk" %}
 
 <section class="below">

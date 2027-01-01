@@ -81,12 +81,12 @@ pageScript: tools/devtools.js
         <button class="btn btn-sm" id="hashSha1" type="button">SHA-1 hex</button>
       </div>
       <p class="field-hint err" id="hashError" role="alert" hidden></p>
-      <table class="kv-table" aria-label="Hash values" style="margin-top:10px">
+      <div class="table-scroll"><table class="kv-table" aria-label="Hash values" style="margin-top:10px">
         <tbody>
           <tr><td>SHA-256</td><td id="hashOut256" class="wrap-any">-</td></tr>
           <tr><td>SHA-1</td><td id="hashOut1" class="wrap-any">-</td></tr>
         </tbody>
-      </table>
+      </table></div>
       <div class="split-actions" style="margin-top:10px">
         <span class="spacer"></span>
         <button class="btn btn-sm" id="hashCopy" type="button" disabled>Copy hash</button>

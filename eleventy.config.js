@@ -42,10 +42,16 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ "src/favicon.svg": "/favicon.svg" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "/robots.txt" });
+  eleventyConfig.addPassthroughCopy({ "src/manifest.webmanifest": "/manifest.webmanifest" });
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "/CNAME" });
 
   eleventyConfig.addFilter("toolBySlug", function (list, slug) {
     return (list || []).find((tool) => tool.slug === slug);
+  });
+
+  eleventyConfig.addFilter("lines", function (value) {
+    if (value === null || value === undefined) return [];
+    return String(value).split(String.fromCharCode(10));
   });
 
   eleventyConfig.addFilter("jsonld", function (value) {
@@ -60,7 +66,7 @@ module.exports = function (eleventyConfig) {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "WebApplication",
+          "@type": ["SoftwareApplication", "WebApplication"],
           "name": tool.name,
           "url": canonical,
           "description": content.ldDescription || content.metaDescription || content.description,

@@ -17,6 +17,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script src="/assets/js/errors.js"></script>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KZPP68QH"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -30,6 +31,9 @@
 <meta name="description" content="{{ pageDescription }}">
 {% if not noindex %}<link rel="canonical" href="{{ site.url }}{{ page.url }}">{% endif %}
 <meta name="theme-color" content="#f6f8fb">
+<meta name="error-report-endpoint" content="">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/assets/img/icon-512.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="ReelFlow Toolkit blog" href="/blog/feed.xml">
 {% if not noindex %}
@@ -74,5 +78,85 @@
 {% if pageScript %}<script src="/assets/js/{{ pageScript }}"></script>{% endif %}
 <script>window.CT_ADS = {{ ads | dump | safe }};</script>
 <script src="/assets/js/ads.js"></script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
+<div id="globalSearch" hidden role="dialog" aria-modal="true" aria-label="Search tools" style="position:fixed;inset:0;z-index:100;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;padding-top:8vh">
+  <div style="background:#fff;border-radius:14px;width:min(560px,92vw);max-height:72vh;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(15,23,42,.25);overflow:hidden" role="document">
+    <input id="globalSearchInput" type="search" placeholder="Search 260 tools by name, description or tag..." aria-label="Search tools" aria-controls="globalSearchResults" style="padding:14px 16px;border:none;border-bottom:1px solid #e2e8f0;font-size:16px;outline:none">
+    <div id="globalSearchResults" role="listbox" aria-label="Search results" style="overflow:auto;flex:1"></div>
+    <div id="globalSearchStatus" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)"></div>
+    <div style="padding:8px 16px;font-size:12px;color:#64748b;border-top:1px solid #f1f5f9">Press Esc to close. Enter opens the first result. Tab moves between results.</div>
+  </div>
+</div>
+<script>
+(function () {
+  var tools = null;
+  var toolsPromise = null;
+  function loadTools() {
+    if (tools) return Promise.resolve(tools);
+    if (toolsPromise) return toolsPromise;
+    toolsPromise = fetch('/tools.json').then(function (r) { return r.json(); }).then(function (d) { tools = d; return tools; });
+    return toolsPromise;
+  }
+  var overlay = document.getElementById('globalSearch');
+  var input = document.getElementById('globalSearchInput');
+  var results = document.getElementById('globalSearchResults');
+  var status = document.getElementById('globalSearchStatus');
+  if (!overlay || !input || !results) return;
+  var lastFocus = null;
+  function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }); }
+  function render(q) {
+    q = (q || '').trim().toLowerCase();
+    if (!tools) return;
+    var list = tools.filter(function (t) {
+      var hay = (t.name + ' ' + (t.desc || '') + ' ' + (t.tags || []).join(' ') + ' ' + (t.category || '')).toLowerCase();
+      return !q || hay.indexOf(q) !== -1;
+    }).slice(0, 30);
+    if (!list.length) { results.innerHTML = '<div style="padding:16px;color:#64748b" role="option">No tools match.</div>'; if (status) status.textContent = 'No tools match.'; return; }
+    results.innerHTML = list.map(function (t, i) {
+      return '<a href="' + t.url + '" role="option" id="gs-opt-' + i + '" style="display:block;padding:10px 16px;border-bottom:1px solid #f1f5f9;text-decoration:none;color:inherit"><b style="color:#0f172a">' + esc(t.name) + '</b><br><span style="font-size:12px;color:#64748b">' + esc(t.desc || '') + '</span></a>';
+    }).join('');
+    if (status) status.textContent = list.length + ' tools found.';
+  }
+  function focusables() {
+    return Array.prototype.slice.call(overlay.querySelectorAll('input, a, button, [tabindex]:not([tabindex="-1"])')).filter(function (el) { return !el.disabled && el.offsetParent !== null; });
+  }
+  function open() {
+    lastFocus = document.activeElement;
+    overlay.hidden = false;
+    input.value = '';
+    results.innerHTML = '<div style="padding:16px;color:#64748b">Loading tools...</div>';
+    loadTools().then(function () { render(input.value); input.focus(); }).catch(function () { results.innerHTML = '<div style="padding:16px;color:#c00">Failed to load tools.</div>'; });
+  }
+  function close() {
+    overlay.hidden = true;
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+  window.openGlobalSearch = open;
+  document.addEventListener('keydown', function (e) {
+    if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); open(); }
+    if (e.key === 'Escape' && !overlay.hidden) { e.preventDefault(); close(); }
+    if (!overlay.hidden && e.key === 'Tab') {
+      var f = focusables();
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+  input.addEventListener('input', function () { render(input.value); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      var first = results.querySelector('a');
+      if (first) window.location.href = first.getAttribute('href');
+    }
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      var first = results.querySelector('a');
+      if (first) first.focus();
+    }
+  });
+})();
+</script>
 </body>
 </html>

@@ -9,10 +9,18 @@
     "check:chemistry": "node tests/check-chemistry.mjs",
     "check:physics": "node tests/check-physics.mjs",
     "check:math": "node tests/check-math.mjs",
-    "check": "node tests/check-chemistry.mjs && node tests/check-physics.mjs && node tests/check-math.mjs && node tests/check-links.mjs"
+    "check": "node tests/check-chemistry.mjs && node tests/check-physics.mjs && node tests/check-math.mjs && node tests/check-chemistry-ops.mjs && node tests/check-physics-ops.mjs && node tests/check-math-ops.mjs && node tests/check-pdf.mjs && node tests/check-links.mjs && node tests/check-utility-ops.mjs",
+    "check:pdf": "node tests/check-pdf.mjs",
+    "check:smoke": "npm run build && node tests/check-smoke.mjs",
+    "check:a11y": "npm run build && node tests/check-a11y.mjs",
+    "check:math-ops": "node tests/check-math-ops.mjs",
+    "check:physics-ops": "node tests/check-physics-ops.mjs",
+    "check:chemistry-ops": "node tests/check-chemistry-ops.mjs",
+    "check:utility-ops": "node tests/check-utility-ops.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
+    "@axe-core/playwright": "^4.14.1",
     "cron-parser": "^5.10.7",
     "dompurify": "^3.5.0",
     "esbuild": "^0.28.2",
@@ -23,6 +31,7 @@
     "libphonenumber-js": "^1.13.17",
     "mammoth": "^1.13.0",
     "marked": "^18.3.0",
+    "playwright": "^1.66.1",
     "sql-formatter": "^15.10.0"
   }
 }

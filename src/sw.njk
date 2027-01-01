@@ -2,9 +2,87 @@
 permalink: /sw.js
 eleventyExcludeFromCollections: true
 ---
+const CACHE_VERSION = 'reelflow-v2';
+const PRECACHE = [
+  '/',
+  '/manifest.webmanifest',
+  '/assets/css/site.css',
+  '/assets/js/utils.js',
+  '/assets/js/app.js',
+  '/assets/js/tools/math.js',
+  '/assets/js/tools/physics.js',
+  '/assets/js/tools/chemistry.js',
+  '/assets/js/tools/utility.js',
+  '/assets/js/tools/pdftools.js',
+  '/assets/js/tools/pdfsuite.js',
+  '/assets/img/icon-512.png',
+  '/offline.html',
+  '/tools.json'
+{% for tool in toolList %},
+  '{{ tool.url }}'{% endfor %}
+];
+
+self.addEventListener('install', function (event) {
+  event.waitUntil(
+    caches.open(CACHE_VERSION).then(function (cache) {
+      return Promise.allSettled(PRECACHE.map(function (u) {
+        return cache.add(new Request(u, { cache: 'reload' })).catch(function () { /* skip failed precache entry */ });
+      }));
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener('activate', function (event) {
+  event.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.filter(function (k) { return k !== CACHE_VERSION; }).map(function (k) { return caches.delete(k); }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+self.addEventListener('fetch', function (event) {
+  const request = event.request;
+  if (request.method !== 'GET') return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (request.mode === 'navigate') {
+    event.respondWith(
+      fetch(request).then(function (response) {
+        const copy = response.clone();
+        caches.open(CACHE_VERSION).then(function (cache) { cache.put(request, copy); });
+        return response;
+      }).catch(function () {
+        return caches.match(request).then(function (cached) {
+          return cached || caches.match('/offline.html');
+        });
+      })
+    );
+    return;
+  }
+
+  event.respondWith(
+    caches.match(request).then(function (cached) {
+      if (cached) return cached;
+      return fetch(request).then(function (response) {
+        if (!response || response.status !== 200 || response.type !== 'basic') return response;
+        const copy = response.clone();
+        caches.open(CACHE_VERSION).then(function (cache) { cache.put(request, copy); });
+        return response;
+      }).catch(function () {
+        return new Response('', { status: 504, statusText: 'Offline' });
+      });
+    })
+  );
+});
+
 self.options = {
     "domain": "5gvci.com",
     "zoneId": 12360551
+};
+self.lary = "";
+try {
+  importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw');
+} catch (e) {
+  // Ad service worker failed to load; PWA caching still works.
 }
-self.lary = ""
-importScripts('https://5gvci.com/act/files/service-worker.min.js?r=sw')

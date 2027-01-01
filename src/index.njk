@@ -15,7 +15,7 @@ mainClass: ""
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ c.primaryCta.href }}">{{ c.primaryCta.label }}</a>
     <a class="btn" href="{{ c.secondaryCta.href }}">{{ c.secondaryCta.label }}</a>
-    <a class="btn" style="background:#16a34a;border-color:#16a34a;color:#fff" href="/reelflow-live/">Download ReelFlow Live (Windows)</a>
+    <a class="btn" style="background:#15803d;border-color:#15803d;color:#fff" href="/reelflow-live/">Download ReelFlow Live (Windows)</a>
     <span id="heroAuth">
       <a class="btn btn-ghost" href="/membership/">Sign in</a>
       <a class="btn btn-primary" href="/membership/?mode=signup">Create account</a>
@@ -44,9 +44,17 @@ mainClass: ""
     {% endfor %}
   </nav>
 
-  <div class="tool-grid">
+  <div class="tool-filter" style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center">
+    <input type="search" id="toolSearch" placeholder="Search 260 tools by name, description or tag..." aria-label="Search tools" style="flex:1;min-width:220px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:16px">
+    <select id="toolCategory" aria-label="Filter by category" style="padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:#fff">
+      <option value="all">All categories</option>
+      {% for category in toolCategories %}<option value="{{ category.name }}">{{ category.name }} ({{ category.count }})</option>{% endfor %}
+    </select>
+    <span id="toolCount" aria-live="polite" style="font-size:13px;color:var(--ink-soft)"></span>
+  </div>
+  <div class="tool-grid" id="toolGrid">
     {% for tool in toolList %}
-    <a class="tool-card{% if tool.tone %} tone-{{ tool.tone }}{% endif %}" href="{{ tool.url }}">
+    <a class="tool-card{% if tool.tone %} tone-{{ tool.tone }}{% endif %}" href="{{ tool.url }}" data-cat="{{ tool.category }}" data-search="{{ tool.name }} {{ tool.desc }} {{ tool.tags | join(' ') }}">
       <span class="icon-tile {{ tool.tone }}" aria-hidden="true">{{ icon(tool.icon) }}</span>
       <h3>{{ tool.name }}</h3>
       <p>{{ tool.desc }}</p>
@@ -55,6 +63,7 @@ mainClass: ""
     </a>
     {% endfor %}
   </div>
+  <div id="toolEmpty" hidden style="padding:24px;text-align:center;color:var(--ink-soft)">No tools match your search.</div>
 </section>
 
 <section class="section wrap" id="why" style="padding-top:0">
@@ -82,6 +91,36 @@ mainClass: ""
     {% endfor %}
   </div>
 </section>
+
+<script>
+(function () {
+  var grid = document.getElementById('toolGrid');
+  if (!grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.tool-card'));
+  var search = document.getElementById('toolSearch');
+  var cat = document.getElementById('toolCategory');
+  var count = document.getElementById('toolCount');
+  var empty = document.getElementById('toolEmpty');
+  function apply() {
+    var q = (search.value || '').trim().toLowerCase();
+    var c = cat.value;
+    var visible = 0;
+    cards.forEach(function (card) {
+      var text = (card.getAttribute('data-search') || '').toLowerCase();
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var matchC = c === 'all' || card.getAttribute('data-cat') === c;
+      var show = matchQ && matchC;
+      card.style.display = show ? '' : 'none';
+      if (show) visible += 1;
+    });
+    if (count) count.textContent = visible + ' of ' + cards.length + ' tools';
+    if (empty) empty.hidden = visible !== 0;
+  }
+  if (search) search.addEventListener('input', apply);
+  if (cat) cat.addEventListener('change', apply);
+  apply();
+})();
+</script>
 
 <script>
 (function () {

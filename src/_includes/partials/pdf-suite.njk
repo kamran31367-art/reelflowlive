@@ -19,7 +19,7 @@
   <div class="pane">
     <div class="pane-head"><h2>Task</h2><span class="hint">local browser processing</span></div>
 
-    <div class="dropzone pdf-dropzone" id="pdfDropzone" tabindex="0" role="button" aria-label="Choose or drop {{ p.inputLabel | lower }}">
+    <div class="dropzone pdf-dropzone" id="pdfDropzone" tabindex="0" role="button" >
       <div class="dz-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
       </div>
@@ -30,7 +30,7 @@
     <p class="field-hint pdf-file-name" id="pdfFileName">No file chosen</p>
 
     <div id="pdfSecondInput" hidden>
-      <div class="dropzone pdf-dropzone" id="pdfSecondDropzone" tabindex="0" role="button" aria-label="Choose or drop the second PDF">
+      <div class="dropzone pdf-dropzone" id="pdfSecondDropzone" tabindex="0" role="button" >
         <div class="dz-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
         </div>
@@ -74,8 +74,8 @@
 
     <div class="split-actions pdf-actions">
       <button class="btn btn-primary" id="pdfRun" type="button">{{ p.runLabel }}</button>
-      <button class="btn btn-ghost" id="pdfDownload" type="button" disabled>Download</button>
-      <button class="btn btn-ghost" id="pdfCopy" type="button" hidden>Copy report</button>
+      <button class="btn btn-primary" id="pdfDownload" type="button" disabled>Download</button>
+      <button class="btn btn-ghost" id="pdfCopy" type="button" hidden>Copy</button>
     </div>
 
     <div class="pdf-result" id="pdfResult" aria-live="polite">

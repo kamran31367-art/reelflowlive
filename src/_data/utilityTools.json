@@ -105,7 +105,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (From colour = #6366f1, Via colour = #a855f7, To colour = #ec4899, ...), the result is:\nbg-[linear-gradient(135deg,#6366f1,_#a855f7,_#ec4899)]\nbackground: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);"
   },
   "tailwind-shadow-generator": {
     "engine": "utility",
@@ -186,7 +187,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Shadow colour = #0f172a, Opacity = 25, Blur = 24, ...), the result is:\nshadow-[0px_16px_24px_-8px_rgba(15,_23,_42,_0.25),_0px_8px_12px_-4px_rgba(15,_23,_42,_0.13)]\nbox-shadow: 0px 16px 24px -8px rgba(15, 23, 42, 0.25), 0px 8px 12px -4px rgba(15, 23, 42, 0.13);"
   },
   "tailwind-grid-generator": {
     "engine": "utility",
@@ -279,7 +281,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Columns = 3, Rows = 2, Gap (px) = 16, ...), the result is:\ngrid grid-cols-3 grid-rows-2 gap-x-[16px] gap-y-[16px]\ndisplay: grid;\ngrid-template-columns: repeat(3, minmax(0, 1fr));\ngrid-template-rows: repeat(2, minmax(0, 1fr));\ncolumn-gap: 16px;"
   },
   "tailwind-button-generator": {
     "engine": "utility",
@@ -378,7 +381,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Button text = Get started, Background = #2563eb, Text colour = #ffffff, ...), the result is:\npx-[20px] py-[12px] rounded-[12px] bg-[#2563eb] text-[#ffffff] font-600 shadow-lg\ndisplay: inline-flex;\nalign-items: center;\njustify-content: center;\npadding: 12px 20px;"
   },
   "css-to-tailwind": {
     "engine": "utility",
@@ -410,7 +414,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (CSS input = .card {\n  display: flex;\n  align-items: center;\n  gap: 12px;\n  padding: 16px;\n  border-radius: 12px;\n  background-color: #2563eb;\n  color: #ffffff;\n}), the result is:\nflex items-center gap-[12px] p-[16px] rounded-[12px] bg-[#2563eb] text-[#ffffff]"
   },
   "tailwind-to-css": {
     "engine": "utility",
@@ -442,7 +447,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Tailwind classes = flex items-center gap-3 rounded-xl bg-blue-600 px-4 py-2 text-white shadow-lg), the result is:\ndisplay: flex;\nalign-items: center;\ngap: .75rem;\nborder-radius: .75rem;\nbackground-color: #2563eb;"
   },
   "tailwind-flexbox-generator": {
     "engine": "utility",
@@ -588,7 +594,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Direction = row, Justify content = start, Align items = center, ...), the result is:\nflex flex-row justify-start items-center flex-wrap gap-[12px]\ndisplay: flex;\nflex-direction: row;\njustify-content: flex-start;\nalign-items: center;"
   },
   "tailwind-card-generator": {
     "engine": "utility",
@@ -683,7 +690,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Card title = Build something great, Card text = A clean card component with flexible spacing, colour and shadow controls., ...), the result is:\nrounded-[20px] bg-[#ffffff] text-[#0f172a] p-[24px] shadow-lg\n<article class=\"card\" style=\"border-radius:20px;background:#ffffff;color:#0f172a;padding:24px;box-shadow:0 10px 15px -3px rgba(15,23,42,.16)\"><h2>Build something great</h2><p>A clean card component with flexible spacing, colour and shadow controls.</p></article>\nborder-radius: 20px;\nbackground: #ffffff;\ncolor: #0f172a;"
   },
   "tailwind-colors": {
     "engine": "utility",
@@ -742,7 +750,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Base colour = #2563eb, Number of shades = 9, Output format = hex), the result is:\n50: #e7eefe\n163: #b0c8fb\n275: #79a1f9\n388: #427bf6\n500: #0b55f4"
   },
   "timestamp-converter": {
     "engine": "utility",
@@ -797,7 +806,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Timestamp or date = , Input mode = auto), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "sql-formatter": {
     "engine": "utility",
@@ -857,7 +867,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (SQL query = select id,name,email from users where active=1 order by name;, Dialect = sql), the result is:\nselect id,name,email from users where active=1 order by name;"
   },
   "yaml-json-converter": {
     "engine": "utility",
@@ -905,7 +916,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Conversion = yaml-to-json, Input = name: ReelFlow\ntools: 139\nlocal: true), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "diff-compare": {
     "engine": "utility",
@@ -943,7 +955,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Original text = ReelFlow Toolkit\n26 free tools\nRuns in your browser, Changed text = ReelFlow Toolkit\n139 free tools\nRuns in your browser\nNo signup), the result is:\n+2 added  -1 removed\n\n  ReelFlow Toolkit\n+ 139 free tools\n- 26 free tools\n  Runs in your browser\n..."
   },
   "xml-beautifier": {
     "engine": "utility",
@@ -991,7 +1004,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = beautify, XML input = <root><item id=\"1\">Hello</item><item id=\"2\">World</item></root>), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "keyboard-shortcut-image": {
     "engine": "utility",
@@ -1053,7 +1067,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Keys = Ctrl + Shift + K, Theme = light, Key style = windows), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "url-encoder-decoder": {
     "engine": "utility",
@@ -1099,7 +1114,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text or URL component = ReelFlow free tools & more, Mode = encode), the result is:\nReelFlow%20free%20tools%20%26%20more"
   },
   "prompt-to-url": {
     "engine": "utility",
@@ -1154,7 +1170,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Prompt = Explain this topic in simple steps: {{topic}}, Service = chatgpt), the result is:\nhttps://chatgpt.com/?q=Explain%20this%20topic%20in%20simple%20steps%3A%20%7B%7Btopic%7D%7D"
   },
   "svg-blob-generator": {
     "engine": "utility",
@@ -1220,7 +1237,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Width = 600, Height = 600, Points = 7, ...), the result is:\n<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"600\" viewBox=\"0 0 100 100\"><defs><linearGradient id=\"g\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop stop-color=\"#6366f1\"/><stop offset=\"1\" stop-color=\"#ec4899\"/></linearGradient></defs><path d=\"M 35.75449734463109 20.134706250075894 Q 50 12.99023105797243 65.22168925880914 19.356223411248806 Q 80.44337851761827 25.722215764525185 92.63435008327585 44.117868831117626 Q 104.82532164893341 62.51352189771006 86.3806313715958 74.87894367379911 Q 67.93594109425818 87.24436544988816 49.769358331335965 87.72329780981018 Q 31.60277556841375 88.20223016973219 23.802498821312497 72.98100056252949 Q 16.00222207421124 57.75977095532677 18.755608381736714 42.51947619875306 Q 21.508994689262185 27.279181442179354 35.75449734463109 20.134706250075894 Z\" fill=\"url(#g)\"/></svg>"
   },
   "json-csv-converter": {
     "engine": "utility",
@@ -1288,7 +1306,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Conversion = json-to-csv, CSV delimiter = ,, Input = [{\"name\":\"Ayesha\",\"score\":92},{\"name\":\"Bilal\",\"score\":87}]), the result is:\nname,score\nAyesha,92\nBilal,87"
   },
   "css-minifier": {
     "engine": "utility",
@@ -1320,7 +1339,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (CSS input = .card {\n  display: flex;\n  gap: 16px;\n  color: #0f172a;\n}), the result is:\n.card{display:flex;gap:16px;color:#0f172a}"
   },
   "keycode-info": {
     "engine": "utility",
@@ -1351,7 +1371,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Key name = Enter), the result is:\nkey: \"Enter\"\nmodifiers: none\ncode: Enter\nkeyCode (legacy): 13\nwhich (legacy): 13"
   },
   "oklch-color-converter": {
     "engine": "utility",
@@ -1410,7 +1431,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Colour (HEX, RGB, HSL or OKLCH) = #2563eb, ...), the result is:\nHEX: #2563eb\nRGB: rgb(37, 99, 235)\nHSL: hsl(221 83% 53%)\nOKLCH: oklch(54.61% 0.2152 262.88)"
   },
   "cron-explainer": {
     "engine": "utility",
@@ -1449,7 +1471,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Cron expression = */15 * * * *, Next runs to show = 5), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "html-to-jsx": {
     "engine": "utility",
@@ -1481,7 +1504,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (HTML input = <div class=\"card\" style=\"color: red; font-size: 16px;\">\n  <img src=\"photo.png\" alt=\"Preview\" />\n  <button onclick=\"save()\">Save</button>\n</div>), the result is:\n<div className=\"card\" style={{ color: \"red\", fontSize: \"16px\" } }>\n  <img src=\"photo.png\" alt=\"Preview\" />\n  <button onClick={() => {save()}}>Save</button>\n</div>"
   },
   "css-unit-converter": {
     "engine": "utility",
@@ -1603,7 +1627,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Value = 16, From unit = px, To unit = rem, ...), the result is:\n1rem"
   },
   "token-generator": {
     "engine": "utility",
@@ -1665,7 +1690,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Random bytes = 32, Format = hex, Number of tokens = 1), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "encrypt-decrypt": {
     "engine": "utility",
@@ -1718,7 +1744,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = Private note, Password = , Mode = encrypt), the result is:\nUse a strong password. There is no password recovery."
   },
   "phone-parser": {
     "engine": "utility",
@@ -1788,7 +1815,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Phone number = +44 7700 900123, Default country = US), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "mac-address-generator": {
     "engine": "utility",
@@ -1857,7 +1885,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 5, Letter case = upper, Separator = :), the result is:\nDE:EE:B8:8A:E7:DA\n12:2B:16:60:38:2F\n46:DA:44:93:6A:91\nB6:31:D0:1D:04:C9\nB2:C0:3A:1E:93:AF"
   },
   "image-watermark": {
     "engine": "utility",
@@ -1946,7 +1975,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Watermark text = © ReelFlow, Position = bottom-right, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "laser-eyes-meme": {
     "engine": "utility",
@@ -2028,7 +2058,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Photo = , Left eye X = 40, Left eye Y = 42, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "invert-image": {
     "engine": "utility",
@@ -2059,7 +2090,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-pixelator": {
     "engine": "utility",
@@ -2099,7 +2131,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Pixel block size = 16), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-blur-pixelate": {
     "engine": "utility",
@@ -2155,7 +2188,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Effect = blur, Strength = 12), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-color-picker": {
     "engine": "utility",
@@ -2204,7 +2238,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Pick X = 50, Pick Y = 50), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "random-color-generator": {
     "engine": "utility",
@@ -2257,7 +2292,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many colours = 8, Format = hex), the result is:\n#573675\n#368a79\n#8c0a4b\n#fcaaaf\n#06b6ff"
   },
   "resize-gif": {
     "engine": "utility",
@@ -2306,7 +2342,8 @@
     "screenColor": "",
     "needsGif": true,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (GIF image = , New width = 480, Frames per second = 12), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "compress-gif": {
     "engine": "utility",
@@ -2364,7 +2401,8 @@
     "screenColor": "",
     "needsGif": true,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (GIF image = , Scale = 70, Colour count = 128, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "trim-transparent-pixels": {
     "engine": "utility",
@@ -2404,7 +2442,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Transparent image = , Keep padding (px) = 0), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-border": {
     "engine": "utility",
@@ -2474,7 +2513,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Border size = 24, Border colour = #ffffff, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-splitter": {
     "engine": "utility",
@@ -2523,7 +2563,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Columns = 2, Rows = 2), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "merge-images": {
     "engine": "utility",
@@ -2598,7 +2639,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Images = , Layout = horizontal, Grid columns = 2, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "pixel-art-converter": {
     "engine": "utility",
@@ -2653,7 +2695,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Photo = , Pixel size = 10, Palette colours = 16, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "paste-image-download": {
     "engine": "utility",
@@ -2684,7 +2727,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = ), the result is:\nYou can also press Ctrl+V or Cmd+V anywhere on this page."
   },
   "image-to-ascii": {
     "engine": "utility",
@@ -2748,7 +2792,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Output width = 80, Character set = standard), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "image-exif-tool": {
     "engine": "utility",
@@ -2795,7 +2840,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Mode = view), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "flip-image": {
     "engine": "utility",
@@ -2846,7 +2892,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Image = , Flip direction = horizontal), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "collage-maker": {
     "engine": "utility",
@@ -2907,7 +2954,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Photos = , Columns = 2, Gap (px) = 12, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "eml-viewer": {
     "engine": "utility",
@@ -2938,7 +2986,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Email file = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "mailto-link-generator": {
     "engine": "utility",
@@ -2993,7 +3042,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (To = , CC = , BCC = , ...), the result is:\nmailto:"
   },
   "utf8-encoder-decoder": {
     "engine": "utility",
@@ -3040,7 +3090,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = encode, Input = Hello, world! 🌍), the result is:\n72 101 108 108 111 44 32 119 111 114 108 100 33 32 240 159 140 141"
   },
   "utf8-byte-counter": {
     "engine": "utility",
@@ -3071,7 +3122,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = Hello, world! 🌍), the result is:\nUTF-8 bytes: 18\nUnicode characters: 15\nJavaScript UTF-16 units: 16\nWords: 3"
   },
   "add-text-to-lines": {
     "engine": "utility",
@@ -3120,7 +3172,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Lines = First line\nSecond line\nThird line, Prefix = , Suffix = , Add line numbers = false), the result is:\nFirst line\nSecond line\nThird line"
   },
   "filter-lines": {
     "engine": "utility",
@@ -3191,7 +3244,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Lines = apple\nbanana\napricot\ncherry, Match = contains, Match text or regex = ap, Invert match = false), the result is:\napple\napricot"
   },
   "repeat-text": {
     "engine": "utility",
@@ -3237,7 +3291,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = ReelFlow, Repeat count = 5, Separator =  ), the result is:\nReelFlow ReelFlow ReelFlow ReelFlow ReelFlow"
   },
   "simple-text-editor": {
     "engine": "utility",
@@ -3268,7 +3323,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Your text = Start writing here...), the result is:\nWords: 3\nCharacters: 21\nCharacters without spaces: 19\nSentences: 1\nParagraphs: 1"
   },
   "number-to-words": {
     "engine": "utility",
@@ -3314,7 +3370,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Number = 1234567, Style = international), the result is:\none million two hundred thirty-four thousand five hundred sixty-seven"
   },
   "markdown-editor": {
     "engine": "utility",
@@ -3366,7 +3423,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Markdown = # Hello ReelFlow\n\nWrite **Markdown** with a live preview.\n\n- Fast\n- Private\n- Free, Output = preview), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "random-letter-generator": {
     "engine": "utility",
@@ -3425,7 +3483,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 10, Letter case = upper, Vowels only = false), the result is:\nHZAZUMFNZU"
   },
   "random-emoji-generator": {
     "engine": "utility",
@@ -3494,7 +3553,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 12, Category = all), the result is:\n⚽ 🍑 🍁 💡 🌹 🌌 🐷 ❌ 🌌 🥳 🐱 🌻"
   },
   "list-randomizer": {
     "engine": "utility",
@@ -3556,7 +3616,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (List items = Apple\nBanana\nCherry\nDate\nElderberry, Items to pick = 3, No duplicates = true, Mode = pick), the result is:\nApple\nElderberry\nDate"
   },
   "random-group-generator": {
     "engine": "utility",
@@ -3596,7 +3657,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Names = Ayesha\nBilal\nChen\nDaniyal\nEmma\nFarah\nGeorge\nHina, Number of groups = 3), the result is:\nGroup 1:\n  George\n  Bilal\n  Ayesha\n\nGroup 2:\n..."
   },
   "zalgo-text-generator": {
     "engine": "utility",
@@ -3654,7 +3716,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = ReelFlow, Intensity = 50, Marks above = true, ...), the result is:\nR͍̞̳̲̯̮̮̄̄̃ͬͩ̀̄̿̄ͫ̅͗̕͢͏̜̗͇̗͎̻̭̬̩̞̯̹e̙̭̮̤̲̞͇̯̦͇̭ͬͫ̂ͪͯ̃ͨ̅ͬͭͬ́͒́͏̞̯̱̟̳͈̠̬e̩̭̬͎͈̥͎̱̦̭̭͍̠͎͇̗̥̫̝ͩͭ́ͭͩͯͩͮͩ̅͂͒̚͢ͅl̺̜̪̙̮̭̝͇̳͇ͧͮ̂ͩ͑͂ͬͣ̅́ͭ͗̚̚͏̯̖̱̜̻͇̮̘̥F̬̜̘̖̬͈̩̘̫̳̺̭̥̗̹̭̬̘͑ͬ͛ͭ͛ͬͣͬ͂̿ͪ̃̕̚ͅͅl̲ͬ̄̂ͪ̀ͧ̀ͭͭͯͧͩ͘̚͏̞̬͈͏̳̰͉̟̮̘̭̫͍̹͈̺͈͈o̪̻̠̥̼̘͇̳̯̗̮̬͍̤̠͍̲̩̰̭̿ͮͫͫ͛ͪͯͬͮͭ͑̚̚͘w̜͎̜̟̺͎̬̘̤͈̯̬̫̬͈͉̼̤̻̘ͪͪ̃̂ͮ̅ͮͭ̀͂̂̃̕̕"
   },
   "cursed-text-generator": {
     "engine": "utility",
@@ -3694,7 +3757,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = Do not look behind you, Intensity = 65), the result is:\nD̸̴̲̹̱͉҈̸̲͍͎͈̼o̸̵̵̳̰͇̲̱҈̰͉͎̻ ̷̴̶̵̷̸̼͍͎̼̰̺̱ṉ̶̴͇̱̱͎̳͎̻͍̼̳o̶̶̺͇̻͏̸̵̶͈͍̹̹t̴̸̸̸̹̲͎͎̱͎̹҈҈ ̲҈̸͏͉̰̲͏̳͎̼͎͉l̶̴̸̹̲͈̲҈̶̶̱̻͎o͈͉̹͏̶̷̶̵͍̻̱͈̼o̲҈̵̸̼͈̱̳҈̴̼̹͇k̵̳͍̲͈̰̺͇͍͏̶̴͎ ̶͏̵̶̹҈҈̶͉̺̳͇̲b̸̳̳͏̶͈̹͉͍͉̲̲҈e̷҈̶̷͈͍͉͍̹͎̱̲͎h̴̷͎̱̻҈̱͉҈̵̱͏̶i̶̳҈̸̴̶̳̲̻͏͉̺͏n̶҈̷̸̸̷̸̴͍̲͇̱̲d̷̵̳̰͈̼҈̷̴̴͇͇͇ ҈̸̵̸̵̴̸̲͇̺̼͉̲y̴̸̼͇̼͉̲͍̳̺͎͈̹o̱͇҈͇̹̺̹̼͉̰̰̹͍ṵ̻̳̰҈̷̷̸̵̴͎͍͍"
   },
   "glitch-text-generator": {
     "engine": "utility",
@@ -3734,7 +3798,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = SYSTEM ONLINE, Glitch amount = 35), the result is:\nSYSTEM ŌNLINE"
   },
   "duplicate-word-finder": {
     "engine": "utility",
@@ -3771,7 +3836,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = This is is a test test of duplicate words., Case sensitive = false), the result is:\nis: 2\ntest: 2"
   },
   "morse-code-translator": {
     "engine": "utility",
@@ -3818,7 +3884,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = encode, Input = SOS HELP), the result is:\n... --- ... / .... . .-.. .--."
   },
   "morse-code-practice": {
     "engine": "utility",
@@ -3862,7 +3929,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Level = easy), the result is:\nHELLO"
   },
   "acronym-generator": {
     "engine": "utility",
@@ -3908,7 +3976,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = generate, Phrase or acronym = ReelFlow Toolkit), the result is:\nRT\n\nReelflow Toolkit\n\nR · T"
   },
   "wingdings-translator": {
     "engine": "utility",
@@ -3955,7 +4024,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = encode, Input = HELLO), the result is:\n★✥✬✬✯"
   },
   "invisible-character-generator": {
     "engine": "utility",
@@ -4038,7 +4108,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Visible text = ReelFlow, Invisible character = zero-width, Position = between), the result is:\nR​e​e​l​F​l​o​w"
   },
   "small-text-generator": {
     "engine": "utility",
@@ -4089,7 +4160,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = Small but powerful, Style = superscript), the result is:\nˢᵐᵃˡˡ ᵇᵘᵗ ᵖᵒʷᵉʳᶠᵘˡ"
   },
   "cursive-text-generator": {
     "engine": "utility",
@@ -4140,7 +4212,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = ReelFlow looks beautiful, Script style = script), the result is:\nℛℯℯ𝓁ℱ𝓁ℴ𝓌 𝓁ℴℴ𝓀𝓈 𝒷ℯ𝒶𝓊𝓉𝒾𝒻𝓊𝓁"
   },
   "upside-down-text": {
     "engine": "utility",
@@ -4171,7 +4244,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = ReelFlow), the result is:\nʍolɟlǝǝɹ"
   },
   "strikethrough-text": {
     "engine": "utility",
@@ -4218,7 +4292,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Text = Old price: $99, Style = single), the result is:\nO̶l̶d̶ ̶p̶r̶i̶c̶e̶:̶ ̶$̶9̶9̶"
   },
   "video-to-step-guide": {
     "engine": "utility",
@@ -4266,7 +4341,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Video = , Seconds between steps = 10, Step notes (one per line) = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "webcam-mirror": {
     "engine": "utility",
@@ -4289,7 +4365,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nCamera stopped"
   },
   "online-audio-recorder": {
     "engine": "utility",
@@ -4312,7 +4389,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nReady to record"
   },
   "roman-numeral-date": {
     "engine": "utility",
@@ -4364,7 +4442,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Date = 2026-11-27, Mode = to-roman, Roman date (DD / MM / YYYY) = XXVII / XI / MMXXVI), the result is:\nXXVII / XI / MMXXVI"
   },
   "document-to-markdown": {
     "engine": "utility",
@@ -4395,7 +4474,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Document = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "pdf-to-markdown": {
     "engine": "utility",
@@ -4426,7 +4506,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": true,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (PDF file = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "word-to-markdown": {
     "engine": "utility",
@@ -4457,7 +4538,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Word document = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "excel-to-markdown": {
     "engine": "utility",
@@ -4488,7 +4570,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Excel workbook = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "scanned-pdf": {
     "engine": "utility",
@@ -4563,7 +4646,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": true,
-    "needsPdfLib": true
+    "needsPdfLib": true,
+    "example": "With default inputs (PDF file = , Pages = all, Grayscale = true, ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "number-to-roman": {
     "engine": "utility",
@@ -4593,7 +4677,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Number = 2026), the result is:\nMMXXVI"
   },
   "binary-translator": {
     "engine": "utility",
@@ -4640,7 +4725,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Mode = encode, Input = Hello ReelFlow), the result is:\n01001000 01100101 01101100 01101100 01101111 00100000 01010010 01100101 01100101 01101100 01000110 01101100 01101111 01110111"
   },
   "avif-to-png": {
     "engine": "utility",
@@ -4671,7 +4757,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (AVIF image = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "calendar-link-generator": {
     "engine": "utility",
@@ -4724,7 +4811,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Event title = Team meeting, Starts = , Ends = , ...), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "spin-the-wheel": {
     "engine": "utility",
@@ -4755,7 +4843,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Wheel choices = Option A\nOption B\nOption C\nOption D\nOption E\nOption F), the result is:\nOption A\nOption B\nOption C\nOption D\nOption E\nOption F"
   },
   "name-wheel": {
     "engine": "utility",
@@ -4786,7 +4875,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Names = Ayesha\nBilal\nChen\nDaniyal\nEmma\nFarah), the result is:\nAyesha\nBilal\nChen\nDaniyal\nEmma\nFarah"
   },
   "yes-no-wheel": {
     "engine": "utility",
@@ -4812,7 +4902,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nYes\nNo"
   },
   "random-number-wheel": {
     "engine": "utility",
@@ -4854,7 +4945,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Minimum = 1, Maximum = 100), the result is:\n1\n10\n19\n28\n37"
   },
   "cross-sum-calculator": {
     "engine": "utility",
@@ -4884,7 +4976,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Number = 987654), the result is:\nDigits: 9 + 8 + 7 + 6 + 5 + 4\nCross sum: 39\nDigital root: 3"
   },
   "vanity-number-calculator": {
     "engine": "utility",
@@ -4923,7 +5016,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Phone number = 800FLOWERS, Maximum results = 20), the result is:\nPhone word: 800FLOWERS\nNumeric: 8003569377"
   },
   "date-countdown": {
     "engine": "utility",
@@ -4952,7 +5046,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Target date and time = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "date-range-calculator": {
     "engine": "utility",
@@ -4986,7 +5081,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Start date = , End date = ), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "work-hours-calculator": {
     "engine": "utility",
@@ -5040,7 +5136,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Start time = 09:00, End time = 17:30, Unpaid break (minutes) = 30, ...), the result is:\nPaid time: 8h 0m\nDecimal hours: 8.00"
   },
   "click-counter": {
     "engine": "utility",
@@ -5063,7 +5160,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nCounter ready"
   },
   "analog-clock": {
     "engine": "utility",
@@ -5086,7 +5184,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nLive clock"
   },
   "habit-tracker": {
     "engine": "utility",
@@ -5117,7 +5216,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Habits (one per line) = Read 20 minutes\nExercise\nDrink water), the result is:\nHabit tracker ready"
   },
   "checklist-manager": {
     "engine": "utility",
@@ -5148,7 +5248,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Checklist items (one per line) = Plan the week\nBuy groceries\nFinish project), the result is:\nChecklist ready"
   },
   "white-screen": {
     "engine": "utility",
@@ -5171,7 +5272,8 @@
     "screenColor": "#ffffff",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nDisplay test"
   },
   "black-screen": {
     "engine": "utility",
@@ -5194,7 +5296,8 @@
     "screenColor": "#000000",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nDisplay test"
   },
   "dead-pixel-test": {
     "engine": "utility",
@@ -5217,7 +5320,8 @@
     "screenColor": "#ff0000",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nPixel test"
   },
   "flip-a-coin": {
     "engine": "utility",
@@ -5240,7 +5344,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (), the result is:\nReady"
   },
   "secret-santa": {
     "engine": "utility",
@@ -5278,7 +5383,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Participants (one per line) = Ayesha\nBilal\nChen\nDaniyal\nEmma\nFarah, Excluded pairs (one per line) = Ayesha, Bilal\nChen, Daniyal), the result is:\nAyesha → Emma\nBilal → Daniyal\nChen → Farah\nDaniyal → Ayesha\nEmma → Chen\nFarah → Bilal"
   },
   "minecraft-circle-generator": {
     "engine": "utility",
@@ -5333,7 +5439,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Diameter = 21, Filled circle = true, Plane = flat), the result is:\nTry the default inputs to see a sample result; adjust the values to match your case."
   },
   "pictionary-words": {
     "engine": "utility",
@@ -5418,7 +5525,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Category = all, Difficulty = easy, How many = 12), the result is:\nbicycle\ngiraffe\navocado\ndog\nkey"
   },
   "charades-generator": {
     "engine": "utility",
@@ -5483,7 +5591,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Category = all, How many = 12), the result is:\ndoing push-ups\ncrocodile\ngiraffe\nsunglasses\nstirring soup"
   },
   "random-animal": {
     "engine": "utility",
@@ -5516,7 +5625,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 8), the result is:\nRed fox — A red fox can hear a mouse moving under snow.\nCheetah — A cheetah can accelerate from 0 to 60 mph in about three seconds.\nRed fox — A red fox can hear a mouse moving under snow.\nSea otter — Sea otters use rocks as tools to open shellfish.\nHoney badger — Honey badgers have incredibly thick, loose skin."
   },
   "random-country": {
     "engine": "utility",
@@ -5555,7 +5665,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 8, No duplicates = true), the result is:\nJapan — Capital: Tokyo; Region: Asia; Language: Japanese\nFinland — Capital: Helsinki; Region: Europe; Language: Finnish, Swedish\nCanada — Capital: Ottawa; Region: North America; Language: English, French\nKenya — Capital: Nairobi; Region: Africa; Language: Swahili, English\nPeru — Capital: Lima; Region: South America; Language: Spanish, Quechua"
   },
   "random-object": {
     "engine": "utility",
@@ -5588,7 +5699,8 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (How many = 12), the result is:\nwheel\nglasses\nhelmet\nkeyboard\nstapler"
   },
   "random-team-generator": {
     "engine": "utility",
@@ -5634,6 +5746,7 @@
     "screenColor": "",
     "needsGif": false,
     "needsPdf": false,
-    "needsPdfLib": false
+    "needsPdfLib": false,
+    "example": "With default inputs (Players (one per line) = Ayesha\nBilal\nChen\nDaniyal\nEmma\nFarah\nGeorge\nHina, Number of teams = 2, Add team names = true), the result is:\nBlue Comets:\n  Daniyal\n  George\n  Chen\n  Farah\n\n..."
   }
 }

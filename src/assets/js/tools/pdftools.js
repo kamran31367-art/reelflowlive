@@ -333,7 +333,10 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'btn btn-ghost btn-sm';
-    btn.textContent = glyph;
+    var glyphSpan = document.createElement('span');
+    glyphSpan.setAttribute('aria-hidden', 'true');
+    glyphSpan.textContent = glyph;
+    btn.appendChild(glyphSpan);
     btn.title = label;
     btn.setAttribute('aria-label', aria);
     btn.disabled = disabled;

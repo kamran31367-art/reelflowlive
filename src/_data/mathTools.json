@@ -81,7 +81,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Part = percentage x whole / 100; percentage = part x 100 / whole; whole = part x 100 / percentage.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With percentage = 20 and whole = 125, the part is 20 x 125 / 100 = 25. With part = 25 and whole = 125, the percentage is 25 x 100 / 125 = 20%. With part = 25 and percentage = 20, the whole is 25 x 100 / 20 = 125."
   },
   "percentage-change-calculator": {
     "engine": "math",
@@ -115,7 +116,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Percentage change = (final - original) / original x 100; the original value cannot be zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Original value = 80, Final value = 100), the result is:\nPercentage change result\nOriginal value: 80\nFinal value: 100\nAbsolute change: 20\nPercentage change: 25%\nDirection: increase"
   },
   "reverse-percentage-calculator": {
     "engine": "math",
@@ -165,7 +167,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Original = final / (1 +/- percentage / 100); an increase adds the rate and a decrease subtracts it.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Final value = 120, Change (%) = 20, Direction of change = increase), the result is:\nReverse percentage result\nFinal value: 120\nChange: 20% increase\nOriginal value: 100"
   },
   "discount-calculator": {
     "engine": "math",
@@ -199,7 +202,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Savings = original price x discount / 100; sale price = original price - savings.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Original price = 100, Discount (%) = 25), the result is:\nDiscount result\nOriginal price: 100\nDiscount: 25%\nSavings: 25\nSale price: 75"
   },
   "tip-calculator": {
     "engine": "math",
@@ -242,7 +246,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Tip = bill x tip rate; total = bill + tip; each person pays total / people.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Bill amount = 80, Tip (%) = 18, Number of people = 2), the result is:\nTip result\nBill amount: 80\nTip: 18%\nTip amount: 14.4\nTotal amount: 94.4\nPeople: 2\nAmount per person: 47.2"
   },
   "average-calculator": {
     "engine": "math",
@@ -265,7 +270,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Average = sum of all values / number of values.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Numbers (comma separated) = 4, 8, 15, ...), the result is:\nAverage result\nCount: 6\nSum: 108\nAverage: 18"
   },
   "weighted-average-calculator": {
     "engine": "math",
@@ -294,7 +300,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Weighted average = sum(value x weight) / sum(weights); the two lists must have equal length.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Values (comma separated) = 80, 90, 100, ...), the result is:\nWeighted average result\nCount: 3\nTotal weight: 100\nWeighted average: 93"
   },
   "ratio-calculator": {
     "engine": "math",
@@ -328,7 +335,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Ratios compare quantities; dividing both terms by their GCD gives the simplest whole-number ratio.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (First value = 3, Second value = 7), the result is:\nRatio result\nRatio: 3:7\nFirst / second: 0.42857143\nSecond / first: 2.3333333"
   },
   "proportion-calculator": {
     "engine": "math",
@@ -436,7 +444,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "In a / b = c / d, the cross products are equal: a x d = b x c.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = fourth, First term = 3, Second term = 4, ...), the result is:\nProportion result\nFirst: 3\nSecond: 4\nThird: 9\nFourth: 12\nSolved value: fourth"
   },
   "fraction-calculator": {
     "engine": "math",
@@ -506,7 +515,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Exact integer arithmetic reduces the final fraction; division by a zero denominator is rejected.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Operation = add, First numerator = 1, First denominator = 2, ...), the result is:\nFraction result\nOperation: addition\nResult fraction: 5/6\nMixed number: 5/6\nDecimal: 0.833333333333"
   },
   "fraction-to-decimal-converter": {
     "engine": "math",
@@ -546,7 +556,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Decimal places control rounding from 0 to 12; halves are rounded away from zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Numerator = 3, Denominator = 8, Decimal places = 6), the result is:\nFraction to decimal result\nFraction: 3/8\nDecimal: 0.375\nDecimal places: 6"
   },
   "decimal-to-fraction-converter": {
     "engine": "math",
@@ -570,7 +581,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "The exact entered decimal becomes a numerator over a power of ten, then reduces by the GCD.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Decimal value = 0.125), the result is:\nDecimal to fraction result\nEntered decimal: 0.125\nFraction: 1/8\nMixed number: 1/8\nStandard decimal: 0.125"
   },
   "mixed-number-converter": {
     "engine": "math",
@@ -623,7 +635,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Mixed to improper uses whole x denominator + numerator; the whole-number sign applies to the entire value.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Conversion = toImproper, Whole number = 2, Numerator = 1, ...), the result is:\nMixed number result\nConversion: mixed to improper\nImproper fraction: 7/3\nMixed number: 2 1/3\nDecimal: 2.333333333333"
   },
   "scientific-notation-calculator": {
     "engine": "math",
@@ -682,7 +695,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Scientific notation uses coefficient x 10^exponent; exact decimal input avoids binary rounding.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Conversion = toScientific, Decimal value = 0.00125, Coefficient = 1.25, ...), the result is:\nScientific notation result\nScientific notation: 1.25e-3\nStandard decimal: 0.00125"
   },
   "exponent-calculator": {
     "engine": "math",
@@ -716,7 +730,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "A negative base requires a whole-number exponent; zero cannot have a negative exponent.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Base = 2, Exponent = 10), the result is:\nExponent result\nBase: 2\nExponent: 10\nPower: 1024"
   },
   "square-root-calculator": {
     "engine": "math",
@@ -741,7 +756,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Returns the nonnegative principal root; negative real inputs are outside this calculator’s scope.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Number = 144), the result is:\nSquare root result\nNumber: 144\nSquare root: 12"
   },
   "lcm-calculator": {
     "engine": "math",
@@ -764,7 +780,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "LCM(a, b) = a x b / GCD(a, b); if any input is zero, the LCM is zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole numbers (comma separated) = 12, 18, 30), the result is:\nLCM result\nCount: 3\nLCM: 180"
   },
   "gcd-hcf-calculator": {
     "engine": "math",
@@ -787,7 +804,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "GCD is the greatest positive whole number that divides every input; all-zero input is rejected.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole numbers (comma separated) = 54, 24, 90), the result is:\nGCD/HCF result\nCount: 3\nGCD/HCF: 6"
   },
   "prime-factorization-calculator": {
     "engine": "math",
@@ -812,7 +830,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Supports whole numbers from 2 through 1,000,000,000,000 using trial division by primes and odd candidates.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole number = 360), the result is:\nPrime factorization result\nNumber: 360\nPrime factors: 2 x 2 x 2 x 3 x 3 x 5\nFactorization: 2^3 x 3^2 x 5\nFactor count: 6\nLargest prime factor: 5"
   },
   "prime-number-checker": {
     "engine": "math",
@@ -836,7 +855,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Uses deterministic Miller-Rabin bases valid for every unsigned 64-bit integer.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole number = 18446744073709551557), the result is:\nPrime number result\nNumber: 18446744073709551557\nClassification: Prime"
   },
   "factorial-calculator": {
     "engine": "math",
@@ -861,7 +881,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Exact BigInt arithmetic is used; 0! = 1 and the largest supported input is 1000.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole number (n) = 10), the result is:\nFactorial result\nNumber: 10\nFactorial: 3628800\nDigits: 7\nScientific approximation: 3.6288e+6"
   },
   "arithmetic-sequence-calculator": {
     "engine": "math",
@@ -904,7 +925,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Nth term = first + (n - 1) x difference; sum = n x (first + nth) / 2.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (First term = 3, Common difference = 4, Number of terms = 10), the result is:\nArithmetic sequence result\nFirst term: 3\nCommon difference: 4\nTerms: 10\nNth term: 39\nSum: 210"
   },
   "geometric-sequence-calculator": {
     "engine": "math",
@@ -947,7 +969,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Nth term = first x ratio^(n - 1); ratio = 1 uses the separate sum rule n x first.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (First term = 2, Common ratio = 3, Number of terms = 5), the result is:\nGeometric sequence result\nFirst term: 2\nCommon ratio: 3\nTerms: 5\nNth term: 162\nSum: 242"
   },
   "mean-median-mode-calculator": {
     "engine": "math",
@@ -969,7 +992,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Mode is reported as none when every value is unique; multiple tied modes are all listed.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Numbers (comma separated) = 2, 4, 4, ...), the result is:\nMean, median and mode result\nCount: 8\nSum: 40\nMean: 5\nMedian: 4.5\nMode: 4"
   },
   "standard-deviation-calculator": {
     "engine": "math",
@@ -1007,7 +1031,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Population variance divides by n; sample variance divides by n - 1 and needs at least two values.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Data represents = population, Numbers (comma separated) = 2, 4, ...), the result is:\nStandard deviation result\nMode: population\nCount: 8\nMean: 5\nVariance: 4\nStandard deviation: 2"
   },
   "combination-calculator": {
     "engine": "math",
@@ -1041,7 +1066,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "nCr = n! / (r! x (n - r)!); exact BigInt arithmetic is used and r cannot exceed n.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Total items (n) = 10, Chosen items (r) = 3), the result is:\nCombination result\nn: 10\nr: 3\nCombination: 120"
   },
   "permutation-calculator": {
     "engine": "math",
@@ -1075,7 +1101,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "nPr = n! / (n - r)!; exact BigInt arithmetic is used and r cannot exceed n.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Total items (n) = 10, Arranged items (r) = 3), the result is:\nPermutation result\nn: 10\nr: 3\nPermutation: 720"
   },
   "probability-calculator": {
     "engine": "math",
@@ -1109,7 +1136,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Probability = favorable / total; outcomes must be equally likely and favorable cannot exceed total.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Favorable outcomes = 3, Total outcomes = 10), the result is:\nProbability result\nFavorable outcomes: 3\nTotal outcomes: 10\nProbability: 0.3\nPercentage: 30%\nOdds in favor: 3:7"
   },
   "quadratic-equation-calculator": {
     "engine": "math",
@@ -1152,7 +1180,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Uses the quadratic formula and a scaled discriminant for stability; coefficient a cannot be zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Coefficient a = 1, Coefficient b = -3, Coefficient c = 2), the result is:\nQuadratic equation result\nEquation: 1x^2 + -3x + 2 = 0\nDiscriminant: 1\nRoot 1: 2\nRoot 2: 1\nVertex x: 1.5\nVertex y: -0.25"
   },
   "slope-calculator": {
     "engine": "math",
@@ -1204,7 +1233,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Slope = change in y / change in x; identical points are rejected and vertical lines have undefined slope.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (First point x = 1, First point y = 2, Second point x = 4, ...), the result is:\nSlope result\nPoint 1: 1, 2\nPoint 2: 4, 8\nSlope: 2\nAngle: 63.434949 degrees\nY-intercept: 0\nEquation: y = 2x + 0\nDistance: 6.7082039\nMidpoint: 2.5, 5"
   },
   "linear-equation-solver": {
     "engine": "math",
@@ -1247,7 +1277,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "For ax + b = c, x = (c - b) / a; coefficient a cannot be zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Coefficient a = 2, Constant b = -8, Right side c = 6), the result is:\nLinear equation result\nEquation: 2x + -8 = 6\nCoefficient a: 2\nConstant b: -8\nRight side c: 6\nx: 7\nLeft side check: 6"
   },
   "system-of-equations-solver": {
     "engine": "math",
@@ -1317,7 +1348,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Uses determinant a1*b2 - a2*b1 and Cramer’s rule; a zero determinant is classified by consistency.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Equation 1 coefficient a = 2, Equation 1 coefficient b = 3, Equation 1 right side = 7, ...), the result is:\nSystem solution\nEquation 1: 2x + 3y = 7\nEquation 2: 1x + -1y = 1\nDeterminant: -5\nSolution type: unique\nx: 2\ny: 1"
   },
   "circle-calculator": {
     "engine": "math",
@@ -1342,7 +1374,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Diameter = 2r; circumference = 2*pi*r; area = pi*r^2. All lengths must use the same unit.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Radius = 5), the result is:\nCircle result\nRadius: 5\nDiameter: 10\nCircumference: 31.415927\nArea: 78.539816"
   },
   "triangle-calculator": {
     "engine": "math",
@@ -1471,7 +1504,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "SSS uses the cosine rule and Heron’s formula; SAS uses the included angle; ASA uses the angle sum and sine rule. Angles are in degrees.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Known measurements = sss, Side a = 3, Side b = 4, ...), the result is:\nTriangle result\nMode: SSS\nSide a: 3\nSide b: 4\nSide c: 5\nAngle A: 36.869898 degrees\nAngle B: 53.130102 degrees\nAngle C: 90 degrees\nArea: 6\nPerimeter: 12"
   },
   "pythagorean-theorem-calculator": {
     "engine": "math",
@@ -1555,7 +1589,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "For a right triangle, c^2 = a^2 + b^2; the hypotenuse must be longer than either leg.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = hypotenuse, Leg a = 3, Leg b = 4, ...), the result is:\nPythagorean result\nSolve for: hypotenuse\nLeg a: 3\nLeg b: 4\nHypotenuse c: 5\nArea: 6"
   },
   "distance-between-points-calculator": {
     "engine": "math",
@@ -1653,7 +1688,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Distance is the square root of the sum of squared coordinate changes; 2D mode ignores z.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Dimensions = 2d, First point x = 1, First point y = 2, ...), the result is:\nDistance result\nDimensions: 2D\nChange x: 3\nChange y: 4\nChange z: 0\nDistance: 5"
   },
   "midpoint-calculator": {
     "engine": "math",
@@ -1751,7 +1787,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Each midpoint coordinate is the average of the two matching endpoints; 2D mode ignores z.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Dimensions = 2d, First point x = 1, First point y = 2, ...), the result is:\nMidpoint result\nDimensions: 2D\nMidpoint x: 3\nMidpoint y: 6\nMidpoint z: 0"
   },
   "rectangle-calculator": {
     "engine": "math",
@@ -1785,7 +1822,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Area = width x length; perimeter = 2(width + length); diagonal = sqrt(width^2 + length^2).",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Width = 8, Length = 5), the result is:\nRectangle result\nWidth: 8\nLength: 5\nArea: 40\nPerimeter: 26\nDiagonal: 9.4339811\nLength / width: 0.625"
   },
   "trapezoid-calculator": {
     "engine": "math",
@@ -1846,7 +1884,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Area = average of the parallel bases x height; perimeter adds both bases and both legs.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (First parallel base = 8, Second parallel base = 5, Height = 4, ...), the result is:\nTrapezoid result\nBase A: 8\nBase B: 5\nHeight: 4\nLeg C: 5\nLeg D: 5\nMidsegment: 6.5\nArea: 26\nPerimeter: 23"
   },
   "regular-polygon-calculator": {
     "engine": "math",
@@ -1880,7 +1919,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Supports 3 through 10,000 sides; all sides and angles are equal in a regular polygon.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Number of sides = 6, Side length = 4), the result is:\nRegular polygon result\nSides: 6\nSide length: 4\nPerimeter: 24\nApothem: 3.4641016\nCircumradius: 4\nInterior angle: 120 degrees\nExterior angle: 60 degrees\nArea: 41.569219"
   },
   "cylinder-calculator": {
     "engine": "math",
@@ -1914,7 +1954,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Volume = pi*r^2*h; lateral area = 2*pi*r*h; total surface area includes both circular bases.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Radius = 3, Height = 10), the result is:\nCylinder result\nRadius: 3\nHeight: 10\nBase area: 28.274334\nVolume: 282.74334\nLateral area: 188.49556\nTotal surface area: 245.04423"
   },
   "sphere-calculator": {
     "engine": "math",
@@ -1939,7 +1980,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Surface area = 4*pi*r^2; volume = 4/3*pi*r^3. Radius and height use the same length unit.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Radius = 4), the result is:\nSphere result\nRadius: 4\nDiameter: 8\nSurface area: 201.06193\nVolume: 268.08257"
   },
   "cone-calculator": {
     "engine": "math",
@@ -1973,7 +2015,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Slant height = sqrt(r^2 + h^2); volume = pi*r^2*h/3; total area includes the base.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Base radius = 3, Perpendicular height = 4), the result is:\nCone result\nRadius: 3\nHeight: 4\nSlant height: 5\nBase area: 28.274334\nVolume: 37.699112\nLateral area: 47.12389\nTotal surface area: 75.398224"
   },
   "right-triangle-trigonometry-calculator": {
     "engine": "math",
@@ -2043,7 +2086,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "The selected angle must be acute. Sine, cosine and tangent use the opposite, adjacent and hypotenuse sides.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Angle unit = radians, Acute angle = 0.5, Known side = opposite, ...), the result is:\nTrigonometry result\nAngle unit: radians\nAngle radians: 0.5\nAngle degrees: 28.64789\nOpposite: 5\nAdjacent: 9.1524386\nHypotenuse: 10.429148\nsin: 0.47942554\ncos: 0.87758256\ntan: 0.54630249\ncsc: 2.0858296\nsec: 1.1394939\ncot: 1.8304877"
   },
   "logarithm-calculator": {
     "engine": "math",
@@ -2077,7 +2121,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "log base b of x = ln(x) / ln(b); x must be positive and b must be positive and not equal to 1.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Number (x) = 100, Logarithm base = 10), the result is:\nLogarithm result\nNumber: 100\nBase: 10\nLogarithm: 2\nNatural logarithm: 4.6051702\nBase 10 logarithm: 2"
   },
   "number-base-converter": {
     "engine": "math",
@@ -2125,7 +2170,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Exact BigInt conversion supports signed whole numbers; hexadecimal output uses uppercase digits.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Whole number = 101010, Input base = 2), the result is:\nBase conversion result\nInput base: 2\nInput value: 101010\nBinary: 101010\nOctal: 52\nDecimal: 42\nHexadecimal: 2A"
   },
   "2x2-matrix-calculator": {
     "engine": "math",
@@ -2177,7 +2223,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Determinant = ad - bc; a zero determinant means the matrix is singular and has no inverse.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Row 1 column 1 (a) = 4, Row 1 column 2 (b) = 7, Row 2 column 1 (c) = 2, ...), the result is:\nMatrix result\nMatrix: [4, 7; 2, 6]\nDeterminant: 10\nInverse row 1: 0.6, -0.7\nInverse row 2: -0.2, 0.4"
   },
   "simple-interest-calculator": {
     "engine": "math",
@@ -2220,7 +2267,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Interest = principal x annual rate x years / 100; no currency conversion or fees are included.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Principal amount = 1000, Annual interest rate (%) = 5, Time (years) = 2), the result is:\nSimple interest result\nPrincipal: 1000\nAnnual rate: 5%\nYears: 2\nInterest: 100\nTotal amount: 1100"
   },
   "compound-interest-calculator": {
     "engine": "math",
@@ -2291,7 +2339,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Amount = P(1 + r/n)^(n*t); fees, taxes, deposits and withdrawals are excluded.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Principal amount = 1000, Annual interest rate (%) = 5, Time (years) = 10, ...), the result is:\nCompound interest result\nPrincipal: 1000\nAnnual rate: 5%\nYears: 10\nCompounding periods per year: 12\nInterest: 647.0095\nAmount: 1647.0095\nEffective annual rate: 5.1161898%"
   },
   "loan-emi-calculator": {
     "engine": "math",
@@ -2334,7 +2383,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Uses a fixed monthly rate and equal monthly payments; fees and insurance are excluded.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Loan principal = 200000, Annual interest rate (%) = 9, Loan tenure (months) = 240), the result is:\nLoan EMI result\nPrincipal: 200000\nAnnual rate: 9%\nMonths: 240\nMonthly rate: 0.0075\nMonthly payment: 1799.4519\nTotal payment: 431868.46\nTotal interest: 231868.46"
   },
   "roi-calculator": {
     "engine": "math",
@@ -2377,7 +2427,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "ROI = (final - initial) / initial x 100; annualized return assumes a positive initial and final value.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Initial investment = 1000, Final value = 1250, Investment period (years) = 2), the result is:\nROI result\nInitial investment: 1000\nFinal value: 1250\nYears: 2\nNet profit: 250\nROI: 25%\nAnnualized return: 11.803399%"
   },
   "profit-margin-markup-calculator": {
     "engine": "math",
@@ -2411,6 +2462,7 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Inputs stay on this device. Check the formula and assumptions with every result.",
     "outputNote": "Markup divides profit by cost; margin divides profit by selling price. Margin is undefined at a zero selling price.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Cost price = 80, Selling price = 100), the result is:\nMargin and markup result\nCost price: 80\nSelling price: 100\nProfit: 20\nMargin: 20%\nMarkup: 25%"
   }
 }

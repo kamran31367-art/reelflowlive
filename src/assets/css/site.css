@@ -84,11 +84,11 @@ button { cursor: pointer; }
 .header-spacer { flex: 1; }
 .badge-free {
   display: inline-flex; align-items: center; gap: 7px;
-  background: var(--mint); color: var(--mint-ink);
+  background: var(--mint); color: #047857;
   border: 1px solid #c9ecdc; border-radius: 999px;
   padding: 6px 12px; font-size: 12.5px; font-weight: 650;
 }
-.badge-free i { width: 7px; height: 7px; border-radius: 50%; background: var(--mint-ink); }
+.badge-free i { width: 7px; height: 7px; border-radius: 50%; background: #047857; }
 .nav-toggle {
   display: none; margin-left: auto; width: 38px; height: 38px;
   border: 1px solid var(--line); border-radius: 10px; background: #fff;
@@ -543,6 +543,7 @@ output.output-box, textarea.output-box { width: 100%; min-height: 150px; resize:
   .file-row > img { width: 40px; height: 40px; }
   .file-actions { grid-column: 1 / -1; justify-content: flex-end; }
   .pane { padding: 16px; }
+  .input, .select, .textarea { font-size: 16px; }
   .split-actions .spacer { display: none; }
   .split-actions .btn, .split-actions .split-actions > a { flex: 1 1 auto; }
   .summary-bar { flex-direction: column; align-items: flex-start; }
@@ -903,3 +904,7 @@ div[style*="position:fixed"][class*="ad"] {
 .account-bar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .account-bar-text { font-size: 14px; color: #475569; }
 .account-bar-actions { display: flex; gap: 8px; align-items: center; }
+
+.search-trigger{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;color:#0f172a;cursor:pointer;margin-right:8px;}
+.search-trigger svg{width:18px;height:18px;}
+.search-trigger:hover{background:#f1f5f9;}

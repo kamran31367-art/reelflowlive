@@ -21,7 +21,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses standard atomic weights. Hydrates and bracketed groups are supported.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "For H2O: (2 x 1.008) + 15.999 = 18.015 g/mol."
   },
   "chemical-formula-parser": {
     "engine": "chemistry",
@@ -45,7 +46,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Supports brackets, parentheses, hydrate dots and common charge notation.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Chemical formula = Ca(OH)2), the result is:\nParsed formula\nInput: Ca(OH)2\nElement counts: Ca=1, H=2, O=2\nTotal atoms: 5\nMolar mass: 74.092 g/mol\nNet charge: 0\nBrackets, hydrate multipliers and common charge notation are supported."
   },
   "percent-composition-calculator": {
     "engine": "chemistry",
@@ -77,7 +79,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Percentages may differ slightly from 100% because of atomic-weight precision and rounding.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Chemical formula = H2O, Decimal places = 4), the result is:\nPercent composition\nH: 11.1907% (2.016 g/mol)\nO: 88.8093% (15.999 g/mol)\nMolar mass: 18.015 g/mol\nRounded percentages may not total exactly 100%."
   },
   "empirical-formula-calculator": {
     "engine": "chemistry",
@@ -112,7 +115,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Enter symbol=percentage pairs. Percentages should total approximately 100%.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Element percentages = C=40.00, H=6.71, O=53.29, ...), the result is:\nEmpirical formula result\nTotal percentage: 100%\nEmpirical formula: CH2O\nEmpirical formula mass: 30.026 g/mol\nC: ratio 1\nH: ratio 2\nO: ratio 1\nRatios are reduced to the smallest whole-number subscripts."
   },
   "chemical-equation-balancer": {
     "engine": "chemistry",
@@ -137,7 +141,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Balances atom counts and ionic charge when charged species are present. It does not predict whether a reaction occurs or identify products.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Unbalanced equation = H2 + O2 -> H2O), the result is:\nBalanced equation\nEquation: 2H2 + O2 -> 2H2O\nCoefficient check: Atoms balanced\nReactant terms: 2\nProduct terms: 1\nThis balances the written species; it does not predict reaction products or conditions."
   },
   "stoichiometry-calculator": {
     "engine": "chemistry",
@@ -194,7 +199,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "The equation must already be balanced. The known amount applies to the first reactant; the target formula must appear on the product side.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Balanced equation = 2H2 + O2 -> 2H2O, Known amount = 4, Known unit = g, ...), the result is:\nStoichiometry result\nBalanced equation: 2H2 + O2 -> 2H2O\nKnown substance: H2 (first reactant)\nKnown amount: 4 g\nKnown moles: 1.984127 mol\nMole ratio: 2 mol H2O / 2 mol H2\nProduct amount: 1.984127 mol\nProduct mass: 35.744048 g\nAssumes complete reaction and 100% yield.\nThe known amount applies to the first reactant; other reactants are assumed to be in excess."
   },
   "limiting-reagent-calculator": {
     "engine": "chemistry",
@@ -242,7 +248,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "The equation must already be balanced. Enter one amount per reactant, in equation order, separated by commas.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Balanced equation = 2H2 + O2 -> 2H2O, Reactant amounts in equation order = 4, 32, ...), the result is:\nLimiting reagent result\nBalanced equation: 2H2 + O2 -> 2H2O\nLimiting reactant: H2\nReaction extent: 0.99206349 mol\nH2: 1.984127 mol available; 0 mol remaining (0 g)\nO2: 1.0000625 mol available; 0.0079990118 mol remaining (0.256 g)\nProduct H2O: 1.984127 mol (35.744 g)\nAssumes complete reaction and no side reactions."
   },
   "percent-yield-calculator": {
     "engine": "chemistry",
@@ -296,7 +303,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Actual yield above 100% is reported with a warning because it usually indicates measurement or purity error.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Theoretical yield = 18, Actual yield = 15, Yield unit = g), the result is:\nPercent yield result\nTheoretical yield: 18 g\nActual yield: 15 g\nPercent yield: 83.3333%\nProduct loss: 3 g\nPercent yield = actual yield ÷ theoretical yield × 100."
   },
   "molarity-calculator": {
     "engine": "chemistry",
@@ -371,7 +379,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Solution volume is the final volume after the solute dissolves, not the solvent volume.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solute input = mass, Solute mass (g) or moles = 10, Molar mass (g/mol) = 40, ...), the result is:\nMolarity result\nSolute amount: 10 g\nMoles of solute: 0.25 mol\nSolution volume: 0.5 L\nMolarity: 0.5 mol/L\nUse the final solution volume after dissolving the solute."
   },
   "dilution-calculator": {
     "engine": "chemistry",
@@ -491,7 +500,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Both concentration values must use the same unit. Both volume values must use the same unit.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = v2, Initial concentration C1 = 2, Final concentration C2 = 0.5, ...), the result is:\nDilution result\nEquation: C1V1 = C2V2\nC1: 2 mol/L\nV1: 100 mL\nC2: 0.5 mol/L\nV2: 400 mL\nDilution factor: 4×\nConcentration units must match each other, and volume units must match each other."
   },
   "solution-preparation-calculator": {
     "engine": "chemistry",
@@ -575,7 +585,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "For a solid, dissolve the calculated mass and then make up to the final volume.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Preparation method = solid, Target concentration (mol/L) = 0.1, Final solution volume = 250, ...), the result is:\nSolution preparation recipe\nTarget concentration: 0.1 mol/L\nFinal volume: 250 mL\nRequired moles: 0.025 mol\nSolute mass: 1 g\nDissolve the solute in less than the final volume, then make up to the final volume."
   },
   "concentration-converter": {
     "engine": "chemistry",
@@ -706,7 +717,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Conversions between mass fraction and mass or molar concentration use density. Fraction-to-fraction conversions do not need density.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Concentration value = 1, From unit = mol/L, To unit = mmol/L, ...), the result is:\nConcentration conversion\nInput: 1 mol/L\nOutput: 1000 mmol/L\nMolar mass: not required\nSolution density: not required\nFor very dilute aqueous solutions, ppm is approximately mg/L."
   },
   "ph-calculator": {
     "engine": "chemistry",
@@ -774,7 +786,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Ignores activity coefficients. Strong and weak electrolyte calculations include water autoionization through charge balance.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solution type = strong-acid, Formal concentration (mol/L) = 0.1, Ka or Kb = 0.000018, ...), the result is:\npH result\nSolution type: strong acid\nFormal concentration: 0.1 mol/L\nHydrogen ion concentration: 0.1 mol/L\npOH: 13\npH: 1\nIdeal behaviour is assumed; activity coefficients are ignored.\nWater autoionization is included through charge balance.\nKw is fixed at 1×10^-14, so the entered temperature is contextual rather than a correction."
   },
   "buffer-ph-calculator": {
     "engine": "chemistry",
@@ -826,7 +839,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses equilibrium concentrations. Temperature changes can shift pKa, so the entered pKa must match the experiment.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Acid pKa = 4.76, Weak acid concentration (mol/L) = 0.1, Conjugate base concentration (mol/L) = 0.1, ...), the result is:\nBuffer pH result\npKa: 4.76\nAcid concentration: 0.1 mol/L\nBase concentration: 0.1 mol/L\nBase/acid ratio: 1\npH: 4.76\nAcid/base ratio note: useful buffer range\nUses the Henderson–Hasselbalch equation with equilibrium concentrations.\nThe ratio alone does not measure buffer capacity; very dilute buffers may have little practical capacity.\nUse a pKa measured at the same temperature as the solution."
   },
   "ideal-gas-calculator": {
     "engine": "chemistry",
@@ -966,7 +980,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Temperature is converted to kelvin. The ideal gas model is approximate at high pressure or low temperature.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = n, Moles n = 1, Pressure P = 101.325, ...), the result is:\nIdeal gas result\nSolved value: n\nPressure: 101.325 kPa\nVolume: 24.465 L\nTemperature: 298.15 K (25 C)\nMoles: 0.9999835 mol\nGas constant: 8.314462618 L kPa mol^-1 K^-1\nPV = nRT. The ideal gas model is approximate at high pressure or low temperature."
   },
   "gas-law-converter": {
     "engine": "chemistry",
@@ -1188,7 +1203,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Leave one relevant final value blank to solve for it, or fill every relevant value to check the state. Temperature uses kelvin.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Gas law = combined, Initial pressure P1 = 100, Initial pressure unit = kPa, ...), the result is:\nGas law conversion\nLaw: combined\nP1: 100 kPa\nP2: 120 kPa\nV1: 10 L\nV2: 9.0320868 L\nT1: 298.15 K\nT2: 323.15 K\nSolved value: V2\nTemperature is measured in kelvin and the amount of gas is constant.\nIrrelevant fields are ignored for the selected law."
   },
   "chemistry-unit-converter": {
     "engine": "chemistry",
@@ -1477,7 +1493,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Conversions use recognised unit factors and exact Celsius, Kelvin and Fahrenheit offsets.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value to convert = 1, From unit = m, To unit = cm), the result is:\nChemistry unit conversion\nCategory: length\nInput: 1 m\nOutput: 100 cm\nConversion detail: multiply by 100\nTemperature uses exact offsets; other categories use recognised unit factors."
   },
   "titration-calculator": {
     "engine": "chemistry",
@@ -1571,7 +1588,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Assumes the equivalence point, complete reaction and the entered stoichiometric ratio.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Calculation = find-analyte, Titrant concentration (mol/L) = 0.1, Titrant volume used = 25, ...), the result is:\nTitration result\nAnalyte concentration: 0.05 mol/L\nTitrant concentration: 0.1 mol/L\nTitrant volume: 25 mL\nAnalyte volume: 50 mL\nEquivalence ratio: 1\nAssumes complete reaction at the equivalence point."
   },
   "half-life-calculator": {
     "engine": "chemistry",
@@ -1675,7 +1693,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses first-order exponential decay. The time unit applies to both half-life and elapsed time.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = remaining, Half-life = 10, Elapsed time = 20, ...), the result is:\nHalf-life result\nHalf-life: 10 days\nElapsed time: 20 day\nInitial amount: 100\nRemaining amount: 25\nRemaining fraction: 0.25\nDecay constant: 0.069314718 day^-1\nUses first-order exponential decay."
   },
   "boiling-freezing-point-calculator": {
     "engine": "chemistry",
@@ -1785,7 +1804,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses the entered solute molar mass. Ideal dilute behaviour is assumed.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Effect = boiling, Solvent = water, Solute mass (g) = 10, ...), the result is:\nColligative property result\nSolvent: Water\nSolute moles: 0.17111567 mol\nMolality: 0.34223135 mol/kg\nVan t Hoff factor: 1\nKb: 0.512 C kg/mol\nBoiling-point elevation: 0.17522 C\nNew boiling point: 100.17522 C\nAssumes a non-volatile solute and ideal dilute-solution behaviour."
   },
   "arrhenius-equation-calculator": {
     "engine": "chemistry",
@@ -1882,7 +1902,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Activation energy must be in J/mol. Temperatures are converted to kelvin before calculation.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = find-k2, Initial rate constant k1 = 0.01, Initial temperature T1 = 298, ...), the result is:\nArrhenius result\nSolved value: k2\nk1: 0.01\nT1: 298 K\nk2: 0.019255129\nT2: 308 K\nActivation energy: 50000 J/mol\nRate ratio k2/k1: 1.9255129\nln(k2/k1) = -Ea/R × (1/T2 - 1/T1).\nThe pre-exponential factor is assumed constant."
   },
   "reaction-enthalpy-calculator": {
     "engine": "chemistry",
@@ -1948,7 +1969,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Formation values must match every term from left to right. Bond energies are positive magnitudes and results are estimates.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Method = formation, Reaction equation = 2H2 + O2 -> 2H2O, Formation enthalpies in term order = 0, ...), the result is:\nReaction enthalpy result\nBalanced equation: 2H2 + O2 -> 2H2O\nProducts sum: -571.66 kJ/mol\nReactants sum: 0 kJ/mol\nDelta H: -571.66 kJ/mol\nReaction type: exothermic\nFormation values must use the same standard state and units.\nElements in their standard states have zero standard formation enthalpy."
   },
   "radioactive-decay-calculator": {
     "engine": "chemistry",
@@ -2083,6 +2105,7 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Preset half-lives are rounded reference values. Use a measured half-life for precise laboratory work.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Isotope = carbon-14, Custom half-life = , Elapsed time = 5730, ...), the result is:\nRadioactive decay result\nIsotope: Carbon-14\nHalf-life: 5730 year\nElapsed time: 5730 year\nElapsed half-lives: 1\nInitial value: 100 g\nRemaining value: 50 g\nRemaining percent: 50%\nDecay constant: 0.00012096809 year^-1\nPreset half-lives are rounded reference values.\nIf the input is activity in Bq, the remaining value is also activity in Bq."
   }
 }

@@ -1,7 +1,19 @@
 (function () {
   'use strict';
 
-  var root = document.getElementById('pdfSuite');
+  var lib = (typeof window !== 'undefined' && window.PDFLib) ? window.PDFLib : null;
+
+  if (typeof window !== 'undefined') {
+    window.PDF_SUITE_INTERNAL = {
+      parseRangeSequence: typeof parseRangeSequence === 'function' ? parseRangeSequence : undefined,
+      parseRanges: typeof parseRanges === 'function' ? parseRanges : undefined,
+      pageGeometry: typeof pageGeometry === 'function' ? pageGeometry : undefined,
+      visualToPagePoint: typeof visualToPagePoint === 'function' ? visualToPagePoint : undefined,
+      rotatedBounds: typeof rotatedBounds === 'function' ? rotatedBounds : undefined
+    };
+  }
+
+  var root = (typeof document !== 'undefined' && document && typeof document.getElementById === 'function') ? document.getElementById('pdfSuite') : null;
   if (!root) return;
 
   var configNode = document.getElementById('pdfSuiteConfig');
@@ -941,13 +953,19 @@
     var up = document.createElement('button');
     up.type = 'button';
     up.className = 'btn btn-ghost btn-sm';
-    up.textContent = '←';
+    var upGlyph = document.createElement('span');
+    upGlyph.setAttribute('aria-hidden', 'true');
+    upGlyph.textContent = '←';
+    up.appendChild(upGlyph);
     up.setAttribute('aria-label', 'Move page ' + (pageIndex + 1) + ' earlier');
     up.disabled = orderPosition === 0;
     var down = document.createElement('button');
     down.type = 'button';
     down.className = 'btn btn-ghost btn-sm';
-    down.textContent = '→';
+    var downGlyph = document.createElement('span');
+    downGlyph.setAttribute('aria-hidden', 'true');
+    downGlyph.textContent = '→';
+    down.appendChild(downGlyph);
     down.setAttribute('aria-label', 'Move page ' + (pageIndex + 1) + ' later');
     down.disabled = orderPosition === Math.min(record.count, MAX_PREVIEW_PAGES) - 1;
     up.addEventListener('click', function () { moveOrder(orderPosition, -1, record); });

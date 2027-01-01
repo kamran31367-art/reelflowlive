@@ -118,7 +118,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses exact international inch, foot, yard, mile and nautical-mile definitions.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = mi, To unit = km), the result is:\nLength conversion\nInput: 1 mi\nOutput: 1.609344 km\nConversion factor: 1.609344"
   },
   "mass-weight-converter": {
     "engine": "physics",
@@ -273,7 +274,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Mass and weight are different quantities; cross-conversion uses the gravity you provide.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = lb, To unit = kg, ...), the result is:\nMass and weight conversion\nInput: 1 lb\nOutput: 0.45359237 kg\nGravity: not required"
   },
   "area-converter": {
     "engine": "physics",
@@ -394,7 +396,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Square-unit conversions use the square of the corresponding exact length conversion.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = acre, To unit = m2), the result is:\nArea conversion\nInput: 1 acre\nOutput: 4046.8564 m2\nConversion factor: 4046.8564"
   },
   "volume-capacity-converter": {
     "engine": "physics",
@@ -531,7 +534,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "US and imperial gallon, quart, pint and fluid-ounce definitions are kept separate.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = usGal, To unit = L), the result is:\nVolume conversion\nInput: 1 usGal\nOutput: 3.7854118 L\nConversion factor: 3.7854118"
   },
   "time-duration-converter": {
     "engine": "physics",
@@ -644,7 +648,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "A year is defined as a Julian year of exactly 365.25 days.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 2, From unit = h, To unit = min), the result is:\nTime conversion\nInput: 2 h\nOutput: 120 min\nConversion factor: 60"
   },
   "speed-velocity-converter": {
     "engine": "physics",
@@ -733,7 +738,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Converts speed magnitude; direction is not represented.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 60, From unit = mph, To unit = kmph), the result is:\nSpeed conversion\nInput: 60 mph\nOutput: 96.56064 kmph\nConversion factor: 1.609344"
   },
   "acceleration-converter": {
     "engine": "physics",
@@ -806,7 +812,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "One standard gravity is exactly 9.80665 m/s2.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = g, To unit = mps2), the result is:\nAcceleration conversion\nInput: 1 g\nOutput: 9.80665 mps2\nConversion factor: 9.80665"
   },
   "temperature-converter": {
     "engine": "physics",
@@ -879,7 +886,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Temperature scales use offset conversions and cannot fall below absolute zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 32, From unit = F, To unit = C), the result is:\nTemperature conversion\nInput: 32 F\nOutput: 0 C\nAbsolute temperature: 273.15 K"
   },
   "pressure-converter": {
     "engine": "physics",
@@ -1000,7 +1008,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses standard atmospheric pressure and conventional mmHg, torr and inHg definitions.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = atm, To unit = kPa), the result is:\nPressure conversion\nInput: 1 atm\nOutput: 101.325 kPa\nConversion factor: 101.325"
   },
   "force-converter": {
     "engine": "physics",
@@ -1089,7 +1098,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Kilogram-force and pound-force use standard gravity.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = lbf, To unit = N), the result is:\nForce conversion\nInput: 1 lbf\nOutput: 4.4482216 N\nConversion factor: 4.4482216"
   },
   "energy-work-heat-converter": {
     "engine": "physics",
@@ -1210,7 +1220,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Calories use the thermochemical definition; electronvolts use the exact SI conversion.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = kWh, To unit = MJ), the result is:\nEnergy conversion\nInput: 1 kWh\nOutput: 3.6 MJ\nConversion factor: 3.6\nConvention: cal and kcal are thermochemical (1 cal = 4.184 J); 1 eV = 1.602176634e-19 J exactly; BTU is the International Table definition (1055.05585262 J); 1 Wh = 3600 J."
   },
   "power-converter": {
     "engine": "physics",
@@ -1299,7 +1310,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Horsepower means mechanical horsepower; power is energy transferred per unit time.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = hp, To unit = W), the result is:\nPower conversion\nInput: 1 hp\nOutput: 745.69987 W\nConversion factor: 745.69987\nConvention: BTU/hour uses the International Table BTU; calorie/second uses the thermochemical calorie."
   },
   "density-specific-gravity-converter": {
     "engine": "physics",
@@ -1398,7 +1410,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Specific gravity is dimensionless and needs a reference density when converted to or from density.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = gcm3, To unit = kgm3, ...), the result is:\nDensity and specific gravity conversion\nInput: 1 gcm3\nOutput: 1000 kgm3\nReference density: not required"
   },
   "torque-converter": {
     "engine": "physics",
@@ -1495,7 +1508,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Torque is force multiplied by perpendicular lever-arm distance.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 1, From unit = lbfFt, To unit = Nm), the result is:\nTorque conversion\nInput: 1 lbfFt\nOutput: 1.3558179 Nm\nConversion factor: 1.3558179"
   },
   "frequency-angular-velocity-converter": {
     "engine": "physics",
@@ -1584,7 +1598,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "One revolution is 2 pi radians and one hertz is one cycle per second.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Value = 60, From unit = rpm, To unit = Hz), the result is:\nFrequency and angular velocity conversion\nInput: 60 rpm\nOutput: 1 Hz\nConversion factor: 0.016666667"
   },
   "speed-distance-time-calculator": {
     "engine": "physics",
@@ -1715,7 +1730,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses average speed = distance / time; only fields needed by the selected solve mode are read.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = speed, Distance = 100, Distance unit = m, ...), the result is:\nSpeed, distance and time result\nSpeed: 5 mps\nDistance: 100 m\nTime: 20 s\nSolved value: speed"
   },
   "acceleration-calculator": {
     "engine": "physics",
@@ -1839,7 +1855,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Assumes constant acceleration; acceleration = (final velocity - initial velocity) / time.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With initial velocity 0 m/s, final velocity 20 m/s and time 4 s, acceleration = (20 - 0) / 4 = 5 m/s^2."
   },
   "force-weight-calculator": {
     "engine": "physics",
@@ -1977,7 +1994,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Force mode uses F = ma; weight mode uses W = mg. Irrelevant values from the other mode are ignored.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Calculation = force, Solve for = force, Mass (kg) = 10, ...), the result is:\nForce and weight result\nMode: force\nMass: 10 kg\nForce: 20 N\nAcceleration: 2 m/s2\nSolved value: force"
   },
   "work-power-calculator": {
     "engine": "physics",
@@ -2058,7 +2076,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses work = force x distance and power = work / time; signs follow the chosen force direction.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = work, Force (N) = 50, Distance (m) = 3, ...), the result is:\nWork and power result\nSolved value: work\nForce: 50 N\nDistance: 3 m\nWork: 150 J"
   },
   "momentum-impulse-calculator": {
     "engine": "physics",
@@ -2160,7 +2179,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Momentum is mass x velocity; impulse equals force x time or the change in momentum.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Calculate = momentum, Impulse method = force, Mass (kg) = 2, ...), the result is:\nMomentum and impulse result\nSolved value: momentum\nMass: 2 kg\nVelocity: 3 m/s\nMomentum: 6 kg m/s"
   },
   "kinetic-potential-energy-calculator": {
     "engine": "physics",
@@ -2259,7 +2279,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Kinetic energy is 0.5mv2, gravitational energy is mg change in height, and spring energy is 0.5kx2.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Energy type = kinetic, Mass (kg) = 2, Velocity (m/s) = 3, ...), the result is:\nMechanical energy result\nEnergy type: kinetic\nMass: 2 kg\nVelocity: 3 m/s\nKinetic energy: 9 J\nEnergy: 9 J"
   },
   "free-fall-calculator": {
     "engine": "physics",
@@ -2331,7 +2352,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses positive downward motion and ignores air resistance; a negative initial velocity means upward motion.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = time, Height or distance (m) = 20, Time (s) = 2.019, ...), the result is:\nFree-fall result\nGravity: 9.80665 m/s2\nInitial velocity: 0 m/s\nSolved value: time\nDistance: 20 m\nTime: 2.01962 s"
   },
   "centripetal-force-calculator": {
     "engine": "physics",
@@ -2407,7 +2429,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses F = mv2/r and assumes a circular path with the given speed magnitude.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = force, Mass (kg) = 2, Speed (m/s) = 10, ...), the result is:\nCentripetal force result\nForce: 40 N\nMass: 2 kg\nSpeed: 10 m/s\nRadius: 5 m\nSolved value: force"
   },
   "pendulum-calculator": {
     "engine": "physics",
@@ -2470,7 +2493,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses T = 2 pi sqrt(L/g) for a simple pendulum at small angles with negligible air resistance.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = period, Length (m) = 1, Gravity (m/s2) = 9.80665, ...), the result is:\nSimple pendulum result\nPeriod: 2.0064093 s\nLength: 1 m\nGravity: 9.80665 m/s2\nSolved value: period"
   },
   "mechanical-advantage-calculator": {
     "engine": "physics",
@@ -2573,7 +2597,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Results are ideal values and ignore friction, deformation and real rope or machine losses.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Machine = lever, Effort force (N) = 100, Load force (N) = 400, ...), the result is:\nMechanical advantage result\nMachine mode: lever\nEffort arm: 2 m\nLoad arm: 0.5 m\nMechanical advantage: 4"
   },
   "density-calculator": {
     "engine": "physics",
@@ -2636,7 +2661,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses density = mass / volume; keep mass, volume and density units consistent.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = density, Mass (kg) = 10, Volume (m3) = 2, ...), the result is:\nDensity result\nDensity: 5 kg/m3\nMass: 10 kg\nVolume: 2 m3\nSolved value: density"
   },
   "hydrostatic-pressure-calculator": {
     "engine": "physics",
@@ -2712,7 +2738,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Computes gauge pressure p = rho g h; absolute pressure also includes atmospheric pressure.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = pressure, Gauge pressure (Pa) = 98066.5, Depth (m) = 10, ...), the result is:\nHydrostatic pressure result\nPressure: 98066.5 Pa\nDepth: 10 m\nDensity: 1000 kg/m3\nGravity: 9.80665 m/s2\nSolved value: pressure"
   },
   "buoyancy-calculator": {
     "engine": "physics",
@@ -2784,7 +2811,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Uses buoyant force = fluid density x gravity x displaced volume for a submerged object.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = force, Buoyant force (N) = 98.0665, Displaced volume (m3) = 0.01, ...), the result is:\nBuoyancy result\nBuoyant force: 98.0665 N\nVolume: 0.01 m3\nDensity: 1000 kg/m3\nGravity: 9.80665 m/s2\nSolved value: force"
   },
   "ohms-law-calculator": {
     "engine": "physics",
@@ -2860,7 +2888,8 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "For a DC resistive circuit: V = IR and P = VI. Resistance must be greater than zero.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = current, Voltage (V) = 12, Current (A) = 2, ...), the result is:\nOhm law result\nVoltage: 12 V\nCurrent: 2 A\nResistance: 6 ohm\nPower: 24 W\nSolved value: current"
   },
   "series-parallel-resistance-calculator": {
     "engine": "physics",
@@ -2944,6 +2973,7 @@
     "emptyText": "Adjust the inputs to calculate a result.",
     "note": "Use consistent units and check the assumptions shown with the result.",
     "outputNote": "Series resistances add; parallel resistances use the reciprocal-sum rule. Up to 100 resistors are supported.",
-    "downloadExt": "txt"
+    "downloadExt": "txt",
+    "example": "With default inputs (Solve for = equivalent, Connection = parallel, Resistor values (comma separated) = 6, ...), the result is:\nSeries and parallel resistance result\nMode: parallel\nKnown resistors: 6, 3 ohm\nKnown equivalent: 2 ohm\nEquivalent resistance: 2 ohm\nSolved value: equivalent"
   }
 }

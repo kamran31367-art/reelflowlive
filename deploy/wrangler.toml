@@ -1,0 +1,9 @@
+name = "reelflow-error-reporter"
+main = "error-reporter.worker.js"
+compatibility_date = "2026-01-01"
+
+# Optional: bind a KV namespace to store reports for 30 days.
+# Create with: wrangler kv namespace create ERRORS
+# [[kv_namespaces]]
+# binding = "ERRORS"
+# id = "YOUR_KV_NAMESPACE_ID"
