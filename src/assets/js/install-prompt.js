@@ -20,6 +20,7 @@
     var banner = document.createElement('div');
     banner.id = 'installBanner';
     banner.setAttribute('role', 'status');
+    banner.setAttribute('aria-live', 'polite');
     banner.style.cssText = 'position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:200;background:#1e293b;color:#fff;padding:12px 16px;border-radius:10px;display:flex;gap:12px;align-items:center;font-size:13px;box-shadow:0 8px 24px rgba(0,0,0,.25);';
 
     var text = document.createElement('span');
@@ -34,6 +35,9 @@
       if (!deferredPrompt) return;
       deferredPrompt.prompt();
       deferredPrompt.userChoice.then(function () {
+        deferredPrompt = null;
+        hideBanner();
+      }).catch(function () {
         deferredPrompt = null;
         hideBanner();
       });
