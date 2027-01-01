@@ -46,16 +46,14 @@
   function injectFavTool() {
     var ws = document.querySelector('.workspace');
     if (!ws) return;
-    if (document.getElementById('toolFav')) return;
     var actions = document.querySelector('.split-actions');
     if (!actions) return;
+    if (document.getElementById('toolFav')) return;
     var h1 = document.querySelector('h1');
     var name = h1 ? h1.textContent.trim() : (document.title || '').replace(/\s*[-–].*$/, '').trim();
     var url = location.pathname;
-    var btn = document.createElement('button');
-    btn.id = 'toolFav';
-    btn.type = 'button';
-    btn.className = 'btn btn-ghost';
+    var btn = window.CT.injectButton(actions, 'toolFav', '☆ Favorite', null);
+    if (!btn) return;
     function render() { btn.textContent = isFav(url) ? '★ Favorited' : '☆ Favorite'; }
     render();
     btn.addEventListener('click', function () {
@@ -63,7 +61,6 @@
       render();
       if (window.CT && window.CT.toast) window.CT.toast(isFav(url) ? 'Added to favorites.' : 'Removed from favorites.');
     });
-    actions.appendChild(btn);
   }
 
 
@@ -133,6 +130,5 @@
     renderHome();
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
-  else setTimeout(init, 0);
+  window.CT.ready(init);
 })();

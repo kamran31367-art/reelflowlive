@@ -46,19 +46,9 @@
   function injectShareButton(config, runId) {
     // Add a Share button to the result action row if not already present.
     if (document.getElementById('toolShare')) return;
-    var rows = document.querySelectorAll('.split-actions');
-    var targetRow = null;
-    for (var i = 0; i < rows.length; i++) {
-      if (rows[i].querySelector('#' + runId) || rows[i].querySelector('button[id$="Download"]')) { targetRow = rows[i]; }
-    }
-    if (!targetRow && rows.length) targetRow = rows[rows.length - 1];
+    var targetRow = root.CT.findActionRow(runId);
     if (!targetRow) return;
-    var btn = document.createElement('button');
-    btn.id = 'toolShare';
-    btn.type = 'button';
-    btn.className = 'btn btn-ghost';
-    btn.textContent = 'Share';
-    btn.addEventListener('click', function () {
+    root.CT.injectButton(targetRow, 'toolShare', 'Share', function () {
       var url = buildShareUrl(config);
       var copied = false;
       if (root.CT && root.CT.copy) {
@@ -75,7 +65,6 @@
       // Also update the address bar without reloading.
       try { history.replaceState(null, '', url); } catch (e) { /* ignore */ }
     });
-    targetRow.appendChild(btn);
   }
 
   function init() {
@@ -106,6 +95,5 @@
     }
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
-  else setTimeout(init, 0);
+  root.CT.ready(init);
 })();

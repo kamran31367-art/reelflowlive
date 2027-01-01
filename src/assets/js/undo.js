@@ -35,13 +35,10 @@
     var skipSave = false;
     try { stack = JSON.parse(sessionStorage.getItem(key) || '[]') || []; } catch (e) { stack = []; }
 
-    // Undo button
     if (document.getElementById('toolUndo')) return;
-    var btn = document.createElement('button');
-    btn.id = 'toolUndo';
-    btn.type = 'button';
-    btn.className = 'btn btn-ghost';
-    btn.textContent = 'Undo';
+    var btn = window.CT.injectButton(actions, 'toolUndo', 'Undo', null);
+    if (!btn) return;
+
     function updateState() { btn.disabled = stack.length <= 1; btn.style.opacity = stack.length <= 1 ? '0.5' : '1'; }
     updateState();
 
@@ -69,9 +66,7 @@
       setTimeout(function () { runBtn.click(); }, 30);
     });
 
-    actions.appendChild(btn);
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
-  else setTimeout(init, 0);
+  window.CT.ready(init);
 })();

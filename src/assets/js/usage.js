@@ -79,6 +79,5 @@
     renderHome();
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
-  else setTimeout(init, 0);
+  window.CT.ready(init);
 })();

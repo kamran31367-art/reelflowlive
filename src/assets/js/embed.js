@@ -7,13 +7,7 @@
     }
 
     var actions = document.querySelector('.split-actions');
-    if (!actions || document.getElementById('toolEmbed')) return;
-    var btn = document.createElement('button');
-    btn.id = 'toolEmbed';
-    btn.type = 'button';
-    btn.className = 'btn btn-ghost';
-    btn.textContent = 'Embed';
-    btn.addEventListener('click', function () {
+    window.CT.injectButton(actions, 'toolEmbed', 'Embed', function () {
       var url = location.origin + location.pathname + '?embed=1';
       var code = '<iframe src="' + url + '" width="100%" height="600" style="border:0;border-radius:12px" loading="lazy" title="ReelFlow tool"></iframe>';
       if (window.CT && window.CT.copy) {
@@ -26,8 +20,6 @@
         window.prompt('Copy this embed code:', code);
       }
     });
-    actions.appendChild(btn);
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(init, 0); });
-  else setTimeout(init, 0);
+  window.CT.ready(init);
 })();
