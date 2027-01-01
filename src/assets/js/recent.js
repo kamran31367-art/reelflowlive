@@ -111,6 +111,36 @@
     return sec;
   }
 
+  function renderQuickBar(favs, recents) {
+    var favUrls = {};
+    favs.forEach(function (f) { favUrls[f.url] = true; });
+    var items = favs.map(function (f) { return { url: f.url, name: f.name || f.slug, fav: true }; });
+    recents.forEach(function (r) {
+      if (!favUrls[r.url]) items.push({ url: r.url, name: r.name || r.slug, fav: false });
+    });
+    if (!items.length) return null;
+    var sec = document.createElement('section');
+    sec.className = 'section wrap quick-access';
+    sec.style.paddingTop = '0';
+    var head = document.createElement('div');
+    head.className = 'section-head';
+    head.innerHTML = '<h2>Quick access</h2>';
+    sec.appendChild(head);
+    var bar = document.createElement('div');
+    bar.className = 'quick-bar';
+    bar.setAttribute('role', 'list');
+    items.forEach(function (item) {
+      var a = document.createElement('a');
+      a.className = 'quick-chip';
+      a.href = item.url;
+      a.setAttribute('role', 'listitem');
+      a.innerHTML = '<span aria-hidden="true">' + (item.fav ? '★' : '↻') + '</span>' + esc(item.name);
+      bar.appendChild(a);
+    });
+    sec.appendChild(bar);
+    return sec;
+  }
+
   function renderHome() {
     var toolsSection = document.getElementById('tools');
     if (!toolsSection) return;
@@ -118,8 +148,12 @@
     document.querySelectorAll('[data-recent-section]').forEach(function (n) { n.remove(); });
     var favs = readList(FAV_KEY);
     var recents = readList(RECENT_KEY);
+    var quick = renderQuickBar(favs, recents);
     var favSec = renderSection('Favorites', favs, true);
     var recSec = renderSection('Recently used', recents, false);
+    if (favSec) favSec.className += ' recent-full';
+    if (recSec) recSec.className += ' recent-full';
+    if (quick) { quick.setAttribute('data-recent-section', 'quick'); toolsSection.parentNode.insertBefore(quick, toolsSection); }
     if (favSec) { favSec.setAttribute('data-recent-section', 'fav'); toolsSection.parentNode.insertBefore(favSec, toolsSection); }
     if (recSec) { recSec.setAttribute('data-recent-section', 'recent'); toolsSection.parentNode.insertBefore(recSec, toolsSection); }
   }

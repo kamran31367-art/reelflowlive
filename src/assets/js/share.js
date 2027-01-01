@@ -18,6 +18,7 @@
   function applyParams(config) {
     var params = new URLSearchParams(location.search);
     var changed = false;
+    var touched = [];
     (config.fields || []).forEach(function (field) {
       if (!params.has(field.id)) return;
       var element = document.getElementById(field.id);
@@ -26,7 +27,11 @@
       if (field.type === 'checkbox') element.checked = v === '1' || v === 'true';
       else element.value = v;
       changed = true;
+      touched.push(element);
+    });
+    touched.forEach(function (element) {
       try { element.dispatchEvent(new Event('input', { bubbles: true })); } catch (e) { /* ignore */ }
+      try { element.dispatchEvent(new Event('change', { bubbles: true })); } catch (e) { /* ignore */ }
     });
     return changed;
   }
