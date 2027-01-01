@@ -26,6 +26,7 @@
       if (field.type === 'checkbox') element.checked = v === '1' || v === 'true';
       else element.value = v;
       changed = true;
+      try { element.dispatchEvent(new Event('input', { bubbles: true })); } catch (e) { /* ignore */ }
     });
     return changed;
   }
@@ -67,9 +68,57 @@
     });
   }
 
+  function discoverFields() {
+    var fields = [];
+    var nodes = document.querySelectorAll('input[id], textarea[id], select[id]');
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      if (el.type === 'file' || el.type === 'hidden' || el.type === 'button' || el.type === 'submit') continue;
+      if (!el.id) continue;
+      fields.push({ id: el.id, type: (el.type === 'checkbox') ? 'checkbox' : (el.tagName.toLowerCase() === 'select' ? 'select' : 'text') });
+    }
+    return fields;
+  }
+
+  function runButtonFor() {
+    var candidates = ['generateBtn', 'preserveBtn', 'utilityRun', 'mathRun', 'physicsRun', 'chemistryRun'];
+    for (var i = 0; i < candidates.length; i++) {
+      var b = document.getElementById(candidates[i]);
+      if (b) return b;
+    }
+    var primary = document.querySelector('button.btn-primary');
+    return primary;
+  }
+
+  function initCustom() {
+    if (!document.querySelector('.workspace')) return;
+    var fields = discoverFields();
+    if (!fields.length) return;
+    var config = { fields: fields };
+    var changed = applyParams(config);
+    injectShareButton(config, null);
+    if (changed) {
+      var rb = runButtonFor();
+      if (rb) setTimeout(function () { rb.click(); }, 50);
+    }
+    // keep address bar in sync on input
+    var sync = function () {
+      setTimeout(function () {
+        try { history.replaceState(null, '', buildShareUrl(config)); } catch (e) { /* ignore */ }
+      }, 50);
+    };
+    fields.forEach(function (f) {
+      var el = document.getElementById(f.id);
+      if (el) el.addEventListener('change', sync);
+      if (el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')) el.addEventListener('input', sync);
+    });
+    var rb2 = runButtonFor();
+    if (rb2) rb2.addEventListener('click', function () { setTimeout(function () { try { history.replaceState(null, '', buildShareUrl(config)); } catch (e) {} }, 50); });
+  }
+
   function init() {
     var found = getConfig();
-    if (!found) return;
+    if (!found) { initCustom(); return; }
     var config = found.config;
     var runId = RUN_IDS[found.id];
     // Apply URL params first.
