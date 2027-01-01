@@ -922,3 +922,8 @@ div[style*="position:fixed"][class*="ad"] {
   h1, h2, h3 { color: #000 !important; page-break-after: avoid; }
   .utility-result, .pdf-result { page-break-inside: avoid; }
 }
+
+@media print {
+  .tool-card { transform: none !important; }
+  img { max-width: 100% !important; height: auto !important; }
+}
